@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clostridioides difficile — Repaso</title>
+<style>
+:root{--bg:#f5f8fa;--card:#fff;--ink:#1c2b36;--mut:#5b6b77;--pri:#0f6b7a;--acc:#b4442f;--ok:#2e7d4f;--line:#d9e2e8;--hi:#fff4d6}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+#bar{position:fixed;top:0;left:0;height:4px;background:var(--acc);width:0;z-index:20}
+nav{position:sticky;top:0;z-index:10;background:var(--pri);display:flex;flex-wrap:wrap;gap:2px;padding:6px 8px}
+nav a{color:#fff;text-decoration:none;font-size:13px;padding:6px 10px;border-radius:6px}nav a:hover{background:#0b5560}
+main{max-width:980px;margin:auto;padding:14px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin:16px 0}
+h1{margin:.3em 0}h2{color:var(--pri);margin-top:0}h3{color:#26414f;margin-bottom:.3em}
+.box{background:var(--hi);border-left:4px solid #e0a800;padding:8px 12px;border-radius:6px;margin:10px 0}
+.warn{background:#fdecea;border-left-color:var(--acc)}
+.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{background:#e6f1f4}
+details{border:1px solid var(--line);border-radius:8px;margin:8px 0;padding:6px 10px}summary{cursor:pointer;font-weight:600}
+button{background:var(--pri);color:#fff;border:0;border-radius:8px;padding:8px 14px;cursor:pointer;font-size:15px;margin:3px}button:hover{background:#0b5560}button:disabled{opacity:.4}
+button.alt{background:#fff;color:var(--pri);border:1px solid var(--pri)}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}.flow span{background:#e6f1f4;border:1px solid #b7d3da;border-radius:8px;padding:5px 9px;font-size:14px}.flow i{color:var(--acc);font-style:normal;font-weight:700}
+.src{font-size:12px;color:#fff;background:var(--mut);border-radius:4px;padding:1px 6px}.src.m{background:var(--pri)}.src.s{background:#7a5a0f}.src.e{background:#6a3d8f}
+svg{max-width:100%;height:auto;background:#fbfdfe;border:1px solid var(--line);border-radius:8px}
+.fc{height:150px;margin:8px 0;cursor:pointer}.fc div{height:100%;display:flex;align-items:center;justify-content:center;text-align:center;border:2px solid var(--pri);border-radius:12px;padding:14px;background:#e6f1f4;font-weight:600}.fc div.b{background:#fff;font-weight:400}
+.opt{display:block;width:100%;text-align:left;background:#fff;color:var(--ink);border:1px solid var(--line);margin:5px 0}.opt:hover{background:#eef6f8}.opt.sel{border-color:var(--pri);background:#dff0f3}.opt.ok{background:#d9f0e2;border-color:var(--ok)}.opt.bad{background:#fbdcd7;border-color:var(--acc)}
+.prog{height:8px;background:var(--line);border-radius:5px;overflow:hidden;margin:8px 0}.prog div{height:100%;background:var(--ok);width:0}
+@media(max-width:600px){main{padding:8px}section{padding:12px}}
+</style></head><body>
+<div id="bar"></div>
+<nav><a href="#m1">1 Introducción</a><a href="#m2">2 Estructura</a><a href="#m3">3 Virulencia</a><a href="#m4">4 Patogenia</a><a href="#m5">5 Epidemiología</a><a href="#m6">6 Clínica</a><a href="#m7">7 Tratamiento</a><a href="#m8">8 Laboratorio</a><a href="#disc">Discrepancias</a><a href="#fc">Flashcards</a><a href="#bank">Banco</a><a href="#sim">Simulacro</a></nav>
+<main>
+<h1>Clostridioides difficile</h1>
+<p>Etiquetas: <span class="src m">Murray</span> texto del libro · <span class="src s">Diapositivas</span> material de compañeros (Tema 8, diap. 40–43) · <span class="src e">Ampliación</span> explicación didáctica (no es cita de Murray).</p>
+
+<section id="m1"><h2>1. Introducción</h2>
+<p><span class="src m">Murray</span> <i>C. difficile</i> (nombre actual <i>Clostridioides difficile</i>; las diapositivas usan «C. difficile») es la causa más común de enfermedad gastrointestinal asociada a antibióticos, desde diarrea benigna autolimitada hasta <b>colitis seudomembranosa</b> grave y potencialmente mortal. Forma parte de la flora normal de un pequeño número de personas sanas y pacientes hospitalizados.</p>
+<div class="box"><b>Tres conceptos que no se confunden:</b> <b>colonización</b> (la bacteria está presente, sin síntomas) · <b>infección/proliferación</b> en el colon con producción de toxinas · <b>enfermedad clínica</b>. Los niños pequeños pueden portar la bacteria y niveles altos de toxinas sin enfermar (Murray). Toxinas clave: <b>A (enterotoxina)</b> y <b>B (citotoxina)</b>.</div></section>
+
+<section id="m2"><h2>2. Fisiología y estructura</h2>
+<div class="tbl"><table><tr><th>Característica (Murray)</th><th>Importancia</th></tr>
+<tr><td>Bacilo grande, 0,5–1,9 × 3,0–17 µm</td><td>Morfología al microscopio; las diapositivas lo rotulan «gran tamaño»</td></tr>
+<tr><td>Anaerobio</td><td>Se desarrolla en el colon (ambiente sin oxígeno)</td></tr>
+<tr><td>Forma esporas libremente <i>in vivo</i> y en cultivo</td><td>Supervivencia fuera del huésped y recurrencias</td></tr>
+<tr><td>Crecimiento rápido en cultivo</td><td>Fácil de aislar</td></tr>
+<tr><td>Formas vegetativas mueren rápido con oxígeno</td><td>Las esporas son la forma que persiste en el ambiente</td></tr>
+<tr><td>Ácidos grasos volátiles → olor «a corral» (barnyard)</td><td>Rasgo de reconocimiento en cultivo; Murray no les atribuye papel patogénico</td></tr></table></div>
+<h3>Espora vs. forma vegetativa</h3>
+<svg viewBox="0 0 760 170" role="img" aria-label="Comparación espora y forma vegetativa">
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#b4442f"/></marker></defs>
+<g font-size="12" text-anchor="middle">
+<rect x="20" y="30" width="200" height="40" rx="20" fill="#cfe8d8" stroke="#2e7d4f" stroke-width="2"/><text x="120" y="55">Forma vegetativa</text>
+<text x="120" y="95">Crece, produce toxinas A y B</text><text x="120" y="112">Muere rápido con O₂</text><text x="120" y="129">Muerta por los antibióticos</text>
+<ellipse cx="380" cy="50" rx="45" ry="25" fill="#e8d9a8" stroke="#7a5a0f" stroke-width="4"/><text x="380" y="55">Espora</text>
+<text x="380" y="95">Dormante, resistente</text><text x="380" y="112">Persiste meses en el ambiente</text><text x="380" y="129">Resiste los antibióticos</text>
+<g stroke="#b4442f" stroke-width="2" marker-end="url(#ar)"><line x1="440" y1="40" x2="560" y2="40"/></g><text x="500" y="32" fill="#b4442f">germinación</text>
+<rect x="565" y="22" width="170" height="36" rx="18" fill="#cfe8d8" stroke="#2e7d4f" stroke-width="2"/><text x="650" y="45">Forma vegetativa</text>
+<text x="650" y="95">(condiciones favorables en el colon:</text><text x="650" y="110">ampliación didáctica)</text></g></svg>
+<p class="box"><span class="src e">Ampliación</span> Las fuentes no detallan el mecanismo de germinación; Murray solo establece que las esporas resisten el antibiótico y causan las recaídas. La espora no produce toxina: lo hace la forma vegetativa.</p></section>
+
+<section id="m3"><h2>3. Factores de virulencia</h2>
+<div class="tbl"><table><tr><th></th><th>Toxina A</th><th>Toxina B</th></tr>
+<tr><td>Clasificación</td><td>Enterotoxina <span class="src m">Murray</span></td><td>Citotoxina <span class="src m">Murray</span></td></tr>
+<tr><td>Acción destacada</td><td>Quimiotáctica para neutrófilos: infiltración de PMN en el íleon con liberación de citocinas; efecto citopático; rompe uniones estrechas <span class="src m">Murray</span> (diap.: «incrementa la permeabilidad»)</td><td>Despolimeriza la actina → destruye el citoesqueleto, <i>in vivo</i> e <i>in vitro</i> <span class="src m">Murray</span></td></tr>
+<tr><td>Diana</td><td>Uniones estrechas (barrera) y respuesta inflamatoria</td><td>Actina del citoesqueleto celular</td></tr>
+<tr><td>Consecuencia</td><td>↑ permeabilidad de la pared intestinal → diarrea</td><td>Daño celular/pérdida de arquitectura</td></tr></table></div>
+<p><span class="src e">Ampliación</span> La <b>actina</b> forma el esqueleto interno que da forma a la célula y la mantiene organizada; al despolimerizarse, la célula pierde estructura y se daña el epitelio.</p>
+<h3>Toxina A vs. toxina B sobre el epitelio (interactivo)</h3>
+<button class="alt" onclick="dif(0)">Epitelio normal</button><button onclick="dif(1)">Toxina A</button><button onclick="dif(2)">Toxina B</button>
+<svg viewBox="0 0 760 250" role="img" aria-label="Efecto de las toxinas A y B sobre el epitelio intestinal"><defs><marker id="ar3" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#e0a800"/></marker></defs><g font-size="12" text-anchor="middle"><text x="380" y="20" fill="#0f6b7a">Luz del colon</text><text x="380" y="242" fill="#5b6b77">Lámina propia (neutrófilos)</text><rect x="40" y="100" width="120" height="70" rx="10" fill="#f6e4e0" stroke="#b4442f"/><rect x="180" y="100" width="120" height="70" rx="10" fill="#f6e4e0" stroke="#b4442f"/><rect x="320" y="100" width="120" height="70" rx="10" fill="#f6e4e0" stroke="#b4442f"/><rect x="460" y="100" width="120" height="70" rx="10" fill="#f6e4e0" stroke="#b4442f"/><rect x="600" y="100" width="120" height="70" rx="10" fill="#f6e4e0" stroke="#b4442f"/><g id="dN"><line x1="170" y1="100" x2="170" y2="170" stroke="#2e7d4f" stroke-width="4"/><line x1="310" y1="100" x2="310" y2="170" stroke="#2e7d4f" stroke-width="4"/><line x1="450" y1="100" x2="450" y2="170" stroke="#2e7d4f" stroke-width="4"/><line x1="590" y1="100" x2="590" y2="170" stroke="#2e7d4f" stroke-width="4"/><line x1="52" y1="120" x2="148" y2="120" stroke="#2e7d4f" stroke-width="2"/><line x1="52" y1="135" x2="148" y2="135" stroke="#2e7d4f" stroke-width="2"/><line x1="52" y1="150" x2="148" y2="150" stroke="#2e7d4f" stroke-width="2"/><line x1="192" y1="120" x2="288" y2="120" stroke="#2e7d4f" stroke-width="2"/><line x1="192" y1="135" x2="288" y2="135" stroke="#2e7d4f" stroke-width="2"/><line x1="192" y1="150" x2="288" y2="150" stroke="#2e7d4f" stroke-width="2"/><line x1="332" y1="120" x2="428" y2="120" stroke="#2e7d4f" stroke-width="2"/><line x1="332" y1="135" x2="428" y2="135" stroke="#2e7d4f" stroke-width="2"/><line x1="332" y1="150" x2="428" y2="150" stroke="#2e7d4f" stroke-width="2"/><line x1="472" y1="120" x2="568" y2="120" stroke="#2e7d4f" stroke-width="2"/><line x1="472" y1="135" x2="568" y2="135" stroke="#2e7d4f" stroke-width="2"/><line x1="472" y1="150" x2="568" y2="150" stroke="#2e7d4f" stroke-width="2"/><line x1="612" y1="120" x2="708" y2="120" stroke="#2e7d4f" stroke-width="2"/><line x1="612" y1="135" x2="708" y2="135" stroke="#2e7d4f" stroke-width="2"/><line x1="612" y1="150" x2="708" y2="150" stroke="#2e7d4f" stroke-width="2"/><text x="380" y="85" fill="#2e7d4f">Uniones estrechas intactas y citoesqueleto de actina organizado</text></g><g id="dA" style="display:none"><line x1="164" y1="105" x2="176" y2="165" stroke="#b4442f" stroke-width="3" stroke-dasharray="4 4"/><line x1="304" y1="105" x2="316" y2="165" stroke="#b4442f" stroke-width="3" stroke-dasharray="4 4"/><line x1="444" y1="105" x2="456" y2="165" stroke="#b4442f" stroke-width="3" stroke-dasharray="4 4"/><line x1="584" y1="105" x2="596" y2="165" stroke="#b4442f" stroke-width="3" stroke-dasharray="4 4"/><circle cx="120" cy="215" r="9" fill="#fff4d6" stroke="#e0a800" stroke-width="2"/><circle cx="260" cy="215" r="9" fill="#fff4d6" stroke="#e0a800" stroke-width="2"/><circle cx="400" cy="215" r="9" fill="#fff4d6" stroke="#e0a800" stroke-width="2"/><circle cx="540" cy="215" r="9" fill="#fff4d6" stroke="#e0a800" stroke-width="2"/><circle cx="680" cy="215" r="9" fill="#fff4d6" stroke="#e0a800" stroke-width="2"/><line x1="120" y1="205" x2="120" y2="178" stroke="#e0a800" stroke-width="2" marker-end="url(#ar3)"/><line x1="260" y1="205" x2="260" y2="178" stroke="#e0a800" stroke-width="2" marker-end="url(#ar3)"/><line x1="400" y1="205" x2="400" y2="178" stroke="#e0a800" stroke-width="2" marker-end="url(#ar3)"/><line x1="540" y1="205" x2="540" y2="178" stroke="#e0a800" stroke-width="2" marker-end="url(#ar3)"/><line x1="680" y1="205" x2="680" y2="178" stroke="#e0a800" stroke-width="2" marker-end="url(#ar3)"/><circle cx="175" cy="70" r="4" fill="#5fa8d3"/><circle cx="315" cy="70" r="4" fill="#5fa8d3"/><circle cx="455" cy="70" r="4" fill="#5fa8d3"/><text x="380" y="45" fill="#b4442f">Toxina A: uniones estrechas rotas → ↑ permeabilidad → pérdida de líquido (diarrea)</text><text x="380" y="85" fill="#7a5a0f">Neutrófilos atraídos (quimiotaxis) → citocinas, inflamación</text></g><g id="dB" style="display:none"><rect x="40" y="100" width="120" height="70" rx="30" fill="none" stroke="#b4442f" stroke-width="2" stroke-dasharray="5 4"/><rect x="180" y="100" width="120" height="70" rx="30" fill="none" stroke="#b4442f" stroke-width="2" stroke-dasharray="5 4"/><rect x="320" y="100" width="120" height="70" rx="30" fill="none" stroke="#b4442f" stroke-width="2" stroke-dasharray="5 4"/><rect x="460" y="100" width="120" height="70" rx="30" fill="none" stroke="#b4442f" stroke-width="2" stroke-dasharray="5 4"/><rect x="600" y="100" width="120" height="70" rx="30" fill="none" stroke="#b4442f" stroke-width="2" stroke-dasharray="5 4"/><circle cx="60" cy="125" r="2.5" fill="#b4442f"/><circle cx="80" cy="137" r="2.5" fill="#b4442f"/><circle cx="100" cy="149" r="2.5" fill="#b4442f"/><circle cx="120" cy="125" r="2.5" fill="#b4442f"/><circle cx="140" cy="137" r="2.5" fill="#b4442f"/><circle cx="200" cy="125" r="2.5" fill="#b4442f"/><circle cx="220" cy="137" r="2.5" fill="#b4442f"/><circle cx="240" cy="149" r="2.5" fill="#b4442f"/><circle cx="260" cy="125" r="2.5" fill="#b4442f"/><circle cx="280" cy="137" r="2.5" fill="#b4442f"/><circle cx="340" cy="125" r="2.5" fill="#b4442f"/><circle cx="360" cy="137" r="2.5" fill="#b4442f"/><circle cx="380" cy="149" r="2.5" fill="#b4442f"/><circle cx="400" cy="125" r="2.5" fill="#b4442f"/><circle cx="420" cy="137" r="2.5" fill="#b4442f"/><circle cx="480" cy="125" r="2.5" fill="#b4442f"/><circle cx="500" cy="137" r="2.5" fill="#b4442f"/><circle cx="520" cy="149" r="2.5" fill="#b4442f"/><circle cx="540" cy="125" r="2.5" fill="#b4442f"/><circle cx="560" cy="137" r="2.5" fill="#b4442f"/><circle cx="620" cy="125" r="2.5" fill="#b4442f"/><circle cx="640" cy="137" r="2.5" fill="#b4442f"/><circle cx="660" cy="149" r="2.5" fill="#b4442f"/><circle cx="680" cy="125" r="2.5" fill="#b4442f"/><circle cx="700" cy="137" r="2.5" fill="#b4442f"/><text x="380" y="45" fill="#b4442f">Toxina B: actina despolimerizada → citoesqueleto destruido</text><text x="380" y="85" fill="#b4442f">Células pierden forma y organización → daño epitelial</text></g></g></svg>
+<div id="difTxt" class="box">Elige un estado para comparar.</div>
+<script>function dif(m){['dN','dA','dB'].forEach(function(id,i){document.getElementById(id).style.display=(i==m)?'':'none'});document.getElementById('difTxt').textContent=['Normal: barrera íntegra y células con citoesqueleto organizado.','Toxina A (enterotoxina): quimiotáctica para neutrófilos, efecto citopático y alteración de uniones estrechas.','Toxina B (citotoxina): despolimeriza actina y destruye el citoesqueleto. Ambas actúan en conjunto.'][m]}</script>
+<p><b>Proteínas de capa superficial</b> (<i>surface layer proteins</i>) <span class="src m">Murray</span>: importantes para la unión al epitelio intestinal → producción localizada de toxinas → daño tisular. Murray no da nombres específicos; aquí tampoco.</p>
+<div class="tbl"><table><tr><th>Factor</th><th>Naturaleza</th><th>Procedencia</th><th>Diana</th><th>Efecto</th></tr>
+<tr><td>Esporas</td><td>Forma de resistencia</td><td>Bacteria</td><td>—</td><td>Persistencia ambiental, recaídas</td></tr>
+<tr><td>Toxina A</td><td>Enterotoxina</td><td>Bacteria</td><td>Neutrófilos, uniones estrechas</td><td>Inflamación, permeabilidad, diarrea</td></tr>
+<tr><td>Toxina B</td><td>Citotoxina</td><td>Bacteria</td><td>Actina</td><td>Destrucción del citoesqueleto</td></tr>
+<tr><td>Capa superficial</td><td>Proteínas de superficie</td><td>Bacteria</td><td>Epitelio intestinal</td><td>Adhesión → toxinas localizadas</td></tr>
+<tr><td>Actina</td><td>Proteína del huésped</td><td>Célula intestinal</td><td colspan="2">Estructura <b>atacada</b>, no factor bacteriano</td></tr>
+<tr><td>Uniones estrechas</td><td>Estructura del huésped</td><td>Entre células epiteliales</td><td colspan="2">Estructura <b>alterada</b> por la toxina A</td></tr></table></div>
+<div class="box"><b>Sinergia:</b> Murray: ambas toxinas parecen actuar sinérgicamente, pero aislados <u>toxina A negativos</u> aún pueden causar enfermedad. Además, una o ambas toxinas no bastan por sí solas (portación con toxinas altas en niños pequeños sin enfermedad).</div></section>
+
+<section id="m4"><h2>4. Patogenia paso a paso</h2>
+<p>Recorre la secuencia con los botones.</p>
+<svg viewBox="0 0 760 200" id="path" role="img" aria-label="Secuencia patogénica">
+<rect x="20" y="20" width="720" height="40" rx="10" fill="#eef6f8" stroke="#0f6b7a"/><text x="30" y="45" font-size="12" fill="#0f6b7a">Luz del colon</text>
+<rect x="20" y="130" width="720" height="50" rx="10" fill="#f6e4e0" stroke="#b4442f"/><text x="30" y="150" font-size="12" fill="#b4442f">Epitelio intestinal</text>
+<g id="s1" opacity=".25"><g fill="#cfe8d8" stroke="#2e7d4f"><circle cx="70" cy="40" r="7"/><circle cx="95" cy="40" r="7"/><circle cx="120" cy="40" r="7"/></g><text x="95" y="80" font-size="11" text-anchor="middle">flora normal compite</text></g>
+<g id="s2" opacity=".25"><path d="M180,25 l50,30 m0,-30 l-50,30" stroke="#b4442f" stroke-width="4"/><text x="205" y="80" font-size="11" text-anchor="middle">antibiótico: pérdida de flora</text></g>
+<g id="s3" opacity=".25"><ellipse cx="320" cy="40" rx="18" ry="8" fill="#cfe8d8" stroke="#b4442f" stroke-width="2"/><ellipse cx="350" cy="40" rx="18" ry="8" fill="#cfe8d8" stroke="#b4442f" stroke-width="2"/><text x="335" y="80" font-size="11" text-anchor="middle">C. difficile prolifera</text></g>
+<g id="s4" opacity=".25"><line x1="335" y1="50" x2="335" y2="128" stroke="#7a5a0f" stroke-width="3"/><text x="335" y="110" font-size="11" fill="#7a5a0f">&#8203;capa superficial: adhesión</text></g>
+<g id="s5" opacity=".25"><circle cx="470" cy="100" r="10" fill="#fff4d6" stroke="#e0a800"/><text x="470" y="125" font-size="10" text-anchor="middle">A: PMN</text><path d="M520,135 l25,-20 m5,20 l25,-20" stroke="#b4442f" stroke-width="3"/><text x="540" y="125" font-size="10" text-anchor="middle">uniones rotas</text></g>
+<g id="s6" opacity=".25"><text x="640" y="100" font-size="11" text-anchor="middle" fill="#b4442f">B: actina despolimerizada</text><text x="640" y="116" font-size="11" text-anchor="middle" fill="#b4442f">→ daño → diarrea / placas</text></g></svg>
+<div id="stepTxt" class="box"></div>
+<button class="alt" onclick="stp(-1)">Anterior</button><button onclick="stp(1)">Siguiente</button><button class="alt" onclick="stpSet(0)">Reiniciar</button>
+<h3>Infografía integradora</h3>
+<div class="flow"><span>Antibióticos</span><i>→</i><span>Alteración de microbiota</span><i>→</i><span>Menos competencia</span><i>→</i><span>Proliferación de C. difficile (relativamente resistente) / adquisición exógena</span><i>→</i><span>Adhesión (capa superficial)</span><i>→</i><span>Toxinas A y B</span><i>→</i><span>Inflamación y daño celular</span><i>→</i><span>Diarrea</span><i>→</i><span>Colitis seudomembranosa</span></div>
+<div class="flow"><span>Tratamiento</span><i>→</i><span>Mueren formas vegetativas</span><i>→</i><span>Esporas persisten</span><i>→</i><span>Recurrencia (20–30 %)</span></div>
+<p><span class="src m">Murray</span> La microbiota normal impide que <i>C. difficile</i> se establezca (por eso el trasplante fecal funciona). Los antibióticos permiten el sobrecrecimiento de estos organismos relativamente resistentes o la adquisición exógena; la enfermedad ocurre si proliferan en el colon y producen toxinas.</p>
+<h3>Colitis seudomembranosa</h3>
+<svg viewBox="0 0 760 110" role="img" aria-label="Pseudomembranas sobre mucosa"><g font-size="12" text-anchor="middle"><rect x="20" y="70" width="720" height="30" fill="#e9a79a" stroke="#b4442f"/><text x="380" y="90">mucosa intestinal (subyacente, rojiza)</text>
+<g fill="#fff" stroke="#999"><rect x="60" y="50" width="120" height="20" rx="8"/><rect x="260" y="45" width="150" height="25" rx="8"/><rect x="500" y="52" width="130" height="18" rx="8"/></g><text x="335" y="35" fill="#5b6b77">placas blanquecinas: fibrina + moco + células inflamatorias (Murray, Fig. 29.9)</text></g></svg>
+<p class="box"><span class="src e">Ampliación</span> Se llaman «pseudo»-membranas porque parecen membranas pero son un exudado superpuesto (no tejido) sobre la mucosa.</p></section>
+
+<section id="m5"><h2>5. Epidemiología y transmisión</h2>
+<ul><li><span class="src m">Murray</span> Pequeño número de personas sanas y pacientes hospitalizados lo portan. No es exclusivamente hospitalaria: una proporción importante de casos sintomáticos se desarrolla fuera del hospital, aunque suelen tener exposición reciente a un establecimiento de salud.</li>
+<li>Un paciente colonizado al ingresar puede enfermar después: adquisición <b>endógena</b> (su propia población) o <b>exógena</b> (otro paciente).</li>
+<li>Camas y baños cercanos a pacientes infectados; las esporas son difíciles de eliminar sin limpieza rigurosa y contaminan el ambiente por <b>muchos meses</b>: fuente de brotes nosocomiales.</li>
+<li>Los antibióticos son factor predisponente, no una vía de transmisión.</li></ul>
+<div class="flow"><span>Esporas ambientales</span><i>→</i><span>Exposición</span><i>→</i><span>Colonización</span><i>→</i><span>Antibióticos</span><i>→</i><span>Proliferación + toxinas</span><i>→</i><span>Enfermedad</span></div>
+<div class="flow"><span>Colonización previa asintomática</span><i>→</i><span>Antibióticos</span><i>→</i><span>Proliferación + toxinas</span><i>→</i><span>Enfermedad</span></div>
+<p class="box">Las fuentes no detallan la ruta exacta de transmisión; no se presenta aquí como texto de Murray.</p></section>
+
+<section id="m6"><h2>6. Manifestaciones clínicas</h2>
+<div class="flow"><span>Portador asintomático</span><i>→</i><span>Diarrea autolimitada</span><i>→</i><span>Enfermedad GI asociada a antibióticos</span><i>→</i><span>Colitis seudomembranosa grave</span></div>
+<div class="tbl"><table><tr><th>Manifestación / lesión</th><th>Factor</th><th>Mecanismo</th></tr>
+<tr><td>Diarrea</td><td>Toxina A</td><td>Uniones estrechas rotas → ↑ permeabilidad</td></tr>
+<tr><td>Inflamación</td><td>Toxina A</td><td>Quimiotaxis de neutrófilos y citocinas</td></tr>
+<tr><td>Daño del epitelio</td><td>Toxina B</td><td>Despolimeriza actina, destruye citoesqueleto</td></tr>
+<tr><td>Placas (colitis seudomembranosa)</td><td>Ambas (acción conjunta)</td><td>Fibrina + moco + células inflamatorias sobre mucosa</td></tr></table></div>
+<p><span class="src m">Murray</span> Caso 29.6: varón de 60 años con trasplante hepático 5 años antes; 3 semanas antes recibió un ciclo de 10 días de TMP-SMX por sinusitis; dolor abdominal tipo cólico, diarrea grave, fiebre y sensibilidad abdominal moderada, engrosamiento del colon derecho en TC, placas blanquecinas en colonoscopia. Son hallazgos de <u>ese caso</u>, no síntomas universales. Murray no da cronología de aparición de síntomas.</p>
+<h3>Colonización asintomática vs. enfermedad activa</h3>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px"><div class="box" style="background:#e6f4ea;border-left-color:#2e7d4f"><b>Colonización</b><br>• Bacteria presente en el intestino<br>• Sin síntomas<br>• Coprocultivo positivo<br>• Niños pequeños pueden tener toxinas sin enfermar (Murray)</div><div class="box warn"><b>Enfermedad activa</b><br>• Antibióticos alteraron la microbiota<br>• Proliferación y adhesión → toxinas A y B<br>• Diarrea ± colitis seudomembranosa<br>• Toxina en heces + síntomas compatibles</div></div>
+<p><b>Portación vs. enfermedad:</b> cultivo positivo = colonización; enfermedad = síntomas compatibles + toxina en heces. <b>Recurrencia:</b> 20–30 %, por persistencia de esporas.</p></section>
+
+<section id="m7"><h2>7. Tratamiento, prevención y control</h2>
+<div class="tbl"><table><tr><th>Intervención</th><th>Situación</th><th>Consideración</th></tr>
+<tr><td>Retirar el antibiótico implicado (ampicilina, clindamicina, fluoroquinolonas)</td><td>Enfermedad leve</td><td>Suele bastar; permite recuperar la microbiota</td></tr>
+<tr><td>Vancomicina o fidaxomicina</td><td>Diarrea o colitis grave</td><td>Matan solo formas vegetativas; las esporas persisten</td></tr>
+<tr><td>Segundo ciclo del mismo antibiótico</td><td>Recaída</td><td>Frecuentemente eficaz; hay recaídas múltiples</td></tr>
+<tr><td>Trasplante de microbiota fecal («rePOOPulate»)</td><td>Enfermedad recurrente</td><td>Restablece flora sana: C. difficile no se establece con flora sana</td></tr>
+<tr><td>Limpieza ambiental rigurosa</td><td>Prevención</td><td>Las esporas contaminan el entorno meses</td></tr></table></div>
+<div class="box warn"><b>Discrepancia dentro de Murray:</b> en el caso 29.6 dice «metronidazol actualmente preferido, vancomicina alternativa aceptable»; en el apartado principal de tratamiento: vancomicina o fidaxomicina para enfermedad grave. Se prioriza el apartado principal. No hay dosis en las fuentes.</div></section>
+
+<section id="m8"><h2>8. Diagnóstico de laboratorio</h2>
+<p><span class="src m">Murray</span> El coprocultivo positivo documenta <b>colonización, no enfermedad</b>. La enfermedad se confirma demostrando <b>enterotoxina o citotoxina</b> en heces de un paciente con síntomas compatibles. Hay pruebas moleculares comerciales para toxinas (alta sensibilidad y especificidad, resultado en horas). <span class="src s">Diap.</span> rótulos: enterotoxinas, citotoxinas, coprocultivo, colonización. En el caso, el inmunoensayo de toxina A fue negativo pero la citotoxicidad fue positiva (inmunoensayos con problemas, hoy reemplazados por PCR de genes de toxinas).</p></section>
+
+<section id="disc"><h2>Discrepancias y aclaraciones entre Murray y las diapositivas</h2>
+<details open><summary>Nombre</summary>Murray: <i>Clostridioides difficile</i>; diapositivas: <i>C. difficile</i>. Es el mismo microorganismo.</details>
+<details><summary>Toxina A</summary>Murray: enterotoxina, quimiotáctica de neutrófilos, efecto citopático, rompe uniones estrechas. Diapositivas: atraen neutrófilos, incrementan permeabilidad, efecto citopático, diarrea. Se integran sin contradicción.</details>
+<details><summary>Toxina B: «despolarización» de actina</summary>La diapositiva 41 escribe «despolarización de actina»; Murray dice <b>despolimeriza</b> (depolymerize). El término correcto aquí es despolimerización.</details>
+<details><summary>Rótulos imprecisos</summary>«íleon», «citocinas» y «unión intercelular estrecha» en la diapositiva 41 tienen ubicación imprecisa; Murray sí habla de infiltración de neutrófilos en el íleon con liberación de citocinas.</details>
+<details><summary>Metronidazol</summary>Ver módulo 7: mención del caso vs. apartado principal.</details>
+<details><summary>Fidaxomicina</summary>La diapositiva 43 muestra «ampicilina, clindamicina y fidaxomicina» en la misma imagen: ampicilina y clindamicina ilustran antibióticos que se retiran; fidaxomicina es tratamiento.</details></section>
+
+<section id="fc"><h2>Flashcards</h2><div class="fc" onclick="flip()"><div id="fcv"></div></div>
+<button class="alt" onclick="fcMove(-1)">Anterior</button><button onclick="flip()">Voltear</button><button class="alt" onclick="fcMove(1)">Siguiente</button> <span id="fcn"></span></section>
+<section id="bank"><h2>Banco de preguntas (retroalimentación inmediata)</h2><div id="bankBox"></div></section>
+<section id="sim"><h2>Simulacro de examen</h2><div id="simBox"></div></section>
+</main>
+<script>
+/* Barra de progreso de lectura */
+addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('bar').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'});
+/* Diagrama por etapas */
+const ST=["Microbiota normal intacta: compite y protege al colon.","Los antibióticos alteran la flora normal: se pierde competencia.","C. difficile (relativamente resistente) o adquirido del exterior prolifera en el colon.","Las proteínas de la capa superficial permiten unirse al epitelio: toxinas producidas de forma localizada.","Toxina A: atrae neutrófilos (citocinas) y rompe uniones estrechas → ↑ permeabilidad.","Toxina B despolimeriza actina y destruye el citoesqueleto → daño epitelial, diarrea y, en casos graves, placas seudomembranosas."];
+let sp=0;
+function stpSet(n){sp=Math.max(0,Math.min(ST.length,n));for(let k=1;k<=6;k++)document.getElementById('s'+k).setAttribute('opacity',k<=sp?1:.25);
+document.getElementById('stepTxt').textContent=sp?('Paso '+sp+'/6. '+ST[sp-1]):'Pulsa «Siguiente» para comenzar.'}
+function stp(d){stpSet(sp+d)}stpSet(0);
+/* Flashcards */
+const FC=[["Tamaño de C. difficile","0,5–1,9 × 3,0–17 µm; bacilo grande anaerobio que forma esporas"],["Olor en cultivo","«A corral» (barnyard) por ácidos grasos volátiles"],["Toxina A","Enterotoxina: quimiotáctica para neutrófilos (citocinas), efecto citopático, rompe uniones estrechas, ↑ permeabilidad, diarrea"],["Toxina B","Citotoxina: despolimeriza actina, destruye el citoesqueleto"],["Capa superficial","Proteínas de superficie: unión al epitelio → toxinas localizadas"],["Sinergia","Toxinas A y B parecen sinérgicas; aislados A negativos aún causan enfermedad"],["Cultivo positivo","Colonización, no necesariamente enfermedad"],["Confirmación de enfermedad","Toxina (entero o cito) en heces + síntomas; también pruebas moleculares"],["Tratamiento enfermedad leve","Retirar el antibiótico implicado"],["Enfermedad grave","Vancomicina o fidaxomicina"],["¿Por qué recaídas (20–30 %)?","Los antibióticos matan formas vegetativas; las esporas resisten"],["Trasplante fecal","Recurrencias: flora sana impide el establecimiento de C. difficile"]];
+let fi=0,fb=false;function fcShow(){const e=document.getElementById('fcv');e.textContent=fb?FC[fi][1]:FC[fi][0];e.className=fb?'b':'';document.getElementById('fcn').textContent=(fi+1)+'/'+FC.length}
+function flip(){fb=!fb;fcShow()}function fcMove(d){fi=(fi+d+FC.length)%FC.length;fb=false;fcShow()}fcShow();
+/* Preguntas: [tema, enunciado, [A,B,C,D], índice correcto, explicación] */
+const T={E:"Fisiología y estructura",V:"Factores de virulencia y patogenia",C:"Manifestaciones clínicas",P:"Epidemiología y transmisión",X:"Tratamiento"};
+const BANK=[
+["E","¿Qué características morfológicas tiene C. difficile?",["Coco grampositivo aerobio","Bacilo grande, anaerobio, formador de esporas","Bacilo pequeño no esporulado","Espirilo microaerófilo"],1,"Murray: 0,5–1,9 × 3,0–17 µm, anaerobio, esporula libremente."],
+["E","Las formas vegetativas, a diferencia de las esporas:",["Resisten el antibiótico","Mueren rápido al exponerse al oxígeno","Persisten meses en el ambiente","Son la causa de las recaídas"],1,"La espora es la forma resistente y persistente."],
+["E","El olor «a corral» en cultivo se debe a:",["Toxina A","Ácidos grasos volátiles","Capa superficial","Actina"],1,"Murray: ácidos grasos volátiles; no se les atribuye papel patogénico."],
+["V","¿Qué tipo de toxina es la toxina A?",["Citotoxina","Enterotoxina","Neurotoxina","Superantígeno"],1,"La B es la citotoxina."],
+["V","La toxina A atrae neutrófilos porque es:",["Citolítica","Quimiotáctica","Opsonizante","Despolimerizante"],1,"Infiltración de PMN con liberación de citocinas."],
+["V","La toxina B actúa sobre:",["Neutrófilos","Actina (despolimerización)","Uniones estrechas","Capa superficial"],1,"Destrucción del citoesqueleto in vivo e in vitro."],
+["V","Función de las proteínas de capa superficial:",["Producir toxina B","Unir la bacteria al epitelio intestinal","Formar la espora","Degradar la actina"],1,"La adhesión permite producción localizada de toxinas y daño tisular."],
+["V","¿Cómo contribuyen los antibióticos a la enfermedad?",["Son la vía de transmisión","Alteran la flora normal y favorecen el sobrecrecimiento o la adquisición exógena","Producen la toxina","Forman esporas"],1,"Son factor predisponente, no vía de contagio."],
+["V","Aislados toxina A negativos:",["No causan enfermedad","Aún pueden causar enfermedad","Solo causan colonización","Carecen de toxina B siempre"],1,"Murray: enterotoxina A–negativos pueden producir enfermedad."],
+["C","Placas blanquecinas de la colitis seudomembranosa están formadas por:",["Bacterias y esporas","Fibrina, moco y células inflamatorias","Pus y tejido necrótico solamente","Actina"],1,"Murray, Fig. 29.9; sobre mucosa subyacente."],
+["C","Un coprocultivo positivo en un paciente sin síntomas indica:",["Enfermedad activa","Colonización","Recurrencia","Resistencia"],1,"Se necesita toxina en heces y síntomas."],
+["P","¿Es una enfermedad exclusivamente hospitalaria?",["Sí","No: una proporción importante ocurre fuera del hospital","Solo en niños","Solo en inmunodeprimidos"],1,"Suele haber exposición reciente a un centro de salud."],
+["X","Para enfermedad leve, según Murray:",["Vancomicina IV","Retirar el antibiótico implicado","Trasplante fecal","Metronidazol obligatorio"],1,"Suele bastar."],
+["X","¿Por qué las recaídas (20–30 %)?",["Resistencia de la forma vegetativa","Las esporas resisten el antibiótico","Reinfección siempre","Falta de toxina"],1,"Solo las formas vegetativas son eliminadas."]];
+const SIM=[
+["E","Una espora de C. difficile:",["Produce toxinas activamente","Es una forma de resistencia","Muere rápido con O₂","Es sensible a antibióticos"],1,"La vegetativa produce toxinas."],
+["E","Crecimiento de C. difficile en cultivo:",["Lento y aerobio","Rápido, anaerobio","Solo en medios aerobios","No crece"],1,"Murray: crece rápidamente."],
+["V","Efecto de la toxina A sobre la barrera intestinal:",["Despolimeriza actina","Rompe uniones estrechas y ↑ permeabilidad","Forma esporas","Neutraliza citocinas"],1,"Efecto citopático con diarrea posterior."],
+["V","Despolimerización de actina implica:",["Reforzar el citoesqueleto","Destruir el citoesqueleto y la arquitectura celular","Aumentar el moco","Reclutar neutrófilos"],1,"Es la acción de la toxina B."],
+["V","La microbiota normal protege porque:",["Produce toxinas","Impide que C. difficile se establezca","Mata esporas","Alcaliniza el colon"],1,"Fundamento del trasplante fecal."],
+["C","Paciente con colitis seudomembranosa: hallazgo endoscópico típico:",["Úlceras profundas","Placas blanquecinas sobre mucosa eritematosa","Divertículos","Pólipos"],1,"Caso 29.6 y Fig. 29.9."],
+["C","Niño pequeño portador con toxinas altas y sin síntomas ilustra que:",["Las toxinas siempre causan enfermedad","Toxinas por sí solas no bastan","Es imposible la colonización","Hay que tratar siempre"],1,"Murray."],
+["C","Ante diarrea tras antibióticos, para confirmar la enfermedad:",["Coprocultivo positivo","Toxina en heces con síntomas compatibles","Hemocultivo","Tinción de Gram"],1,"El cultivo solo documenta colonización."],
+["P","Fuente de brotes nosocomiales:",["Esporas que contaminan el ambiente meses","Solo formas vegetativas","Alimentos","Agua"],0,"Camas y baños."],
+["X","Para colitis grave Murray menciona:",["Ampicilina","Vancomicina o fidaxomicina","Clindamicina","Ciprofloxacina"],1,"Ampicilina, clindamicina y fluoroquinolonas son antibióticos asociados a la enfermedad."]];
+/* Preguntas adicionales: banco 14→40 (E8,V14,C10,P4,X4) y simulacro 10→20 (E5,V7,C6,P1,X1) */
+BANK.push(
+["E","Un bacilo grande esporula en cultivo y crece rápido sin oxígeno. ¿Qué rasgo adicional describe Murray?",["Olor «a corral» por ácidos grasos volátiles","Pigmento azul-verdoso","Cápsula de polisacárido","Crecimiento solo en aerobiosis"],0,"Los ácidos grasos volátiles dan el olor característico en cultivo."],
+["E","El tamaño aproximado de C. difficile según Murray es:",["0,5–1,9 × 3,0–17 µm","0,1 × 0,5 µm","5 × 50 µm","0,6–1,4 × 3,0–20,2 µm"],0,"Bacilo grande; la última cifra corresponde a C. botulinum."],
+["E","¿Por qué las esporas importan en el ambiente hospitalario?",["Resisten y persisten meses en camas y baños","Producen más toxina que las vegetativas","Se multiplican en superficies","Son destruidas por limpieza simple"],0,"Son difíciles de eliminar sin limpieza rigurosa; causan brotes nosocomiales."],
+["E","Murray menciona los ácidos grasos volátiles como:",["Factor de virulencia principal","Responsables del olor característico en cultivo","Toxinas intestinales","Receptores epiteliales"],1,"No se les atribuye efecto patogénico."],
+["E","¿Qué forma bacteriana produce las toxinas durante la enfermedad?",["La espora","La forma vegetativa","Ambas por igual","Ninguna"],1,"La espora es dormante; la vegetativa prolifera y produce toxinas."],
+["V","¿Qué hace la toxina A sobre los neutrófilos?",["Los destruye","Los atrae: infiltración de PMN con liberación de citocinas","Los inactiva","Los fagocita"],1,"Es quimiotáctica, lo que genera inflamación intestinal."],
+["V","El efecto citopático de la toxina A conduce a:",["Ruptura de uniones estrechas y mayor permeabilidad","Solo despolimerización de actina","Formación de esporas","Neutralización de citocinas"],0,"La barrera epitelial alterada produce diarrea."],
+["V","¿Qué consecuencia tiene el aumento de permeabilidad de la pared intestinal?",["Estreñimiento","Diarrea","Esporulación","Ninguna"],1,"Murray: permeabilidad aumentada y diarrea subsecuente."],
+["V","¿Qué sucede con la célula cuando se despolimeriza la actina?",["Se refuerza","Pierde citoesqueleto y arquitectura","Se divide más","Esporula"],1,"La actina da forma y organización a la célula."],
+["V","¿Qué par relaciona correctamente toxina y acción?",["A: citotoxina; B: enterotoxina","A: enterotoxina quimiotáctica; B: citotoxina que actúa sobre actina","Ambas actúan solo sobre actina","Ambas son quimiotácticas"],1,"No reducir ambas toxinas a una misma función."],
+["V","¿Por qué la adhesión por capa superficial agrava el daño?",["Localiza la producción de toxinas junto al epitelio","Produce las esporas","Neutraliza antibióticos","Permite crecer con oxígeno"],0,"Toxinas localizadas causan daño tisular."],
+["V","¿Qué afirmación sobre sinergia es consistente con Murray?",["Ambas toxinas son siempre indispensables","Parecen sinérgicas, pero aislados A negativos pueden causar enfermedad","Solo A causa enfermedad","B no tiene efecto"],1,"Murray lo señala expresamente."],
+["V","Tras alterarse la microbiota por antibióticos:",["Se pierde competencia y hay sobrecrecimiento o adquisición exógena","Aumenta la flora normal","Se producen esporas nuevas","Se neutraliza la toxina"],0,"La flora normal protege al colon."],
+["C","El espectro clínico descrito por Murray va de:",["Solo diarrea grave","Colonización asintomática a colitis seudomembranosa grave","Solo colitis","Sepsis siempre"],1,"Incluye diarrea autolimitada y enfermedad GI asociada a antibióticos."],
+["C","Mujer de 70 años, diarrea y dolor cólico tras clindamicina; colonoscopia con placas blanquecinas sobre mucosa eritematosa. Diagnóstico:",["Colitis seudomembranosa por C. difficile","Colitis ulcerosa","Diverticulitis","Enfermedad celíaca"],0,"Presentación clásica tras antibióticos."],
+["C","Se llaman pseudomembranas porque:",["Son un exudado (fibrina, moco, células) sobre la mucosa, no tejido","Son membranas bacterianas","Son epitelio regenerado","Son pólipos"],0,"Murray, Fig. 29.9."],
+["C","En la histología (Fig. 29.10) se observa:",["Placa sobre mucosa intacta con intensa respuesta inflamatoria","Ausencia de inflamación","Granulomas caseificantes","Fibrosis difusa"],0,"Coherente con acción conjunta de toxinas."],
+["C","La causa más común de enfermedad GI asociada a antibióticos es:",["C. difficile productor de toxinas","Salmonella","E. coli","Giardia"],0,"Murray."],
+["C","¿Qué antecedente tuvo el paciente del caso 29.6?",["TMP-SMX por 10 días, 3 semanas antes","Cirugía cardíaca","Viaje al extranjero","Ingesta de mariscos"],0,"Además tenía trasplante hepático previo."],
+["C","¿Qué significa recurrencia?",["Reaparición tras completar la terapia por esporas persistentes","Falla de adhesión","Resistencia a las toxinas","Siempre una cepa nueva"],0,"Recaídas de 20–30 %."],
+["C","¿Cuál es un hallazgo del caso 29.6 y no un síntoma universal?",["Fiebre y sensibilidad abdominal moderada","Estreñimiento","Ictericia","Hematuria"],0,"Distinguir caso clínico de manifestaciones generales."],
+["P","Origen endógeno significa:",["El paciente ya colonizado enferma tras antibióticos","Adquisición desde otro paciente","Desde el ambiente","Desde alimentos"],0,"Exógeno: otro paciente o el entorno."],
+["P","¿Dónde persisten las esporas en el hospital?",["Camas y baños cercanos a pacientes infectados","Aire acondicionado","Agua potable","Alimentos"],0,"Pueden contaminar el entorno por muchos meses."],
+["P","¿Quién porta C. difficile en la flora normal?",["Un pequeño número de sanos y hospitalizados","Toda la población","Nadie","Solo niños"],0,"Portadores asintomáticos."],
+["X","¿Por qué funciona el trasplante fecal?",["Restablece flora sana; C. difficile no se establece","Mata esporas","Neutraliza toxinas","Esteriliza el colon"],0,"Se usa en enfermedad recurrente."],
+["X","Ante una recaída, Murray indica:",["Un segundo ciclo del mismo antibiótico suele ser eficaz","No tratar","Cirugía siempre","Solo metronidazol"],0,"Hay también recaídas múltiples."]);
+SIM.push(
+["E","Tras tratar con vancomicina, ¿qué forma bacteriana puede quedar viable?",["Esporas","Formas vegetativas","Ninguna","Toxinas libres"],0,"Los antibióticos matan solo las vegetativas."],
+["E","Fuera del intestino expuesta al aire, la forma vegetativa:",["Muere rápido; la espora sobrevive","Esporula siempre","Produce más toxina","Es inmune al oxígeno"],0,"Murray: las vegetativas mueren rápido con oxígeno."],
+["E","¿Qué resume la diapositiva 40?",["Anaerobio, gran tamaño, esporas, ácidos grasos volátiles, olor a corral","Aerobio coco","Toxina neurotrópica","Cápsula gruesa"],0,"Corresponde a Fisiología y estructura."],
+["V","¿Cuál es estructura del huésped y no factor bacteriano?",["Actina","Toxina B","Capa superficial","Espora"],0,"La toxina B la ataca."],
+["V","Diferencia de dianas entre toxinas:",["A: neutrófilos/uniones estrechas; B: actina","A: actina; B: neutrófilos","Ambas actina","Ambas uniones estrechas"],0,"Funciones diferenciadas y complementarias."],
+["V","Un aislado negativo para toxina A:",["Puede producir enfermedad","No puede","Solo coloniza","Es esporulado"],0,"Murray."],
+["V","Secuencia patogénica correcta:",["Antibióticos → pérdida de flora → proliferación → toxinas → daño → diarrea","Toxinas → antibióticos → flora","Espora → antibiótico → toxina A","Diarrea → toxinas → flora"],0,"Orden fisiopatológico."],
+["C","Placas blanquecinas y colon engrosado 3 semanas tras un antibiótico sugieren:",["Colitis seudomembranosa","Apendicitis","Cólera","Amebiasis"],0,"Caso 29.6."],
+["C","¿Qué distingue la colitis seudomembranosa de la diarrea autolimitada?",["Gravedad y placas características","Nada","Solo la toxina A","Solo esporas"],0,"Es el extremo grave del espectro."],
+["C","¿Qué se relaciona con la inflamación intestinal?",["Quimiotaxis de neutrófilos por toxina A","Capa superficial","Ácidos grasos volátiles","Esporas"],0,"Infiltración de PMN y citocinas."]);
+// Mezcla las alternativas conservando la correcta
+[BANK,SIM].forEach(a=>a.forEach(q=>{const c=q[2][q[3]],o=q[2].map((t,i)=>[Math.random(),t]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);q[2]=o;q[3]=o.indexOf(c)}));
+/* Banco */
+function bankInit(){B={i:0,ok:0,ans:0,err:{}};bankShow()}
+function bankShow(){const el=document.getElementById('bankBox');
+if(B.i>=BANK.length){const w=Object.entries(B.err).sort((a,b)=>b[1]-a[1]).map(([k,v])=>T[k]+': '+v+' error(es)').join('<br>')||'Sin errores.';
+el.innerHTML='<h3>Resultado: '+B.ok+'/'+BANK.length+'</h3><div class="box">Temas con más errores:<br>'+w+'</div><button onclick="bankInit()">Reiniciar</button>';return}
+const q=BANK[B.i];el.innerHTML='<div>Pregunta '+(B.i+1)+'/'+BANK.length+' · Respondidas: '+B.ans+' · Puntos: '+B.ok+'</div><div class="prog"><div style="width:'+(B.i/BANK.length*100)+'%"></div></div><p><b>'+q[1]+'</b></p>'+q[2].map((o,k)=>'<button class="opt" onclick="bankPick('+k+')">'+'ABCD'[k]+'. '+o+'</button>').join('')+'<div id="fb"></div>'}
+function bankPick(k){const q=BANK[B.i];if(document.getElementById('fb').innerHTML)return;B.ans++;
+document.querySelectorAll('#bankBox .opt').forEach((b,j)=>{if(j==q[3])b.classList.add('ok');else if(j==k)b.classList.add('bad')});
+if(k==q[3])B.ok++;else B.err[q[0]]=(B.err[q[0]]||0)+1;
+document.getElementById('fb').innerHTML='<div class="box '+(k==q[3]?'':'warn')+'"><b>'+(k==q[3]?'Correcto.':'Incorrecto.')+'</b> '+q[4]+'</div><button onclick="B.i++;bankShow()">Siguiente</button>'}
+let B;bankInit();
+/* Simulacro */
+let S;
+function simInit(){S={i:0,a:Array(SIM.length).fill(-1),done:false};simShow()}
+function simShow(){const el=document.getElementById('simBox');
+if(S.done){let sc=0;const err={};let h='';SIM.forEach((q,n)=>{const ok=S.a[n]==q[3];if(ok)sc++;else err[q[0]]=(err[q[0]]||0)+1;
+h+='<details><summary>'+(n+1)+'. '+(ok?'✔':'✘')+' '+q[1]+'</summary>Tu respuesta: '+(S.a[n]<0?'sin responder':'ABCD'[S.a[n]]+'. '+q[2][S.a[n]])+'<br>Correcta: '+'ABCD'[q[3]]+'. '+q[2][q[3]]+'<br>'+q[4]+'</details>'});
+el.innerHTML='<h3>Calificación: '+sc+' / '+SIM.length+'</h3><div class="box">Temas con más errores: '+(Object.entries(err).map(([k,v])=>T[k]+' ('+v+')').join(', ')||'ninguno')+'</div>'+h+'<button onclick="simInit()">Repetir examen</button>';return}
+const q=SIM[S.i];el.innerHTML='<div>Pregunta '+(S.i+1)+' de '+SIM.length+'</div><div class="prog"><div style="width:'+((S.i+1)/SIM.length*100)+'%"></div></div><p><b>'+q[1]+'</b></p>'+
+q[2].map((o,k)=>'<button class="opt'+(S.a[S.i]==k?' sel':'')+'" onclick="S.a[S.i]='+k+';simShow()">'+'ABCD'[k]+'. '+o+'</button>').join('')+
+'<button class="alt" onclick="S.i--;simShow()"'+(S.i?'':' disabled')+'>Anterior</button>'+
+(S.i<SIM.length-1?'<button onclick="S.i++;simShow()">Siguiente</button>':'<button onclick="if(confirm(\'¿Finalizar el examen?\')){S.done=true;simShow()}">Finalizar</button>')}
+simInit();
+</script></body></html>

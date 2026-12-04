@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Helicobacter pylori · Repaso de Microbiología Médica</title>
+<style>
+/* ===== Tokens ===== */
+:root{--ink:#17302b;--bg:#f7f5f0;--card:#fff;--line:#d9d4c7;--teal:#0f6b5c;--teal2:#d6ebe5;--rose:#b4476a;--rose2:#f6dde5;--amber:#b7791f;--amber2:#f8ecd2;--muted:#5d6b67}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 Georgia,"Times New Roman",serif;color:var(--ink);background:var(--bg)}
+h1,h2,h3,nav,button,th,.tag{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+#bar{position:fixed;top:0;left:0;height:4px;background:var(--rose);width:0;z-index:20}
+nav{position:fixed;top:0;left:0;bottom:0;width:230px;background:var(--ink);padding:18px 10px;overflow:auto;z-index:10}
+nav b{display:block;color:#fff;font-size:15px;padding:0 10px 12px}
+nav a{display:block;color:#cfe3de;text-decoration:none;padding:7px 10px;border-radius:6px;font-size:14px}
+nav a:hover,nav a.on{background:#24493f;color:#fff}
+main{margin-left:230px;padding:28px 32px 80px;max-width:980px}
+section{margin-bottom:46px;scroll-margin-top:12px}
+h2{font-size:25px;margin:0 0 12px;color:var(--teal)}
+h3{font-size:17px;margin:18px 0 6px}
+.box{background:var(--teal2);border-left:5px solid var(--teal);padding:10px 14px;border-radius:6px;margin:12px 0}
+.warn{background:var(--amber2);border-left-color:var(--amber)}
+.key{background:var(--rose2);border-left-color:var(--rose)}
+table{border-collapse:collapse;width:100%;font-size:14px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:var(--ink);color:#fff}
+.wrap{overflow-x:auto}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;margin:8px 0;padding:8px 14px}
+summary{cursor:pointer;font-family:system-ui,sans-serif;font-weight:600}
+button{font-size:14px;border:0;border-radius:6px;padding:8px 14px;background:var(--teal);color:#fff;cursor:pointer}
+button.alt{background:#fff;color:var(--teal);border:1px solid var(--teal)}
+button:disabled{opacity:.4;cursor:default}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.chain{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.chain span{padding:5px 9px;border-radius:14px;background:#e9e5da;font:13px system-ui;color:var(--muted)}
+.chain span.on{background:var(--teal);color:#fff}
+.step{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 16px;min-height:110px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.fc{background:var(--card);border:1px solid var(--line);border-radius:10px;min-height:120px;padding:12px;cursor:pointer;font-size:14px}
+.fc b{font-family:system-ui;color:var(--teal);font-size:16px}
+.fc .back{display:none;color:var(--ink)}.fc.flip .back{display:block}.fc.flip .front{display:none}
+.opt{display:block;width:100%;text-align:left;background:#fff;color:var(--ink);border:1px solid var(--line);margin:6px 0;padding:9px 12px}
+.opt.ok{background:#d3efd8;border-color:#2e8b4a}.opt.no{background:#f9d6d6;border-color:#b33}.opt.sel{border-color:var(--teal);background:var(--teal2)}
+.prog{height:8px;background:#e5e1d5;border-radius:4px;overflow:hidden;margin:8px 0}.prog i{display:block;height:100%;background:var(--teal);width:0}
+.fb{margin-top:8px;font-size:14px}
+svg text{font-family:system-ui,sans-serif}
+@media(max-width:800px){nav{position:static;width:auto;display:flex;flex-wrap:wrap;gap:2px}nav b{width:100%}main{margin:0;padding:18px 14px 60px}}
+@media(prefers-reduced-motion:no-preference){.prog i{transition:width .3s}}
+</style></head><body>
+<div id="bar"></div>
+<nav id="nav"><b>H. pylori · repaso</b></nav>
+<main>
+<h1 style="margin-top:0">Helicobacter pylori</h1>
+<p>Plataforma de repaso para Microbiología Médica. Fuente principal: Murray, cap. 27 (pp. 273–275). Complemento: diapositivas 32–35 y caso clínico 44–55. Lo que no viene de esas fuentes se marca como <em>ampliación</em>.</p>
+
+<section id="m1"><h2>1. Introducción y clasificación</h2>
+<p><b>H. pylori</b> es un bacilo espiralado gramnegativo, helicobacter <b>gástrico</b> (coloniza el estómago), a diferencia de los <b>enterohepáticos</b> <i>H. cinaedi</i> y <i>H. fennelliae</i> (gastroenteritis y bacteriemia, sobre todo en inmunodeprimidos). Se descubrió en pacientes con gastritis tipo B (inflamación crónica del antro). Murray: ser humano, primates y cerdos como hospedadores; el humano es el reservorio primario.</p>
+<div class="wrap"><table><tr><th>Enfermedad</th><th>Idea clave</th></tr>
+<tr><td>Gastritis</td><td>Colonización → siempre hay evidencia histológica (neutrófilos + células mononucleares)</td></tr>
+<tr><td>Úlcera gástrica / duodenal</td><td>Donde hay inflamación intensa; <i>H. pylori</i> en 85 % y 95 % respectivamente (Murray)</td></tr>
+<tr><td>Adenocarcinoma gástrico</td><td>Riesgo aumentado, no inevitable</td></tr>
+<tr><td>Linfoma MALT de células B</td><td>Pocos pacientes; población monoclonal de células B</td></tr></table></div></section>
+
+<section id="m2"><h2>2. Fisiología y estructura</h2>
+<svg viewBox="0 0 640 220" width="100%" role="img" aria-label="Esquema de H. pylori">
+<path d="M70 120 C140 40 240 40 330 110 C420 180 500 170 560 100" fill="none" stroke="#0f6b5c" stroke-width="34" stroke-linecap="round"/>
+<path d="M70 120 C140 40 240 40 330 110 C420 180 500 170 560 100" fill="none" stroke="#d6ebe5" stroke-width="24" stroke-linecap="round"/>
+<g stroke="#17302b" fill="none" stroke-width="2"><path d="M575 92 q25 -20 10 -40 q-15 -15 15 -35"/><path d="M578 100 q30 -5 30 25 q0 25 20 30"/><path d="M572 108 q20 15 5 38"/></g>
+<g font-size="13" fill="#17302b"><text x="505" y="30">Flagelos polares</text><text x="170" y="22">Membrana externa + LPS</text><text x="320" y="170">Citoplasma: UREASA</text><text x="20" y="190">Pared de peptidoglucano · forma espiral/bacilar (0,5–1,0 × 2–4 µm)</text></g>
+<g stroke="#b4476a" stroke-width="2"><line x1="200" y1="28" x2="190" y2="52"/><line x1="360" y1="158" x2="345" y2="125"/></g></svg>
+<ul>
+<li><b>Morfología:</b> espiral o bacilar en cultivos jóvenes; <b>cocoide</b> en cultivos viejos. Flagelos polares, muy móvil, movimiento en sacacorchos.</li>
+<li><b>Bioquímica:</b> ureasa abundante, catalasa (+), oxidasa (+). No fermenta ni oxida carbohidratos; metaboliza aminoácidos por vías fermentativas.</li>
+<li><b>Cultivo:</b> medio complejo con sangre, suero, carbón, almidón o yema; <b>microaerofílico</b> (O₂ reducido, CO₂ aumentado); 30–37 °C. Difícil de aislar, por eso se diagnostica sobre todo sin cultivo.</li>
+</ul>
+<svg viewBox="0 0 640 130" width="100%" role="img" aria-label="LPS y mimetismo de Lewis">
+<g font-size="12" fill="#17302b"><rect x="20" y="85" width="260" height="22" fill="#0f6b5c"/><text x="30" y="100" fill="#fff">Membrana externa de H. pylori</text>
+<rect x="60" y="62" width="40" height="23" fill="#b7791f"/><text x="64" y="78" fill="#fff">Lípido A</text><rect x="100" y="62" width="60" height="23" fill="#d6ebe5" stroke="#0f6b5c"/><text x="104" y="78">Núcleo</text>
+<path d="M160 74 h60 l10 -25 l12 25" fill="none" stroke="#b4476a" stroke-width="3"/><text x="170" y="40">Cadena O</text>
+<rect x="360" y="85" width="260" height="22" fill="#b4476a"/><text x="370" y="100" fill="#fff">Célula del hospedador</text>
+<path d="M470 85 v-30 l10 -15 l12 15" fill="none" stroke="#b4476a" stroke-width="3"/><text x="440" y="40">Antígeno Lewis</text>
+<text x="290" y="70">≈ misma forma</text></g></svg>
+<div class="box key"><b>LPS:</b> lípido A + núcleo oligosacárido + cadena O. El lípido A tiene <b>baja actividad endotóxica</b> y la cadena O <b>imita antígenos Lewis</b> del hospedador (mimetismo antigénico): ayuda a evitar la respuesta inmunitaria.</div>
+<div class="box"><b>Ureasa</b> (diapositivas): urea → amoníaco, que neutraliza el ácido <i>localmente</i>. No cambia la secreción ácida global del estómago.</div>
+<details><summary>Por qué importan la forma y la movilidad</summary>Murray: movilidad + ureasa permiten sobrevivir al ácido y moverse rápido por el moco viscoso hacia un pH neutro, cerca del epitelio.</details></section>
+
+<section id="m3"><h2>3. Factores de virulencia</h2>
+<div class="wrap"><table><tr><th>Factor</th><th>Qué es / cómo actúa</th><th>Consecuencia</th></tr>
+<tr><td>Proteína inhibidora de ácido</td><td>Proteína bacteriana que bloquea la producción de ácido</td><td>Colonización inicial</td></tr>
+<tr><td>Ureasa</td><td>Enzima; urea → amoníaco</td><td>Neutraliza ácido localmente; sus subproductos lesionan tejido</td></tr>
+<tr><td>Flagelos</td><td>Polares; sacacorchos</td><td>Atraviesan el moco</td></tr>
+<tr><td>Adhesinas de superficie</td><td>Se unen al epitelio y a proteínas del hospedador</td><td>Permanencia y evasión inmunitaria</td></tr>
+<tr><td>LPS / cadena O</td><td>Imita antígenos Lewis; lípido A poco endotóxico</td><td>Evita la defensa inmune</td></tr>
+<tr><td>Mucinasa</td><td>Enzima</td><td>Daño tisular localizado</td></tr>
+<tr><td>Fosfolipasas</td><td>Enzimas</td><td>Daño tisular localizado</td></tr>
+<tr><td>VacA</td><td>Citotoxina vacuolizante; entra a células epiteliales</td><td>Vacuolas y daño celular</td></tr>
+<tr><td>CagA</td><td>Proteína inyectada; gen <i>cagA</i> en la isla <i>cag</i> (~30 genes)</td><td>Altera el citoesqueleto</td></tr>
+<tr><td>Genes <i>cag</i> → IL-8 (mediador del hospedador)</td><td>Inducen IL-8</td><td>Atrae neutrófilos → proteasas y ROS → gastritis, úlcera</td></tr></table></div>
+<h3>Comparaciones que se confunden</h3>
+<div class="wrap"><table><tr><th>Ureasa</th><th>Proteína inhibidora de ácido</th></tr><tr><td>Neutraliza el ácido ya presente con amoníaco</td><td>Bloquea la producción de ácido</td></tr></table></div>
+<div class="wrap" style="margin-top:8px"><table><tr><th>VacA</th><th>CagA</th></tr><tr><td>Toxina que penetra en la célula y forma <b>vacuolas</b></td><td>Proteína <b>inyectada</b> por una estructura tipo jeringa; altera el <b>citoesqueleto</b></td></tr></table></div>
+<svg viewBox="0 0 640 200" width="100%" role="img" aria-label="VacA, CagA e IL-8">
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#17302b"/></marker></defs>
+<g font-size="12" fill="#17302b"><rect x="10" y="70" width="110" height="50" rx="8" fill="#d6ebe5"/><text x="22" y="92">Isla cag (~30</text><text x="22" y="108">genes)</text>
+<rect x="190" y="10" width="140" height="44" rx="8" fill="#f6dde5"/><text x="200" y="30">CagA inyectado</text><text x="200" y="45">→ citoesqueleto</text>
+<rect x="190" y="78" width="140" height="44" rx="8" fill="#f8ecd2"/><text x="200" y="98">VacA (toxina)</text><text x="200" y="113">→ vacuolas</text>
+<rect x="190" y="146" width="140" height="44" rx="8" fill="#d6ebe5"/><text x="200" y="166">IL-8 (hospedador)</text><text x="200" y="181">atrae neutrófilos</text>
+<rect x="420" y="146" width="200" height="44" rx="8" fill="#f6dde5"/><text x="430" y="166">Proteasas + ROS →</text><text x="430" y="181">gastritis y úlcera</text></g>
+<g stroke="#17302b" stroke-width="2" marker-end="url(#ar)"><line x1="120" y1="85" x2="188" y2="40"/><line x1="120" y1="115" x2="188" y2="165"/><line x1="330" y1="168" x2="418" y2="168"/></g>
+<text x="340" y="104" font-size="11">VacA es un factor aparte de la isla cag</text></svg>
+<div class="box warn"><b>Gen ≠ proteína ≠ isla:</b> <i>cagA</i> es el gen, CagA la proteína, y la isla <i>cag</i> es el bloque de ~30 genes que lo contiene.</div></section>
+
+<section id="m4"><h2>4. Patogenia paso a paso</h2>
+<svg viewBox="0 0 640 170" width="100%" role="img" aria-label="Lumen, moco y epitelio">
+<rect x="0" y="0" width="640" height="55" fill="#f6dde5"/><text x="12" y="22" font-size="13">Luz gástrica: pH muy ácido</text>
+<rect x="0" y="55" width="640" height="60" fill="#f8ecd2"/><text x="12" y="76" font-size="13">Capa de moco: gradiente hacia pH neutro</text>
+<rect x="0" y="115" width="640" height="55" fill="#d6ebe5"/><text x="12" y="160" font-size="13">Epitelio gástrico: adhesión</text>
+<path d="M300 40 C330 60 290 80 320 100 C335 112 330 118 340 128" fill="none" stroke="#0f6b5c" stroke-width="8" stroke-linecap="round"/>
+<g stroke="#b4476a" stroke-width="2" fill="none"><path d="M360 80 l30 -20"/><path d="M380 62 l-3 8 l9 -2"/></g><text x="395" y="62" font-size="12">NH₃ neutraliza ácido</text>
+<text x="360" y="104" font-size="12">flagelos: sacacorchos ↓</text></svg>
+<div class="chain" id="chain"></div>
+<div class="step" id="step"></div>
+<p><button id="prev" class="alt">Anterior</button> <button id="next">Siguiente</button></p>
+<details><summary>Ilustraciones de mecanismos</summary><div class="cards"><div><svg viewBox="0 0 170 150" width="100%" role="img" aria-label="Adhesión"><rect x="10" y="90" width="50" height="40" fill="#d6ebe5" stroke="#0f6b5c"/><rect x="60" y="90" width="50" height="40" fill="#d6ebe5" stroke="#0f6b5c"/><rect x="110" y="90" width="50" height="40" fill="#d6ebe5" stroke="#0f6b5c"/><ellipse cx="85" cy="45" rx="30" ry="12" fill="#0f6b5c"/><path d="M70 55 L65 90 M85 57 L85 90 M100 55 L105 90" fill="none" stroke="#17302b" stroke-width="2"/><text x="8" y="20" font-size="11">Adhesinas → epitelio</text></svg><b>Adhesión</b></div><div><svg viewBox="0 0 170 150" width="100%" role="img" aria-label="VacA y vacuolas"><circle cx="85" cy="70" r="55" fill="#d6ebe5" stroke="#0f6b5c" stroke-width="3"/><circle cx="65" cy="60" r="12" fill="#fff" stroke="#b4476a" stroke-width="2"/><circle cx="100" cy="80" r="15" fill="#fff" stroke="#b4476a" stroke-width="2"/><circle cx="80" cy="95" r="8" fill="#fff" stroke="#b4476a" stroke-width="2"/><circle cx="85" cy="10" r="5" fill="#b7791f"/><text x="95" y="14" font-size="11">VacA</text><text x="25" y="145" font-size="11">Vacuolas intracelulares</text></svg><b>VacA y vacuolas</b></div><div><svg viewBox="0 0 170 150" width="100%" role="img" aria-label="Gastritis crónica"><rect x="10" y="100" width="150" height="25" fill="#d6ebe5" stroke="#0f6b5c"/><g fill="#b4476a"><circle cx="30" cy="80" r="6"/><circle cx="60" cy="70" r="6"/><circle cx="90" cy="85" r="6"/><circle cx="120" cy="72" r="6"/><circle cx="145" cy="88" r="6"/></g><g fill="#b7791f"><circle cx="45" cy="55" r="4"/><circle cx="105" cy="50" r="4"/></g><text x="8" y="20" font-size="11">Neutrófilos (rojo) +</text><text x="8" y="34" font-size="11">mononucleares (ocre)</text></svg><b>Gastritis crónica</b></div><div><svg viewBox="0 0 170 150" width="100%" role="img" aria-label="Adenocarcinoma"><rect x="10" y="40" width="40" height="40" fill="#d6ebe5" stroke="#0f6b5c"/><path d="M55 60h20" fill="none" stroke="#17302b" stroke-width="2"/><polygon points="80,40 120,40 130,80 70,80" fill="#f8ecd2" stroke="#b7791f"/><path d="M135 60h20" fill="none" stroke="#17302b" stroke-width="2"/><path d="M158 40 l-10 20 l12 8 l-8 14" fill="#f6dde5" stroke="#b4476a" stroke-width="2"/><text x="5" y="110" font-size="10">Normal → epitelio intestinal → riesgo</text></svg><b>Adenocarcinoma</b></div><div><svg viewBox="0 0 170 150" width="100%" role="img" aria-label="Linfoma MALT"><g fill="#9fb7b0"><circle cx="30" cy="40" r="7"/><circle cx="60" cy="55" r="7"/><circle cx="40" cy="75" r="7"/></g><path d="M80 60h25" fill="none" stroke="#17302b" stroke-width="2"/><g fill="#b4476a"><circle cx="125" cy="45" r="7"/><circle cx="145" cy="60" r="7"/><circle cx="125" cy="75" r="7"/><circle cx="150" cy="85" r="7"/></g><text x="5" y="115" font-size="10">Infiltrado linfoide → clon B monoclonal</text></svg><b>Linfoma MALT</b></div></div></details>
+<h3>Infografía integradora y diagramas por mecanismo</h3><div id="flows"></div>
+<div class="box warn"><b>Riesgo, no destino:</b> solo una fracción de pacientes progresa a úlcera, cáncer o linfoma MALT.</div></section>
+
+<section id="m5"><h2>5. Epidemiología y transmisión</h2>
+<ul><li><b>Reservorio:</b> el ser humano; la colonización dura toda la vida sin tratamiento específico.</li>
+<li><b>Murray (cifras del texto, no estadísticas actuales):</b> en países en desarrollo, 70–90 % colonizado, la mayoría antes de los 10 años; en países industrializados como EE. UU., menos de 40 %, en descenso por mejor higiene y tratamiento.</li>
+<li>70–100 % de pacientes con gastritis o úlcera están infectados: es una asociación, no significa que todo infectado enferme.</li>
+<li><b>Diapositivas:</b> la infección suele adquirirse en la infancia. <b>Puno: 30 % de muestras positivas en pacientes con gastritis crónica</b>; no es la prevalencia de toda la población de Puno ni del Perú.</li>
+<li><b>Transmisión:</b> la más probable es la <b>fecal-oral</b> (Murray). Las fuentes no detallan otras rutas.</li></ul>
+<div class="chain"><span class="on">Reservorio humano</span><span class="on">Eliminación bacteriana</span><span class="on">Exposición fecal-oral</span><span class="on">Ingreso al estómago</span><span class="on">Colonización gástrica</span></div>
+<p><small>Esquema conceptual: las fuentes no desarrollan el ciclo detallado.</small></p></section>
+
+<section id="m6"><h2>6. Manifestaciones clínicas</h2>
+<div class="wrap"><table><tr><th>Manifestación</th><th>Mecanismo</th></tr>
+<tr><td>Gastritis aguda: plenitud, náuseas, vómitos, hipoclorhidria</td><td>Inflamación de la mucosa; disminuye la secreción de ácido</td></tr>
+<tr><td>Gastritis crónica antral</td><td>Con secreción ácida normal; el antro tiene pocas células parietales</td></tr>
+<tr><td>Pangastritis</td><td>Si la secreción ácida está suprimida</td></tr>
+<tr><td>Úlcera gástrica</td><td>Unión cuerpo-antro; 10–15 % de gastritis crónica progresa a úlcera</td></tr>
+<tr><td>Úlcera duodenal</td><td>Duodeno proximal</td></tr>
+<tr><td>Adenocarcinoma</td><td>Gastritis crónica, fibrosis y epitelio de tipo intestinal; mayor riesgo con cepas <i>cagA</i>+ e IL-8 alta</td></tr>
+<tr><td>Linfoma MALT</td><td>Infiltración linfoide; en pocos casos, población monoclonal de células B</td></tr></table></div>
+<svg viewBox="0 0 640 170" width="100%" role="img" aria-label="Estómago y duodeno con sitios de úlcera">
+<path d="M110 30 C60 30 40 110 120 140 C190 165 280 140 330 110 L430 110 L430 85 L340 85 C300 50 200 30 110 30Z" fill="#f6dde5" stroke="#b4476a" stroke-width="3"/>
+<rect x="430" y="82" width="150" height="32" rx="14" fill="#f8ecd2" stroke="#b7791f" stroke-width="3"/>
+<circle cx="250" cy="100" r="9" fill="#b4476a"/><circle cx="470" cy="98" r="9" fill="#b7791f"/>
+<g font-size="12" fill="#17302b"><text x="90" y="85">Cuerpo</text><text x="270" y="72">Antro</text><text x="205" y="128">Úlcera gástrica: unión cuerpo-antro</text><text x="440" y="136">Úlcera duodenal: duodeno proximal</text></g></svg>
+<p>Diapositivas: dolor de estómago, ardor, digestiones pesadas, hinchazón, saciedad, náuseas y vómitos (no en todos los pacientes).</p>
+<details><summary>Caso particular: obstrucción del tracto de salida gástrico</summary>
+Niña de 10 años (Coro, Venezuela): dolor epigástrico y umbilical, ardor, hiporexia, plenitud, náuseas, vómitos, pérdida de 8 kg. TAC: engrosamiento antral y estenosis con paso filiforme. Biopsia: gastritis crónica activa antral con escasos bacilos sugestivos de <i>H. pylori</i>, sin signos de linfoma (IHQ y PCR no realizadas). Tratamiento triple 10 días; remisión completa a los 3 meses. La obstrucción impide el paso del contenido al duodeno, y por eso hay plenitud, vómitos y pérdida de peso.
+<div class="box warn">Es un caso descrito, <b>no</b> una presentación habitual de la infección. Más del 90 % de asociación MALT–<i>H. pylori</i> es dato de la diapositiva.</div></details></section>
+
+<section id="m7"><h2>7. Diagnóstico y tratamiento</h2>
+<ul><li><b>Biopsia:</b> H&amp;E o Gram; Warthin-Starry es la más sensible. <b>Ureasa rápida</b> en biopsia (alcalino en &lt;2 h). <b>Prueba de aliento</b> con urea marcada. <b>Antígeno en heces:</b> detecta y confirma curación.</li>
+<li><b>Cultivo:</b> medio enriquecido, microaerofilia, hasta 2 semanas; se reserva para antibiograma.</li>
+<li><b>Serología:</b> IgM desaparece; IgA/IgG persisten meses o años, así que no distingue infección pasada de actual ni confirma curación.</li></ul>
+<div class="wrap"><table><tr><th>Aspecto</th><th>Murray</th><th>Diapositivas</th></tr>
+<tr><td>Esquema</td><td>IBP (p. ej., omeprazol) + macrólido (claritromicina) + β-lactámico (amoxicilina) + metronidazol; 7–10 días inicialmente</td><td>Omeprazol 20 mg + claritromicina 500 mg + amoxicilina 500 mg; metronidazol 500 mg ante fracaso por resistencia a claritromicina</td></tr>
+<tr><td>Fracaso</td><td>Se asocia a resistencia a claritromicina; hacer pruebas de susceptibilidad si no hay respuesta</td><td>«Fracaso = resistencia a la claritromicina»</td></tr></table></div>
+<p><small>Un solo antibiótico es ineficaz (Murray). Son esquemas de materiales académicos, no una guía vigente: verifica con fuentes actuales.</small></p></section>
+
+<section id="m8"><h2>8. Discrepancias entre Murray y las diapositivas</h2>
+<div class="box warn"><b>Sistema de secreción:</b> el texto de Murray (en el Markdown) dice «type VI secretion system» para la estructura que inyecta CagA; las diapositivas no especifican el tipo. Aquí se conserva la redacción de la fuente y no pude verificarla contra el PDF original.</div>
+<div class="box warn"><b>«cag PAI»:</b> en el Markdown aparece «cag phosphoribosylanthranilate isomerase (PAI)», que parece un error de conversión. Se conserva la abreviatura <i>cag</i> PAI sin expandirla; las diapositivas dicen «isla de patogenicidad <i>cag</i>».</div>
+<div class="box warn"><b>Morfología:</b> Murray y las diapositivas coinciden (espiral/bacilar; cocoide en cultivos viejos). <b>Tratamiento:</b> ver tabla del módulo 7.</div></section>
+
+<section id="m9"><h2>9. Tarjetas de memoria</h2><p>Toca una tarjeta para ver función y manifestación.</p><div class="cards" id="cards"></div></section>
+<section id="m10"><h2>10. Banco de preguntas</h2><div id="bank"></div></section>
+<section id="m11"><h2>11. Simulacro de examen</h2><div id="exam"></div></section>
+</main>
+<script>
+/* ===== Navegación ===== */
+const MODS=["Introducción","Estructura","Virulencia","Patogenia","Epidemiología","Clínica","Dx y tratamiento","Discrepancias","Tarjetas","Banco","Simulacro"];
+const nav=document.getElementById('nav');
+MODS.forEach((t,i)=>{const a=document.createElement('a');a.href='#m'+(i+1);a.textContent=(i+1)+'. '+t;nav.appendChild(a)});
+addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('bar').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+let cur=0;MODS.forEach((_,i)=>{if(document.getElementById('m'+(i+1)).getBoundingClientRect().top<120)cur=i});
+[...nav.querySelectorAll('a')].forEach((a,i)=>a.classList.toggle('on',i===cur))});
+
+/* ===== Patogenia paso a paso ===== */
+const ST=[
+["Ingreso al estómago","La bacteria llega al ambiente muy ácido. Sin defensa contra el pH no sobrevive."],
+["Supervivencia","La proteína inhibidora de ácido bloquea su producción; la ureasa produce amoníaco que neutraliza el ácido localmente."],
+["Movilidad","Los flagelos polares y el movimiento en sacacorchos la llevan por el moco viscoso hacia un pH neutro."],
+["Adhesión","Proteínas de superficie la unen al epitelio y a proteínas del hospedador: evita la detección inmunitaria."],
+["Colonización persistente","Sin tratamiento, la colonización puede durar toda la vida."],
+["Lesión local","Subproductos de ureasa, mucinasa, fosfolipasas y VacA (vacuolas) dañan las células."],
+["CagA","La isla cag (~30 genes) forma una estructura tipo jeringa que inyecta CagA; este altera el citoesqueleto."],
+["IL-8 y neutrófilos","Los genes cag inducen IL-8, que atrae neutrófilos; sus proteasas y especies reactivas de oxígeno contribuyen al daño."],
+["Gastritis crónica","Infiltrado de neutrófilos y células mononucleares: antral, o pangastritis si el ácido está suprimido."],
+["Úlcera","10–15 % de gastritis crónica progresa a úlcera, en sitios de inflamación intensa (gástrica: unión cuerpo-antro; duodenal: duodeno proximal)."],
+["Complicaciones","En algunos pacientes: fibrosis y epitelio de tipo intestinal (más riesgo de adenocarcinoma, sobre todo cagA+ e IL-8 alta) o población monoclonal de células B (linfoma MALT)."]];
+let si=0;const ch=document.getElementById('chain'),stp=document.getElementById('step'),pv=document.getElementById('prev'),nx=document.getElementById('next');
+ST.forEach((s,i)=>{const e=document.createElement('span');e.textContent=s[0];ch.appendChild(e)});
+function showStep(){[...ch.children].forEach((e,i)=>e.classList.toggle('on',i<=si));
+stp.innerHTML='<b>Paso '+(si+1)+' de '+ST.length+': '+ST[si][0]+'</b><p>'+ST[si][1]+'</p>';pv.disabled=si===0;nx.disabled=si===ST.length-1}
+pv.onclick=()=>{si--;showStep()};nx.onclick=()=>{si++;showStep()};showStep();
+
+/* ===== Tarjetas ===== */
+const FC=[["Ureasa","Urea → amoníaco; neutraliza ácido local. Supervivencia y colonización."],
+["Proteína inhibidora de ácido","Bloquea la producción de ácido. Colonización inicial."],
+["Flagelos","Sacacorchos por el moco. Alcanza pH neutro."],
+["Adhesinas","Unión al epitelio. Permanencia y evasión inmune."],
+["LPS / Lewis","Cadena O imita Lewis, lípido A poco endotóxico. Evasión inmune."],
+["Mucinasa","Altera el moco. Daño localizado."],
+["Fosfolipasas","Daño tisular local."],
+["VacA","Citotoxina que forma vacuolas. Daño epitelial."],
+["CagA","Inyectado por la isla cag; altera citoesqueleto. Mayor riesgo de cáncer (cepas cagA+)."],
+["IL-8","Atrae neutrófilos. Gastritis y úlcera."]];
+const cd=document.getElementById('cards');
+FC.forEach(f=>{const d=document.createElement('div');d.className='fc';d.tabIndex=0;d.innerHTML='<div class="front"><b>'+f[0]+'</b><br>¿Función y consecuencia?</div><div class="back">'+f[1]+'</div>';
+const t=()=>d.classList.toggle('flip');d.onclick=t;d.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}};cd.appendChild(d)});
+
+/* ===== Preguntas: [tema, enunciado, opciones, correcta, explicación] ===== */
+const TEMAS={F:"Fisiología y estructura",V:"Virulencia y patogenia",C:"Clínica",E:"Epidemiología",T:"Tratamiento"};
+const BANK=[
+["F","¿Qué morfología tiene H. pylori en cultivos jóvenes y en cultivos viejos?",["Bacilar/espiralada; cocoide en cultivos viejos","Cocoide; bacilar en cultivos viejos","Cocos en cadenas siempre","Bacilo recto sin flagelos"],0,"Murray: bacilar o espiral (0,5–1,0 × 2–4 µm) en cultivos jóvenes y cocoide en antiguos. Tiene flagelos polares."],
+["F","¿Qué pruebas bioquímicas son positivas en H. pylori?",["Ureasa, catalasa y oxidasa","Fermentación de glucosa y oxidasa","Solo catalasa","Ureasa negativa y oxidasa positiva"],0,"Produce ureasa en abundancia, es catalasa y oxidasa positiva, y no fermenta ni oxida carbohidratos."],
+["F","¿Qué característica del LPS favorece la evasión inmunitaria?",["Cadena O similar a antígenos Lewis","Lípido A muy endotóxico","Ausencia de membrana externa","Cápsula de ácido hialurónico"],0,"La cadena O imita antígenos Lewis (mimetismo) y el lípido A tiene baja actividad endotóxica."],
+["V","¿Qué diferencia hay entre ureasa y proteína inhibidora de ácido?",["La ureasa neutraliza el ácido con amoníaco; la proteína bloquea su producción","Son el mismo mecanismo","La ureasa bloquea la producción de ácido","La proteína inhibidora produce amoníaco"],0,"Son mecanismos distintos y complementarios en la colonización inicial."],
+["V","¿Cómo daña VacA a la célula epitelial?",["Penetra en la célula y forma vacuolas","Inyecta CagA","Atrae neutrófilos directamente","Degrada el moco"],0,"VacA es una citotoxina vacuolizante; su efecto citotóxico es la vacuolización. CagA es otra proteína y la mucinasa actúa sobre el moco."],
+["V","¿Qué es CagA y qué hace?",["Proteína inyectada por la isla cag que altera el citoesqueleto","Una adhesina del moco","Una enzima que forma amoníaco","Un mediador del hospedador"],0,"El gen cagA está en la isla cag (~30 genes); la estructura tipo jeringa inyecta la proteína."],
+["V","¿Qué función cumple IL-8 en la patogenia?",["Atrae neutrófilos, que liberan proteasas y ROS","Inhibe la secreción ácida","Neutraliza el ácido","Es una toxina bacteriana"],0,"Los genes cag inducen IL-8; es un mediador del hospedador, no un factor bacteriano."],
+["V","¿Qué permite atravesar el moco gástrico?",["Movilidad con flagelos polares","Producción de VacA","Pangastritis","Serología"],0,"Murray: gran motilidad y ureasa permiten moverse rápido por el moco hacia pH neutro; la mucinasa contribuye al daño localizado."],
+["C","¿Dónde se localizan las úlceras y qué proporción de gastritis crónica progresa a úlcera según Murray?",["Gástrica en cuerpo-antro y duodenal en duodeno proximal; 10–15 %","Esófago; 50 %","Solo en el fundus; 1 %","Yeyuno; 90 %"],0,"Las úlceras aparecen en sitios de inflamación intensa."],
+["C","¿Por qué no debe considerarse la obstrucción del tracto de salida una presentación habitual?",["Es un caso particular de la exposición","Ocurre en todos los infectados","Murray la describe como habitual","Siempre evoluciona a linfoma"],0,"La mayoría de infectados no la desarrolla; la biopsia del caso no mostró linfoma."],
+["E","¿Qué significa el 30 % de muestras positivas en Puno?",["Dato de pacientes con gastritis crónica estudiados, no prevalencia poblacional","Prevalencia en todo Puno","Prevalencia nacional","Tasa de erradicación"],0,"La diapositiva lo reporta en pacientes con gastritis crónica estudiados."],
+["T","¿Qué se asocia al fracaso terapéutico y qué conviene hacer?",["Resistencia a claritromicina; pruebas de susceptibilidad","Resistencia a omeprazol; repetir igual","Serología positiva; suspender","Mucinasa; cirugía"],0,"Murray: el fracaso se asocia más a resistencia a claritromicina; hacer pruebas de susceptibilidad si no hay respuesta."],
+["F","¿Por qué la mayoría de los diagnósticos se confirma sin cultivo?",["Es difícil de aislar e identificar por cultivo","Nunca crece in vitro","Se recupera fácilmente en heces","Es anaerobio estricto"],0,"Murray: requiere medios complejos, microaerofilia y hasta 2 semanas; el cultivo se reserva para antibiograma."],
+["F","¿Qué medio y atmósfera requiere el cultivo de H. pylori?",["Medio enriquecido con sangre, hemina o carbón; microaerofilia","Agar simple en aerobiosis","Medio anaerobio sin CO₂","Caldo sin suplementos a 42 °C"],0,"Crece entre 30 y 37 °C en medio complejo y atmósfera con O₂ reducido y CO₂ aumentado."],
+["V","¿En qué se diferencia la acción de la mucinasa de la movilidad?",["La mucinasa altera el moco y daña tejido; la movilidad lo atraviesa","Son lo mismo","La mucinasa forma vacuolas","La movilidad inyecta CagA"],0,"Murray incluye la mucinasa entre los factores de lesión localizada."],
+["V","¿Cuál enunciado distingue correctamente gen, proteína e isla?",["cagA es el gen, CagA la proteína, la isla cag contiene ~30 genes","CagA es el gen y cagA la proteína","La isla cag es una proteína","VacA es el gen de la isla"],0,"No se debe confundir el gen con la proteína que codifica."],
+["V","¿Cómo ayuda la cadena O a la bacteria?",["Imita antígenos Lewis y evita la eliminación inmunitaria","Forma vacuolas","Neutraliza el ácido","Degrada la mucina"],0,"Es mimetismo antigénico; el lípido A además tiene baja actividad endotóxica."],
+["V","¿Qué factores favorecen la colonización de por vida sin tratamiento?",["Evasión inmunitaria por adhesinas y mimetismo Lewis, además de la supervivencia al ácido","Solo la serología","Fermentación de carbohidratos","Ausencia de flagelos"],0,"Las superficies bacterianas se unen a proteínas del hospedador y ayudan a evadir el sistema inmune."],
+["C","¿Cuándo hay gastritis antral y cuándo pangastritis?",["Antral con secreción ácida normal; pangastritis si el ácido está suprimido","Antral con hipoclorhidria; pangastritis con ácido normal","Ambas con ácido normal","Solo en el duodeno"],0,"El antro tiene pocas células parietales secretoras de ácido."],
+["C","¿Cómo se origina un linfoma MALT según Murray?",["Infiltración linfoide gástrica y, en pocos pacientes, población monoclonal de células B","Todo infiltrado inflamatorio es linfoma","Por VacA directamente","Solo por serología positiva"],0,"El infiltrado inflamatorio no equivale a linfoma."],
+["C","¿Qué cambios de la mucosa se asocian a mayor riesgo de adenocarcinoma?",["Gastritis crónica, fibrosis y epitelio de tipo intestinal","Solo hipersecreción ácida","Colonización del duodeno","Atrofia esofágica"],0,"El riesgo aumenta con cepas cagA+ e IL-8 alta; no todos progresan."],
+["E","¿Cuál es el reservorio principal y la ruta más probable de transmisión?",["Humano; fecal-oral","Agua de mar; picadura","Cerdos exclusivamente; aérea","Suelo; contacto sexual"],0,"Murray cita al humano como reservorio primario y la ruta fecal-oral como la más probable."],
+["E","¿Qué se observa sobre la adquisición y la frecuencia de la colonización?",["En países en desarrollo, 70–90 % colonizado, la mayoría antes de los 10 años","Solo adultos mayores","Menos de 40 % en todo el mundo","Se adquiere por vacuna"],0,"Son cifras del texto de Murray, no estadísticas actuales."],
+["T","¿Qué grupos farmacológicos aparecen en el esquema de Murray y por qué se combinan?",["IBP, macrólido, β-lactámico y metronidazol; un solo antibiótico es ineficaz","Solo un antibiótico","Antiácido y bismuto solos","Antivirales"],0,"Murray: un antibiótico solo, o con bismuto, es ineficaz."],
+["F","¿Cuáles son las dimensiones aproximadas de H. pylori en cultivo joven?",["0,5–1,0 µm de ancho × 2–4 µm de largo","10 µm × 50 µm","0,1 µm × 0,2 µm","5 µm × 5 µm"],0,"Dato de Murray y de las diapositivas."],
+["F","¿Por qué H. pylori es un helicobacter gástrico y no enterohepático?",["Coloniza principalmente el estómago; H. cinaedi y H. fennelliae son enterohepáticos","Vive en el intestino delgado","Causa solo bacteriemia","Es una especie de Campylobacter"],0,"Los enterohepáticos se asocian con gastroenteritis y bacteriemia, sobre todo en inmunodeprimidos."],
+["F","¿Cómo obtiene energía H. pylori según las fuentes?",["No fermenta ni oxida carbohidratos; metaboliza aminoácidos por vías fermentativas","Fermenta glucosa a lactato","Oxida carbohidratos","Solo fotosíntesis"],0,"Esto explica por qué las pruebas bioquímicas de carbohidratos no sirven para identificarla."],
+["V","¿Qué aporta la fosfolipasa a la patogenia?",["Daño tisular localizado","Neutralización del ácido","Inyección de CagA","Mimetismo de Lewis"],0,"Murray la agrupa con ureasa (subproductos), mucinasa y VacA entre los factores de lesión local."],
+["V","¿Cuál es el orden correcto de la patogenia inicial?",["Neutraliza ácido → atraviesa moco → se adhiere → coloniza","Se adhiere → neutraliza ácido → atraviesa moco","Inyecta CagA → llega al estómago","Atrae neutrófilos → neutraliza ácido"],0,"La supervivencia al ácido precede a la movilidad, a la adhesión y a la colonización."],
+["V","¿Qué relación existe entre CagA, IL-8 y el cáncer gástrico?",["Cepas cagA+ e IL-8 alta se asocian a mayor riesgo, sin que sea inevitable","Todas las infecciones producen cáncer","CagA protege del cáncer","IL-8 es una toxina bacteriana"],0,"El riesgo depende de la cepa y de la respuesta del hospedador."],
+["V","¿Dónde queda H. pylori en la mucosa?",["Adherida a células epiteliales y en el moco; no se recupera en sangre ni heces","Dentro de los neutrófilos","En la sangre","En el duodeno distal"],0,"Murray: adhiere a mucosa gástrica y no se recupera de sangre ni heces."],
+["V","¿Cuál es un mediador del hospedador y no un factor bacteriano?",["IL-8","Ureasa","VacA","Mucinasa"],0,"IL-8 la producen las células del hospedador inducidas por los genes cag."],
+["C","¿Qué proporción de úlceras se atribuye a H. pylori según Murray?",["85 % de las gástricas y 95 % de las duodenales","10 % y 15 %","50 % y 50 %","100 % y 0 %"],0,"No confundir con el 10–15 % de gastritis crónica que progresa a úlcera."],
+["C","¿Qué síntomas muestran las diapositivas?",["Dolor, ardor, digestiones pesadas, hinchazón, saciedad, náuseas y vómitos","Diarrea sanguinolenta y fiebre","Disnea y tos","Ictericia"],0,"No se presentan en todos los pacientes."],
+["C","¿Qué mostró la TAC de la niña del caso?",["Engrosamiento antral con estenosis y paso filiforme del contraste","Pared gástrica normal","Perforación","Masa pulmonar"],0,"El caso es particular; la biopsia descartó linfoma."],
+["C","¿Qué hallazgo histológico acompaña siempre a la colonización según Murray?",["Gastritis con neutrófilos y células mononucleares","Mucosa normal","Granulomas caseosos","Necrosis hepática"],0,"Es la evidencia histológica de gastritis."],
+["C","¿Cómo se describe la asociación MALT–H. pylori en las diapositivas?",["Más del 90 % de los casos de linfoma MALT, como dato de la presentación","En el 1 %","Nunca","Solo en niños"],0,"Es un dato de la diapositiva, no de Murray."],
+["E","¿A qué atribuye Murray la menor prevalencia en países industrializados?",["Mejor higiene y tratamiento de los colonizados","Vacunación masiva","Menor edad","Falta de reservorio"],0,"Murray da menos de 40 % en EE. UU."],
+["T","¿Qué esquema muestran las diapositivas?",["Omeprazol 20 mg + claritromicina 500 mg + amoxicilina 500 mg; metronidazol ante resistencia","Solo amoxicilina","Solo metronidazol","Ciprofloxacino"],0,"No es una guía vigente; sirve para comparar fuentes."],
+["T","¿Por qué se trata la infección en un linfoma MALT gástrico?",["Se evalúa y se erradica; puede haber remisión en estadios tempranos","Para prevenir diarrea","No se trata","Solo cirugía"],0,"La diapositiva señala remisión posible; no es una garantía individual."]];
+const EXAM=[
+["F","¿Qué significa que H. pylori sea microaerofílico?",["Crece con O₂ reducido y CO₂ aumentado","Solo crece sin oxígeno","Crece mejor con mucho oxígeno","No necesita CO₂"],0,"Requiere atmósfera reducida en O₂ y enriquecida en CO₂, y medios complejos."],
+["F","¿Qué función tienen los flagelos polares?",["Movilidad en sacacorchos a través del moco","Inyectar CagA","Producir amoníaco","Fijar el complemento"],0,"Permiten desplazarse hacia un ambiente menos ácido cerca del epitelio."],
+["V","¿Cuál es el papel de las adhesinas de superficie?",["Unir a células epiteliales y proteínas del hospedador, favoreciendo la evasión inmune","Formar vacuolas","Inducir IL-8 directamente","Degradar fosfolípidos"],0,"No se citan nombres de adhesinas en las fuentes."],
+["V","¿Cómo contribuyen los neutrófilos al daño?",["Liberan proteasas y especies reactivas de oxígeno","Producen ureasa","Neutralizan el ácido","Inyectan CagA"],0,"Se reclutan por IL-8; su contenido contribuye a gastritis y úlcera."],
+["C","¿Qué caracteriza la gastritis aguda por H. pylori?",["Plenitud, náuseas, vómitos e hipoclorhidria","Diarrea sanguinolenta","Fiebre alta y bacteriemia","Disfagia progresiva"],0,"Siempre hay evidencia histológica de gastritis."],
+["C","¿Qué se asocia a mayor riesgo de cáncer gástrico según Murray?",["Cepas cagA positivas e IL-8 alta","Ureasa negativa","Serología IgM","Solo edad joven"],0,"Murray señala el riesgo influido por la cepa y la respuesta del hospedador; es riesgo, no destino."],
+["F","¿Qué propiedad del lípido A de H. pylori se describe?",["Baja actividad endotóxica","Alta actividad endotóxica","Ausencia de lípido A","Actividad ureasa"],0,"El LPS tiene lípido A, núcleo oligosacárido y cadena O."],
+["V","Un paciente tiene colonización inicial exitosa pese al ácido. ¿Qué mecanismo da amoníaco?",["Ureasa","VacA","Mucinasa","IL-8"],0,"La ureasa convierte urea en amoníaco y neutraliza el ácido localmente."],
+["V","Una toxina entra a células epiteliales y forma vacuolas; otra proteína se inyecta y altera el citoesqueleto. ¿Cuáles son?",["VacA y CagA respectivamente","CagA y VacA respectivamente","Ureasa y mucinasa","IL-8 y LPS"],0,"VacA actúa como citotoxina vacuolizante; CagA se inyecta por la isla cag."],
+["C","¿Dónde se localiza habitualmente la úlcera duodenal?",["Duodeno proximal","Unión cuerpo-antro","Cardias","Íleon terminal"],0,"La gástrica se ubica en la unión cuerpo-antro; ambas aparecen donde la inflamación es intensa."],
+["E","¿Qué ruta de transmisión considera Murray más probable?",["Fecal-oral","Vectorial","Transfusional","Respiratoria"],0,"Las fuentes no desarrollan otras rutas."],
+["T","¿Qué sugiere un fracaso del tratamiento según Murray?",["Resistencia a claritromicina; considerar susceptibilidad","Resistencia a IBP","Serología negativa","Hipoclorhidria"],0,"Si no hay respuesta, se realizan pruebas de susceptibilidad."],
+["F","¿En qué condición aparece la forma cocoide?",["Cultivos viejos","Cultivos jóvenes solamente","Solo en el moco","Solo en la sangre"],0,"En cultivos jóvenes predomina la forma bacilar o espiralada."],
+["F","¿Qué pruebas apoyan la identificación presuntiva del aislamiento?",["Oxidasa, catalasa y ureasa","Indol y citrato","Coagulasa","Optoquina"],0,"Murray: crecimiento selectivo, morfología típica y estas tres actividades."],
+["V","Un paciente carece de la proteína inhibidora de ácido pero tiene ureasa activa. ¿Qué mecanismo sigue disponible?",["Neutralización local con amoníaco","Bloqueo de la producción de ácido","Vacuolización","Reclutamiento de neutrófilos"],0,"Son mecanismos distintos; el amoníaco no bloquea la producción de ácido."],
+["V","¿Qué función se atribuye a la mucinasa?",["Alterar el moco y contribuir a la lesión local","Inyectar CagA","Atraer neutrófilos","Producir amoníaco"],0,"No es lo mismo atravesar el moco que degradarlo."],
+["V","¿Qué hace la estructura tipo jeringa de la isla cag?",["Inyecta CagA en la célula epitelial","Libera VacA al moco","Neutraliza el ácido","Produce IL-8 en la bacteria"],0,"Murray la llama «type VI secretion system»; las diapositivas no especifican el tipo."],
+["C","¿Cuándo ocurre pangastritis?",["Si la secreción ácida está suprimida","Si el ácido es normal","Solo en el duodeno","Con serología negativa"],0,"Con ácido normal, la enfermedad se limita al antro."],
+["C","¿Qué porcentaje de gastritis crónica progresa a úlcera según Murray?",["10–15 %","85 %","95 %","Todos"],0,"85 % y 95 % son la proporción de úlceras atribuidas a H. pylori."],
+["C","¿Por qué la obstrucción de salida produce plenitud y vómitos?",["Impide el paso del contenido gástrico al duodeno","Aumenta el ácido","Destruye el moco","Reduce la IL-8"],0,"En el caso de las diapositivas hubo también pérdida de peso."]];
+
+/* ===== Motor de cuestionarios ===== */
+function quiz(root,qs,instant,why){
+  const el=document.getElementById(root);let i=0,ans=Array(qs.length).fill(null),done=false;
+  const ord=qs.map(q=>{const o=q[2].map((t,k)=>[t,k===q[3],k]);for(let k=o.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[o[k],o[j]]=[o[j],o[k]]}return o});
+  const wr=k=>'<ul>'+ord[k].filter(o=>!o[1]).map(o=>'<li><b>'+o[0]+'</b>: '+((why&&why[k]&&why[k][o[2]-1])||'no corresponde.')+'</li>').join('')+'</ul>';
+  function draw(){
+    if(done){const sc=ans.filter((a,k)=>a!==null&&ord[k][a][1]).length,miss={};
+      qs.forEach((q,k)=>{if(!(ans[k]!==null&&ord[k][ans[k]][1]))miss[q[0]]=(miss[q[0]]||0)+1});
+      let h='<div class="box key"><b>Puntuación: '+sc+' / '+qs.length+'</b><br>Temas con más errores: '+(Object.keys(miss).length?Object.entries(miss).sort((a,b)=>b[1]-a[1]).map(e=>TEMAS[e[0]]+' ('+e[1]+')').join(', '):'ninguno')+'</div>';
+      qs.forEach((q,k)=>{const ok=ans[k]!==null&&ord[k][ans[k]][1];h+='<details><summary>'+(ok?'✔ ':'✘ ')+(k+1)+'. '+q[1]+'</summary><p>Tu respuesta: '+(ans[k]===null?'sin responder':ord[k][ans[k]][0])+'<br>Correcta: '+q[2][q[3]]+'</p><p>'+q[4]+'</p><p>Por qué fallan las demás:</p>'+wr(k)+'</details>'});
+      el.innerHTML=h+'<button id="'+root+'r">Repetir</button>';el.querySelector('button').onclick=()=>quiz(root,qs,instant);return}
+    const q=qs[i],a=ans[i],locked=instant&&a!==null;
+    let h='<div class="prog"><i style="width:'+(ans.filter(x=>x!==null).length/qs.length*100)+'%"></i></div><p>Pregunta '+(i+1)+' de '+qs.length+' · respondidas '+ans.filter(x=>x!==null).length+' · '+TEMAS[q[0]]+(instant?' · aciertos '+ans.filter((x,k)=>x!==null&&ord[k][x][1]).length:'')+'</p><p><b>'+q[1]+'</b></p>';
+    ord[i].forEach((o,k)=>{let c='opt';if(locked)c+=o[1]?' ok':(k===a?' no':'');else if(k===a)c+=' sel';h+='<button class="'+c+'" data-k="'+k+'"'+(locked?' disabled':'')+'>'+'ABCD'[k]+'. '+o[0]+'</button>'});
+    if(locked)h+='<div class="fb"><b>'+(ord[i][a][1]?'Correcta.':'Incorrecta.')+'</b> '+q[4]+' Por qué fallan las demás:'+wr(i)+'</div>';
+    h+='<p><button class="alt" id="'+root+'p"'+(i?'':' disabled')+'>Anterior</button> '+(i<qs.length-1?'<button id="'+root+'n">Siguiente</button>':'<button id="'+root+'f">Terminar</button>')+'</p>';
+    el.innerHTML=h;
+    el.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{ans[i]=+b.dataset.k;draw()});
+    el.querySelector('#'+root+'p').onclick=()=>{i--;draw()};
+    const n=el.querySelector('#'+root+'n');if(n)n.onclick=()=>{i++;draw()};
+    const f=el.querySelector('#'+root+'f');if(f)f.onclick=()=>{done=true;draw()};
+  }
+  draw();
+}
+/* ===== Diagramas de flujo: [título, [[nodo, flecha hacia el siguiente], ...]] ===== */
+const FL=[
+["Infografía integradora de la patogenia",[["Ingreso al estómago","expone a la bacteria al ácido"],["Proteína inhibidora de ácido + ureasa","permiten sobrevivir y colonizar"],["Flagelos","impulsan en sacacorchos"],["Penetración en el moco","lleva hacia pH neutro"],["Adhesión al epitelio","fija la bacteria y evita su detección"],["Colonización persistente","permite que actúen los factores de lesión"],["VacA y otros factores de lesión","dañan las células"],["Translocación de CagA","altera el citoesqueleto; los genes cag inducen IL-8"],["IL-8","atrae neutrófilos"],["Neutrófilos","liberan proteasas y ROS: inflamación sostenida"],["Gastritis crónica","en un 10–15 % progresa a úlcera"],["Úlcera péptica; en algunos pacientes, adenocarcinoma o linfoma MALT",""]]],
+["Adhesión a células epiteliales",[["Bacteria en la capa de moco","las proteínas de superficie se unen"],["Células epiteliales y proteínas del hospedador","fijan la bacteria"],["Permanencia en la mucosa","reduce la detección inmunitaria"]]],
+["VacA y vacuolas",[["VacA penetra en la célula epitelial","se acumula en el citoplasma"],["Formación de vacuolas","altera la función celular"],["Daño del epitelio gástrico",""]]],
+["Gastritis crónica",[["Colonización + IL-8 + neutrófilos","infiltran la mucosa junto con células mononucleares"],["Gastritis antral (ácido normal) o pangastritis (ácido suprimido)","si persiste sin tratamiento"],["Úlcera o fibrosis y epitelio de tipo intestinal",""]]],
+["Adenocarcinoma gástrico",[["Gastritis crónica","produce fibrosis"],["Proliferación de epitelio de tipo intestinal","el riesgo aumenta con cepas cagA+ e IL-8 alta"],["Mayor riesgo de adenocarcinoma","solo una fracción de pacientes progresa"]]],
+["Linfoma MALT",[["Infección crónica","infiltración de tejido linfoide en la mucosa"],["Población monoclonal de células B","ocurre en un pequeño número de pacientes"],["Linfoma MALT","la erradicación puede inducir remisión en estadios tempranos (diapositiva)"]]]];
+const fl=document.getElementById('flows');
+FL.forEach((f,k)=>{const d=document.createElement('details');if(!k)d.open=true;
+d.innerHTML='<summary>'+f[0]+'</summary>'+f[1].map(n=>'<div class="chain"><span class="on">'+n[0]+'</span></div>'+(n[1]?'<div style="margin:0 0 0 18px;color:var(--muted);font:13px system-ui">↓ '+n[1]+'</div>':'')).join('');fl.appendChild(d)});
+const WHYB=[["Es la forma de cultivos viejos, no de jóvenes.","Es bacilo gramnegativo espiralado, no coco.","Tiene flagelos polares."],
+["No fermenta carbohidratos.","También son positivas oxidasa y ureasa.","La ureasa es abundante (positiva)."],
+["Su lípido A tiene baja actividad endotóxica.","Tiene membrana externa con LPS.","No se describe cápsula."],
+["Son mecanismos distintos y complementarios.","La ureasa neutraliza, no bloquea la producción.","La ureasa produce el amoníaco."],
+["CagA se inyecta por la isla cag.","Los neutrófilos los atrae IL-8.","El moco lo altera la mucinasa."],
+["Es una proteína inyectada, no una adhesina.","El amoníaco lo produce la ureasa.","Es bacteriana, no del hospedador."],
+["La proteína inhibidora bloquea el ácido; IL-8 atrae neutrófilos.","El ácido lo neutraliza el amoníaco.","Es del hospedador."],
+["VacA vacuoliza células.","La pangastritis es una forma clínica.","La serología es diagnóstico."],
+["No afecta el esófago de forma característica.","El fundus no es el sitio habitual; 1 % no es la cifra.","Las úlceras son gástricas o duodenales."],
+["Solo parte de los infectados la presenta.","Murray no la describe como habitual.","No evoluciona siempre a linfoma."],
+["Es una muestra de gastritis crónica.","No es dato nacional.","No mide erradicación."],
+["No se cita resistencia a IBP.","Se hacen pruebas de susceptibilidad.","No se sugiere cirugía."],
+["Sí crece, pero con dificultad.","No se recupera en heces.","Es microaerofílico, no anaerobio."],
+["Requiere medio enriquecido.","Es microaerofílico con CO₂.","Crece a 30–37 °C con suplementos."],
+["Son mecanismos distintos.","La mucinasa altera el moco.","Los flagelos mueven la bacteria."],
+["Invierte gen y proteína.","La isla es un bloque de genes.","VacA es otra toxina."],
+["VacA forma vacuolas.","La ureasa neutraliza el ácido.","La mucinasa degrada el moco."],
+["La serología no explica la persistencia.","No fermenta carbohidratos.","Tiene flagelos."],
+["Está invertido.","Con ácido suprimido hay pangastritis.","Es gastritis del estómago."],
+["No todo infiltrado es linfoma.","VacA no produce linfoma por sí sola.","La serología no lo causa."],
+["No se describe hipersecreción.","La úlcera duodenal está en duodeno.","El adenocarcinoma es gástrico."],
+["El reservorio es humano.","Los cerdos no son el único hospedador; no es aérea.","No es de suelo."],
+["También afecta a niños.","Son más de 40 % en desarrollo.","No hay vacuna."],
+["Un solo antibiótico es ineficaz.","El bismuto solo es ineficaz.","No son antivirales."],
+["Es demasiado grande para esta bacteria.","Es demasiado pequeño para una bacteria.","Es corto y ancho; H. pylori es espiralado y alargado."],
+["Coloniza el estómago, no el intestino delgado.","Causa gastritis y úlcera, no solo bacteriemia.","Es Helicobacter, otro género, aunque Murray lo trata junto a Campylobacter."],
+["No fermenta carbohidratos.","No los oxida.","Obtiene energía de aminoácidos, no de la luz."],
+["Eso es la ureasa.","CagA se inyecta.","El mimetismo es del LPS."],
+["Primero sobrevive al ácido.","CagA se inyecta tras colonizar.","Los neutrófilos llegan después."],
+["Solo una fracción progresa.","CagA se asocia a más riesgo.","IL-8 es del hospedador."],
+["No es intracelular obligada.","No se recupera en sangre.","Coloniza el estómago."],
+["La ureasa es bacteriana.","VacA es bacteriana.","La mucinasa es bacteriana."],
+["Son cifras de gastritis a úlcera.","No son esas proporciones.","Las duodenales son 95 %."],
+["No son síntomas descritos.","No son respiratorios.","No hay ictericia descrita."],
+["Hubo engrosamiento.","No hubo perforación.","No era pulmonar."],
+["La gastritis siempre se evidencia.","No son los hallazgos descritos.","No es hepático."],
+["No es 1 %.","Hay asociación descrita.","No es solo pediátrico."],
+["No hay vacuna.","No es la causa citada.","El humano sigue siendo reservorio."],
+["Solo con amoxicilina fracasa.","El metronidazol solo es insuficiente.","No aparece en la diapositiva."],
+["No es por diarrea.","Se evalúa y se erradica.","No se plantea cirugía."]];
+const WHYE=[["Requiere O₂ reducido, no ausente.","No crece bien con mucho oxígeno.","Necesita CO₂ aumentado."],
+["CagA se inyecta por la isla cag.","El amoníaco lo produce la ureasa.","El complemento no es función de los flagelos."],
+["VacA forma vacuolas.","IL-8 lo inducen los genes cag.","Eso es de las fosfolipasas."],
+["La ureasa es bacteriana.","El amoníaco neutraliza el ácido.","CagA es bacteriana."],
+["No es característica.","No hay bacteriemia.","No es el cuadro."],
+["No se asocia con riesgo.","IgM desaparece.","No hay edad descrita."],
+["Es baja.","Tiene lípido A.","Eso es otra enzima."],
+["VacA vacuoliza.","La mucinasa altera moco.","IL-8 es del hospedador."],
+["Invierte VacA y CagA.","No son estas toxinas.","IL-8 no es toxina."],
+["Es la gástrica.","El cardias no se cita.","No es duodenal."],
+["Murray no describe transmisión por vectores.","Las fuentes no la describen como vía.","Las fuentes no la describen como vía."],
+["No se cita.","La serología no mide curación.","No es resistencia."],
+["Los cultivos jóvenes son espiralados.","No es exclusiva del moco.","No es de sangre."],
+["Son pruebas de enterobacterias, no de Helicobacter.","La coagulasa identifica S. aureus.","La optoquina identifica S. pneumoniae."],
+["El inhibidor actúa distinto.","VacA es otra vía.","IL-8 es otro proceso."],
+["Eso es de CagA.","Eso es de IL-8.","Eso es de la ureasa."],
+["VacA no es secretado así.","La ureasa neutraliza.","IL-8 es del hospedador."],
+["Con ácido normal es antral.","El duodeno no se afecta.","No es un criterio."],
+["85 % es el porcentaje de úlceras gástricas.","95 % es en duodenales.","No todos."],
+["El ácido no aumenta.","La mucina no se destruye.","IL-8 no se reduce."]];
+quiz('bank',BANK,true,WHYB);quiz('exam',EXAM,false,WHYE);
+</script></body></html>

@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Salmonella Typhi – Repaso</title>
+<style>
+:root{--bg:#f2f6f7;--ink:#14303a;--teal:#0f6b73;--tl:#d8ebec;--amb:#b8741a;--al:#fbf0dc;--red:#a23b3b;--ok:#2e7d4f;--ln:#c5d4d8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Georgia,serif}
+h1,h2,h3,nav,button,th,.tag{font-family:"Segoe UI",Arial,sans-serif}
+#bar{position:fixed;top:0;left:0;height:4px;background:var(--amb);width:0;z-index:20}
+nav{position:sticky;top:0;background:var(--ink);z-index:10;display:flex;gap:2px;overflow-x:auto;padding:6px 8px;margin-top:0}
+nav a{color:#cfe3e6;text-decoration:none;font-size:13px;padding:6px 10px;white-space:nowrap;border-radius:4px}
+nav a:hover,nav a:focus{background:var(--teal);color:#fff}
+header{padding:36px 20px 20px;max-width:940px;margin:auto}
+h1{font-size:2.1rem;margin:0 0 6px}h1 i{color:var(--teal)}
+main{max-width:940px;margin:auto;padding:0 16px 80px}
+section{background:#fff;border:1px solid var(--ln);border-radius:6px;padding:8px 22px 20px;margin:22px 0}
+h2{color:var(--teal);border-bottom:2px solid var(--tl);padding-bottom:6px;font-size:1.4rem}
+h3{font-size:1.05rem;margin:18px 0 4px}
+.src{font-size:12px;color:#5b7279;font-family:"Segoe UI",sans-serif}
+.key{background:var(--al);border-left:4px solid var(--amb);padding:10px 14px;margin:12px 0;border-radius:0 4px 4px 0}
+.diff{background:#f9e9e9;border-left:4px solid var(--red);padding:10px 14px;margin:12px 0}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14.5px;margin:10px 0}
+th{background:var(--teal);color:#fff;text-align:left;padding:7px 9px}td{border:1px solid var(--ln);padding:6px 9px;vertical-align:top}
+tr:nth-child(even) td{background:#f6fafa}
+details{border:1px solid var(--ln);border-radius:4px;margin:8px 0;background:#fbfdfd}
+summary{cursor:pointer;padding:8px 12px;font-family:"Segoe UI",Arial,sans-serif;font-weight:600;color:var(--ink)}
+details>div{padding:2px 14px 10px}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:stretch;margin:12px 0;font:13.5px/1.35 "Segoe UI",Arial,sans-serif}
+.flow div{background:var(--tl);border:1px solid var(--teal);border-radius:5px;padding:7px 10px;flex:1 1 120px;text-align:center}
+.flow div.x{background:var(--al);border-color:var(--amb)}.flow b{display:block}
+.flow span.ar{align-self:center;color:var(--teal);font-weight:bold}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.fc{min-height:130px;border:1px solid var(--teal);border-radius:6px;background:#fff;padding:12px;cursor:pointer;font-size:15px;display:flex;align-items:center;text-align:left;font-family:inherit;color:inherit;width:100%}
+.fc.on{background:var(--teal);color:#fff}
+button.b,.opt{font:600 14px "Segoe UI",Arial,sans-serif}
+button.b{background:var(--teal);color:#fff;border:0;border-radius:4px;padding:9px 16px;cursor:pointer;margin:3px 4px 3px 0}
+button.b.s{background:#fff;color:var(--teal);border:1px solid var(--teal)}button.b:disabled{opacity:.4}
+.opt{display:block;width:100%;text-align:left;background:#fff;border:1px solid var(--ln);border-radius:4px;padding:9px 12px;margin:6px 0;cursor:pointer;color:var(--ink)}
+.opt.sel{border-color:var(--teal);background:var(--tl)}.opt.ok{background:#dff1e5;border-color:var(--ok)}.opt.bad{background:#f6dcdc;border-color:var(--red)}
+.fb{background:var(--bg);border-radius:4px;padding:8px 12px;margin-top:8px;font-size:15px}
+.tag{font-size:12px;background:var(--tl);padding:2px 8px;border-radius:10px;margin-right:4px}
+select{padding:6px;font-size:14px}
+#top{position:fixed;right:14px;bottom:14px;z-index:10}
+:focus-visible{outline:3px solid var(--amb)}
+@media print{nav,#top,#bar,.noprint{display:none}details{display:block}details>*{display:block}section{border:0}}
+.stp{font:13px "Segoe UI",Arial,sans-serif;background:var(--tl);border:1px solid var(--teal);border-radius:5px;padding:7px 10px;cursor:pointer;color:var(--ink)}.stp.on{background:var(--al);border-color:var(--amb)}.ag{transition:opacity .2s}
+.sv{width:100%;background:#f6fafa;border:1px solid var(--ln);border-radius:6px;font-family:"Segoe UI",Arial,sans-serif;font-size:12.5px}.sv text{fill:#14303a}.cap{font-size:14px;margin:6px 0 16px}
+</style></head><body>
+<div id="bar"></div>
+<nav id="nav"><a href="#m1">1 Clasificación</a><a href="#m2">2 Estructura</a><a href="#m3">3 Patogenia</a><a href="#m4">4 Virulencia</a><a href="#m5">5 Epidemiología</a><a href="#m6">6 Transmisión</a><a href="#m7">7 Clínica</a><a href="#m8">8 Tratamiento</a><a href="#rep">Tarjetas</a><a href="#banco">Banco</a><a href="#sim">Simulacro</a></nav>
+<header><h1><i>Salmonella</i> Typhi: fiebre tifoidea</h1>
+<div class="src"><b>[M]</b> Murray, Bacteriology, cap. 24 (pp. 241–253). <b>[D]</b> diapositivas 9–14. <b>[C]</b> explicación complementaria, no textual de las fuentes. Donde difieren, se marca. <button class="b s noprint" onclick="window.print()">Imprimir</button></div></header>
+<main>
+<section id="m1"><h2>1. Clasificación e identidad</h2>
+<p>Género <i>Salmonella</i>, familia Enterobacterales. Casi todos los aislados clínicos son <i>S. enterica</i>, con más de 2500 serotipos. Lo correcto es <i>S. enterica</i> serovar Typhi, escrito <i>Salmonella</i> Typhi [M p. 247]. <i>S.</i> Typhi siempre se asocia a enfermedad humana [M p. 242].</p>
+<div class="tw"><table><tr><th>Característica</th><th><i>S.</i> Typhi</th><th>Salmonella no tifoideas (p. ej. Typhimurium, Enteritidis)</th></tr>
+<tr><td>Reservorio</td><td>Solo humano; sin reservorio animal [M, D]</td><td>Animales: aves, ganado, reptiles, roedores [M, D]</td></tr>
+<tr><td>Transmisión</td><td>Alimento o agua contaminados por heces de enfermos, portadores o manipuladores [M]</td><td>Alimentos de origen animal: aves, huevos, lácteos [M]</td></tr>
+<tr><td>Enfermedad principal</td><td>Fiebre entérica (tifoidea)</td><td>Gastroenteritis</td></tr>
+<tr><td>Comportamiento</td><td>Invasión sistémica con fase bacteriémica</td><td>Inflamación confinada al tracto GI, 6–48 h de inicio, 2–7 días [M]</td></tr>
+<tr><td>Portador crónico</td><td>1–5 %, más de 1 año, vesícula biliar [M]</td><td>Menos de 1 %, sin importancia epidemiológica [M]</td></tr></table></div>
+<div class="key"><b>Lo primero que debes saber:</b> bacilo Gram negativo, anaerobio facultativo, oxidasa negativa, no fermenta lactosa, con antígenos O, H y Vi. Es un patógeno humano exclusivo, de dosis infectante baja, que se disemina a hígado, bazo y médula ósea y deja portadores biliares.</div></section>
+
+<section id="m2"><h2>2. Fisiología y estructura <small>(prioridad máxima)</small></h2>
+<h3>A y B. Morfología y bioquímica</h3>
+<p>Los Enterobacterales son bacilos Gram negativos de 0,3–1,0 × 1,0–6,0 µm, no esporulados, de crecimiento rápido y anaerobios facultativos. Fermentan glucosa, reducen nitratos, son catalasa positivos y oxidasa negativos [M p. 243]. Los móviles tienen flagelos peritricos [M]. Ver «tinción bipolar» en el Gram de Typhi [M, Fig. 24.1].</p>
+<div class="tw"><table><tr><th>Característica</th><th>Resultado</th><th>Importancia</th></tr>
+<tr><td>Oxidasa</td><td>Negativa [M]</td><td>Separa Enterobacterales de <i>Vibrio</i> y <i>Pseudomonas</i></td></tr>
+<tr><td>Catalasa</td><td>Positiva [M, D]</td><td>Perfil de Enterobacterales</td></tr>
+<tr><td>Glucosa</td><td>Fermenta [M]</td><td>Metabolismo fermentativo</td></tr>
+<tr><td>Lactosa</td><td>No fermenta: colonias incoloras en MacConkey [M, D]</td><td>Distingue patógenos entéricos de comensales</td></tr>
+<tr><td>Bilis</td><td>Resiste sales biliares [M]</td><td>Permite medios selectivos; coherente con su nicho biliar [C]</td></tr>
+<tr><td>H₂S</td><td>Positivo en TSI/KIA [D, género]</td><td>Murray no lo detalla; se da por el género, no específicamente por Typhi</td></tr></table></div>
+<h3>C. Envoltura Gram negativa [C]</h3>
+<p>Membrana citoplasmática, espacio periplásmico con peptidoglucano delgado, membrana externa con LPS y proteínas. El LPS tiene tres partes: polisacárido O (más externo), núcleo común y lípido A, que es la endotoxina [M p. 243].</p>
+<svg viewBox="0 0 640 250" role="img" aria-label="Antígenos O H Vi" style="width:100%;background:#f6fafa;border:1px solid var(--ln);border-radius:6px">
+<g id="gVi" class="ag"><ellipse cx="300" cy="125" rx="215" ry="62" fill="#fbf0dc" stroke="#b8741a" stroke-width="3" stroke-dasharray="6 4"/></g>
+<ellipse cx="300" cy="125" rx="190" ry="42" fill="#d8ebec" stroke="#0f6b73" stroke-width="3"/>
+<ellipse cx="300" cy="125" rx="165" ry="26" fill="#fff" stroke="#0f6b73" stroke-dasharray="2 3"/>
+<g id="gO" class="ag" stroke="#a23b3b" stroke-width="3"><path d="M150 100v-16M200 88v-16M260 84v-16M320 83v-16M380 86v-16M430 96v-16M170 150v16M240 163v16M330 167v16M410 154v16"/></g>
+<g id="gH" class="ag" fill="none" stroke="#2e7d4f" stroke-width="3"><path d="M110 120 Q60 80 90 50 T40 20"/><path d="M118 138 Q70 170 100 200 T50 232"/><path d="M490 120 Q550 90 520 55 T580 25"/></g>
+<g font-family="Segoe UI,Arial" font-size="13" fill="#14303a"><text x="230" y="130">citoplasma + membrana interna</text>
+<text x="215" y="22">Cápsula Vi (solo Typhi y algunos tifoideos [D])</text><text x="440" y="160" fill="#a23b3b">O: cadenas del LPS</text><text x="20" y="245" fill="#2e7d4f">H: flagelina de los flagelos</text></g></svg>
+<div class="noprint"><button class="b s" data-ag="O">Antígeno O</button><button class="b s" data-ag="H">Antígeno H</button><button class="b s" data-ag="Vi">Antígeno Vi</button><button class="b s" data-ag="">Mostrar todos</button></div>
+<div class="fb" id="agtxt">Selecciona un antígeno para resaltar su ubicación y función.</div>
+<details open><summary>Envoltura: qué hace cada parte</summary><div>Membrana citoplasmática, espacio periplásmico con peptidoglucano delgado, y membrana externa con LPS y proteínas [C]. El LPS, termoestable, es el principal antígeno de pared y tiene polisacárido O, núcleo común a todos los Enterobacterales (antígeno común enterobacteriano) y lípido A, que da la actividad endotóxica [M]. El núcleo identifica a la familia, el O clasifica cepas dentro de una especie y el lípido A produce las manifestaciones sistémicas [M]. Las fimbrias comunes median la adhesión a receptores celulares y los pili sexuales la transferencia genética [M]; Murray no precisa su papel en Typhi. Los móviles tienen flagelos peritricos [M]. Crecen en medios no selectivos (agar sangre) y selectivos (MacConkey) [M].</div></details>
+<h3>D–E. Antígenos O, H y Vi</h3>
+<div class="tw"><table><tr><th>Antígeno</th><th>Localización</th><th>Naturaleza</th><th>Importancia</th></tr>
+<tr><td>O (somático)</td><td>Porción más externa del LPS</td><td>Polisacárido, termoestable [M]</td><td>Clasificación epidemiológica de cepas dentro de una especie [M]</td></tr>
+<tr><td>H (flagelar)</td><td>Flagelos</td><td>Flagelina, proteína termolábil [M]; variación de fase [D]</td><td>Serotipificación; movilidad</td></tr>
+<tr><td>Vi (capsular)</td><td>Cápsula externa</td><td>Antígeno capsular de <i>S.</i> Typhi [D]</td><td>[D] Factor de virulencia; vacuna Vi. Murray no nombra Vi, solo K y cápsulas de Enterobacterales en general</td></tr></table></div>
+<div class="key"><b>Antígenos de Salmonella: lo que debes memorizar.</b> O = LPS = somático, termoestable. H = flagelo = proteína termolábil, con variación de fase [D]. Vi = cápsula, propia de Typhi [D]. Las cápsulas (antígenos K) no se usan para tipificar, pero pueden interferir con la detección del O [M]. Para el examen: «O está en la pared, H en el flagelo, Vi por fuera de todo».</div>
+<div class="key"><b>Memorízalo:</b> O es del LPS, H es del flagelo, Vi es de la cápsula. La función antifagocítica de las cápsulas de Enterobacterales viene de Murray (repelen la fagocitosis, interfieren con anticuerpos); aplicarla a Vi es una inferencia [C].</div></section>
+
+<section id="m3"><h2>3. Patogenia <small>(prioridad máxima)</small></h2>
+<div class="flow"><div><b>Ingestión</b></div><span class="ar">▶</span><div><b>Ácido gástrico</b></div><span class="ar">▶</span><div><b>Células M</b>placas de Peyer</div><span class="ar">▶</span><div><b>SPI-1</b>invasión</div><span class="ar">▶</span><div><b>SPI-2</b>vacuola, macrófago</div><span class="ar">▶</span><div class="x"><b>Linfa y sangre</b>hígado, bazo, médula</div><span class="ar">▶</span><div class="x"><b>Bacteriemia</b></div><span class="ar">▶</span><div class="x"><b>Vesícula biliar</b></div><span class="ar">▶</span><div><b>Reinfección intestinal y heces</b></div><span class="ar">▶</span><div class="x"><b>Portador crónico</b></div></div>
+<details open><summary>Etapas 1–2: ingestión y barrera gástrica</summary><div>Vía oral por agua o alimentos contaminados. El ácido gástrico es una barrera: con acidez reducida, la dosis infectante baja [M]. <b>Cifras (distintas):</b> [D] 10³ UFC para Typhi y 10⁵–10⁸ UFC para no tifoideas; [M] solo dice «baja» para Typhi y 10⁶–10⁸ para la mayoría de otros serotipos. Por ser baja, la transmisión persona a persona es común [M].</div></details>
+<details open><summary>Etapas 3–4: intestino, células M y SPI-1</summary><div>Tras pasar el estómago, se une a la mucosa del intestino delgado e invade las <b>células M</b> de las placas de Peyer y también enterocitos [M]. Las células M son células especializadas que captan antígenos de la luz intestinal hacia el tejido linfoide [C]. [D] precisa íleon terminal. SPI-1 codifica las proteínas de invasión (SSPs) y un <b>sistema de secreción tipo III</b>, una especie de aguja que inyecta proteínas en la célula hospedadora [M]; [D] añade remodelación del citoesqueleto y macropinocitosis, que explican la internalización [C: la remodelación de actina deforma la membrana y engloba la bacteria].</div></details>
+<details open><summary>Etapa 5–6: vacuola, macrófago («caballo de Troya») y SPI-2</summary><div>Las bacterias permanecen y se replican en vacuolas endocíticas [M]. SPI-2 permite evadir la respuesta inmunitaria y codifica un segundo sistema tipo III [M]. [D] detalla bloqueo de TLR5, evitar liberar IL-8, inhibir reclutamiento de neutrófilos, impedir maduración del fagolisosoma y sobrevivir en macrófagos. El macrófago, que debería destruirla, la transporta a otros tejidos: caballo de Troya [D].
+<div class="tw"><table><tr><th></th><th>SPI-1</th><th>SPI-2</th></tr><tr><td>Función</td><td>Invasión, entrada</td><td>Evasión inmune, supervivencia intracelular</td></tr><tr><td>Sistema</td><td>T3SS 1 + SSPs [M]</td><td>Segundo T3SS [M]</td></tr><tr><td>Etapa</td><td>Contacto con célula M y enterocito</td><td>Dentro de la vacuola y macrófago</td></tr><tr><td>Resultado</td><td>Internalización</td><td>Persistencia y diseminación</td></tr></table></div></div></details>
+<details open><summary>Etapa 7–8: diseminación y bacteriemia</summary><div>Las bacterias cruzan las células intestinales y son fagocitadas por macrófagos [M]; salen a linfa o sangre [M]. Se replican tras ser transportadas a hígado, bazo y médula ósea [M]. [D] lo resume como siembra linfática y sanguínea. Por eso la enfermedad deja de ser solo intestinal. Pasados 10–14 días de la ingestión aparece fiebre progresiva [M].</div></details>
+<details open><summary>Etapas 9–11: vesícula biliar, portador y complicaciones</summary><div>Tras la fase bacteriémica ocurre colonización de la vesícula y reinfección intestinal [M]. Typhi adaptada al humano sobrevive en la vesícula y establece colonización crónica (1–5 %, más de 1 año) [M]. [D] añade biofilms sobre cálculos biliares, excreción fecal o urinaria, y riesgo de colelitiasis y carcinoma vesicular; Murray no desarrolla biofilm. Por la bilis las bacterias vuelven al intestino y salen en heces, así que el portador contagia sin síntomas [C]. [D]: placas de Peyer hiperplásicas, y en la semana 3 hemorragia o perforación. Murray no describe estos mecanismos histopatológicos.</div></details><h3>Diagrama causal interactivo</h3><p class="noprint">Toca cada paso para ver causa y consecuencia.</p>
+<div class="flow noprint" style="gap:6px">
+<button class="stp" data-t="Ingestión oral → pasa por el estómago. Si el ácido está reducido, sobreviven más bacterias y la dosis necesaria baja [M].">1 Ingestión</button>
+<button class="stp" data-t="Adhesión en intestino delgado → invasión de células M y enterocitos (íleon terminal según [D]). Consecuencia: acceso al tejido linfoide.">2 Células M</button>
+<button class="stp" data-t="SPI-1 + T3SS inyectan SSPs → remodelación del citoesqueleto y macropinocitosis [D] → internalización en vacuola endocítica [M].">3 SPI-1</button>
+<button class="stp" data-t="En la vacuola la bacteria se replica [M]. SPI-2 evade la inmunidad [M]; [D]: bloquea TLR5, IL-8, neutrófilos y la maduración del fagolisosoma.">4 SPI-2</button>
+<button class="stp" data-t="El macrófago infectado transporta la bacteria por linfa y sangre a hígado, bazo y médula ósea [M, D]. Consecuencia: la enfermedad deja de ser solo intestinal.">5 Diseminación</button>
+<button class="stp" data-t="Replicación en macrófagos de esos órganos → bacteriemia → fiebre gradual a los 10–14 días, con cefalea, mialgias y anorexia [M].">6 Bacteriemia</button>
+<button class="stp" data-t="Colonización de la vesícula y reinfección intestinal [M] → síntomas GI tardíos y excreción fecal.">7 Vesícula</button>
+<button class="stp" data-t="1–5 % quedan colonizados más de 1 año [M]; [D] biofilm en cálculos, excreción fecal o urinaria. Consecuencia: fuente de brotes.">8 Portador</button></div>
+<div class="fb" id="stx">Selecciona un paso.</div>
+<div class="tw"><table><tr><th>Tema</th><th>Murray</th><th>Diapositivas</th></tr>
+<tr><td>Sitio de entrada</td><td>Intestino delgado, células M y enterocitos</td><td>Íleon terminal</td></tr>
+<tr><td>Dosis</td><td>«Baja»</td><td>10³ UFC</td></tr>
+<tr><td>SPI-2</td><td>Evade la inmunidad; segundo T3SS</td><td>TLR5, IL-8, neutrófilos, fagolisosoma</td></tr>
+<tr><td>Supervivencia intracelular</td><td>Cap. 13 incluye a <i>S.</i> Typhi entre los patógenos intracelulares; la resistencia a enzimas lisosómicas se cita para <i>S.</i> Typhimurium</td><td>Macrófago como caballo de Troya</td></tr>
+<tr><td>Portador</td><td>1–5 %, más de 1 año, vesícula</td><td>Biofilm en cálculos, excreción fecal o urinaria, colelitiasis y carcinoma vesicular</td></tr>
+<tr><td>Complicaciones intestinales</td><td>No las desarrolla</td><td>Hemorragia y perforación en semana 3</td></tr></table></div>
+<h3>Figura 1. Célula M y placa de Peyer: entrada con SPI-1</h3>
+<svg class="sv" viewBox="0 0 640 240" role="img" aria-label="Célula M y placa de Peyer"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#14303a"/></marker></defs>
+<text x="10" y="18">Luz intestinal</text>
+<g fill="#0f6b73"><ellipse cx="90" cy="42" rx="14" ry="6"/><ellipse cx="300" cy="36" rx="14" ry="6"/><ellipse cx="520" cy="46" rx="14" ry="6"/></g>
+<rect x="20" y="70" width="100" height="50" fill="#d8ebec" stroke="#0f6b73"/><rect x="130" y="70" width="100" height="50" fill="#d8ebec" stroke="#0f6b73"/>
+<rect x="240" y="70" width="140" height="50" rx="14" fill="#fbf0dc" stroke="#b8741a" stroke-width="2"/>
+<rect x="390" y="70" width="100" height="50" fill="#d8ebec" stroke="#0f6b73"/><rect x="500" y="70" width="100" height="50" fill="#d8ebec" stroke="#0f6b73"/>
+<text x="42" y="100">Enterocito</text><text x="522" y="100">Enterocito</text><text x="272" y="88" font-weight="bold">Célula M</text>
+<ellipse cx="310" cy="106" rx="13" ry="6" fill="#0f6b73"/>
+<path d="M300 44V68" stroke="#14303a" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M310 122V158" stroke="#14303a" stroke-width="2" marker-end="url(#ah)"/>
+<ellipse cx="320" cy="195" rx="210" ry="40" fill="#f9e9e9" stroke="#a23b3b"/><text x="150" y="215">Placa de Peyer (tejido linfoide)</text>
+<circle cx="320" cy="190" r="17" fill="#fff" stroke="#a23b3b" stroke-width="2"/><ellipse cx="320" cy="190" rx="9" ry="4" fill="#0f6b73"/><text x="345" y="186">Macrófago capta la bacteria</text>
+<text x="395" y="58" fill="#a23b3b" style="fill:#a23b3b">SPI-1: T3SS inyecta SSPs → remodela el citoesqueleto [M, D]</text></svg>
+<p class="cap">La bacteria se une a la mucosa del intestino delgado e invade las células M y los enterocitos [M]. Las células M captan antígenos hacia el tejido linfoide [C]. [D] ubica el proceso en el íleon terminal.</p>
+<h3>Figura 2. Macrófago infectado: SPI-2 y supervivencia</h3>
+<svg class="sv" viewBox="0 0 640 230" role="img" aria-label="Macrófago infectado"><circle cx="200" cy="115" r="100" fill="#fff" stroke="#0f6b73" stroke-width="3"/><ellipse cx="140" cy="95" rx="38" ry="28" fill="#d8ebec" stroke="#0f6b73"/><text x="118" y="99">Núcleo</text>
+<circle cx="250" cy="135" r="48" fill="#fbf0dc" stroke="#b8741a" stroke-width="2" stroke-dasharray="5 3"/><g fill="#0f6b73"><ellipse cx="235" cy="130" rx="11" ry="5"/><ellipse cx="262" cy="145" rx="11" ry="5"/><ellipse cx="258" cy="120" rx="11" ry="5"/></g>
+<text x="205" y="196">Vacuola con Salmonella</text>
+<circle cx="345" cy="70" r="16" fill="#f9e9e9" stroke="#a23b3b"/><text x="368" y="66">Lisosoma</text>
+<path d="M330 80L290 110" stroke="#a23b3b" stroke-width="3" stroke-dasharray="4 3"/><path d="M300 90l16 20M316 90l-16 20" stroke="#a23b3b" stroke-width="3"/>
+<text x="368" y="84" style="fill:#a23b3b">Maduración del fagolisosoma inhibida [D]</text>
+<g><text x="370" y="130">SPI-2 (segundo T3SS):</text><text x="370" y="148">evade la respuesta inmunitaria [M]</text><text x="370" y="166">↓TLR5, ↓IL-8, ↓neutrófilos [D]</text><text x="370" y="184">Persistencia = «caballo de Troya» [D]</text></g></svg>
+<p class="cap">El macrófago, que debería destruir la bacteria, la lleva a hígado, bazo y médula ósea. El detalle molecular de SPI-2 proviene de las diapositivas; Murray solo dice que evade la inmunidad.</p>
+<h3>Figura 3. Diseminación, órganos y vesícula biliar</h3>
+<svg class="sv" viewBox="0 0 640 290" role="img" aria-label="Diseminación sistémica"><rect x="15" y="110" width="110" height="50" rx="8" fill="#d8ebec" stroke="#0f6b73"/><text x="28" y="132">Intestino:</text><text x="28" y="148">placas de Peyer</text>
+<path d="M127 135H185" stroke="#14303a" stroke-width="2" marker-end="url(#ah)"/><text x="130" y="125">linfa</text>
+<circle cx="235" cy="135" r="45" fill="#f9e9e9" stroke="#a23b3b" stroke-width="2"/><text x="205" y="132">Sangre:</text><text x="200" y="148">bacteriemia</text>
+<path d="M270 110L385 50M280 135H385M270 160L385 220" stroke="#14303a" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M390 30q40-18 80 5q10 30-30 40q-50 0-50-45z" fill="#e6c9a8" stroke="#8a6a3e" stroke-width="2"/><text x="400" y="58">Hígado</text>
+<ellipse cx="430" cy="135" rx="40" ry="22" fill="#d9b8cf" stroke="#7a4a6a" stroke-width="2"/><text x="412" y="139">Bazo</text>
+<rect x="390" y="200" width="90" height="36" rx="16" fill="#eee" stroke="#555" stroke-width="2"/><text x="398" y="223">Médula ósea</text>
+<text x="330" y="270">Replicación en macrófagos de cada órgano [M]</text>
+<path d="M470 45L545 55" stroke="#14303a" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M550 40q40-10 50 25q5 40-35 45q-30 0-15-70z" fill="#cfe6c0" stroke="#4f7a3a" stroke-width="2"/><text x="535" y="30">Vesícula biliar</text>
+<circle cx="578" cy="82" r="9" fill="#bbb" stroke="#555"/><path d="M570 76q8-6 16 0" stroke="#a23b3b" stroke-width="3" fill="none"/><text x="520" y="128">Cálculo + biofilm [D]</text>
+<path d="M565 112Q560 260 70 258L70 162" fill="none" stroke="#2e7d4f" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ah)"/><text x="150" y="250" style="fill:#2e7d4f">Bilis → reinfección intestinal → heces (portador) [M]</text></svg>
+<p class="cap">Las bacterias pasan por linfa y sangre y se replican en hígado, bazo y médula ósea [M]. Luego colonizan la vesícula y reinfectan el intestino [M]. Los cálculos con biofilm y la excreción fecal prolongada vienen de las diapositivas [D].</p>
+</section>
+
+<section id="m4"><h2>4. Factores de virulencia <small>(prioridad máxima)</small></h2>
+<div class="tw"><table><tr><th>Factor</th><th>Tipo y localización</th><th>Mecanismo</th><th>Consecuencia</th><th>Fuente</th></tr>
+<tr><td>SPI-1 / T3SS</td><td>Secreción e invasión; cromosoma</td><td>Inyecta SSPs; remodela citoesqueleto</td><td>Entrada en célula M y enterocito</td><td>M, D</td></tr>
+<tr><td>SPI-2 / T3SS-2</td><td>Secreción y supervivencia</td><td>Evade inmunidad; ↓TLR5, ↓IL-8, ↓neutrófilos, ↓fagolisosoma</td><td>Persistencia en macrófago</td><td>M (general), D (detalle)</td></tr>
+<tr><td>Cápsula Vi</td><td>Estructural y antigénica</td><td>La diapositiva no da función</td><td>Probable protección frente a fagocitosis [C]</td><td>D</td></tr>
+<tr><td>LPS: lípido A</td><td>Pared; endotoxina</td><td>Activa complemento y citocinas</td><td>Fiebre, leucocitosis, CID, shock</td><td>M, D</td></tr>
+<tr><td>Flagelos / H</td><td>Movilidad y antigénico</td><td>Locomoción; variación de fase [D]</td><td>Serotipificación</td><td>M, D</td></tr>
+<tr><td>Toxina tifoidea «A₁B₉»</td><td>Toxina</td><td>[D] DNasa (CdtB), inhibe ciclo celular</td><td>Sin corroboración en Murray</td><td>Solo D</td></tr>
+<tr><td>Biofilm biliar</td><td>Persistencia</td><td>Adherencia a cálculos</td><td>Portador crónico</td><td>Solo D</td></tr></table></div>
+<div class="diff"><b>Toxina tifoidea:</b> la diapositiva 10 la llama A₁B₉ y menciona CdtB como DNasa. En los pasajes revisados Murray no la desarrolla, así que no se puede confirmar su composición ni mecanismo. Se debe citar solo como «según las diapositivas».</div>
+<h3>Clasificación por categoría</h3>
+<div class="tw"><table><tr><th>Categoría</th><th>Factor</th><th>Dónde</th><th>Etapa</th><th>Consecuencia</th></tr>
+<tr><td>Invasión y secreción</td><td>SPI-1, T3SS, SSPs</td><td>Cromosoma [M]</td><td>Entrada intestinal</td><td>Internalización</td></tr>
+<tr><td>Supervivencia y secreción</td><td>SPI-2, segundo T3SS</td><td>Cromosoma [M]</td><td>Dentro del macrófago</td><td>Persistencia y diseminación</td></tr>
+<tr><td>Antigénico y evasión</td><td>Cápsula Vi</td><td>Superficie [D]</td><td>Circulación y tejidos</td><td>Probable protección inmunitaria [C]</td></tr>
+<tr><td>Estructural y endotóxico</td><td>LPS, lípido A</td><td>Membrana externa [M]</td><td>Bacteriemia</td><td>Fiebre, shock</td></tr>
+<tr><td>Antigénico y movilidad</td><td>Flagelo, H</td><td>Flagelo [M]</td><td>Movilidad y serotipificación</td><td>Identificación</td></tr>
+<tr><td>Tóxico</td><td>Toxina tifoidea [D]</td><td>Sin dato en Murray</td><td>Sin dato</td><td>Sin corroboración</td></tr>
+<tr><td>Persistencia</td><td>Biofilm biliar [D]</td><td>Cálculos biliares</td><td>Portador crónico</td><td>Excreción prolongada</td></tr></table></div>
+<details open><summary>Lípido A, cápsula y macrófago: cómo se explican</summary><div>El lípido A, liberado al lisarse la bacteria, activa complemento y libera citocinas; produce leucocitosis, trombocitopenia, coagulación intravascular, fiebre, caída de la circulación periférica, shock y muerte [M p. 244]. Por eso conecta la bacteriemia con el síndrome sistémico [C]. Murray explica que las cápsulas de Enterobacterales repelen la fagocitosis, interfieren con la unión de anticuerpos y son malos activadores de complemento; su protección disminuye si hay anticuerpos anticapsulares [M]. Murray no nombra el antígeno Vi, así que aplicar esa función a Vi es una inferencia [C]. La función de las SPI y el T3SS como «aguja» que inyecta proteínas se ilustra en el capítulo 13 con un modelo de <i>S.</i> Typhimurium [M].</div></details>
+<div class="key"><b>Repaso rápido:</b> SPI-1 entra; SPI-2 sobrevive; Vi protege; lípido A da fiebre y shock; H se mueve; biofilm perpetúa al portador. Secuencia: estructura → factor → mecanismo → alteración → síntoma.</div></section>
+
+<section id="m5"><h2>5. Epidemiología</h2>
+<p>Reservorio exclusivamente humano. El riesgo mayor lo tienen niños pobres de países en desarrollo y viajeros [M, D]. Riesgo aumentado: menores de 5 años, mayores de 60, hipoclorhidria, inmunodeprimidos como VIH y drepanocitosis [D; M da factores parecidos].</p>
+<div class="tw"><table><tr><th>Fuente</th><th>Cifra</th><th>Alcance</th></tr><tr><td>Murray</td><td>25 millones de infecciones y más de 200 000 muertes/año</td><td>Typhi y Paratyphi combinados</td></tr><tr><td>Diapositiva 12</td><td>27 millones de casos y 200 000 muertes/año</td><td>Presentadas para el panel de Typhi; difiere de Murray</td></tr><tr><td>Murray (EE. UU.)</td><td>≈ 350 casos/año reportados, la mayoría tras viajes</td><td>Typhi</td></tr></table></div>
+<p>Sobre Perú, la diapositiva 12 solo dice alta endemicidad en Amazonía y zonas periurbanas de Lima; no hay cifras en las fuentes.</p>
+<div class="flow"><div>Reservorio humano</div><span class="ar">▶</span><div>Enfermo o portador</div><span class="ar">▶</span><div>Agua y alimentos con heces</div><span class="ar">▶</span><div>Consumo</div><span class="ar">▶</span><div class="x">Infección</div></div></section>
+
+<section id="m6"><h2>6. Transmisión</h2>
+<ul><li><b>Fecal-oral</b> por agua o alimentos contaminados, a menudo por manipuladores infectados [M].</li><li><b>Persona a persona</b>, común por la dosis infectante baja [M].</li><li><b>Portadores crónicos:</b> fuente de brotes [D] y fuente de infección humana [M, para el reservorio humano].</li></ul>
+<p>Diferencia con no tifoideas: estas llegan por alimentos de origen animal y necesitan inóculos altos que se alcanzan por mala conservación [M]. Cadena: fuente (enfermo o portador) → heces → agua o alimento → boca (puerta de entrada) → hospedador susceptible.</p><h3>Figura 4. Cadena epidemiológica</h3>
+<svg class="sv" viewBox="0 0 640 150" role="img" aria-label="Cadena epidemiológica"><g fill="#d8ebec" stroke="#0f6b73"><rect x="8" y="30" width="116" height="70" rx="8"/><rect x="136" y="30" width="116" height="70" rx="8"/><rect x="264" y="30" width="116" height="70" rx="8"/><rect x="392" y="30" width="116" height="70" rx="8"/><rect x="520" y="30" width="116" height="70" rx="8" fill="#fbf0dc" stroke="#b8741a"/></g>
+<g text-anchor="middle"><text x="66" y="55" font-weight="bold">Fuente</text><text x="66" y="75">enfermo o portador</text><text x="66" y="90">(humano exclusivo)</text>
+<text x="194" y="55" font-weight="bold">Contaminación</text><text x="194" y="75">heces en agua</text><text x="194" y="90">y alimentos</text>
+<text x="322" y="55" font-weight="bold">Puerta de entrada</text><text x="322" y="75">boca</text>
+<text x="450" y="55" font-weight="bold">Vía</text><text x="450" y="75">fecal-oral</text><text x="450" y="90">manipuladores</text>
+<text x="578" y="55" font-weight="bold">Susceptible</text><text x="578" y="75">niños, mayores,</text><text x="578" y="90">hipoclorhidria</text></g>
+<g stroke="#14303a" stroke-width="2" marker-end="url(#ah)"><path d="M124 65H134"/><path d="M252 65H262"/><path d="M380 65H390"/><path d="M508 65H518"/></g>
+<text x="130" y="135">Dosis infectante baja: la transmisión persona a persona es común [M]</text></svg>
+<p class="cap">La cadena se corta con agua segura, saneamiento, higiene de manos y alimentos, e identificando y tratando a los portadores [M, D].</p>
+</section>
+
+<section id="m7"><h2>7. Manifestaciones clínicas <small>(prioridad máxima)</small></h2>
+<div class="flow"><div><b>Ingestión</b></div><span class="ar">▶</span><div><b>10–14 días</b>incubación [M, D]</div><span class="ar">▶</span><div class="x"><b>Fiebre gradual</b>cefalea, mialgias, malestar, anorexia ≥ 1 semana [M]</div><span class="ar">▶</span><div><b>Síntomas GI</b>[M]</div><span class="ar">▶</span><div class="x"><b>Semana 3</b>hemorragia o perforación [D]</div><span class="ar">▶</span><div><b>Recuperación o portador</b></div></div>
+<div class="tw"><table><tr><th>Manifestación</th><th>Mecanismo</th><th>Hallazgo e importancia</th></tr>
+<tr><td>Incubación</td><td>Replicación en macrófagos de órganos</td><td>10–14 días sin síntomas claros [M, D]</td></tr>
+<tr><td>Fiebre progresiva</td><td>Bacteriemia y endotoxina (lípido A)</td><td>[D] «en escalera», 39–40 °C. Murray: aumento gradual</td></tr>
+<tr><td>Cefalea, mialgias, anorexia</td><td>Respuesta inflamatoria sistémica [C]</td><td>Inespecíficos; sospecha en viajeros a zonas endémicas [M]</td></tr>
+<tr><td>Estreñimiento → diarrea</td><td>Colonización biliar y reinfección intestinal [M]</td><td>GI después de la fase sistémica; secuencia en [D]</td></tr>
+<tr><td>Signo de Faget</td><td>[D] bradicardia relativa con fiebre alta; mecanismo no dado</td><td>Solo diapositivas</td></tr>
+<tr><td>Hepatoesplenomegalia</td><td>Replicación en macrófagos de hígado y bazo [M, C]</td><td>Caso 24.2: hígado aumentado [M]</td></tr>
+<tr><td>Hemorragia, perforación</td><td>[D] placas de Peyer hiperplásicas</td><td>Semana 3 [D]; Murray no lo trata</td></tr>
+<tr><td>Focos supurativos</td><td>Bacteriemia</td><td>Osteomielitis, endocarditis, artritis (hasta 10 %) [M, para Salmonella en general]</td></tr>
+<tr><td>Portador</td><td>Vesícula biliar</td><td>Asintomático; 1–5 % [M, D]</td></tr></table></div>
+<details open><summary>Explicación fase por fase</summary><div>
+<b>Incubación (10–14 días [M, D]).</b> Las bacterias cruzan la mucosa, son fagocitadas y se replican tras llegar a hígado, bazo y médula ósea [M]; todavía no hay una carga ni una respuesta sistémica suficientes para dar síntomas claros [C].<br>
+<b>Fase sistémica.</b> Fiebre que sube gradualmente, con cefalea, mialgias, malestar y anorexia durante una semana o más [M]; corresponde a la fase bacteriémica inicial, y la endotoxina con las citocinas explican fiebre y síntomas constitucionales [M, C]. [D] describe la fiebre «en escalera» de 39–40 °C.<br>
+<b>Fase gastrointestinal.</b> Sigue a la sistémica y corresponde a colonización de la vesícula y reinfección del intestino [M]. [D] la describe como estreñimiento que pasa a diarrea y menciona dolor abdominal.<br>
+<b>Signo de Faget.</b> Bradicardia relativa pese a fiebre alta, solo en diapositivas [D]; su mecanismo no se explica en las fuentes.<br>
+<b>Hepatoesplenomegalia.</b> Hígado y bazo albergan macrófagos infectados que replican la bacteria [M, C]; el caso 24.2 muestra hepatomegalia [M].<br>
+<b>Complicaciones intestinales.</b> Placas de Peyer hiperplásicas, y en la semana 3 hemorragia o perforación [D]; Murray no describe este mecanismo.<br>
+<b>Bacteriemia y focos.</b> Typhi, Paratyphi y Choleraesuis se asocian con más frecuencia a fase bacteriémica; el riesgo es mayor en niños, ancianos e inmunodeprimidos, y hasta el 10 % presenta focos supurativos como osteomielitis, endocarditis o artritis [M, para Salmonella en general].<br>
+<b>Portador.</b> Sin síntomas persistentes; la vesícula sostiene la excreción durante más de un año y es un riesgo epidemiológico [M].</div></details>
+<p class="src">No se dan duraciones exactas para fases que las fuentes no documentan.</p></section>
+
+<section id="m8"><h2>8. Tratamiento, diagnóstico y prevención</h2>
+<p>La fiebre tifoidea y otras infecciones sistémicas por Salmonella deben tratarse con un antibiótico eficaz, elegido por pruebas de sensibilidad; la resistencia a fluoroquinolonas complica el tratamiento [M]. En gastroenteritis por no tifoideas se evita el antibiótico porque puede prolongar la excreción [M]; [D] contraindica además la loperamida.</p>
+<div class="tw"><table><tr><th>Situación</th><th>Murray</th><th>Diapositivas</th></tr>
+<tr><td>Fiebre tifoidea</td><td>Fluoroquinolona (ciprofloxacino), cloranfenicol, TMP-SMX o cefalosporina de amplio espectro, según sensibilidad</td><td>Primera línea ceftriaxona IV o azitromicina VO; alternativas según antibiograma: ciprofloxacino, cloranfenicol, cotrimoxazol</td></tr>
+<tr><td>Caso grave o XDR</td><td>No indicado</td><td>Meropenem IV + dexametasona (solo diapositivas)</td></tr>
+<tr><td>Gastroenteritis</td><td>Sin antibióticos</td><td>Antibióticos y loperamida contraindicados</td></tr>
+<tr><td>Portadores</td><td>Identificar y tratar</td><td>Fuente de brotes</td></tr></table></div>
+<div class="tw"><table><tr><th>Fármaco</th><th>Clase y mecanismo [C]</th><th>Papel en las fuentes</th></tr>
+<tr><td>Ceftriaxona</td><td>Cefalosporina de amplio espectro; inhibe la síntesis de la pared</td><td>Primera línea IV [D]; cefalosporinas de amplio espectro [M]</td></tr>
+<tr><td>Azitromicina</td><td>Macrólido; inhibe la síntesis proteica (ribosoma)</td><td>Primera línea oral [D]</td></tr>
+<tr><td>Ciprofloxacino</td><td>Fluoroquinolona; inhibe la ADN girasa</td><td>[M, D]; Murray advierte resistencia creciente</td></tr>
+<tr><td>Cloranfenicol</td><td>Inhibe la síntesis proteica</td><td>[M, D]</td></tr>
+<tr><td>Cotrimoxazol</td><td>Inhibe la síntesis de folatos</td><td>[M, D]</td></tr>
+<tr><td>Meropenem</td><td>Carbapenem; inhibe la síntesis de la pared</td><td>Solo [D], con dexametasona en casos graves o XDR</td></tr></table></div>
+<p>No se dan dosis ni duraciones porque las fuentes no las incluyen. Diagnóstico [D]: hemocultivo (1.ª–2.ª semana, estándar de oro 40–80 %), mielocultivo (más de 90 %), coprocultivo (2.ª–3.ª semana) en agar SS o Hektoen; Widal obsoleto. Murray indica PCR múltiple en heces como estándar para enteritis y medios selectivos. Prevención: cocción de aves y huevos, agua segura, saneamiento, higiene de manos y alimentos, identificar portadores [M, D]. Vacunas: Murray menciona vacunación para viajeros a zonas endémicas; las diapositivas citan TCB, Ty21a y Vi sin esquema.</p></section>
+
+<section id="rep"><h2>Lo que no puedes equivocarte en el examen</h2>
+<p class="noprint">Toca una tarjeta para ver la respuesta.</p><div class="cards" id="cards"></div>
+<div class="tw"><table><tr><th>Si el docente pregunta…</th><th>Responde</th></tr><tr><td>Antígeno del LPS</td><td>O</td></tr><tr><td>Antígeno capsular</td><td>Vi</td></tr><tr><td>SPI-1</td><td>Invasión por T3SS</td></tr><tr><td>SPI-2</td><td>Evasión y supervivencia en macrófagos</td></tr><tr><td>Reservorio</td><td>Humano exclusivo</td></tr><tr><td>Portador</td><td>1–5 %, vesícula, más de 1 año</td></tr></table></div></section>
+<section id="banco"><h2>Banco de preguntas</h2>
+<div class="noprint">Tema: <select id="bt"><option value="">Todos</option></select> Dificultad: <select id="bd"><option value="">Todas</option><option>Fácil</option><option>Intermedia</option><option>Difícil</option></select> <button class="b s" id="rw">Repetir incorrectas</button></div>
+<div id="bq"></div><div id="bs" class="key"></div></section>
+<section id="sim"><h2>Simulacro de examen</h2><div id="sm"></div></section>
+</main>
+<button class="b noprint" id="top" onclick="scrollTo(0,0)">▲ Inicio</button>
+<script>
+const $=id=>document.getElementById(id);
+addEventListener("scroll",()=>{const h=document.documentElement;$("bar").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"});
+const AG={O:["Antígeno O","Somático, en la parte más externa del LPS; sirve para clasificar cepas."],H:["Antígeno H","Flagelina de los flagelos, termolábil; con variación de fase [D]."],Vi:["Antígeno Vi","Capsular, de S. Typhi [D]; relacionado con virulencia y vacuna Vi."]};
+document.querySelectorAll("[data-ag]").forEach(b=>b.onclick=()=>{const k=b.dataset.ag;["O","H","Vi"].forEach(x=>$("g"+x).style.opacity=(!k||k==x)?1:.1);$("agtxt").textContent=k?AG[k][0]+": "+AG[k][1]:"Todos los antígenos visibles."});
+const FC=[["¿Familia y Gram?","Enterobacterales; bacilo Gram negativo, no esporulado."],["¿Oxidasa y catalasa?","Oxidasa negativa, catalasa positiva."],["¿Oxígeno?","Anaerobio facultativo."],["¿Lactosa?","No la fermenta: colonias incoloras en MacConkey."],
+["¿Antígeno O?","Somático; parte externa del LPS."],["¿Antígeno H?","Flagelina; variación de fase [D]."],["¿Antígeno Vi?","Capsular de S. Typhi [D]."],["¿Qué es el lípido A?","Endotoxina del LPS: fiebre, citocinas, shock."],
+["¿Qué es una célula M?","Célula de la placa de Peyer por donde entra Salmonella."],["¿Función de SPI-1?","T3SS y SSPs para invadir células M y enterocitos."],["¿Función de SPI-2?","Evadir inmunidad; segundo T3SS; supervivencia en macrófagos."],
+["¿Caballo de Troya?","El macrófago infectado transporta la bacteria a hígado, bazo y médula."],["¿Órganos de siembra?","Hígado, bazo y médula ósea."],["¿Reservorio?","Humano exclusivo."],["¿Incubación?","10–14 días."],["¿Fiebre en escalera y Faget?","39–40 °C y bradicardia relativa; solo diapositivas."],
+["¿Complicaciones tardías?","Hemorragia y perforación en semana 3 [D]."],["¿Portador crónico?","1–5 %, más de 1 año, vesícula biliar."],["¿Toxina A₁B₉?","Solo diapositivas: DNasa CdtB; Murray no la corrobora."],["¿Tratamiento en diapositivas?","Ceftriaxona IV o azitromicina VO; según antibiograma."],["¿Tratamiento en Murray?","Fluoroquinolonas, cloranfenicol, TMP-SMX o cefalosporina amplia según sensibilidad."]];
+$("cards").innerHTML=FC.map((c,i)=>`<button class="fc" data-i="${i}">${c[0]}</button>`).join("");
+$("cards").onclick=e=>{const b=e.target.closest(".fc");if(!b)return;const c=FC[b.dataset.i],o=b.classList.toggle("on");b.textContent=o?c[1]:c[0]};
+const T=["Fisiología y estructura","Virulencia y patogenia","Clínica y complicaciones","Epidemiología y transmisión","Tratamiento y prevención"];
+const BANK=[
+[0,"Fácil","¿Qué perfil corresponde a Salmonella?",["Oxidasa positiva, fermenta lactosa","Oxidasa negativa, catalasa positiva, no fermenta lactosa","Gram positivo, esporulado","Anaerobio estricto"],1,"Enterobacterales: oxidasa negativa, catalasa positiva; Salmonella no fermenta lactosa."],
+[0,"Intermedia","El antígeno somático se localiza en:",["Flagelo","Cápsula","Polisacárido O del LPS","Pili sexual"],2,"O es la porción más externa del LPS."],
+[0,"Intermedia","¿Qué antígeno es una proteína termolábil con variación de fase?",["O","H","Vi","Lípido A"],1,"H es flagelina."],
+[0,"Intermedia","¿Qué componente del LPS produce la actividad endotóxica?",["Polisacárido O","Núcleo","Lípido A","Cápsula"],2,"Lípido A: fiebre, citocinas, shock."],
+[1,"Intermedia","¿Qué hace SPI-1?",["Bloquea TLR5","Codifica SSPs y un T3SS que inyecta proteínas para invadir","Produce cápsula","Inhibe la bilis"],1,"SPI-1 sirve para invadir."],
+[1,"Difícil","¿Qué distingue a SPI-2 de SPI-1?",["Solo invade enterocitos","Evasión inmunitaria y supervivencia intracelular, con otro T3SS","No es T3SS","Produce el antígeno O"],1,"SPI-2: evasión y persistencia en macrófagos."],
+[1,"Difícil","El «caballo de Troya» se refiere a:",["Macrófago infectado que transporta la bacteria a hígado, bazo y médula","Vacuna con bacteria muerta","Cálculo biliar","Célula M"],0,"El fagocito se convierte en vehículo."],
+[1,"Intermedia","¿Qué afirmación sobre la toxina A₁B₉ es correcta?",["Murray la describe a detalle","Aparece en las diapositivas, pero Murray no la corrobora","Es el lípido A","Es el antígeno Vi"],1,"Solo diapositivas: no se confirma."],
+[2,"Intermedia","Mujer de 25 años viajera con fiebre persistente, hígado grande y dolor abdominal; sin respuesta a amoxicilina. Hemocultivo:",["Salmonella Typhi","Shigella","E. coli","Vibrio"],0,"Caso clínico 24.2 de Murray."],
+[2,"Difícil","¿Qué es el signo de Faget?",["Taquicardia con fiebre","Bradicardia relativa con fiebre alta","Rash","Ictericia"],1,"Solo en diapositivas."],
+[2,"Intermedia","¿Qué complicación se describe en la semana 3 según las diapositivas?",["Hemorragia o perforación intestinal","Meningitis","Artritis reactiva","Síndrome hemolítico"],0,"Con hiperplasia de placas de Peyer [D]."],
+[3,"Fácil","El reservorio de S. Typhi es:",["Aves","Ganado","Humano exclusivo","Reptiles"],2,"No hay reservorio animal."],
+[3,"Intermedia","La cifra de 25 millones de casos de Murray incluye:",["Solo Typhi","Typhi y Paratyphi","Todas las Salmonella","Solo no tifoideas"],1,"No es solo Typhi."],
+[4,"Intermedia","Gastroenteritis por Salmonella no tifoidea:",["Ciprofloxacino siempre","Sin antibióticos","Meropenem","Ceftriaxona"],1,"Puede prolongar la excreción."],
+[4,"Difícil","¿Qué esquema proviene solo de las diapositivas?",["Ceftriaxona o azitromicina como primera línea","Cloranfenicol","TMP-SMX","Fluoroquinolonas"],0,"Murray no lo enumera así."]];
+const SIM=[
+[0,"Intermedia","En MacConkey, colonias incoloras de un bacilo Gram negativo indican:",["Fermentación rápida de lactosa","No fermentación de lactosa","Oxidasa positiva","Anaerobio estricto"],1,"Salmonella no fermenta lactosa."],
+[0,"Difícil","Según Murray, ¿qué protege la cápsula de Enterobacterales?",["Evita la fagocitosis e interfiere con anticuerpos","Produce endotoxina","Inyecta proteínas","Fermenta glucosa"],0,"Función general; para Vi es inferencia."],
+[1,"Difícil","Orden correcto:",["Vacuola, célula M, sangre","Célula M, vacuola endocítica, macrófago, linfa o sangre","Sangre, vesícula, estómago","Hígado, boca, célula M"],1,"Ingreso por M, replicación en vacuola y diseminación."],
+[1,"Difícil","¿Por qué el portador sigue contagiando?",["Mantiene fiebre","La vesícula biliar alberga la bacteria y la excreta","Tiene toxina","Es inmune"],1,"Colonización biliar 1–5 %, más de 1 año."],
+[2,"Difícil","Fiebre gradual desde el día 12 con cefalea y mialgias: ¿qué fase biológica ocurre?",["Fase bacteriémica tras siembra en hígado, bazo y médula","Solo gastroenteritis","Artritis","Colitis hemorrágica"],0,"Murray: fase bacteriémica inicial."],
+[2,"Difícil","¿Por qué aparecen síntomas GI después de los sistémicos?",["Colonización biliar y reinfección intestinal","Antiácidos","Toxina Shiga","Ingestión de huevos"],0,"Murray describe esa secuencia."],
+[3,"Intermedia","Typhi se transmite de persona a persona porque:",["Tiene reservorio animal","Su dosis infectante es baja","Es esporulada","Vive en suelo"],1,"Dosis baja [M]."],
+[4,"Intermedia","Un cocinero portador de Typhi: ¿medida?",["Identificar y tratar portadores","Ignorarlo","Solo loperamida","Vacunar al paciente"],0,"Cortar la cadena de transmisión [M]."]];
+BANK.push(
+[0,"Fácil","¿Qué dimensiones y forma describe Murray para los Enterobacterales?",["Cocos de 2 µm","Bacilos de 0,3–1,0 × 1,0–6,0 µm, no esporulados","Espirilos esporulados","Bacilos de 10 µm esporulados"],1,"Son bacilos Gram negativos moderados, no esporulados."],
+[0,"Intermedia","La oxidasa negativa sirve para:",["Detectar lactosa","Distinguir Enterobacterales de Vibrio y Pseudomonas","Detectar H₂S","Identificar el antígeno Vi"],1,"Murray: es una prueba rápida de separación."],
+[0,"Difícil","Orden del LPS desde la membrana hacia afuera:",["Polisacárido O, núcleo, lípido A","Núcleo, lípido A, O","Lípido A, núcleo común, polisacárido O","Lípido A, O, núcleo"],2,"El lípido A ancla en la membrana; O es lo más externo."],
+[0,"Intermedia","El ennegrecimiento en TSI/KIA indica:",["Indol","Ureasa","Lactosa","H₂S"],3,"Dato de diapositivas para el género."],
+[1,"Intermedia","Según Murray, la endotoxina produce:",["Activación de complemento, citocinas, fiebre y shock","Solo diarrea acuosa","Inyección de proteínas","Esporas"],0,"Depende del lípido A."],
+[1,"Difícil","Las SSPs son:",["Flagelinas","Proteínas de invasión, codificadas en SPI-1","Toxinas de SPI-2","Antígenos Vi"],1,"Se inyectan por el T3SS de SPI-1."],
+[1,"Intermedia","Tras internalizarse, la bacteria se replica en:",["El núcleo","Vacuolas endocíticas","El espacio periplásmico","Gotas de lípido"],1,"Murray: permanecen en vacuolas endocíticas."],
+[1,"Difícil","Según las diapositivas, SPI-2 reduce el reclutamiento de neutrófilos por:",["Bloqueo de TLR5 y de la liberación de IL-8","Producir lípido A","Formar flagelos","Fermentar glucosa"],0,"Detalle solo de diapositivas."],
+[1,"Difícil","La macropinocitosis y la remodelación del citoesqueleto se atribuyen a:",["SPI-2","SPI-1","Cápsula Vi","Lípido A"],1,"SPI-1 [D]."],
+[1,"Intermedia","En la gastroenteritis por Salmonella la inflamación:",["Se disemina a médula","Confina la infección al tracto GI y estimula cAMP y secreción de fluido","Impide la diarrea","Forma cápsula"],1,"Murray p. 247."],
+[1,"Difícil","¿Qué favorece la persistencia biliar según las diapositivas?",["Flagelos","Esporas","Biofilm sobre cálculos","Cápsula K"],2,"Murray no desarrolla el biofilm."],
+[1,"Difícil","La colonización crónica de la vesícula es propia de:",["Cepas adaptadas al humano, como Typhi y Paratyphi","Solo serotipos animales","Todas por igual","Ninguna"],0,"Murray p. 247."],
+[2,"Intermedia","Síntomas inespecíficos iniciales de la fiebre entérica:",["Cefalea, mialgias, malestar, anorexia","Diarrea sanguinolenta","Rash vesicular","Disuria"],0,"Con fiebre gradual a los 10–14 días."],
+[2,"Difícil","¿Qué ocurre durante la incubación de 10–14 días?",["Replicación tras transporte a hígado, bazo y médula","Colonización biliar","Perforación","Convalecencia"],0,"Siembra y replicación en macrófagos."],
+[2,"Intermedia","Inicio de la gastroenteritis por no tifoideas:",["6–48 h con náuseas, vómitos y diarrea no sanguinolenta","10–14 días","3 semanas","Sin síntomas"],0,"Dura 2–7 días."],
+[2,"Difícil","Focos supurativos de la bacteriemia (hasta 10 %):",["Neumonía lobar, otitis","Osteomielitis, endocarditis, artritis","Conjuntivitis, uveítis","Pielonefritis exclusiva"],1,"Murray p. 248."],
+[2,"Intermedia","La hepatoesplenomegalia se explica por:",["Replicación en macrófagos de hígado y bazo","Obstrucción biliar","Toxina Shiga","Alcohol"],0,"Explicación complementaria coherente con la siembra."],
+[2,"Difícil","En el panel de fiebre entérica de las diapositivas, las placas de Peyer muestran:",["Atrofia","Hiperplasia","Calcificación","Necrosis caseosa"],1,"Base de hemorragia y perforación [D]."],
+[2,"Intermedia","Tras la fase bacteriémica Murray describe:",["Colonización de vesícula y reinfección intestinal","Curación inmediata","Meningitis","Neuropatía"],0,"Explica los síntomas GI tardíos."],
+[3,"Intermedia","Población de mayor riesgo:",["Niños pobres de países en desarrollo","Adultos sanos de países industrializados","Atletas","Ninguna"],0,"Murray p. 247."],
+[3,"Difícil","Sobre la dosis infectante de Typhi:",["Murray da 10³","Murray dice «baja»; el valor 10³ es de diapositivas","Ambas dan 10⁶","Ninguna la menciona"],1,"No atribuir a Murray la cifra."],
+[3,"Fácil","En EE. UU., la mayoría de casos de Typhi se adquieren:",["En viajes al extranjero","Por huevos locales","Por mascotas","Por mariscos"],0,"Murray: ≈ 350 casos/año."],
+[3,"Intermedia","Los brotes de Typhi se originan por:",["Alimento o agua contaminados por manipuladores infectados","Aerosoles","Picaduras","Transfusión"],0,"Fecal-oral; no hay reservorio animal."],
+[4,"Fácil","La prueba de Widal, según las diapositivas, es:",["Estándar de oro","Obsoleta, con falsos positivos","Detección de toxina","Un cultivo"],1,"Reacciones cruzadas."],
+[4,"Intermedia","Estándar de oro en la 1.ª–2.ª semana [D]:",["Hemocultivo","Coprocultivo","Widal","Frotis fecal"],0,"Sensibilidad 40–80 %."]);
+SIM.push(
+[0,"Intermedia","El antígeno H se diferencia del O en que H es:",["Flagelina termolábil","Polisacárido termoestable","Un lípido","Una cápsula"],0,"O es termoestable del LPS."],
+[0,"Difícil","El antígeno común de Enterobacterales está en:",["Polisacárido O","Núcleo del LPS","Flagelina","Cápsula"],1,"Murray: núcleo, importante para clasificar Enterobacterales."],
+[0,"Difícil","La resistencia a sales biliares se usa para:",["Medios selectivos que inhiben comensales","Detectar oxidasa","Detectar H","Tinción de Gram"],0,"Murray p. 243."],
+[1,"Difícil","Cepa sin T3SS funcional de SPI-1: esperable",["Menor invasión de células M y enterocitos","Más lípido A","Pérdida de flagelos","Resistencia a bilis"],0,"SPI-1 es invasión."],
+[1,"Difícil","Cepa con SPI-2 inactivo dentro de macrófagos:",["Menor supervivencia y evasión","No invade células M","No tiene LPS","Pierde catalasa"],0,"SPI-2 es persistencia."],
+[1,"Intermedia","La endotoxina se libera:",["Con la lisis celular","Por inyección del T3SS","Por flagelos","Por esporas"],0,"Murray p. 244."],
+[1,"Difícil","Fiebre y riesgo de shock se relacionan con:",["Lípido A","Antígeno H","Antígeno Vi","SSPs"],0,"Endotoxina."],
+[2,"Difícil","Fiebre alta con pulso relativamente bajo es el signo de:",["Faget","Kernig","Murphy","Blumberg"],0,"Solo diapositivas."],
+[2,"Difícil","Semana 3 de tifoidea con dolor abdominal brusco y sangre en heces:",["Hemorragia o perforación intestinal","Gastroenteritis simple","Artritis","Colestasis"],0,"[D]; Murray no lo trata."],
+[2,"Intermedia","Persona asintomática con Typhi en vesícula más de 1 año:",["Portador crónico","Septicemia","Gastroenteritis","Reinfección"],0,"1–5 % [M, D]."],
+[2,"Difícil","¿Cuál no es forma clínica de Salmonella según Murray?",["Gastroenteritis","Septicemia","Colonización asintomática","Neumonía lobar"],3,"Son: gastroenteritis, septicemia, fiebre entérica y colonización."],
+[3,"Difícil","¿Qué no debe atribuirse solo a Typhi?",["La cifra de 25 millones de Murray, que incluye Paratyphi","Reservorio humano","Portador crónico","Dosis baja"],0,"Estimación combinada."]);
+(function(){let s=7;const r=()=>(s=(s*1103515245+12345)&0x7fffffff)/0x7fffffff;[BANK,SIM].forEach(A=>A.forEach(q=>{const c=q[3][q[4]],o=q[3].slice();for(let i=3;i>0;i--){const j=Math.floor(r()*(i+1));[o[i],o[j]]=[o[j],o[i]]}q[3]=o;q[4]=o.indexOf(c)}))})();
+// BANCO
+const B={a:{},done:{}};
+function renderBank(){const t=$("bt").value,d=$("bd").value;let n=0,ok=0,an=0;
+$("bq").innerHTML=BANK.map((q,i)=>{if(t!==""&&q[0]!=t)return"";if(d&&q[1]!=d)return"";n++;const r=B.done[i];if(r){an++;if(B.a[i]===q[4])ok++}
+return `<div class="q"><p><span class="tag">${T[q[0]]}</span><span class="tag">${q[1]}</span><b>${i+1}. ${q[2]}</b></p>`+q[3].map((o,j)=>{let c="opt";if(r){if(j==q[4])c+=" ok";else if(B.a[i]===j)c+=" bad"}return `<button class="${c}" data-i="${i}" data-j="${j}" ${r?"disabled":""}>${"ABCD"[j]}. ${o}</button>`}).join("")+(r?`<div class="fb"><b>Correcta: ${"ABCD"[q[4]]}.</b> ${q[5]} ${B.a[i]===q[4]?"Acertaste.":"Tu elección era incorrecta."}</div>`:"")+"</div>"}).join("");
+$("bs").textContent=`Mostradas: ${n}. Respondidas: ${an}. Puntuación: ${ok}/${an}.`}
+T.forEach((x,i)=>$("bt").add(new Option(x,i)));
+$("bt").onchange=$("bd").onchange=renderBank;
+$("bq").onclick=e=>{const b=e.target.closest(".opt");if(!b||b.disabled)return;B.a[b.dataset.i]=+b.dataset.j;B.done[b.dataset.i]=1;renderBank()};
+renderBank();
+// SIMULACRO
+let X,timer,left;
+function intro(){clearInterval(timer);$("sm").innerHTML=`<p>${SIM.length} preguntas, 25 minutos, una respuesta por pregunta. Las respuestas se muestran solo al entregar.</p><button class="b" id="go">Iniciar simulacro</button>`;$("go").onclick=start}
+function start(){X={i:0,a:{}};left=1500;timer=setInterval(()=>{left--;const e=$("tm");if(e)e.textContent=fmt(left);if(left<=0)finish()},1000);draw()}
+const fmt=s=>Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
+function draw(){const q=SIM[X.i],n=Object.keys(X.a).length;
+$("sm").innerHTML=`<p><b>Tiempo: <span id="tm">${fmt(left)}</span></b> · Respondidas: ${n}/${SIM.length}</p>`+`<div class="q"><p><span class="tag">${T[q[0]]}</span><b>${X.i+1}. ${q[2]}</b></p>`+q[3].map((o,j)=>`<button class="opt${X.a[X.i]===j?" sel":""}" data-j="${j}">${"ABCD"[j]}. ${o}</button>`).join("")+`</div><button class="b s" id="pv" ${X.i==0?"disabled":""}>Anterior</button><button class="b s" id="nx" ${X.i==SIM.length-1?"disabled":""}>Siguiente</button><button class="b" id="fn">Entregar examen</button>`;
+$("pv").onclick=()=>{X.i--;draw()};$("nx").onclick=()=>{X.i++;draw()};$("fn").onclick=()=>{if(confirm("¿Entregar el examen?"))finish()};
+$("sm").querySelectorAll(".opt").forEach(b=>b.onclick=()=>{X.a[X.i]=+b.dataset.j;draw()})}
+function finish(){clearInterval(timer);let ok=0,by={};
+SIM.forEach((q,i)=>{by[q[0]]=by[q[0]]||[0,0];by[q[0]][1]++;if(X.a[i]===q[4]){ok++;by[q[0]][0]++}});
+const nota=(ok/SIM.length*20).toFixed(1),pct=Math.round(ok/SIM.length*100);
+const dom=[],ref=[];Object.keys(by).forEach(k=>(by[k][0]/by[k][1]>=0.7?dom:ref).push(T[k]));
+$("sm").innerHTML=`<div class="key"><b>Nota: ${nota}/20</b> · Aciertos: ${pct} % (${ok} correctas, ${SIM.length-ok} incorrectas)<br>Dominados: ${dom.join(", ")||"ninguno"}<br>A reforzar: ${ref.join(", ")||"ninguno"}<br>Recomendación: repasa los módulos correspondientes y las tarjetas de memoria.</div>`+SIM.map((q,i)=>{const S={a:X.a};return `<div class="q"><p><span class="tag">${T[q[0]]}</span><b>${i+1}. ${q[2]}</b></p>`+q[3].map((o,j)=>{let c="opt";if(j==q[4])c+=" ok";else if(X.a[i]===j)c+=" bad";return `<div class="${c}">${"ABCD"[j]}. ${o}</div>`}).join("")+`<div class="fb"><b>Correcta: ${"ABCD"[q[4]]}.</b> ${q[5]} ${X.a[i]===undefined?"Sin respuesta.":X.a[i]===q[4]?"Acertaste.":"Incorrecta."}</div></div>`}).join("")+`<button class="b" id="rs">Reiniciar simulacro</button>`;
+$("rs").onclick=intro}
+intro();
+
+$("rw").onclick=()=>{BANK.forEach((q,i)=>{if(B.done[i]&&B.a[i]!==q[4]){delete B.done[i];delete B.a[i]}});renderBank()};
+document.querySelectorAll(".stp").forEach(b=>b.onclick=()=>{document.querySelectorAll(".stp").forEach(x=>x.classList.remove("on"));b.classList.add("on");$("stx").textContent=b.dataset.t});
+</script></body></html>

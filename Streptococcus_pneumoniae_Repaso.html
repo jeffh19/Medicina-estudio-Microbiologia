@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Streptococcus pneumoniae — Repaso</title>
+<style>
+:root{--navy:#14284b;--teal:#0e9aa7;--blue:#2f6fb5;--orange:#e07b1a;--red:#c0392b;--bg:#f6f9fb;--card:#fff;--ink:#223;--line:#d5e0e8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Georgia,serif}
+h1,h2,h3,nav,button,th{font-family:"Segoe UI",Arial,sans-serif}
+#bar{position:fixed;top:0;left:0;height:4px;background:var(--teal);width:0;z-index:9}
+nav{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);padding:8px 12px;display:flex;gap:6px;flex-wrap:wrap;z-index:5;margin-top:4px}
+nav a{font-size:13px;color:var(--navy);text-decoration:none;padding:4px 9px;border-radius:14px;background:#eaf2f6}
+nav a:focus,button:focus{outline:3px solid var(--orange)}
+header{padding:28px 16px 8px;max-width:960px;margin:auto}
+h1{color:var(--navy);font-size:clamp(26px,5vw,40px);margin:0}
+main{max-width:960px;margin:auto;padding:0 16px 60px}
+section{margin:30px 0}h2{color:var(--navy);border-bottom:3px solid var(--teal);padding-bottom:4px}
+h3{color:var(--navy);margin:18px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--teal);padding:10px 16px;margin:12px 0;border-radius:4px}
+.card.v{border-left-color:var(--orange)}.card.d{border-left-color:var(--red)}.card.p{border-left-color:var(--blue)}
+.warn{background:#fff6e5;border:1px solid #f0c36d;padding:10px 16px;border-radius:4px;margin:12px 0}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;background:#fff}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{background:var(--navy);color:#fff}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font:14px "Segoe UI",Arial}
+.flow span{padding:5px 9px;border-radius:5px;background:#e3f4f6;border:1px solid var(--teal)}
+.flow span.o{background:#fdeedd;border-color:var(--orange)}.flow span.r{background:#fbe5e2;border-color:var(--red)}
+.flow i{font-style:normal;color:#789}
+button{cursor:pointer;border:1px solid var(--navy);background:#fff;color:var(--navy);padding:7px 13px;border-radius:5px;font-size:14px}
+button.on,button.pri{background:var(--navy);color:#fff}
+.tg{display:flex;gap:6px;margin:8px 0}.pn{display:none}.pn.on{display:block}
+svg{max-width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:4px}
+svg text{font:12px "Segoe UI",Arial;fill:#14284b}
+#fc{min-height:130px;background:#fff;border:2px solid var(--teal);border-radius:8px;padding:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;text-align:center;font-size:18px}
+#fc.back{border-color:var(--orange);background:#fff8ef}
+.opt{display:block;width:100%;text-align:left;margin:6px 0}.opt.sel{background:#dff1f3;border-color:var(--teal);border-width:2px}
+.q{display:flex;gap:4px;flex-wrap:wrap;margin:8px 0}.q button{width:34px;padding:4px}.q .ans{background:#dff1f3}.q .cur{outline:2px solid var(--navy)}
+.pb{height:8px;background:#dde;border-radius:4px}.pb div{height:8px;background:var(--blue);border-radius:4px;width:0}
+.ok{color:#117a3d;font-weight:bold}.bad{color:var(--red);font-weight:bold}
+</style></head><body>
+<div id="bar"></div>
+<nav aria-label="Índice"><a href="#epi">Epidemiología</a><a href="#est">Estructura</a><a href="#pat">Patogenia</a><a href="#vir">Virulencia</a><a href="#cli">Clínica</a><a href="#tto">Tratamiento</a><a href="#disc">Discrepancias</a><a href="#dg">Diagramas</a><a href="#dg2">Diagramas 2</a><a href="#dg3">Diagramas 3</a><a href="#hy">High-yield</a><a href="#casos">Casos</a><a href="#fc-s">Flashcards</a><a href="#banco">Banco</a><a href="#sim">Simulacro</a></nav>
+<header><h1>Streptococcus pneumoniae (neumococo)</h1>
+<p>Repaso de Microbiología Médica. Fuente principal: Murray, cap. 18. Complemento: diapositivas 24–32. Lo marcado «Complemento» es explicación añadida, no cita del Murray.</p></header>
+<main>
+
+<section id="epi"><h2>1. Epidemiología</h2>
+<div class="card"><b>Reservorio y colonización (Murray).</b> Habitante frecuente de garganta y nasofaringe de personas sanas; más común en niños que en adultos, y en adultos que conviven con niños. La colonización inicia hacia los 6 meses. Luego hay colonización transitoria por otros serotipos; la duración del portado disminuye con cada serotipo sucesivo por inmunidad serotipo-específica. Mayor incidencia en meses fríos. Las cepas que causan enfermedad son las mismas que las del portado.</div>
+<div class="card"><b>Riesgo.</b> Niños y ancianos con pocos anticuerpos anticapsulares. Enfermedad asociada a: infección viral respiratoria previa (p. ej. influenza), enfermedad pulmonar crónica, alcoholismo, insuficiencia cardíaca congestiva, diabetes, enfermedad renal crónica, disfunción esplénica o esplenectomía (todo ello interfiere con el aclaramiento bacteriano). Algunos serotipos tienen mayor predilección invasiva.</div>
+<div class="card p"><b>Esquema.</b>
+<div class="flow"><span>Colonización nasofaríngea</span><i>→</i><span>Portación (serotipos sucesivos)</span><i>→</i><span class="o">Fallo de defensas del huésped</span><i>→</i><span class="r">Pulmón, senos, oído, meninges</span><i>→</i><span class="r">Bacteriemia / invasiva</span></div></div>
+<div class="warn"><b>Cifras: no mezclar.</b> Murray: la OMS estimó en 2019 que casi 750 000 niños menores de 5 años mueren al año por neumonía neumocócica (dato mundial de mortalidad). Diapositiva 29: «PERÚ: 750 000 casos (69,7 %); PUNO: 294 000 casos», sin año, unidad, denominador ni fuente. No se puede interpretar como tasa ni como casos confirmados, y la coincidencia de 750 000 con la cifra mundial sugiere una posible confusión. Se conserva solo como dato sin contexto.</div>
+<div class="card p"><b>Autoevaluación.</b> ¿Qué cifra mundial de mortalidad cita el Murray y por qué no se mezcla con Perú o Puno? <button onclick="this.nextElementSibling.hidden=false">Ver</button><span hidden> Casi 750 000 muertes de menores de 5 años al año (OMS, 2019); las cifras locales de la diapositiva no tienen año ni denominador.</span></div>
+<div class="card p"><b>Autoevaluación.</b> ¿Qué grupos tienen mayor riesgo de enfermedad invasiva? <button onclick="this.nextElementSibling.hidden=false">Ver</button><span hidden> Niños y ancianos con pocos anticuerpos anticapsulares, y personas con enfermedad pulmonar crónica, alcoholismo, insuficiencia cardíaca, diabetes, enfermedad renal o disfunción esplénica (Murray).</span></div>
+<div class="card p"><b>Autoevaluación.</b> ¿Cómo cambia la duración del portado con cada serotipo sucesivo? <button onclick="this.nextElementSibling.hidden=false">Ver</button><span hidden> Disminuye, en parte por la inmunidad serotipo-específica.</span></div>
+</section>
+
+<section id="est"><h2>2. Fisiología y estructura <small>(prioridad máxima)</small></h2>
+<div class="card"><b>Generales.</b> Coco grampositivo encapsulado, ovalado, 0,5–1,2 µm, en pares (diplococos) o cadenas cortas. Las células viejas se decoloran y pueden teñirse gramnegativas. Exigente: crece solo en medios enriquecidos con sangre. Fermenta carbohidratos con ácido láctico; <b>no tiene catalasa</b>, por lo que el H₂O₂ inhibe su crecimiento salvo que haya catalasa exógena (sangre). Colonias de cepas encapsuladas: grandes (1–3 mm), redondas, mucoides; no encapsuladas: pequeñas y planas. Todas sufren <b>autólisis central</b> con la edad (aspecto en «ombligo»). α-hemolíticas en aerobiosis, posible β-hemólisis en anaerobiosis. Diapositiva 25 añade: encapsuladas 24–48 h, no encapsuladas 72 h o más (solo diapositivas).</div>
+
+<h3>Anatomía (de afuera hacia adentro)</h3>
+<svg viewBox="0 0 640 300" role="img" aria-label="Capas del neumococo">
+<circle cx="190" cy="150" r="125" fill="#d8f1f3" stroke="#0e9aa7" stroke-width="3"/>
+<circle cx="190" cy="150" r="95" fill="#fff" stroke="#14284b" stroke-width="8"/>
+<circle cx="190" cy="150" r="82" fill="#fff" stroke="#2f6fb5" stroke-width="3"/>
+<circle cx="190" cy="150" r="50" fill="#f3f6fa" stroke="#bcc"/><text x="160" y="154">Citoplasma</text>
+<path d="M190 55 v-60" stroke="#e07b1a" stroke-width="3"/><path d="M190 25 v-30" stroke="#e07b1a" stroke-width="3"/>
+<line x1="318" y1="60" x2="250" y2="95" stroke="#14284b"/><text x="325" y="58">Cápsula polisacárida (antifagocítica, serotipos)</text>
+<line x1="318" y1="110" x2="275" y2="115" stroke="#14284b"/><text x="325" y="108">Peptidoglucano (NAG–NAM, puentes de pentaglicina)</text>
+<line x1="318" y1="160" x2="272" y2="165" stroke="#14284b"/><text x="325" y="158">Ácido teicoico expuesto = polisacárido C (CRP)</text>
+<line x1="318" y1="210" x2="262" y2="190" stroke="#14284b"/><text x="325" y="208">Membrana: ácido teicoico unido a lípidos = antígeno F</text>
+<text x="325" y="240">Fosforilcolina: en ambos ácidos teicoicos</text>
+<text x="325" y="262">Amidasa (LytA): autolisina, necesita fosforilcolina</text>
+</svg>
+<p><small>El ácido teicoico expuesto se une al peptidoglucano y atraviesa la cápsula (Murray). El dibujo es esquemático.</small></p>
+
+<div class="tg" data-t="1"><button class="on">Encapsulada (lisa)</button><button>No encapsulada (rugosa)</button></div>
+<div class="pn on" data-t="1"><div class="card v">Cápsula de polisacáridos complejos; colonia grande y mucoide. <b>Virulenta</b>: causa enfermedad en humanos y animales. La cápsula protege de la fagocitosis; los anticuerpos contra el polisacárido tipo-específico protegen frente a cepas relacionadas.</div></div>
+<div class="pn" data-t="1"><div class="card">Sin cápsula; colonia pequeña y plana. <b>Avirulenta</b> (Murray). Sin la protección antifagocítica, los fagocitos la eliminan.</div></div>
+
+<svg viewBox="0 0 640 150" role="img" aria-label="Cápsula frente a fagocito">
+<circle cx="90" cy="75" r="30" fill="#d8f1f3" stroke="#0e9aa7" stroke-width="3"/><circle cx="90" cy="75" r="46" fill="none" stroke="#e07b1a" stroke-width="6" stroke-dasharray="3 3"/>
+<ellipse cx="230" cy="75" rx="45" ry="38" fill="#e8eef9" stroke="#2f6fb5" stroke-width="3"/><text x="203" y="79">Fagocito</text>
+<path d="M185 75 H140" stroke="#c0392b" stroke-width="3"/><text x="140" y="130">✕ no logra captar (cápsula)</text>
+<circle cx="410" cy="75" r="30" fill="#d8f1f3" stroke="#0e9aa7" stroke-width="3"/>
+<ellipse cx="520" cy="75" rx="55" ry="42" fill="#e8eef9" stroke="#2f6fb5" stroke-width="3"/><text x="495" y="79">Fagocito</text>
+<path d="M465 75 H442" stroke="#117a3d" stroke-width="3"/><text x="400" y="130">✓ sin cápsula, es fagocitada</text></svg>
+
+<h3>Componentes clave</h3>
+<div class="tw"><table><tr><th>Estructura</th><th>Composición / ubicación</th><th>Función según fuentes</th></tr>
+<tr><td>Cápsula</td><td>Polisacáridos; capa externa. Murray: más de 100 serotipos. Diapositivas: 90.</td><td>Principal factor de virulencia; antifagocítica; poco antigénica. Cambio capsular por recombinación y mutaciones puntuales.</td></tr>
+<tr><td>Peptidoglucano</td><td>NAG–NAM con oligopéptidos unidos por puentes de pentaglicina; típico de grampositivos.</td><td>Sus fragmentos activan complemento (vía alterna).</td></tr>
+<tr><td>Polisacárido C</td><td>Ácido teicoico expuesto, unido al peptidoglucano, atraviesa la cápsula. Específico de especie.</td><td>Precipita la proteína C reactiva con calcio. Se detecta en orina por inmunoanálisis. <b>No es</b> el carbohidrato de grupo de Lancefield.</td></tr>
+<tr><td>Antígeno F</td><td>Ácido teicoico unido a lípidos de la membrana plasmática.</td><td>Reacciona con antígenos de Forssman de células de mamífero.</td></tr>
+<tr><td>Fosforilcolina</td><td>Residuos en ambos ácidos teicoicos; exclusiva de la pared del neumococo.</td><td>Regula la hidrólisis de la pared; necesaria para la amidasa. Se une al receptor PAF → entrada a células y diseminación.</td></tr>
+<tr><td>Amidasa (autolisina)</td><td>Enzima de pared.</td><td>Activa en la división celular; autólisis; aumenta la liberación de componentes de pared (inflamación).</td></tr></table></div>
+
+<div class="tg" data-t="2"><button class="on">Polisacárido C</button><button>Antígeno F</button></div>
+<div class="pn on" data-t="2"><div class="card">Superficie · ácido teicoico expuesto · reacciona con CRP (+ calcio) · base del antígeno urinario.</div></div>
+<div class="pn" data-t="2"><div class="card">Membrana · ácido teicoico unido a lípidos · reacción cruzada de Forssman.</div></div>
+<div class="card p"><b>Autoevaluación.</b> ¿Qué cofactor estructural es necesario para la actividad de la amidasa? <button onclick="this.nextElementSibling.hidden=false">Ver</button><span hidden> La fosforilcolina; sin ella no hay autólisis regulada durante la división celular.</span></div>
+<div class="card p"><b>Autoevaluación.</b> ¿Cómo se diferencian la reacción de Quellung y la solubilidad en bilis? <button onclick="this.nextElementSibling.hidden=false">Ver</button><span hidden> Quellung: anticuerpos anticapsulares producen mayor refringencia (hinchamiento capsular). Bilis: activa autolisinas y lisa la bacteria.</span></div>
+<div class="card p"><b>Autoevaluación.</b> ¿Qué colonias son grandes y mucoides, y cuáles pequeñas y planas? <button onclick="this.nextElementSibling.hidden=false">Ver</button><span hidden> Encapsuladas: grandes y mucoides. No encapsuladas: pequeñas y planas.</span></div>
+</section>
+
+<section id="pat"><h2>3. Patogenia e inmunidad</h2>
+<p>Murray: las manifestaciones se deben sobre todo a la <b>respuesta del huésped</b>, más que a toxinas propias.</p>
+<div class="flow"><span>Adhesinas en epitelio orofaríngeo</span><i>→</i><span class="o">Proteasa de IgA + neumolisina vencen moco y cilios</span><i>→</i><span>Aspiración a vía aérea baja</span><i>→</i><span>Multiplicación alveolar</span><i>→</i><span class="r">Complemento (C3a, C5a), IL-1, TNF-α</span><i>→</i><span class="r">Neumonía</span><i>→</i><span class="o">Fosforilcolina–PAF: sangre, SNC</span></div>
+<div class="card"><b>Colonización y migración.</b> Se une a células epiteliales por adhesinas proteicas de superficie. El moco y los cilios pueden atrapar y expulsar bacterias; la IgA secretora las fija a la mucina con su región Fc. El neumococo produce <b>proteasa de IgA</b> (impide esa interacción) y <b>neumolisina</b> (une colesterol, forma poros y puede destruir células ciliadas y fagocitos).</div>
+<div class="tg" data-t="3"><button class="on">Vía alterna</button><button>Vía clásica</button></div>
+<div class="pn on" data-t="3"><div class="card d">Ácido teicoico + fragmentos de peptidoglucano → <b>C5a</b> → movilización de células inflamatorias. La amidasa potencia el efecto al liberar componentes de pared.</div></div>
+<div class="pn" data-t="3"><div class="card d">Neumolisina → <b>C3a y C5a</b>. Leucocitos activados producen IL-1 y TNF-α: más migración celular, fiebre y daño tisular. El H₂O₂ bacteriano daña tejido por especies reactivas de oxígeno.</div></div>
+<div class="card v"><b>Diseminación.</b> La fosforilcolina se une a receptores de PAF en endotelio, leucocitos, plaquetas y células del pulmón y meninges. La bacteria entra a la célula, queda protegida de opsonización y fagocitosis y pasa a sangre y SNC.</div>
+<div class="card"><b>Supervivencia fagocítica.</b> Cápsula antifagocítica y supresión por neumolisina del estallido oxidativo. Anticuerpos anticapsulares protegen; el cambio capsular permite evadirlos.</div>
+<div class="card p"><b>Transmisión.</b> Por gotitas entre personas en poblaciones cerradas (epidemias raras). La neumonía suele ser por <b>autoaspiración</b> de flora orofaríngea cuando fallan epiglotis, moco, cilios y tos. Transmisión no implica enfermedad: la mayoría solo se coloniza.</div>
+<div class="card p"><b>Autoevaluación.</b> ¿Qué ruta del complemento activa la neumolisina y cuál el ácido teicoico? <button onclick="this.nextElementSibling.hidden=false">Ver</button><span hidden> Neumolisina: vía clásica (C3a y C5a). Teicoico y peptidoglucano: vía alterna (C5a).</span></div>
+<div class="card p"><b>Autoevaluación.</b> ¿Qué defensas frenan la migración a la vía aérea baja? <button onclick="this.nextElementSibling.hidden=false">Ver</button><span hidden> Epiglotis, moco, epitelio ciliado, IgA secretora y reflejo de la tos.</span></div>
+<div class="card p"><b>Autoevaluación.</b> ¿Cómo sobrevive el neumococo a la fagocitosis? <button onclick="this.nextElementSibling.hidden=false">Ver</button><span hidden> Con la cápsula antifagocítica y la supresión del estallido oxidativo por neumolisina.</span></div>
+</section>
+
+<section id="vir"><h2>4. Factores de virulencia <small>(prioridad máxima)</small></h2>
+<div class="tw"><table><tr><th>Factor</th><th>Mecanismo</th><th>Efecto / clínica</th></tr>
+<tr><td>Cápsula</td><td>Antifagocítica, poco antigénica; serotipos</td><td>Principal factor; sin ella no hay virulencia</td></tr>
+<tr><td>Adhesinas</td><td>Proteínas de superficie unen epitelio</td><td>Colonización orofaríngea</td></tr>
+<tr><td>Proteasa de IgA</td><td>Impide unión IgA–mucina</td><td>Evade inmunidad mucosa; permanece en vía aérea</td></tr>
+<tr><td>Neumolisina</td><td>Une colesterol, forma poros; suprime estallido oxidativo; activa vía clásica</td><td>Daño de cilios y fagocitos; C3a/C5a; inflamación</td></tr>
+<tr><td>Ácido teicoico / peptidoglucano</td><td>Vía alterna → C5a</td><td>Reclutamiento de células inflamatorias</td></tr>
+<tr><td>Fosforilcolina</td><td>Une receptor PAF</td><td>Entrada a células; diseminación a sangre y SNC</td></tr>
+<tr><td>Amidasa (LytA)</td><td>Autólisis; libera componentes de pared</td><td>Potencia inflamación</td></tr>
+<tr><td>H₂O₂</td><td>Especies reactivas de oxígeno</td><td>Daño tisular</td></tr></table></div>
+<div class="warn"><b>Hemólisis vs. neumolisina.</b> Murray atribuye el aspecto α-hemolítico en agar sangre a la neumolisina («enzima que degrada hemoglobina, producto verde»), y las diapositivas también. Esa descripción coincide con el aspecto colonial; el efecto citotóxico (poros por unión a colesterol) es el mecanismo descrito en patogenia. Murray los presenta por separado y no los reconcilia; aquí se conservan ambos tal cual.</div>
+<div class="card p"><b>Autoevaluación.</b> ¿Qué factor permite al neumococo pasar a sangre y SNC? <button onclick="this.nextElementSibling.hidden=false">Ver</button><span hidden> La fosforilcolina, al unirse a receptores PAF.</span></div>
+<div class="card p"><b>Autoevaluación.</b> ¿Cómo daña tejido el peróxido de hidrógeno? <button onclick="this.nextElementSibling.hidden=false">Ver</button><span hidden> Mediante intermediarios reactivos del oxígeno.</span></div>
+<div class="card p"><b>Autoevaluación.</b> ¿Qué aporta la amidasa a la inflamación? <button onclick="this.nextElementSibling.hidden=false">Ver</button><span hidden> Aumenta la liberación de componentes de pared (teicoico y peptidoglucano) que activan complemento.</span></div>
+</section>
+
+<section id="cli"><h2>5. Síntomas y manifestaciones clínicas <small>(prioridad máxima)</small></h2>
+<div class="card d"><b>Neumonía lobar.</b> Inicio brusco con escalofrío intenso y fiebre sostenida de 39–41 °C, a menudo 1–3 días después de síntomas virales. Tos productiva con esputo hemoptoico y dolor pleurítico. Lóbulos inferiores por aspiración. En niños y ancianos puede ser bronconeumonía. Mortalidad global 5 %, mayor con serotipo 3, ancianos y bacteriemia. Resolución radiológica completa en 2–3 semanas.</div>
+<div class="card d"><b>Consolidación (secuencia, Murray).</b> Bacterias en alvéolos → crecen en el líquido de edema rico en nutrientes → eritrocitos salen de capilares congestionados → neutrófilos → macrófagos alveolares → alvéolos ocupados, mal intercambio gaseoso. La resolución llega con anticuerpos anticapsulares que facilitan la fagocitosis. <i>Complemento:</i> fiebre y daño se explican por IL-1/TNF-α.</div>
+<div class="tw"><table><tr><th>Enfermedad</th><th>Datos de las fuentes</th></tr>
+<tr><td>Complicaciones pulmonares</td><td>Derrame pleural en ~25 %; empiema raro; abscesos infrecuentes salvo serotipo 3</td></tr>
+<tr><td>Otitis media</td><td>Sobre todo niños; precede infección viral; infiltran PMN y obstruyen oído</td></tr>
+<tr><td>Sinusitis</td><td>Todas las edades; misma secuencia viral → PMN → obstrucción</td></tr>
+<tr><td>Meningitis</td><td>Tras bacteriemia, infección de oído o senos, o trauma craneal que comunica subaracnoides con nasofaringe. Mortalidad y déficits graves 4–20 veces más que otras etiologías</td></tr>
+<tr><td>Bacteriemia</td><td>25–30 % de neumonías; más de 80 % de meningitis; generalmente ausente en sinusitis y otitis</td></tr>
+<tr><td>Endocarditis</td><td>Válvulas normales o dañadas; destrucción valvular frecuente</td></tr></table></div>
+<div class="card"><b>Esplenectomía.</b> Menor depuración de bacterias encapsuladas en sangre y producción defectuosa de anticuerpos tempranos: curso fulminante y alta mortalidad. <i>Caso del Murray:</i> mujer de 68 años con fiebre, escalofríos, tos con dolor pleurítico, infiltrados en lóbulos inferiores y derrames; se halló mieloma múltiple.</div>
+<div class="tg" data-t="4"><button class="on">Neumonía</button><button>Meningitis</button></div>
+<div class="pn on" data-t="4"><div class="card">Vía aérea baja por aspiración; reacción inflamatoria alveolar; bacteriemia en 25–30 %.</div></div>
+<div class="pn" data-t="4"><div class="card">Llega por sangre o continuidad; bacteriemia en más de 80 %; secuelas neurológicas frecuentes.</div></div>
+<div class="card p"><b>Autoevaluación.</b> ¿Cuándo es frecuente la bacteriemia y cuándo no? <button onclick="this.nextElementSibling.hidden=false">Ver</button><span hidden> 25–30 % en neumonía, más de 80 % en meningitis; generalmente no en sinusitis ni otitis.</span></div>
+<div class="card p"><b>Autoevaluación.</b> ¿Qué dice el Murray sobre otitis media y edad? <button onclick="this.nextElementSibling.hidden=false">Ver</button><span hidden> Se ve sobre todo en niños pequeños; el texto no desarrolla la razón. Cualquier explicación adicional es complemento.</span></div>
+<div class="card p"><b>Autoevaluación.</b> ¿Cuándo aparecen abscesos? <button onclick="this.nextElementSibling.hidden=false">Ver</button><span hidden> Rara vez; con serotipos específicos como el 3 (Murray).</span></div>
+</section>
+
+<section id="tto"><h2>6. Tratamiento y prevención</h2>
+<div class="card"><b>Resistencia.</b> Antes la penicilina era de elección. Desde 1990 aumentó: Murray indica resistencia hasta en la mitad de aislados en EE. UU. y otros países. Se asocia con menor afinidad por las PBP. También hay resistencia a macrólidos, tetraciclinas y, en menor medida, cefalosporinas. Recombinación: cambio capsular y genes de resistencia a penicilina (alteración de PBP por recombinación). Tabla de Murray menciona PBP2x, PBP2b, PBP1a.</div>
+<div class="card"><b>Esquema.</b> Grave y empírico: <b>vancomicina + ceftriaxona</b>, luego monoterapia con cefalosporina eficaz, fluoroquinolona o vancomicina según sensibilidad. No se documentan dosis ni duración en las fuentes.</div>
+<div class="card v"><b>Vacunas.</b> Polisacáridas (T-independientes): ineficaces en niños pequeños; refuerzo en niños mayores y adultos (23-valente). Conjugadas (proteína, respuesta T-dependiente): esquema primario y refuerzos en menores de 2 años; respuesta fuerte en lactantes y ancianos. Menos efectivas donde los serotipos prevalentes no están incluidos. La 23-valente rinde menos en asplenia, drepanocitosis, neoplasias hematológicas, VIH, trasplante renal y ancianos.</div>
+<div class="card p"><b>Autoevaluación.</b> ¿Qué esquema empírico recomienda el Murray en infección grave? <button onclick="this.nextElementSibling.hidden=false">Ver</button><span hidden> Vancomicina + ceftriaxona, luego monoterapia según sensibilidad.</span></div>
+<div class="card p"><b>Autoevaluación.</b> ¿Por qué se usa tratamiento empírico combinado? <button onclick="this.nextElementSibling.hidden=false">Ver</button><span hidden> Hay resistencia a penicilina, macrólidos, tetraciclinas y menos a cefalosporinas; se combina hasta conocer la sensibilidad.</span></div>
+<div class="card p"><b>Autoevaluación.</b> ¿Por qué las vacunas pueden fallar en países en desarrollo? <button onclick="this.nextElementSibling.hidden=false">Ver</button><span hidden> Los serotipos prevalentes no siempre están incluidos en ellas (Murray).</span></div>
+</section>
+
+<section id="disc"><h2>7. Discrepancias entre fuentes</h2>
+<div class="tw"><table><tr><th>Tema</th><th>Murray</th><th>Diapositivas</th></tr>
+<tr><td>Serotipos</td><td>Más de 100</td><td>90</td></tr>
+<tr><td>Quellung</td><td>Anticuerpos anticapsulares polivalentes → refringencia aumentada (hinchamiento capsular). Bilis es prueba alternativa distinta: lisis por autolisinas</td><td>Diap. 31 describe Quellung como «gota de bilis + suspensión de bacterias»: mezcla ambas pruebas</td></tr>
+<tr><td>Bacteriemia / meningitis</td><td>25–30 % en neumonía; más de 80 % en meningitis</td><td>20–30 % y 70–80 %</td></tr>
+<tr><td>Autolisina</td><td>Amidasa, requiere fosforilcolina</td><td>«LytA» y «Amidasa» listadas aparte; LytA es la autolisina amidasa, no una enzima distinta</td></tr>
+<tr><td>Antibióticos</td><td>Vancomicina + ceftriaxona</td><td>Vancomicina + ceftriaxona + «cefalosporina»: redundante, no se usa como recomendación</td></tr>
+<tr><td>Vacuna conjugada</td><td>No especifica valencia en el texto revisado</td><td>Solo 23-valente nombrada; no se halló vacuna 13-valente en ninguna fuente</td></tr>
+<tr><td>Resistencia a penicilina</td><td>Hasta la mitad en EE. UU. y otros países (sin año preciso)</td><td>«Mitad de las cepas actualmente»: no se toma como cifra actual</td></tr></table></div>
+</section>
+
+<section id="dg"><h2>Diagramas de mecanismos</h2>
+<h3>Neumolisina: poro por unión a colesterol</h3>
+<svg viewBox="0 0 640 170" role="img" aria-label="Poro de neumolisina">
+<rect x="20" y="70" width="250" height="34" fill="#dfe8f5" stroke="#2f6fb5"/><rect x="370" y="70" width="250" height="34" fill="#dfe8f5" stroke="#2f6fb5"/>
+<rect x="270" y="62" width="100" height="50" fill="#fdeedd" stroke="#e07b1a" stroke-width="3"/><text x="285" y="92">Neumolisina</text>
+<circle cx="60" cy="87" r="6" fill="#0e9aa7"/><circle cx="130" cy="87" r="6" fill="#0e9aa7"/><circle cx="480" cy="87" r="6" fill="#0e9aa7"/>
+<text x="20" y="55">Colesterol de la membrana (punto turquesa)</text><text x="20" y="140">Membrana de célula ciliada o fagocito</text>
+<text x="300" y="150" style="fill:#c0392b">Poro → lisis</text></svg>
+<p>La neumolisina se une al colesterol de la membrana y crea poros; puede destruir células ciliadas y fagocitos (Murray). Esquema, sin estequiometría.</p>
+<h3>Proteasa de IgA</h3>
+<svg viewBox="0 0 640 130" role="img" aria-label="Proteasa de IgA">
+<rect x="20" y="95" width="260" height="14" fill="#cfe6ea"/><text x="25" y="90">Mucina</text>
+<path d="M120 95 V60 M105 40 L120 60 L135 40" stroke="#14284b" stroke-width="3" fill="none"/><circle cx="120" cy="25" r="14" fill="#d8f1f3" stroke="#0e9aa7"/><text x="60" y="125">IgA: Fc a mucina, bacteria atrapada</text>
+<path d="M370 60 L400 95" stroke="#14284b" stroke-width="3"/><path d="M430 40 L450 60" stroke="#14284b" stroke-width="3"/><circle cx="450" cy="25" r="14" fill="#d8f1f3" stroke="#0e9aa7"/><text x="360" y="125" style="fill:#c0392b">Proteasa de IgA: sin unión, bacteria libre</text></svg>
+<h3>Fosforilcolina y receptor PAF</h3>
+<svg viewBox="0 0 640 140" role="img" aria-label="Fosforilcolina y PAF">
+<circle cx="80" cy="70" r="30" fill="#d8f1f3" stroke="#0e9aa7" stroke-width="3"/><text x="40" y="115">Neumococo (fosforilcolina)</text>
+<rect x="190" y="30" width="30" height="80" fill="#fdeedd" stroke="#e07b1a"/><text x="160" y="25">Receptor PAF</text>
+<path d="M112 70 H188" stroke="#e07b1a" stroke-width="3"/><text x="115" y="62">une</text>
+<path d="M225 70 H330" stroke="#14284b" stroke-width="3"/><text x="240" y="62">entra a la célula</text>
+<rect x="335" y="45" width="130" height="50" fill="#fff" stroke="#14284b"/><text x="345" y="75">Protegido de opsonización</text>
+<path d="M470 70 H520" stroke="#c0392b" stroke-width="3"/><text x="525" y="66">Sangre y SNC</text></svg>
+<p>Los receptores PAF están en endotelio, leucocitos, plaquetas y células de pulmón y meninges (Murray).</p></section>
+
+<section id="dg2"><h2>Diagramas (2)</h2>
+<h3>Alvéolo sano frente a neumonía neumocócica</h3>
+<svg viewBox="0 0 640 170" role="img" aria-label="Alvéolo sano e infectado">
+<circle cx="130" cy="80" r="60" fill="#fff" stroke="#2f6fb5" stroke-width="4"/><text x="95" y="85">Aire</text><text x="60" y="160">Sano: intercambio gaseoso normal</text>
+<circle cx="450" cy="80" r="60" fill="#fbe5e2" stroke="#c0392b" stroke-width="4"/>
+<circle cx="425" cy="65" r="6" fill="#0e9aa7"/><circle cx="470" cy="60" r="6" fill="#0e9aa7"/><circle cx="440" cy="100" r="6" fill="#0e9aa7"/>
+<circle cx="415" cy="90" r="8" fill="#c0392b"/><circle cx="480" cy="95" r="8" fill="#c0392b"/><circle cx="455" cy="80" r="9" fill="#2f6fb5"/>
+<text x="350" y="160">Edema, bacterias, eritrocitos, neutrófilos, macrófagos</text></svg>
+<p>Turquesa: neumococos. Rojo: eritrocitos y neutrófilos. Azul: macrófago alveolar. El alvéolo ocupado deteriora el intercambio gaseoso (consolidación).</p>
+<h3>Complemento: dos vías, un resultado inflamatorio</h3>
+<svg viewBox="0 0 640 130" role="img" aria-label="Complemento">
+<rect x="10" y="15" width="220" height="40" fill="#fdeedd" stroke="#e07b1a"/><text x="18" y="40">Ácido teicoico + peptidoglucano</text>
+<rect x="10" y="75" width="220" height="40" fill="#fdeedd" stroke="#e07b1a"/><text x="18" y="100">Neumolisina</text>
+<path d="M230 35 H300" stroke="#14284b" stroke-width="2"/><text x="238" y="28">vía alterna</text><path d="M230 95 H300" stroke="#14284b" stroke-width="2"/><text x="238" y="88">vía clásica</text>
+<rect x="300" y="15" width="120" height="40" fill="#fbe5e2" stroke="#c0392b"/><text x="330" y="40">C5a</text>
+<rect x="300" y="75" width="120" height="40" fill="#fbe5e2" stroke="#c0392b"/><text x="320" y="100">C3a y C5a</text>
+<path d="M420 35 L490 65 M420 95 L490 70" stroke="#14284b" stroke-width="2"/><rect x="490" y="45" width="140" height="40" fill="#fff" stroke="#c0392b"/><text x="502" y="70">Inflamación</text></svg>
+<h3>IL-1 y TNF-α</h3>
+<svg viewBox="0 0 640 90" role="img" aria-label="Citocinas">
+<rect x="5" y="25" width="130" height="40" fill="#e8eef9" stroke="#2f6fb5"/><text x="12" y="50">Leucocitos activados</text>
+<path d="M135 45 H175" stroke="#14284b" stroke-width="2"/><rect x="175" y="25" width="120" height="40" fill="#fbe5e2" stroke="#c0392b"/><text x="190" y="50">IL-1 y TNF-α</text>
+<path d="M295 45 H335" stroke="#14284b" stroke-width="2"/><rect x="335" y="5" width="140" height="35" fill="#fff" stroke="#c0392b"/><text x="342" y="27">Más migración celular</text>
+<rect x="335" y="50" width="295" height="35" fill="#fff" stroke="#c0392b"/><text x="342" y="72">Fiebre, daño tisular y otros signos</text></svg>
+<h3>Diseminación hacia las meninges</h3>
+<svg viewBox="0 0 640 80" role="img" aria-label="Diseminación">
+<rect x="5" y="20" width="110" height="40" fill="#d8f1f3" stroke="#0e9aa7"/><text x="15" y="45">Orofaringe</text>
+<path d="M115 40 H140" stroke="#14284b" stroke-width="2"/><rect x="140" y="20" width="130" height="40" fill="#d8f1f3" stroke="#0e9aa7"/><text x="148" y="45">Vía aérea baja</text>
+<path d="M270 40 H295" stroke="#14284b" stroke-width="2"/><rect x="295" y="20" width="90" height="40" fill="#fbe5e2" stroke="#c0392b"/><text x="315" y="45">Alvéolos</text>
+<path d="M385 40 H410" stroke="#14284b" stroke-width="2"/><rect x="410" y="20" width="80" height="40" fill="#fbe5e2" stroke="#c0392b"/><text x="428" y="45">Sangre</text>
+<path d="M490 40 H515" stroke="#14284b" stroke-width="2"/><rect x="515" y="20" width="120" height="40" fill="#fdeedd" stroke="#e07b1a"/><text x="530" y="45">Meninges</text></svg>
+<p>También por infección de oído o senos, o trauma craneal con comunicación subaracnoidea–nasofaríngea (Murray).</p>
+<h3>Vacunas anticapsulares</h3>
+<svg viewBox="0 0 640 120" role="img" aria-label="Vacunas">
+<rect x="10" y="10" width="300" height="100" fill="#fff" stroke="#0e9aa7"/><text x="20" y="35">Polisacárida (23-valente)</text><text x="20" y="60">T-independiente: estimula linfocitos B</text><text x="20" y="85">Mala respuesta en niños pequeños</text>
+<rect x="330" y="10" width="300" height="100" fill="#fff" stroke="#e07b1a"/><text x="340" y="35">Conjugada (polisacárido + proteína)</text><text x="340" y="60">Respuesta T cooperadora</text><text x="340" y="85">Eficaz en lactantes; refuerzo efectivo</text></svg>
+<h3>Adhesión a la nasofaringe y defensas</h3>
+<svg viewBox="0 0 640 120" role="img" aria-label="Adhesión">
+<rect x="20" y="85" width="600" height="25" fill="#cfe6ea" stroke="#0e9aa7"/><text x="30" y="102">Epitelio ciliado con moco</text>
+<circle cx="150" cy="70" r="12" fill="#d8f1f3" stroke="#0e9aa7"/><path d="M150 82 V85" stroke="#e07b1a" stroke-width="3"/><text x="90" y="40">Adhesinas: unión al epitelio</text>
+<circle cx="420" cy="70" r="12" fill="#d8f1f3" stroke="#0e9aa7"/><text x="340" y="40">Sin adhesión: atrapado en moco y expulsado</text></svg>
+</section>
+
+<section id="dg3"><h2>Diagramas (3)</h2>
+<h3>Diplococo neumocócico</h3>
+<svg viewBox="0 0 640 130" role="img" aria-label="Diplococo">
+<ellipse cx="130" cy="65" rx="38" ry="30" fill="#d8f1f3" stroke="#0e9aa7" stroke-width="3"/><ellipse cx="200" cy="65" rx="38" ry="30" fill="#d8f1f3" stroke="#0e9aa7" stroke-width="3"/>
+<ellipse cx="165" cy="65" rx="95" ry="48" fill="none" stroke="#e07b1a" stroke-dasharray="4 3"/>
+<text x="290" y="45">Ovalados, 0,5–1,2 µm, en pares (diplococos)</text><text x="290" y="70">o cadenas cortas; Gram positivo</text><text x="290" y="95">Halo claro = cápsula sin teñir</text></svg>
+<h3>Pared celular: capas</h3>
+<svg viewBox="0 0 640 130" role="img" aria-label="Pared">
+<rect x="20" y="10" width="200" height="22" fill="#fdeedd" stroke="#e07b1a"/><text x="230" y="26">Cápsula polisacárida</text>
+<rect x="20" y="40" width="200" height="40" fill="#dfe8f5" stroke="#14284b"/><text x="230" y="64">Peptidoglucano (NAG–NAM, pentaglicina), con ácido teicoico</text>
+<rect x="20" y="88" width="200" height="22" fill="#d8f1f3" stroke="#0e9aa7"/><text x="230" y="104">Membrana plasmática (ácido teicoico unido a lípidos)</text></svg>
+<h3>Polisacárido C y antígeno F</h3>
+<svg viewBox="0 0 640 120" role="img" aria-label="C y F">
+<rect x="20" y="40" width="280" height="14" fill="#dfe8f5" stroke="#14284b"/><text x="20" y="35">Peptidoglucano</text><path d="M120 40 V8" stroke="#e07b1a" stroke-width="3"/><text x="130" y="18">Polisacárido C: atraviesa la cápsula, precipita CRP</text>
+<rect x="20" y="90" width="280" height="14" fill="#d8f1f3" stroke="#0e9aa7"/><path d="M200 90 V58" stroke="#0e9aa7" stroke-width="3"/><text x="320" y="82">Antígeno F: unido a lípidos de membrana (Forssman)</text></svg>
+<h3>Localización de la fosforilcolina</h3>
+<svg viewBox="0 0 640 90" role="img" aria-label="Fosforilcolina">
+<rect x="10" y="30" width="300" height="30" fill="#fdeedd" stroke="#e07b1a"/><text x="18" y="50">Residuos en ambos ácidos teicoicos</text>
+<text x="330" y="40">Exclusiva de la pared del neumococo</text><text x="330" y="62">Regula la hidrólisis; une PAF</text></svg>
+<h3>Amidasa / LytA</h3>
+<svg viewBox="0 0 640 100" role="img" aria-label="Amidasa">
+<rect x="10" y="30" width="150" height="40" fill="#dfe8f5" stroke="#14284b"/><text x="25" y="55">Pared intacta</text>
+<path d="M160 50 H210" stroke="#14284b" stroke-width="2"/><rect x="210" y="30" width="200" height="40" fill="#fdeedd" stroke="#e07b1a"/><text x="218" y="55">Amidasa + fosforilcolina</text>
+<path d="M410 50 H450" stroke="#14284b" stroke-width="2"/><rect x="450" y="20" width="180" height="26" fill="#fff" stroke="#14284b"/><text x="458" y="38">División celular</text>
+<rect x="450" y="54" width="180" height="30" fill="#fbe5e2" stroke="#c0392b"/><text x="458" y="73">Autólisis, liberación de pared</text></svg>
+<h3>Formación de neumonía lobar</h3>
+<svg viewBox="0 0 640 80" role="img" aria-label="Neumonía lobar">
+<rect x="5" y="20" width="110" height="40" fill="#d8f1f3" stroke="#0e9aa7"/><text x="12" y="45">Aspiración</text>
+<path d="M115 40 H135" stroke="#14284b" stroke-width="2"/><rect x="135" y="20" width="110" height="40" fill="#fdeedd" stroke="#e07b1a"/><text x="142" y="45">Edema + bacterias</text>
+<path d="M245 40 H265" stroke="#14284b" stroke-width="2"/><rect x="265" y="20" width="120" height="40" fill="#fbe5e2" stroke="#c0392b"/><text x="272" y="45">Eritrocitos, PMN</text>
+<path d="M385 40 H405" stroke="#14284b" stroke-width="2"/><rect x="405" y="20" width="100" height="40" fill="#e8eef9" stroke="#2f6fb5"/><text x="412" y="45">Macrófagos</text>
+<path d="M505 40 H520" stroke="#14284b" stroke-width="2"/><rect x="520" y="20" width="115" height="40" fill="#fbe5e2" stroke="#c0392b"/><text x="527" y="45">Consolidación</text></svg>
+<h3>Diseminación hematógena</h3>
+<svg viewBox="0 0 640 100" role="img" aria-label="Hematógena">
+<circle cx="70" cy="50" r="25" fill="#d8f1f3" stroke="#0e9aa7" stroke-width="3"/><text x="40" y="95">Foco local</text>
+<path d="M100 50 H240" stroke="#c0392b" stroke-width="10"/><text x="130" y="35">Sangre (bacteriemia)</text>
+<text x="260" y="40">Meninges, válvulas cardíacas y otros sitios</text><text x="260" y="65">Sin bazo funcional: menor depuración</text></svg>
+<h3>Fagocitosis y protección capsular (detalle)</h3>
+<svg viewBox="0 0 640 190" role="img" aria-label="Fagocitosis y cápsula">
+<rect x="5" y="5" width="305" height="85" fill="#fff" stroke="#c0392b"/><text x="12" y="25">1. Sin anticuerpos anticapsulares</text>
+<circle cx="70" cy="60" r="14" fill="#d8f1f3" stroke="#0e9aa7"/><circle cx="70" cy="60" r="22" fill="none" stroke="#e07b1a" stroke-dasharray="3 3"/><ellipse cx="200" cy="60" rx="35" ry="22" fill="#e8eef9" stroke="#2f6fb5"/><path d="M165 60 H100" stroke="#c0392b" stroke-width="3"/><text x="215" y="80">✕</text>
+<rect x="330" y="5" width="305" height="85" fill="#fff" stroke="#117a3d"/><text x="337" y="25">2. Con anticuerpos anticapsulares</text>
+<circle cx="395" cy="60" r="14" fill="#d8f1f3" stroke="#0e9aa7"/><path d="M381 45 l-8 -8 M409 45 l8 -8 M395 74 v10" stroke="#14284b" stroke-width="2"/><ellipse cx="525" cy="60" rx="35" ry="22" fill="#e8eef9" stroke="#2f6fb5"/><path d="M490 60 H420" stroke="#117a3d" stroke-width="3"/><text x="440" y="80">Opsonización</text>
+<rect x="5" y="100" width="305" height="85" fill="#fff" stroke="#e07b1a"/><text x="12" y="120">3. Neumolisina</text><text x="12" y="145">Suprime el estallido oxidativo del fagocito:</text><text x="12" y="165">no hay muerte intracelular</text>
+<rect x="330" y="100" width="305" height="85" fill="#fff" stroke="#2f6fb5"/><text x="337" y="120">4. Cambio capsular</text><text x="337" y="145">Nuevo serotipo: los anticuerpos previos</text><text x="337" y="165">no lo reconocen</text></svg>
+<p>La cápsula es antifagocítica; los anticuerpos tipo-específicos protegen frente a cepas relacionadas. Los polisacáridos libres pueden proteger al organismo al unirse a anticuerpos opsonizantes (Murray).</p>
+<h3>Vacunas anticapsulares (esquema ampliado)</h3>
+<svg viewBox="0 0 640 190" role="img" aria-label="Vacunas ampliado">
+<text x="10" y="20">Polisacárida (23-valente)</text>
+<rect x="10" y="30" width="130" height="35" fill="#d8f1f3" stroke="#0e9aa7"/><text x="18" y="52">Polisacárido</text><path d="M140 47 H175" stroke="#14284b" stroke-width="2"/>
+<rect x="175" y="30" width="140" height="35" fill="#fff" stroke="#0e9aa7"/><text x="183" y="52">Linfocito B (sin T)</text><path d="M315 47 H350" stroke="#14284b" stroke-width="2"/>
+<rect x="350" y="30" width="280" height="35" fill="#fdeedd" stroke="#e07b1a"/><text x="358" y="52">Refuerzo en niños mayores y adultos</text>
+<text x="10" y="100">Conjugada (polisacárido + proteína)</text>
+<rect x="10" y="110" width="130" height="35" fill="#d8f1f3" stroke="#0e9aa7"/><text x="18" y="132">Polisac.-proteína</text><path d="M140 127 H175" stroke="#14284b" stroke-width="2"/>
+<rect x="175" y="110" width="140" height="35" fill="#fff" stroke="#0e9aa7"/><text x="183" y="132">Linfocito T helper</text><path d="M315 127 H350" stroke="#14284b" stroke-width="2"/>
+<rect x="350" y="110" width="280" height="35" fill="#e3f4f6" stroke="#117a3d"/><text x="358" y="132">Respuesta fuerte en lactantes y ancianos</text>
+<text x="10" y="175">Conjugada: serie primaria y refuerzos en menores de 2 años (Murray).</text></svg>
+</section>
+
+<section id="hy"><h2>High-yield</h2>
+<div class="tw"><table><tr><th>Concepto</th><th>Asociación</th></tr>
+<tr><td>Cápsula</td><td>Principal factor de virulencia; antifagocítica; serotipos</td></tr>
+<tr><td>Neumolisina</td><td>Poros por colesterol; suprime estallido oxidativo; activa vía clásica</td></tr>
+<tr><td>Proteasa de IgA</td><td>Evasión de inmunidad mucosa</td></tr>
+<tr><td>Ácido teicoico + peptidoglucano</td><td>Vía alterna → C5a</td></tr>
+<tr><td>Fosforilcolina</td><td>Receptor PAF y diseminación; necesaria para amidasa</td></tr>
+<tr><td>Polisacárido C</td><td>CRP; antígeno urinario</td></tr>
+<tr><td>Antígeno F</td><td>Ácido teicoico de membrana; Forssman</td></tr>
+<tr><td>Amidasa / LytA</td><td>Autólisis; bilis lisa la bacteria</td></tr>
+<tr><td>Serotipo 3</td><td>Mayor mortalidad y abscesos</td></tr>
+<tr><td>Esplenectomía</td><td>Enfermedad fulminante por encapsulados</td></tr>
+<tr><td>Aspiración</td><td>Orofaringe → lóbulos inferiores</td></tr>
+<tr><td>Bacteriemia</td><td>25–30 % en neumonía; más de 80 % en meningitis</td></tr></table></div>
+<div class="warn"><b>Errores frecuentes:</b> confundir polisacárido C con Lancefield; Quellung con bilis; vía alterna (teicoico) con clásica (neumolisina); amidasa con LytA como si fueran dos enzimas; cifras de Perú con mortalidad mundial.</div></section>
+
+<section id="casos"><h2>Casos clínicos integrados</h2>
+<div class="card d"><b>1. Neumonía lobar neumocócica</b><ul><li><b>Datos orientadores:</b> Escalofrío brusco, fiebre de 39–41 °C, tos con esputo hemoptoico, dolor pleurítico, consolidación en lóbulo inferior, a veces tras síntomas virales.</li><li><b>Estructura:</b> Cápsula (evita fagocitosis) y pared (ácido teicoico, peptidoglucano).</li><li><b>Factor de virulencia:</b> Neumolisina (clásica), teicoico y peptidoglucano (alterna), H₂O₂.</li><li><b>Mecanismo:</b> Aspiración → edema con bacterias → eritrocitos → neutrófilos → macrófagos; C5a, IL-1 y TNF-α explican fiebre y daño.</li><li><b>Complicación a sospechar:</b> Derrame pleural (~25 %), bacteriemia (25–30 %); empiema raro.</li></ul></div>
+<div class="card "><b>2. Otitis media en un niño</b><ul><li><b>Datos orientadores:</b> Niño pequeño con resfriado previo, fiebre y dolor de oído.</li><li><b>Estructura:</b> Cápsula y adhesinas para colonizar.</li><li><b>Factor de virulencia:</b> Adhesinas; inflamación del huésped.</li><li><b>Mecanismo:</b> Infección viral previa; los neutrófilos infiltran y obstruyen el oído.</li><li><b>Complicación a sospechar:</b> Bacteriemia es infrecuente; vigilar extensión al SNC.</li></ul></div>
+<div class="card "><b>3. Sinusitis bacteriana</b><ul><li><b>Datos orientadores:</b> Congestión nasal, dolor y presión facial tras un cuadro viral.</li><li><b>Estructura:</b> Igual que otitis: cápsula y adhesinas.</li><li><b>Factor de virulencia:</b> Adhesinas; respuesta inflamatoria.</li><li><b>Mecanismo:</b> Mismo mecanismo que otitis, en cualquier edad.</li><li><b>Complicación a sospechar:</b> Extensión a SNC; bacteriemia generalmente ausente.</li></ul></div>
+<div class="card d"><b>4. Meningitis neumocócica</b><ul><li><b>Datos orientadores:</b> Fiebre, cefalea, rigidez de nuca y alteración de conciencia.</li><li><b>Estructura:</b> Cápsula; fosforilcolina en la pared.</li><li><b>Factor de virulencia:</b> Fosforilcolina–PAF para pasar a sangre y meninges; cápsula.</li><li><b>Mecanismo:</b> Llega por bacteriemia, oído, senos o trauma craneal con comunicación nasofaríngea.</li><li><b>Complicación a sospechar:</b> Mortalidad y déficits neurológicos graves (4–20 veces más que otras etiologías).</li></ul></div>
+<div class="card v"><b>5. Bacteriemia en esplenectomizado</b><ul><li><b>Datos orientadores:</b> Fiebre súbita en paciente sin bazo, curso rápido.</li><li><b>Estructura:</b> Cápsula: se elimina mal sin bazo.</li><li><b>Factor de virulencia:</b> Cápsula, antifagocítica.</li><li><b>Mecanismo:</b> Menor depuración sanguínea y anticuerpos tempranos defectuosos.</li><li><b>Complicación a sospechar:</b> Enfermedad fulminante y alta mortalidad.</li></ul></div>
+<div class="card d"><b>6. Neumonía grave en adulto mayor</b><ul><li><b>Datos orientadores:</b> Anciano con fiebre, tos y disnea; puede ser bronconeumonía.</li><li><b>Estructura:</b> Cápsula; pared.</li><li><b>Factor de virulencia:</b> Neumolisina, ácidos teicoicos, H₂O₂.</li><li><b>Mecanismo:</b> Menor anticuerpo protector y defensas alteradas; inflamación extensa.</li><li><b>Complicación a sospechar:</b> Bacteriemia y, si serotipo 3, abscesos y mayor mortalidad.</li></ul></div>
+<p><small>Los cuadros 2, 3 y 6 combinan datos de Murray con interpretación didáctica (complemento).</small></p></section>
+
+<section id="fc-s"><h2>8. Flashcards</h2>
+<div id="fc" tabindex="0" role="button" aria-label="Tarjeta"></div>
+<p><button id="pv">Anterior</button> <button id="fl" class="pri">Voltear</button> <button id="nx">Siguiente</button> <span id="fn"></span></p>
+</section>
+
+<section id="banco"><h2>9b. Banco de 40 preguntas</h2>
+<p>Modo estudio: al elegir una alternativa ves al instante si es correcta y por qué. Las preguntas son distintas del simulacro.</p>
+<p><label>Área: <select id="bf"><option value="">Todas</option><option>Estructura</option><option>Virulencia</option><option>Clínica</option><option>Patogenia</option><option>Epidemiología</option><option>Tratamiento</option></select></label> <span id="bn"></span></p>
+<div id="bk"></div></section>
+<section id="sim"><h2>9. Simulacro</h2>
+<p>20 preguntas (5 estructura, 5 virulencia, 4 clínica, 3 patogenia, 1 epidemiología, 2 tratamiento). No se muestra la respuesta hasta finalizar.</p>
+<div class="pb"><div id="qp"></div></div>
+<div id="qa"></div>
+</section>
+</main>
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)};
+addEventListener('scroll',function(){var h=document.documentElement;$('#bar').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'});
+document.querySelectorAll('.tg').forEach(function(g){var id=g.dataset.t,bs=g.querySelectorAll('button'),ps=document.querySelectorAll('.pn[data-t="'+id+'"]');
+bs.forEach(function(b,i){b.onclick=function(){bs.forEach(function(x,j){x.classList.toggle('on',i==j);ps[j].classList.toggle('on',i==j)})}})});
+var C=[['¿Principal factor de virulencia?','La cápsula polisacárida: antifagocítica.'],
+['¿Qué factor forma poros?','Neumolisina: se une al colesterol de la membrana.'],
+['¿Qué afecta la IgA secretora?','La proteasa de IgA: impide la unión IgA–mucina.'],
+['¿Qué se une al receptor PAF?','La fosforilcolina: entrada celular y diseminación a sangre y SNC.'],
+['¿Qué activa la vía alterna?','Ácido teicoico y fragmentos de peptidoglucano (C5a).'],
+['¿Qué activa la vía clásica?','Neumolisina (C3a y C5a).'],
+['¿Polisacárido C?','Ácido teicoico expuesto; precipita CRP; no es el antígeno de Lancefield.'],
+['¿Antígeno F?','Ácido teicoico unido a lípidos de membrana; reacción de Forssman.'],
+['¿Amidasa?','Autolisina (LytA); requiere fosforilcolina; autólisis y liberación de pared.'],
+['¿Secuencia alveolar en neumonía?','Edema → eritrocitos → neutrófilos → macrófagos; resuelve con anticuerpos anticapsulares.'],
+['¿Tratamiento empírico grave?','Vancomicina + ceftriaxona; luego según sensibilidad.'],
+['¿Riesgo en esplenectomía?','Enfermedad fulminante por menor depuración de encapsulados.']],ci=0,back=false;
+function fc(){var e=$('#fc');e.textContent=C[ci][back?1:0];e.classList.toggle('back',back);$('#fn').textContent=(ci+1)+'/'+C.length}
+$('#fl').onclick=$('#fc').onclick=function(){back=!back;fc()};
+$('#fc').onkeydown=function(e){if(e.key=='Enter'||e.key==' '){e.preventDefault();back=!back;fc()}};
+$('#nx').onclick=function(){ci=(ci+1)%C.length;back=false;fc()};
+$('#pv').onclick=function(){ci=(ci+C.length-1)%C.length;back=false;fc()};fc();
+var Q=[
+['Estructura','Ácido teicoico expuesto, unido al peptidoglucano, que atraviesa la cápsula y precipita la proteína C reactiva:',['Antígeno F','Antígeno de Lancefield del grupo A','Cápsula','Peptidoglucano','Polisacárido C'],4,'Es el polisacárido C. El antígeno F es el ácido teicoico de membrana y el de Lancefield pertenece a estreptococos β-hemolíticos.'],
+['Estructura','¿Qué componente es necesario para la actividad de la amidasa durante la división celular?',['Fosforilcolina','Neumolisina','Pentaglicina','Colesterol','Proteasa de IgA'],0,'Murray: la fosforilcolina debe estar presente para la actividad de la amidasa y regula la hidrólisis de la pared.'],
+['Estructura','Una cepa rugosa (sin cápsula) del neumococo:',['Causa neumonía igual que la lisa','Es avirulenta','Es más resistente a la fagocitosis','Forma colonias mucoides grandes','Tiene mayor serotipo invasivo'],1,'Las cepas encapsuladas (lisas) causan enfermedad; las no encapsuladas (rugosas) son avirulentas.'],
+['Virulencia','Toxina similar a la estreptolisina O que se une al colesterol y forma poros:',['Amidasa','Neumolisina','Proteasa de IgA','Fosforilcolina','Peróxido de hidrógeno'],1,'La neumolisina daña células ciliadas y fagocitos.'],
+['Virulencia','La proteasa de IgA favorece la colonización porque:',['Forma poros en cilios','Activa el complemento','Impide que la IgA fije la bacteria a la mucina','Degrada la cápsula','Une el receptor PAF'],2,'La IgA atrapa bacterias en moco por su Fc; la proteasa lo evita.'],
+['Virulencia','¿Qué componente activa la vía alterna del complemento produciendo C5a?',['Neumolisina','Cápsula','Antígeno F','Ácido teicoico y fragmentos de peptidoglucano','Catalasa'],3,'La neumolisina activa la vía clásica (C3a y C5a).'],
+['Patogenia','¿Qué permite al neumococo entrar a células y pasar a sangre y SNC?',['Fosforilcolina unida a receptores PAF','Polisacárido C unido a CRP','Neumolisina unida a colesterol','Amidasa','Antígeno F'],0,'La fosforilcolina se une a receptores PAF en endotelio, leucocitos y células de pulmón y meninges.'],
+['Clínica','Varón con inicio brusco de escalofrío, fiebre de 40 °C, esputo con sangre, dolor pleurítico y consolidación en lóbulo inferior. ¿Cuál es la secuencia alveolar típica?',['Neutrófilos, luego eritrocitos','Macrófagos, luego edema','Edema con bacterias, eritrocitos, neutrófilos y macrófagos','Solo eosinófilos','Fibrosis inmediata'],2,'Murray: crecimiento en edema rico en nutrientes, luego eritrocitos, neutrófilos y macrófagos alveolares.'],
+['Clínica','Un esplenectomizado desarrolla enfermedad fulminante por neumococo debido a:',['Más cápsula','Menos depuración sanguínea y anticuerpos tempranos defectuosos','Resistencia a vancomicina','Ausencia de colonización','Mayor IgA'],1,'Murray: menor aclaramiento en sangre y producción defectuosa de anticuerpos tempranos.'],
+['Tratamiento','Esquema empírico del Murray para infección neumocócica grave:',['Penicilina sola','Macrólido más tetraciclina','Ceftriaxona más cefotaxima','Vancomicina más ceftriaxona','Clindamicina sola'],3,'Luego se cambia a monoterapia (cefalosporina, fluoroquinolona o vancomicina) según sensibilidad.'],
+['Estructura','El antígeno F del neumococo corresponde a:',['El carbohidrato de grupo de Lancefield','Una proteína adhesina','El ácido teicoico unido a lípidos de la membrana, con reacción cruzada de Forssman','La cápsula polisacárida','Un fragmento de peptidoglucano'],2,'Es el ácido teicoico de membrana. El ácido teicoico expuesto es el polisacárido C.'],
+['Estructura','El neumococo crece mal en agar sangre chocolatizado porque:',['Necesita glucosa en exceso','Es anaerobio estricto','Produce catalasa en exceso','Carece de cápsula en ese medio','Sin catalasa propia ni exógena, el H₂O₂ se acumula e inhibe su crecimiento'],4,'Murray: no tiene catalasa; sin una fuente exógena (como la sangre), el H₂O₂ inhibe el crecimiento, como se ve en agar sangre chocolatizado.'],
+['Virulencia','La neumolisina favorece la supervivencia frente a fagocitos porque:',['Degrada la cápsula','Une IgA a la mucina','Activa la vía alterna','Suprime el estallido oxidativo necesario para la muerte intracelular','Neutraliza la fosforilcolina'],3,'Murray: la supresión del estallido oxidativo, junto con la cápsula, permite sobrevivir a la fagocitosis.'],
+['Virulencia','La amidasa contribuye a la inflamación porque:',['Aumenta la liberación de componentes de la pared que activan complemento','Forma poros en el epitelio','Es la proteasa de IgA','Une receptores PAF','Produce H₂O₂'],0,'Murray: potencia la liberación de ácido teicoico y fragmentos de peptidoglucano.'],
+['Patogenia','Según el Murray, las manifestaciones de la enfermedad neumocócica se deben sobre todo a:',['Una exotoxina específica de especie','Un superantígeno','La toxina diftérica','La respuesta del huésped a la infección','La producción de catalasa'],3,'No predominan toxinas propias del organismo; el daño sigue a la respuesta inflamatoria.'],
+['Patogenia','El cambio capsular permite a una cepa:',['Perder la virulencia','Evitar el aclaramiento por anticuerpos tipo-específicos previos','Dejar de fermentar carbohidratos','Eliminar la autólisis','Aumentar la IgA'],1,'Los anticuerpos protegen contra serotipos relacionados; cambiar de serotipo evade esa inmunidad.'],
+['Clínica','¿En qué cuadro la bacteriemia suele estar ausente?',['Sinusitis y otitis media','Meningitis','Neumonía grave','Endocarditis','Neumonía por serotipo 3'],0,'Murray: la bacteriemia ocurre en 25–30 % de neumonías y más de 80 % de meningitis, pero generalmente no en sinusitis ni otitis.'],
+['Clínica','Un niño con otitis media neumocócica: ¿qué secuencia la explica?',['Aspiración alveolar y consolidación','Infección viral previa, infiltración de neutrófilos y obstrucción del oído','Esplenectomía previa','Trauma craneal','Colonización sin inflamación'],1,'Murray: infección viral de vía aérea superior, luego PMN infiltran y obstruyen senos y oído.'],
+['Epidemiología','La neumonía neumocócica suele originarse por:',['Transmisión por fómites','Epidemias frecuentes en la comunidad','Aspiración de bacterias orofaríngeas endógenas cuando fallan las defensas','Ingestión de alimentos','Contacto con piel'],2,'Murray: aspiración de organismos orales; las epidemias son raras aunque haya transmisión por gotitas.'],
+['Tratamiento','¿Por qué la vacuna polisacárida no sirve en niños pequeños?',['Contiene proteína','Son antígenos T-independientes y los niños pequeños responden mal','Provoca autólisis','Solo cubre un serotipo','Activa la vía clásica'],1,'La conjugación con proteína genera respuesta T-dependiente, eficaz en lactantes.']];
+var W=[
+['No: es el ácido teicoico de membrana.','No: es de estreptococos β-hemolíticos.','No: es externa y no precipita CRP.','No: es la capa NAG–NAM, no el teicoico expuesto.',''],
+['','No: es citotoxina formadora de poros.','No: son puentes del peptidoglucano.','No: es el blanco de la neumolisina.','No: degrada IgA.'],
+['No: las rugosas son avirulentas.','','No: sin cápsula se fagocitan mejor.','No: son de cepas encapsuladas.','No: el potencial invasivo depende del serotipo capsular.'],
+['No: es autolisina, no forma poros.','','No: degrada IgA.','No: se une a receptores PAF.','No: causa daño oxidativo.'],
+['No: eso lo hace la neumolisina.','No: no es su función.','','No: no actúa sobre la cápsula.','No: es función de la fosforilcolina.'],
+['No: activa la vía clásica.','No: es antifagocítica.','No: es de membrana.','','No: el neumococo carece de catalasa.'],
+['','No: es cierto, pero no explica la entrada celular.','No: forma poros.','No: es autolisina.','No: da reacción de Forssman.'],
+['No: el orden es otro.','No: primero edema y eritrocitos.','','No: predominan neutrófilos y macrófagos.','No: la resolución es por anticuerpos.'],
+['No: no hay más cápsula.','','No: no se asocia.','No: el portado es habitual.','No: no aumenta.'],
+['No: hay resistencia.','No: la resistencia es común.','No: no es el esquema del Murray.','','No: no es el empírico grave.'],
+['No: es de β-hemolíticos.','No: no es proteína.','','No: es externa.','No: no es teicoico.'],
+['No: la glucosa alta es tóxica por ácido láctico.','No: crece en aerobiosis.','No: carece de catalasa.','No: la cápsula es de la cepa.',''],
+['No: no actúa sobre la cápsula.','No: la IgA se une sola a la mucina.','No: es vía clásica.','','No: no es su función.'],
+['','No: forma poros la neumolisina.','No: es otra enzima.','No: eso es fosforilcolina.','No: causa daño oxidativo.'],
+['No: no predominan toxinas propias.','No: no se describe.','No: es de C. diphtheriae.','','No: carece de catalasa.'],
+['No: no pierde virulencia.','','No: no se relaciona.','No: no se relaciona.','No: no aumenta IgA.'],
+['','No: bacteriemia en más de 80 %.','No: ocurre en 25–30 %.','No: puede ocurrir.','No: serotipo 3 tiene mayor mortalidad.'],
+['No: es de neumonía.','','No: no explica otitis.','No: es vía a meningitis.','No: hay inflamación.'],
+['No: es por aspiración.','No: las epidemias son raras.','','No: es endógena.','No: no aplica.'],
+['No: la proteína mejora la respuesta.','','No: no se relaciona.','No: cubren varios serotipos.','No: la clásica es por neumolisina.']];
+var cur=0,an=[],done=false;
+function R(){var h='',n=Q.length,k=an.filter(function(x){return x!==undefined}).length;
+$('#qp').style.width=(k/n*100)+'%';
+if(done)return res();
+h+='<div class="q">';for(var i=0;i<n;i++)h+='<button data-i="'+i+'" class="'+(an[i]!==undefined?'ans ':'')+(i==cur?'cur':'')+'" aria-label="Pregunta '+(i+1)+(an[i]!==undefined?' respondida':' pendiente')+'">'+(i+1)+'</button>';
+h+='</div><p><b>Pregunta '+(cur+1)+' de '+n+'</b> · respondidas '+k+', pendientes '+(n-k)+'</p><p>'+Q[cur][1]+'</p>';
+Q[cur][2].forEach(function(o,j){h+='<button class="opt'+(an[cur]===j?' sel':'')+'" data-o="'+j+'">'+'ABCDE'[j]+'. '+o+'</button>'});
+h+='<p><button id="a">Anterior</button> <button id="s">Siguiente</button> <button class="pri" id="f">Finalizar</button></p>';
+$('#qa').innerHTML=h;
+$('#qa').querySelectorAll('[data-i]').forEach(function(b){b.onclick=function(){cur=+b.dataset.i;R()}});
+$('#qa').querySelectorAll('[data-o]').forEach(function(b){b.onclick=function(){an[cur]=+b.dataset.o;R()}});
+$('#a').onclick=function(){if(cur>0){cur--;R()}};$('#s').onclick=function(){if(cur<n-1){cur++;R()}};
+$('#f').onclick=function(){var p=n-k;if(p&&!confirm('Faltan '+p+' sin responder. ¿Finalizar?'))return;done=true;R()}}
+function res(){var n=Q.length,ok=0,ar={},h='';
+Q.forEach(function(q,i){var a=an[i]===q[3];if(a)ok++;ar[q[0]]=ar[q[0]]||[0,0];ar[q[0]][1]++;if(a)ar[q[0]][0]++});
+$('#qp').style.width='100%';
+h+='<div class="card"><h3>Resultado</h3><p>Aciertos: '+ok+' · Errores: '+(n-ok)+' · Nota: '+(ok/n*20).toFixed(1)+'/20 · Rendimiento: '+Math.round(ok/n*100)+' %</p><ul>';
+var bad=[];for(var a in ar){h+='<li>'+a+': '+ar[a][0]+'/'+ar[a][1]+'</li>';if(ar[a][0]<ar[a][1])bad.push(a)}
+h+='</ul><p>'+(bad.length?'Repasa: '+bad.join(', ')+'.':'Sin áreas débiles en esta prueba.')+'</p><button id="r">Reiniciar</button></div>';
+Q.forEach(function(q,i){var a=an[i]===q[3];h+='<div class="card '+(a?'':'d')+'"><b>'+(i+1)+'. '+q[1]+'</b><br>Tu respuesta: '+(an[i]===undefined?'sin responder':'ABCDE'[an[i]])+' · <span class="'+(a?'ok':'bad')+'">Correcta: '+'ABCDE'[q[3]]+'. '+q[2][q[3]]+'</span><br>'+q[4]+'<ul>'+(W[i]||[]).map(function(t,j){return t?'<li>'+'ABCDE'[j]+'. '+t+'</li>':''}).join('')+'</ul></div>'});
+$('#qa').innerHTML=h;$('#r').onclick=function(){an=[];cur=0;done=false;R()}}
+R();
+var B=[
+['Estructura','Morfología típica del neumococo en la tinción de Gram:',['Bacilos grampositivos en empalizada','Cocos en racimos','Cocos ovalados de 0,5–1,2 µm en pares o cadenas cortas','Cocobacilos gramnegativos','Espirilos'],2,'Murray: coco ovalado en diplococos o cadenas cortas. Los racimos son de Staphylococcus.'],
+['Estructura','Las células envejecidas del neumococo en el Gram pueden verse:',['Siempre grampositivas','Gramnegativas, porque se decoloran con facilidad','Ácido-alcohol resistentes','No teñibles','Más grandes y encapsuladas'],1,'Murray: las células viejas se decoloran y pueden teñirse gramnegativas.'],
+['Estructura','Colonias en agar sangre de una cepa encapsulada:',['Pequeñas y planas','Grandes (1–3 mm), redondas y mucoides','Betahemolíticas siempre','Con pigmento amarillo','Sin autólisis'],1,'Las no encapsuladas son pequeñas y planas.'],
+['Estructura','El aspecto de colonia con centro hundido en cultivos viejos se debe a:',['Producción de catalasa','Autólisis (el centro de la colonia se disuelve)','Esporulación','Formación de biopelícula','Pigmento verde'],1,'Murray: todas las colonias sufren autólisis con la edad.'],
+['Estructura','Las cadenas de oligopéptidos del peptidoglucano neumocócico se unen por:',['Puentes de pentaglicina','Ácido micólico','Lipopolisacárido','Ácido murámico solo','Fosforilcolina'],0,'Murray: peptidoglucano típico de cocos grampositivos con puentes de pentaglicina.'],
+['Estructura','¿Cuál es el producto metabólico principal de la fermentación del neumococo?',['Etanol','Ácido láctico','Ácido butírico','Acetona','Gas hidrógeno'],1,'Crece mal con glucosa alta porque el ácido láctico llega a niveles tóxicos.'],
+['Estructura','Se diferencia el polisacárido C neumocócico del carbohidrato de Lancefield en que:',['Es el mismo antígeno','El C es específico de especie y es ácido teicoico; el de Lancefield es carbohidrato de grupo de β-hemolíticos','El C está en el citoplasma','El C es proteico','El de Lancefield precipita CRP'],1,'Murray: el polisacárido C no está relacionado con el carbohidrato de grupo.'],
+['Estructura','La solubilidad en bilis se explica porque la bilis:',['Une anticuerpos anticapsulares','Activa las autolisinas y lisa la bacteria','Inhibe la catalasa','Hincha la cápsula','Bloquea PBP'],1,'El hinchamiento capsular con anticuerpos es el Quellung, una prueba distinta.'],
+['Virulencia','El principal factor de virulencia del neumococo es:',['Neumolisina','Cápsula polisacárida','IgA proteasa','H₂O₂','Amidasa'],1,'La virulencia es consecuencia directa de la cápsula.'],
+['Virulencia','Las adhesinas de superficie permiten:',['Formar poros','Unión a células epiteliales y colonización de la orofaringe','Lisar neutrófilos','Activar la vía clásica','Degradar IgA'],1,'Es el primer paso de la colonización.'],
+['Virulencia','La neumolisina se asemeja funcionalmente a:',['La toxina diftérica','La estreptolisina O de S. pyogenes','La toxina colérica','La coagulasa','La proteína A'],1,'Ambas son citotoxinas que unen colesterol.'],
+['Virulencia','¿Qué activa la vía clásica del complemento?',['Cápsula','Ácido teicoico','Neumolisina','Fosforilcolina','Adhesinas'],2,'Produce C3a y C5a. Teicoico y peptidoglucano activan la alterna.'],
+['Virulencia','El C5a producido por activación del complemento actúa:',['Lisando bacterias directamente','Mediando el proceso inflamatorio y la movilización de células','Inhibiendo citocinas','Uniendo IgA','Formando cápsula'],1,'Murray: C5a media la inflamación.'],
+['Virulencia','El H₂O₂ del neumococo daña tejido mediante:',['Poros','Intermediarios reactivos del oxígeno','Hidrólisis de IgA','Unión a PAF','Cambio capsular'],1,'Murray lo cita como causa de daño tisular.'],
+['Virulencia','Los receptores de PAF que usa la fosforilcolina están en:',['Solo hematíes','Endotelio, leucocitos, plaquetas y células de pulmón y meninges','Solo neuronas','Solo hepatocitos','Solo epitelio nasal'],1,'Por eso favorece paso a sangre y SNC.'],
+['Virulencia','La neumolisina daña el aclaramiento mucociliar porque:',['Estimula la tos','Puede destruir células epiteliales ciliadas','Aumenta el moco','Activa IgA','Produce catalasa'],1,'Murray: destruye ciliadas y fagocitos.'],
+['Virulencia','La IgA secretora atrapa bacterias en el moco mediante:',['Su región Fab','Su región Fc unida a mucina','El complemento','La cápsula','El receptor PAF'],1,'La proteasa de IgA bloquea esa interacción.'],
+['Virulencia','La cápsula es poco antigénica y además:',['Activa fuerte la vía clásica','Es antifagocítica','Es una toxina','Degrada el moco','Produce poros'],1,'Murray la describe como antifagocítica.'],
+['Clínica','Un esputo con sangre y dolor pleurítico en neumonía neumocócica se asocia con:',['Bronquiectasias','Eritrocitos extravasados en alvéolos y afectación pleural','Tuberculosis cavitada','Abscesos en todos los casos','Fibrosis'],1,'Murray: eritrocitos de capilares congestionados llegan a los alvéolos; hay pleuresía.'],
+['Clínica','Fiebre típica de la neumonía neumocócica:',['37–38 °C','39–41 °C sostenida con escalofrío intenso','Sin fiebre','Fiebre solo vespertina','Hipotermia'],1,'El inicio es abrupto.'],
+['Clínica','Derrame pleural en neumonía neumocócica ocurre en aproximadamente:',['1 %','25 %','80 %','100 %','Nunca'],1,'El empiema es raro.'],
+['Clínica','Abscesos pulmonares son poco frecuentes salvo con el serotipo:',['1','3','14','19','23'],1,'El serotipo 3 también tiene mayor mortalidad.'],
+['Clínica','La meningitis neumocócica puede ocurrir tras:',['Solo ingestión','Bacteriemia, infección de oído o senos, o trauma que comunique subaracnoides con nasofaringe','Solo cirugía cardíaca','Solo transfusión','Mordedura'],1,'Murray cita estas tres vías.'],
+['Clínica','Respecto a la endocarditis neumocócica, Murray señala:',['Solo válvulas previamente sanas','Válvulas normales o dañadas, con destrucción valvular frecuente','Es la manifestación más común','No hay afectación valvular','Solo en niños'],1,'No se describen más características.'],
+['Clínica','En niños y ancianos la neumonía puede ser:',['Solo lobar','Más generalizada (bronconeumonía)','Siempre apical','Intersticial pura','Cavitada'],1,'En adultos suele ser lobar por aspiración.'],
+['Clínica','La mortalidad global de la neumonía neumocócica (~5 %) es mayor en:',['Adultos jóvenes sanos','Serotipo 3, ancianos y pacientes con bacteriemia','Pacientes con sinusitis','Niños sin enfermedad previa','Casos tratados precozmente'],1,'Murray: depende del serotipo, la edad y la enfermedad de base.'],
+['Patogenia','La resolución de la neumonía neumocócica depende de:',['Anticuerpos anticapsulares que facilitan fagocitosis','Más neumolisina','Cambio capsular','Pérdida de cilios','Autólisis solamente'],0,'Murray: los anticuerpos facilitan fagocitosis y muerte.'],
+['Patogenia','IL-1 y TNF-α producidos por leucocitos activados provocan:',['Disminución de inflamación','Mayor migración celular, fiebre y daño tisular','Eliminación de la cápsula','Mayor IgA','Resistencia a penicilina'],1,'Son parte de la respuesta del huésped.'],
+['Patogenia','La infección viral previa favorece la enfermedad porque:',['Aumenta la cápsula','Interfiere con la depuración bacteriana','Genera anticuerpos anticapsulares','Mata al neumococo','Elimina la colonización'],1,'Murray: la enfermedad se asocia con infección viral antecedente.'],
+['Patogenia','¿Cuál NO es defensa natural contra la aspiración?',['Reflejo epiglótico','Moco bronquial','Epitelio ciliado','Reflejo de la tos','Cápsula bacteriana'],4,'La cápsula es del microorganismo.'],
+['Patogenia','Las bacterias crecen en los alvéolos rápidamente porque:',['El pH es ácido','El líquido de edema es rico en nutrientes','Hay poco oxígeno','No hay macrófagos','La IgA ayuda'],1,'Murray: edema rico en nutrientes.'],
+['Patogenia','Los polisacáridos capsulares libres (sustancias solubles específicas):',['Son inocuos','Pueden proteger al organismo al unirse a anticuerpos opsonizantes','Son proteínas','Producen poros','Activan IgA'],1,'Murray: protegen de fagocitosis uniéndose a anticuerpos opsónicos.'],
+['Epidemiología','La colonización inicial ocurre aproximadamente a los:',['Al nacer','6 meses','5 años','20 años','60 años'],1,'Después hay colonizaciones transitorias por otros serotipos.'],
+['Epidemiología','La incidencia de portado y enfermedad es mayor en:',['Verano','Meses fríos','Primavera únicamente','No varía','Meses secos'],1,'Murray lo indica.'],
+['Epidemiología','Murray cita que la OMS en 2019 estimó casi 750 000:',['Casos en Perú','Muertes anuales de menores de 5 años por neumonía neumocócica','Casos en Puno','Serotipos','Vacunados'],1,'Es mortalidad mundial, no incidencia local.'],
+['Epidemiología','Las cepas que causan enfermedad frente a las del portado son:',['Totalmente distintas','Las mismas','Siempre no encapsuladas','Solo serotipo 3','Sin cápsula'],1,'Algunos serotipos tienen mayor predilección invasiva.'],
+['Tratamiento','La resistencia a penicilina se asocia con:',['Betalactamasa únicamente','Menor afinidad del antibiótico por las PBP','Más cápsula','Pérdida de pared','Mayor IgA'],1,'Murray menciona PBP2x, PBP2b y PBP1a en otra sección.'],
+['Tratamiento','Los genes de resistencia a penicilina se adquieren por:',['Esporulación','Recombinación genómica (transformación)','Conjugación con fagos','Mutación en la cápsula','Plásmido en todos los casos'],1,'La recombinación también cambia la cápsula.'],
+['Tratamiento','Las vacunas conjugadas se recomiendan en:',['Solo mayores de 65','Menores de 2 años con serie primaria y refuerzos','Solo embarazadas','Nadie','Solo esplenectomizados'],1,'El polisacárido sirve como refuerzo en mayores y adultos.'],
+['Tratamiento','La vacuna 23-valente es menos efectiva en:',['Adultos sanos','Asplenia, drepanocitosis, VIH, trasplante renal y ancianos','Escolares sanos','Ninguno','Solo niños sanos'],1,'Es inmunógena y duradera en adultos normales.']];
+var BW=[["Es un bacilo, no un coco.", "Los racimos son de Staphylococcus.", "Es grampositivo.", "Los espirilos son helicoidales."], ["Las células viejas pueden decolorarse.", "No es ácido-alcohol resistente.", "Sí se tiñe.", "El tamaño no cambia así."], ["Esas son las no encapsuladas.", "Es α-hemolítica en aerobiosis.", "No produce pigmento amarillo.", "Todas sufren autólisis."], ["No tiene catalasa.", "No esporula.", "No es biopelícula.", "El verde corresponde a la α-hemólisis."], ["Es de micobacterias.", "Es de gramnegativos.", "No forma los puentes.", "Es componente teicoico, no del puente."], ["El principal es láctico.", "No es butírico.", "No produce acetona.", "No es su producto principal."], ["Son distintos.", "El teicoico es de superficie, no citoplasmático.", "Es polisacárido, no proteico.", "El de Lancefield no precipita CRP."], ["Eso es el Quellung.", "No actúa sobre catalasa.", "El hinchamiento es del Quellung.", "No bloquea PBP."], ["Es citotoxina formadora de poros.", "Degrada IgA.", "Causa daño oxidativo.", "Es autolisina."], ["Eso lo hace la neumolisina.", "Eso lo hace la neumolisina.", "Eso lo hace la neumolisina.", "Eso lo hace la proteasa de IgA."], ["Es de Corynebacterium.", "Es de Vibrio cholerae.", "Es de estafilococos.", "Es de S. aureus."], ["La cápsula es antifagocítica.", "El teicoico activa la vía alterna.", "La fosforilcolina une PAF.", "Las adhesinas median la unión."], ["No lisa bacterias directamente.", "No inhibe citocinas.", "No une IgA.", "No forma cápsula."], ["Los poros son de la neumolisina.", "Degradar IgA es de su proteasa.", "Unir PAF es de la fosforilcolina.", "Es evasión inmunitaria, no daño."], ["No solo hematíes.", "No solo neuronas.", "No hepatocitos.", "No solo epitelio nasal."], ["Daña cilios, no estimula tos.", "No aumenta el moco.", "No activa IgA.", "No produce catalasa."], ["El Fab reconoce antígeno.", "El complemento no atrapa en moco.", "La cápsula es bacteriana.", "PAF es receptor de fosforilcolina."], ["Es poco antigénica.", "No es toxina.", "No degrada moco.", "No forma poros."], ["No es el mecanismo.", "No describe tuberculosis.", "Los abscesos son infrecuentes.", "No hay fibrosis inmediata."], ["Es fiebre alta.", "Sí hay fiebre.", "No es solo vespertina.", "No hay hipotermia."], ["Es más frecuente.", "Es muy alto.", "No siempre.", "Ocurre en ~25 %."], ["El serotipo 3 es el asociado.", "No es el descrito.", "No es el descrito.", "No es el descrito."], ["No es ingestión.", "No es cirugía.", "No es transfusión.", "No es mordedura."], ["También válvulas normales.", "No es la más común.", "Hay destrucción valvular.", "No solo niños."], ["Lobar es lo típico en adultos.", "No siempre apical.", "No es intersticial pura.", "No suele cavitar."], ["Mayor riesgo en ancianos.", "Sinusitis no es el cuadro.", "Mayor en ancianos.", "El tratamiento oportuno mejora el desenlace."], ["Más neumolisina no resuelve.", "El cambio capsular es evasión.", "Perder cilios empeora.", "La autólisis sola no resuelve."], ["Aumentan la inflamación.", "No eliminan cápsula.", "No aumentan IgA.", "No se relacionan con resistencia."], ["No cambia la cápsula.", "No genera anticuerpos anticapsulares.", "No mata al neumococo.", "No elimina la colonización."], ["La epiglotis protege la vía aérea.", "El moco atrapa bacterias.", "Los cilios las expulsan.", "La tos las elimina."], ["No es el pH.", "No es la causa.", "Hay macrófagos.", "La IgA no favorece."], ["Protegen al organismo.", "Son polisacáridos.", "No forman poros.", "No activan IgA."], ["No ocurre al nacer.", "Ocurre antes.", "Ocurre antes.", "No es la edad inicial."], ["Es mayor en meses fríos.", "No solo en primavera.", "Sí varía.", "No depende de la sequedad."], ["No es incidencia de Perú.", "No es de Puno.", "No es de serotipos.", "No es de vacunados."], ["Son las mismas.", "Las encapsuladas causan enfermedad.", "No solo el 3.", "Sin cápsula son avirulentas."], ["No es solo betalactamasa.", "No es cápsula.", "No hay pérdida de pared.", "No es por IgA."], ["No esporula.", "No es por fagos.", "No es mutación capsular.", "No es solo plásmido."], ["También niños.", "No solo embarazadas.", "Sí se recomiendan.", "No solo esplenectomizados."], ["Es inmunógena en normales.", "Los sanos responden.", "Sí hay grupos con menor eficacia.", "No es solo en niños sanos."]];
+var BP=B.map(function(){var p=[0,1,2,3,4];for(var i=4;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=p[i];p[i]=p[j];p[j]=t}return p});
+function BK(){var f=$('#bf').value,h='',n=0;B.forEach(function(q,i){if(f&&q[0]!=f)return;n++;h+='<div class="card"><b>'+(i+1)+'. ['+q[0]+'] '+q[1]+'</b>';BP[i].forEach(function(oi,d){h+='<button class="opt" data-q="'+i+'" data-o="'+oi+'">'+'ABCDE'[d]+'. '+q[2][oi]+'</button>'});h+='<div class="ex" hidden></div></div>'});
+$('#bk').innerHTML=h;$('#bn').textContent=n+' preguntas';
+$('#bk').querySelectorAll('.opt').forEach(function(b){b.onclick=function(){var i=+b.dataset.q,q=B[i],j=+b.dataset.o,c=b.parentNode,P=BP[i];c.querySelectorAll('.opt').forEach(function(x){x.disabled=true;if(+x.dataset.o==q[3])x.style.borderColor='#117a3d'});b.classList.add(j==q[3]?'ok':'bad');var w=BW[i].slice(),notes=[];for(var k=0;k<5;k++){notes[k]=k==q[3]?'':w.shift()}
+var e=c.querySelector('.ex');e.hidden=false;e.innerHTML=(j==q[3]?'<span class="ok">Correcto.</span> ':'<span class="bad">Incorrecto. Correcta: '+'ABCDE'[P.indexOf(q[3])]+'.</span> ')+q[4]+'<ul>'+P.map(function(oi,d){return notes[oi]?'<li>'+'ABCDE'[d]+'. '+notes[oi]+'</li>':''}).join('')+'</ul>'}})}
+$('#bf').onchange=BK;BK();
+})();
+</script></body></html>

@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vibrio cholerae — Repaso de Microbiología Médica</title>
+<style>
+/* ===== Estilos ===== */
+:root{--p:#0b5c73;--p2:#e6f2f5;--a:#c0392b;--ok:#1e8449;--t:#1c2b33;--b:#cfdde2}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,Segoe UI,Arial,sans-serif;color:var(--t);background:#f7fafb}
+#prog{position:fixed;top:0;left:0;height:4px;background:var(--a);width:0;z-index:20}
+nav{position:sticky;top:0;z-index:10;background:var(--p);display:flex;flex-wrap:wrap;gap:2px;padding:6px 8px}
+nav a{color:#fff;text-decoration:none;font-size:13px;padding:5px 9px;border-radius:6px}nav a:hover{background:#ffffff33}
+main{max-width:980px;margin:auto;padding:16px}
+section{background:#fff;border:1px solid var(--b);border-radius:12px;padding:18px 20px;margin:18px 0}
+h1{color:var(--p)}h2{color:var(--p);margin-top:0;border-bottom:2px solid var(--p2);padding-bottom:6px}h3{color:#134}
+.box{background:var(--p2);border-left:5px solid var(--p);padding:10px 14px;border-radius:6px;margin:12px 0}
+.warn{background:#fdecea;border-left-color:var(--a)}
+table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--b);padding:6px 8px;text-align:left;vertical-align:top}th{background:var(--p2)}
+details{border:1px solid var(--b);border-radius:8px;padding:8px 12px;margin:8px 0}summary{cursor:pointer;font-weight:600;color:var(--p)}
+button{font:inherit;background:var(--p);color:#fff;border:0;border-radius:8px;padding:8px 14px;cursor:pointer;margin:3px}
+button:disabled{opacity:.4;cursor:default}button.alt{background:#fff;color:var(--p);border:1px solid var(--p)}
+svg{max-width:100%;height:auto;background:#fbfeff;border:1px solid var(--b);border-radius:8px}
+.step{display:none;padding:8px 12px;margin:6px 0;border-left:4px solid var(--a);background:#fff7f6;border-radius:6px}.step.on{display:block}
+.fc{perspective:800px;display:inline-block;width:260px;height:130px;margin:6px;cursor:pointer;vertical-align:top}
+.fc div{width:100%;height:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;border-radius:10px;border:2px solid var(--p);font-size:14px;background:#fff}
+.fc .back{background:var(--p2)}
+.opt{display:block;width:100%;text-align:left;background:#fff;color:var(--t);border:1px solid var(--b)}
+.opt.sel{border-color:var(--p);background:var(--p2)}.opt.good{background:#d5f0dd;border-color:var(--ok)}.opt.bad{background:#f9d6d2;border-color:var(--a)}
+.bar{height:10px;background:var(--b);border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ok);width:0}
+.fb{margin-top:8px;font-size:14px}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:6px;margin:10px 0}
+.flow div{flex:1 1 130px;background:var(--p2);border:1px solid var(--p);border-radius:8px;padding:6px 8px;font-size:13px;position:relative}
+.flow div b{display:block;color:var(--p)}.flow div:not(:last-child)::after{content:"→";position:absolute;right:-10px;top:40%;color:var(--a);font-weight:700}
+.flow.red div{background:#fdecea;border-color:var(--a)}
+@media(max-width:600px){main{padding:8px}section{padding:12px}.fc{width:100%}}
+</style></head><body>
+<div id="prog"></div>
+<nav id="menu">
+<a href="#m1">1 Intro</a><a href="#m2">2 Estructura</a><a href="#m3">3 Virulencia</a><a href="#m4">4 Patogenia</a><a href="#m5">5 Epidemiología</a><a href="#m7">6-7 Transmisión y clínica</a><a href="#m8">8 Tratamiento</a><a href="#m9">9 Laboratorio</a><a href="#m10">10 Repaso</a><a href="#banco">Banco</a><a href="#simulacro">Simulacro</a></nav>
+<main>
+<h1>Vibrio cholerae — plataforma de repaso</h1>
+<p>Fuente principal: Murray, cap. 25 (<i>Vibrio and Related Bacteria</i>). Complemento: diapositivas 20–25 (tema 4). Lo marcado como <b>[Ampliación]</b> es explicación fisiológica complementaria, no atribuida al libro.</p>
+
+<section id="m1"><h2>Módulo 1. Introducción y clasificación</h2>
+<p><i>V. cholerae</i> es un bacilo curvo gramnegativo del género <i>Vibrio</i> (más de 150 especies y subespecies, Murray). Causa el cólera: diarrea acuosa y vómitos de comienzo abrupto que pueden evolucionar a deshidratación grave, acidosis metabólica, hipopotasemia y shock hipovolémico.</p>
+<table><tr><th></th><th>V. cholerae</th><th>V. parahaemolyticus</th><th>V. vulnificus</th></tr>
+<tr><td>Fuente</td><td>Agua, alimentos</td><td>Mariscos, agua de mar</td><td>Mariscos crudos, agua de mar</td></tr>
+<tr><td>Enfermedad</td><td>Cólera / gastroenteritis</td><td>Gastroenteritis, heridas</td><td>Septicemia, heridas graves</td></tr>
+<tr><td>Factor clave</td><td>Toxina colérica, TCP</td><td>Hemolisina Kanagawa</td><td>Cápsula, citolisinas</td></tr></table>
+<div class="box"><b>Memorizar:</b> solo los serogrupos <b>O1 y O139</b> producen toxina colérica y causan epidemias. Las cepas no-O1 generalmente no producen toxina (diarrea leve; a veces infecciones extraintestinales).</div></section>
+
+<section id="m2"><h2>Módulo 2. Fisiología y estructura</h2>
+<h3>Ilustración: bacilo curvo, flagelo polar, TCP y LPS</h3>
+<svg viewBox="0 0 640 240" role="img" aria-label="Bacilo curvo de Vibrio cholerae">
+<path d="M170 150 Q300 60 440 150" fill="none" stroke="#0b5c73" stroke-width="46" stroke-linecap="round"/>
+<path d="M170 150 Q300 60 440 150" fill="none" stroke="#bfe3ec" stroke-width="36" stroke-linecap="round"/>
+<path d="M440 150 C500 190 520 120 580 160 S620 190 630 170" fill="none" stroke="#c0392b" stroke-width="4"/>
+<g stroke="#134" stroke-width="2"><path d="M430 130 l40 -25M440 145 l45 -5M425 120 l30 -40"/></g>
+<g stroke="#8e44ad" stroke-width="3"><path d="M250 95 l-8 -30M290 82 l0 -32M330 85 l8 -30"/></g>
+<g fill="#e67e22"><circle cx="242" cy="62" r="4"/><circle cx="290" cy="48" r="4"/><circle cx="338" cy="52" r="4"/></g>
+<text x="440" y="40" font-size="13" fill="#c0392b">Flagelo polar (motilidad)</text>
+<text x="470" y="100" font-size="13" fill="#134">Pili TCP (adhesión; receptor de CTXφ)</text>
+<text x="120" y="40" font-size="13" fill="#8e44ad">LPS: lípido A + núcleo + antígeno O</text>
+<text x="190" y="215" font-size="13" fill="#0b5c73">Bacilo gramnegativo curvo (0,5–1,5 × ~3 µm) · oxidasa + · anaerobio facultativo · fermentador</text></svg>
+<table><tr><th>Característica</th><th>Importancia</th></tr>
+<tr><td>Curvo, gramnegativo</td><td>Orienta la identificación en frotis de heces</td></tr>
+<tr><td>Flagelo polar</td><td>Motilidad para alcanzar y moverse sobre la mucosa</td></tr>
+<tr><td>Oxidasa +, fermentador, anaerobio facultativo</td><td>Pruebas bioquímicas de identificación</td></tr>
+<tr><td>Temperatura 14–40 °C; pH 6,5–9</td><td>Amplio rango (Murray); sensible al ácido gástrico</td></tr>
+<tr><td>Dos cromosomas circulares</td><td>Cada uno lleva genes esenciales (Murray)</td></tr></table>
+<details><summary>NaCl: aclaración sobre la diapositiva</summary>Murray: todas las especies de <i>Vibrio</i> requieren NaCl, pero <i>V. cholerae</i> crece en la mayoría de medios sin sal añadida; otras especies halófilas sí la necesitan. La marca roja de la diapositiva no significa que crezca sin sal en sentido estricto ni que exija mucha sal. Las celdas vacías de la diapositiva (temperatura, hábitat) no se completan como dato original.</details>
+<details><summary>Envoltura: LPS (endotoxina) frente a toxina colérica (exotoxina)</summary>El LPS tiene lípido A (actividad endotóxica), núcleo polisacárido y polisacárido O (antígeno somático, base de los serogrupos). La toxina colérica es una exotoxina proteica secretada, no parte de la pared.</details>
+<details><summary>Cápsula: diapositiva frente a Murray</summary>Murray: <i>V. cholerae</i> O1 <b>no</b> produce cápsula, por eso no se disemina más allá del intestino. Las cepas no-O1 (y <i>V. vulnificus</i>) pueden producir cápsula polisacárida, importante en infecciones diseminadas. La diapositiva incluye «cápsula» sin esta distinción.</details>
+<h3>Clasificación antigénica</h3><svg viewBox="0 0 640 230" role="img" aria-label="Árbol de clasificación">
+<g font-size="13" text-anchor="middle"><rect x="230" y="8" width="180" height="32" rx="6" fill="#0b5c73"/><text x="320" y="29" fill="#fff">V. cholerae (&gt;200 serogrupos)</text>
+<path d="M280 40 L150 80M360 40 L490 80M320 40 L320 80" stroke="#134" fill="none"/>
+<rect x="80" y="80" width="140" height="32" rx="6" fill="#bfe3ec"/><text x="150" y="101">O1 (epidémico)</text>
+<rect x="250" y="80" width="140" height="32" rx="6" fill="#bfe3ec"/><text x="320" y="101">O139 Bengal (epidémico)</text>
+<rect x="420" y="80" width="140" height="32" rx="6" fill="#eee"/><text x="490" y="101">No-O1 (sin toxina)</text>
+<path d="M120 112 L70 150M180 112 L250 150" stroke="#134"/>
+<rect x="10" y="150" width="190" height="52" rx="6" fill="#fff" stroke="#0b5c73"/><text x="105" y="170">Serotipos:</text><text x="105" y="190">Inaba · Ogawa · Hikojima</text>
+<rect x="220" y="150" width="190" height="52" rx="6" fill="#fff" stroke="#0b5c73"/><text x="315" y="170">Biotipos:</text><text x="315" y="190">Classical (6.ª) · El Tor (7.ª)</text></g>
+<text x="430" y="170" font-size="12">Serotipos y biotipos solo se</text><text x="430" y="186" font-size="12">describen dentro de O1.</text></svg>
+
+<table><tr><th>Nivel</th><th>Qué es</th></tr>
+<tr><td>Serogrupo (antígeno O del LPS)</td><td>Más de 200; epidémicos: O1 y O139 Bengal</td></tr>
+<tr><td>Serotipo (solo dentro de O1)</td><td>Inaba, Ogawa, Hikojima (transicional: expresa antígenos de ambos)</td></tr>
+<tr><td>Biotipo (O1)</td><td>Classical (sexta pandemia) y El Tor (séptima)</td></tr></table>
+<p><b>TCP</b> es un pilus de adhesión, <u>no</u> la toxina colérica.</p></section>
+
+<section id="m3"><h2>Módulo 3. Factores de virulencia</h2>
+<p>Secuencia (Murray): <b>VPI-1 (genes tcp)</b> → TCP en superficie → <b>CTXφ</b> usa TCP como receptor, entra y se integra en el genoma → <b>ctxA y ctxB</b> → toxina colérica.</p>
+<h3>VPI-1, TCP y bacteriófago CTXφ</h3>
+<svg viewBox="0 0 640 230" role="img" aria-label="CTXφ se une a TCP">
+<rect x="20" y="120" width="360" height="90" rx="40" fill="#bfe3ec" stroke="#0b5c73" stroke-width="3"/>
+<rect x="60" y="150" width="130" height="34" rx="6" fill="#8e44ad"/><text x="68" y="171" font-size="12" fill="#fff">VPI-1 (genes tcp)</text>
+<path d="M300 120 l0 -60M330 120 l0 -60M270 120 l0 -50" stroke="#e67e22" stroke-width="4"/>
+<text x="230" y="50" font-size="12" fill="#e67e22">Pili TCP</text>
+<polygon points="440,55 470,40 500,55 500,85 470,100 440,85" fill="#c0392b"/><text x="450" y="75" font-size="13" fill="#fff">CTXφ</text>
+<path d="M440 70 L335 62" stroke="#c0392b" stroke-width="2" stroke-dasharray="5"/>
+<text x="400" y="30" font-size="12">1) se une a TCP (receptor)</text>
+<text x="250" y="105" font-size="12">2) entra; su ADN se integra</text>
+<rect x="215" y="150" width="150" height="34" rx="6" fill="#c0392b"/><text x="222" y="171" font-size="12" fill="#fff">ctxA ctxB ace zot cep</text>
+<text x="400" y="170" font-size="12">3) toxigenicidad →</text><text x="400" y="188" font-size="12">toxina colérica (AB5)</text></svg>
+<h3>Toxina colérica AB5 y su interacción con GM1</h3>
+<svg viewBox="0 0 640 230" role="img" aria-label="Estructura AB5">
+<g fill="#0b5c73"><circle cx="110" cy="130" r="20"/><circle cx="150" cy="115" r="20"/><circle cx="190" cy="130" r="20"/><circle cx="175" cy="165" r="20"/><circle cx="125" cy="165" r="20"/></g>
+<text x="95" y="150" font-size="12" fill="#fff">B</text><text x="145" y="135" font-size="12" fill="#fff">B</text>
+<rect x="132" y="50" width="38" height="60" rx="8" fill="#c0392b"/><text x="143" y="85" font-size="14" fill="#fff">A</text>
+<text x="20" y="30" font-size="13">1 subunidad A (activa; gen ctxA) + anillo de 5 subunidades B (unión; gen ctxB)</text>
+<rect x="260" y="190" width="360" height="14" fill="#e67e22"/><text x="270" y="222" font-size="12">Membrana del enterocito</text>
+<g fill="#8e44ad"><rect x="300" y="165" width="12" height="25"/><rect x="340" y="165" width="12" height="25"/><rect x="380" y="165" width="12" height="25"/></g>
+<text x="300" y="158" font-size="12" fill="#8e44ad">GM1 (receptor)</text>
+<path d="M200 140 L296 165" stroke="#134" stroke-dasharray="4" fill="none"/>
+<text x="330" y="60" font-size="12">1) B reconocen GM1</text><text x="330" y="78" font-size="12">2) entra la parte activa de A</text><text x="330" y="96" font-size="12">3) proteína G → adenilato ciclasa → AMPc ↑</text></svg>
+<table><tr><th>Factor</th><th>Naturaleza / codificación</th><th>Diana</th><th>Mecanismo</th><th>Efecto</th></tr>
+<tr><td>VPI-1</td><td>Isla de patogenicidad cromosómica; incluye genes tcp</td><td>—</td><td>Aporta TCP</td><td>Colonización; hace posible la infección por CTXφ</td></tr>
+<tr><td>TCP</td><td>Pilus (estructura)</td><td>Mucosa intestinal; receptor de CTXφ</td><td>Adhesión</td><td>Evita el arrastre por el flujo; sin adherencia no hay infección</td></tr>
+<tr><td>CTXφ</td><td>Bacteriófago lisogénico</td><td>TCP</td><td>Entra e integra su genoma</td><td>Confiere toxigenicidad; porta ace, zot, cep</td></tr>
+<tr><td>ctxA / ctxB</td><td>Genes del fago</td><td>—</td><td>Codifican subunidad A / B</td><td>Producción de toxina</td></tr>
+<tr><td>Toxina colérica</td><td>Exotoxina AB5 (1 A + anillo de 5 B)</td><td>GM1</td><td>Activa vía proteína G–adenilato ciclasa</td><td>↑AMPc; hipersecreción de agua y electrolitos</td></tr>
+<tr><td>GM1</td><td>Gangliósido del hospedador</td><td>—</td><td>Receptor de las subunidades B</td><td>Permite la entrada de A</td></tr>
+<tr><td>ACE</td><td>Gen ace (fago)</td><td>—</td><td>Enterotoxina accesoria</td><td>↑ secreción de líquido intestinal</td></tr>
+<tr><td>ZOT</td><td>Gen zot (fago)</td><td>Uniones estrechas (zonula occludens)</td><td>Las afloja</td><td>↑ permeabilidad intestinal</td></tr>
+<tr><td>CEP</td><td>Gen cep (fago)</td><td>Mucosa</td><td>Proteínas de quimiotaxis; adhesina (Murray)</td><td>Ayuda a la adherencia</td></tr>
+<tr><td>Neuraminidasa</td><td>Enzima</td><td>Superficie celular</td><td>Modifica la superficie</td><td>↑ sitios GM1 para la toxina</td></tr></table>
+<div class="box">Murray: sin toxina colérica, <i>V. cholerae</i> O1 aún puede causar diarrea significativa por ACE y ZOT. <b>[Ampliación]</b> Detalles como la ADP-ribosilación de la proteína Gs no están desarrollados en Murray.</div></section>
+
+<section id="m4"><h2>Módulo 4. Patogenia paso a paso</h2>
+<p>Pulsa «Siguiente» para revelar la secuencia.</p>
+<div id="st1"></div><button id="n1">Siguiente paso</button><button class="alt" id="r1">Reiniciar</button>
+<h3>Diagrama molecular de la toxina</h3>
+<svg viewBox="0 0 640 210" role="img" aria-label="Toxina colérica, GM1, proteína G, adenilato ciclasa, AMPc">
+<rect x="0" y="150" width="640" height="14" fill="#e67e22"/><text x="8" y="188" font-size="12">Membrana del enterocito (luz intestinal arriba)</text>
+<g fill="#0b5c73"><circle cx="90" cy="60" r="10"/><circle cx="110" cy="52" r="10"/><circle cx="130" cy="60" r="10"/><circle cx="122" cy="80" r="10"/><circle cx="98" cy="80" r="10"/></g>
+<rect x="100" y="95" width="20" height="40" fill="#c0392b"/><text x="25" y="30" font-size="12">5 subunidades B (anillo) + A</text>
+<rect x="104" y="136" width="12" height="14" fill="#8e44ad"/><text x="130" y="145" font-size="12" fill="#8e44ad">GM1</text>
+<rect x="260" y="152" width="90" height="40" rx="8" fill="#134"/><text x="270" y="177" font-size="12" fill="#fff">Proteína G</text>
+<rect x="380" y="152" width="110" height="40" rx="8" fill="#1e8449"/><text x="388" y="177" font-size="12" fill="#fff">Adenilato ciclasa</text>
+<text x="500" y="177" font-size="13">ATP → AMPc ↑</text>
+<text x="360" y="90" font-size="13" fill="#c0392b">→ Cl⁻, Na⁺ y agua hacia la luz</text></svg>
+<h3>Secreción intestinal de agua y electrolitos</h3>
+<svg viewBox="0 0 640 170" role="img" aria-label="Secreción intestinal">
+<rect x="0" y="20" width="640" height="46" fill="#e6f2f5"/><text x="10" y="48" font-size="13">Luz intestinal: llega agua, Na⁺, K⁺ y HCO₃⁻ → heces en agua de arroz</text>
+<rect x="0" y="66" width="640" height="26" fill="#e67e22"/><text x="10" y="84" font-size="12" fill="#fff">Enterocito: AMPc ↑ → secreción hacia la luz; uniones estrechas aflojadas (ZOT)</text>
+<g stroke="#c0392b" stroke-width="3"><path d="M120 150 L120 100M300 150 L300 100M480 150 L480 100"/></g>
+<text x="20" y="165" font-size="12">Sangre y tejido: pierden agua y electrolitos</text></svg>
+<p>Es una diarrea <b>secretora</b>: sin invasión ni destrucción profunda del epitelio.</p>
+</section>
+
+<section id="m5"><h2>Módulos 5–6. Epidemiología y transmisión</h2>
+<ul><li>Hábitat: ambientes estuarinos y marinos; las especies halófilas se multiplican en aguas con más salinidad. Humanos asintomáticos pueden ser reservorio en zonas endémicas.</li>
+<li>Siete pandemias desde 1817 (Murray). Sexta: Classical; séptima: El Tor, desde Asia en 1961; llegó a Perú en 1991. O139 Bengal surgió en 1992 en India.</li>
+<li>Cifras: Murray estima ~3 millones de casos y 100 000 muertes por año; la diapositiva indica 3–5 millones y 120 000. Son estimaciones de cada fuente, no estadísticas actuales ni datos de Perú en 2026.</li>
+<li>Transmisión: agua y alimentos contaminados (fecal-oral). Los mariscos son la vía típica de otras especies, no la principal del cólera.</li>
+<li>Dosis infectiva: &gt;10⁸ con acidez normal; 10³–10⁵ con aclorhidria o hipoclorhidria. Por eso el contacto directo entre personas es poco frecuente.</li>
+<li>Hiperinfectividad: bacterias recién eliminadas son 10–100 veces más infecciosas que las ambientales; se pierde en unas 24 horas.</li></ul>
+<h3>Esquema de transmisión fecal-oral</h3><div class="flow"><div><b>Reservorio humano</b>asintomáticos y enfermos</div><div><b>Eliminación fecal</b>hiperinfectividad ~24 h</div><div><b>Agua y alimentos</b>contaminados</div><div><b>Ingestión</b>&gt;10⁸ si hay acidez normal</div><div><b>Colonización</b>TCP, CEP</div><div><b>Eliminación</b>vuelve al ambiente</div></div><details><summary>Pandemias y serogrupos epidémicos</summary>Murray: siete pandemias desde 1817. La sexta fue de biotipo Classical y la séptima de El Tor, iniciada en Asia en 1961 y extendida a África, Europa y Oceanía; la cepa llegó a Perú en 1991 y luego a Sudamérica y Centroamérica. O139 Bengal puede causar enfermedad epidémica similar a O1; los demás no-O1 generalmente no.</details>
+<details><summary>Factores que favorecen brotes</summary>Agua contaminada, saneamiento deficiente, infraestructura sanitaria insuficiente, desastres que alteran el manejo de aguas residuales y alta exposición a fuentes contaminadas. Las fuentes no justifican cifras actuales de Perú: no extrapoles datos históricos a 2026.</details>
+<details><summary>Transmisión: qué no confundir</summary>Para el cólera la vía principal es fecal-oral por agua y alimentos contaminados (también alimentos lavados o preparados con agua contaminada). Mariscos y agua de mar se asocian sobre todo con otras especies como V. parahaemolyticus y V. vulnificus.</details>
+</section>
+
+<section id="m7"><h2>Módulo 7. Manifestaciones clínicas</h2>
+<p>Espectro: infección asintomática, diarrea autolimitada o cólera grave. Incubación media de 2–3 días (puede ser &lt;12 h). Inicio abrupto de diarrea acuosa y vómitos; la fiebre es rara.</p>
+<h3>Línea de tiempo clínica</h3>
+<div class="flow"><div><b>Ingestión</b>agua o alimentos</div><div><b>Colonización</b>TCP; toxina</div><div><b>Incubación</b>2–3 días (puede ser &lt;12 h)</div><div><b>Inicio abrupto</b>diarrea acuosa y vómitos</div><div><b>Heces en agua de arroz</b>pérdida de hasta 1 L/h</div></div>
+<h3>Deshidratación → shock hipovolémico</h3>
+<div class="flow red"><div><b>Hipersecreción</b>agua, Na⁺, K⁺, HCO₃⁻</div><div><b>Deshidratación</b>sed, calambres, debilidad</div><div><b>Hipovolemia</b>↓ retorno venoso, ↓ gasto cardiaco</div><div><b>Hipoperfusión</b>posible insuficiencia renal</div><div><b>Shock</b>acidosis, hipopotasemia, arritmias</div></div>
+<table><tr><th>Diarrea leve (toxina ausente o no-O1)</th><th>Cólera grave (toxigénico O1/O139)</th></tr><tr><td>Autolimitada, volumen moderado</td><td>Pérdida masiva; riesgo de shock</td></tr></table>
+<svg viewBox="0 0 640 110" role="img" aria-label="Heces en agua de arroz"><rect x="220" y="40" width="200" height="55" rx="10" fill="#eef3f4" stroke="#9ab"/><circle cx="260" cy="75" r="3" fill="#fff"/><circle cx="330" cy="62" r="4" fill="#fff"/><circle cx="380" cy="80" r="3" fill="#fff"/><text x="170" y="22" font-size="13">Heces en «agua de arroz»: líquido turbio, incoloro, con moco</text></svg>
+<h3>Acidosis metabólica e hipopotasemia</h3>
+<div class="flow red"><div><b>Pérdida fecal de HCO₃⁻</b>heces ricas en bicarbonato</div><div><b>↓ bicarbonato sérico</b>acidosis metabólica</div><div><b>Pérdida fecal de K⁺</b>hipopotasemia</div><div><b>Debilidad y calambres</b>efecto neuromuscular</div><div><b>Arritmias</b>efecto cardiaco [ampliación]</div></div>
+<table><tr><th>Manifestación</th><th>Mecanismo</th><th>Consecuencia</th></tr>
+<tr><td>Heces en agua de arroz</td><td>Secreción masiva de líquido; heces incoloras, inodoras, sin proteínas, con moco (Murray)</td><td>Pérdida de volumen</td></tr>
+<tr><td>Calambres musculares</td><td>Pérdida de líquido y electrolitos</td><td>Dolor muscular</td></tr>
+<tr><td>Acidosis metabólica</td><td>Pérdida de bicarbonato en las heces</td><td>Descenso del bicarbonato sérico</td></tr>
+<tr><td>Hipopotasemia</td><td>Pérdida de potasio</td><td>Arritmias <b>[Ampliación]</b>: efecto neuromuscular y cardiaco</td></tr>
+<tr><td>Shock hipovolémico</td><td>Hasta 1 L/hora de pérdida en el pico</td><td>↓ retorno venoso → ↓ gasto cardiaco → hipoperfusión → posible insuficiencia renal</td></tr></table>
+<div class="box warn"><b>Mortalidad (Murray):</b> hasta 70 % sin tratamiento; &lt;1 % con reposición oportuna de líquidos y electrolitos. La diapositiva muestra «70 %» y «1 %» sin leyenda completa.</div></section>
+
+<section id="m8"><h2>Módulo 8. Tratamiento</h2>
+<div class="box warn"><b>La rehidratación y reposición de electrolitos salva la vida.</b> Los antibióticos son de valor secundario y no sustituyen la corrección de la pérdida de líquidos.</div>
+<table><tr><th>Intervención</th><th>Objetivo</th><th>Importancia</th></tr>
+<tr><td>Líquidos</td><td>Corregir déficit de volumen y prevenir shock</td><td>Prioritaria</td></tr>
+<tr><td>Electrolitos</td><td>Reponer potasio, bicarbonato, sodio</td><td>Prioritaria</td></tr>
+<tr><td>Antibiótico</td><td>Eliminar el organismo; reduce toxina y síntomas (Murray)</td><td>Complemento</td></tr></table>
+<p>Murray: azitromicina dosis única como elección; doxiciclina o ciprofloxacino como alternativas si hay actividad in vitro. Las dosis de las diapositivas son rótulos de imagen, no pautas individualizadas.</p><div class="flow"><div><b>Evaluar deshidratación</b>signos de hipovolemia</div><div><b>Reponer líquidos y electrolitos</b>prioridad que salva la vida</div><div><b>Vigilar y corregir pérdidas</b>seguir las pérdidas en curso</div><div><b>Considerar antibiótico</b>según contexto clínico</div></div>
+<details><summary>Por qué la rehidratación es lo primero</summary>La toxina ya produjo hipersecreción: la amenaza inmediata es la pérdida de volumen, no la bacteria. Reponer agua y electrolitos previene hipovolemia, shock y complicaciones renales. Es corregir las consecuencias fisiológicas, mientras que el antibiótico actúa sobre la infección.</details>
+<details><summary>Corrección electrolítica</summary>Se pierden sodio, potasio y bicarbonato; reponerlos corrige la acidosis metabólica y la hipopotasemia. Evita arritmias [ampliación].</details>
+</section>
+
+<section id="m9"><h2>Módulo 9. Diagnóstico de laboratorio</h2>
+<ul><li>Microscopía: presuntiva al inicio; pierde utilidad al diluirse los bacilos.</li><li>Inmunoanálisis: toxina o LPS O1/O139.</li><li>Amplificación de ácidos nucleicos: paneles multiplex.</li><li>Cultivo: agar TCBS selectivo y caldo de peptona alcalina (pH 8,6); identificación bioquímica y serotipificación.</li></ul><details><summary>Qué aporta cada técnica (según las diapositivas y Murray)</summary><b>Microscopía:</b> orienta; los bacilos curvos son poco útiles en heces tardías. <b>Inmunoanálisis:</b> detecta antígenos, entre ellos LPS O1 y O139. <b>Amplificación de ácidos nucleicos:</b> detecta genes de virulencia. <b>Cultivo:</b> medios selectivos como TCBS (mostrado en la diapositiva) y agua peptonada; la identificación confirma especie y serogrupo.</details>
+<p class="box warn">No se incluyen tiempos de incubación, concentraciones ni protocolos porque las fuentes no los detallan lo suficiente.</p>
+</section>
+
+<section id="m10"><h2>Módulo 10. Repaso — tarjetas</h2><div id="cards"></div></section>
+
+<section id="banco"><h2>Banco de preguntas (retroalimentación inmediata)</h2><div id="qb"></div></section>
+<section id="simulacro"><h2>Simulacro de examen</h2><div id="qe"></div></section>
+</main>
+<script>
+/* ===== Barra de progreso de lectura ===== */
+addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('prog').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'});
+
+/* ===== Secuencia por etapas ===== */
+const steps=["1. Ingestión de agua o alimentos contaminados. Se necesita un inóculo alto (&gt;10⁸) si la acidez gástrica es normal.","2. Supervivencia gástrica: <i>Vibrio</i> es sensible al ácido; con aclorhidria bastan 10³–10⁵.","3. Llegada al intestino delgado y movilidad con flagelo polar.","4. Adhesión por TCP y proteínas CEP: evita que el flujo intestinal lo arrastre. Sin adherencia no hay infección.","5. Virulencia: VPI-1 → TCP → CTXφ entra y se integra → ctxA y ctxB.","6. Las 5 subunidades B se unen a GM1 y la parte activa de A entra a la célula.","7. A interactúa con las proteínas G → se activa la adenilato ciclasa → ATP se convierte en AMPc ↑.","8. Hipersecreción de agua y electrolitos: diarrea secretora, no colitis invasiva. Se pierden agua, Na⁺, K⁺ y HCO₃⁻.","9. Deshidratación → hipovolemia → acidosis, hipopotasemia, arritmias → shock hipovolémico y falla renal."];
+let si=0;const sd=document.getElementById('st1');
+steps.forEach(s=>{const d=document.createElement('div');d.className='step';d.innerHTML=s;sd.appendChild(d)});
+function showStep(){[...sd.children].forEach((c,i)=>c.classList.toggle('on',i<si));document.getElementById('n1').disabled=si>=steps.length}
+document.getElementById('n1').onclick=()=>{si++;showStep()};document.getElementById('r1').onclick=()=>{si=0;showStep()};showStep();
+
+/* ===== Flashcards ===== */
+const fcs=[["TCP","Pilus de adhesión; receptor del fago CTXφ. No es la toxina."],["CTXφ","Bacteriófago lisogénico que porta ctxA, ctxB, ace, zot, cep."],["Toxina colérica","AB5: 1 subunidad A y 5 B; las B se unen a GM1."],["ctxA / ctxB","Codifican las subunidades A y B de la toxina."],["GM1","Gangliósido receptor en el epitelio intestinal."],["ZOT","Afloja las uniones estrechas; ↑ permeabilidad."],["ACE","Enterotoxina accesoria; ↑ secreción de líquido."],["Neuraminidasa","Aumenta los sitios GM1 para la toxina."],["Hikojima","Serotipo transicional con antígenos Inaba y Ogawa."],["Mortalidad","Hasta 70 % sin tratamiento; &lt;1 % con reposición oportuna."]];
+const cd=document.getElementById('cards');
+fcs.forEach(([f,b])=>{const c=document.createElement('div');c.className='fc';c.tabIndex=0;c.innerHTML='<div class="front"><b>'+f+'</b></div>';let s=0;
+c.onclick=()=>{s=!s;c.innerHTML=s?'<div class="back">'+b+'</div>':'<div class="front"><b>'+f+'</b></div>'};cd.appendChild(c)});
+
+/* ===== Preguntas: t=tema, a=índice correcto ===== */
+const bank=[
+{t:"Estructura",q:"¿Qué característica morfológica distingue a V. cholerae?",o:["Coco grampositivo en cadenas","Bacilo curvo gramnegativo","Bacilo grampositivo esporulado","Espiroqueta helicoidal"],a:1,e:"Murray lo describe como bacilo curvo gramnegativo, con flagelo polar."},
+{t:"Estructura",q:"Una cepa aislada es O1, serotipo Hikojima. ¿Qué significa?",o:["Tiene cápsula","Expresa antígenos Inaba y Ogawa (estado transicional)","Es biotipo Classical","No produce LPS"],a:1,e:"Hikojima es un estado transicional con ambos antígenos según Murray; serotipo y biotipo son niveles distintos."},
+{t:"Estructura",q:"¿Qué afirmación sobre la cápsula es correcta?",o:["Todas las cepas O1 la tienen","V. cholerae O1 no produce cápsula; cepas no-O1 pueden producirla","Solo O139 no la tiene","La cápsula codifica la toxina"],a:1,e:"Según Murray, la ausencia de cápsula en O1 explica que no se disemine fuera del intestino."},
+{t:"Virulencia",q:"¿Por qué TCP es crucial para CTXφ?",o:["Es su fuente de energía","Es su receptor en la superficie bacteriana","Lo destruye","Codifica ctxA"],a:1,e:"CTXφ usa TCP como receptor para entrar e integrarse en el genoma."},
+{t:"Virulencia",q:"¿Qué genes codifican las subunidades de la toxina colérica?",o:["ace y zot","tcp y cep","ctxA y ctxB","VPI-1 y O1"],a:2,e:"ctxA codifica la subunidad A y ctxB la B, en el fago CTXφ."},
+{t:"Virulencia",q:"¿Qué subunidad de la toxina se une a GM1 y qué hace la otra?",o:["A se une; B hidroliza","B (anillo de 5) se une; A activa la vía de proteína G","Ambas se unen a ZOT","B activa la adenilato ciclasa directamente"],a:1,e:"Las B reconocen GM1; la porción activa de A se internaliza e interactúa con proteínas G."},
+{t:"Virulencia",q:"¿Qué ocurre intracelularmente tras la acción de la toxina?",o:["↓ AMPc","Adenilato ciclasa activada: ATP → AMPc ↑ e hipersecreción","Se destruye el epitelio","Se bloquea la síntesis de proteínas"],a:1,e:"Es diarrea secretora, no invasiva."},
+{t:"Virulencia",q:"¿Qué hace la neuraminidasa?",o:["Afloja uniones estrechas","Aumenta los sitios GM1 para la toxina","Es el receptor del fago","Neutraliza el ácido gástrico"],a:1,e:"Modifica la superficie celular para aumentar los sitios de unión de GM1."},
+{t:"Clínica",q:"Un viajero presenta diarrea acuosa abrupta, vómitos, sin fiebre, heces blanquecinas con moco, pulso débil. ¿Qué intervención es prioritaria?",o:["Solo antibiótico","Reposición de líquidos y electrolitos","Antidiarreico","Cirugía"],a:1,e:"La rehidratación salva la vida; el antibiótico es secundario."},
+{t:"Clínica",q:"¿Cuál es el origen de la acidosis metabólica en el cólera?",o:["Producción de lactato bacteriano","Pérdida de bicarbonato en las heces","Retención renal de ácidos por la toxina","Vómitos de ácido gástrico"],a:1,e:"Murray la relaciona con la pérdida de bicarbonato."},
+{t:"Epidemiología",q:"¿Por qué la transmisión directa entre personas es poco frecuente?",o:["La bacteria muere al instante en la piel","Se requiere un inóculo alto (&gt;10⁸) con acidez gástrica normal","Solo viaja en mariscos","No se elimina en heces"],a:1,e:"Por eso se propaga sobre todo por agua y alimentos contaminados."},
+{t:"Tratamiento",q:"¿Qué antibiótico es de elección según Murray?",o:["Azitromicina en dosis única","Penicilina","Ceftriaxona sola","Ninguno, nunca"],a:0,e:"Doxiciclina o ciprofloxacino son alternativas si hay actividad in vitro."}];
+const exam=[
+{t:"Estructura",q:"¿Qué componente del LPS es el antígeno somático base de los serogrupos?",o:["Lípido A","Núcleo polisacárido","Polisacárido O","Flagelina"],a:2,e:"El lípido A es la endotoxina; el polisacárido O define el serogrupo."},
+{t:"Virulencia",q:"¿Qué función cumple ZOT?",o:["Activa adenilato ciclasa","Afloja uniones estrechas y aumenta la permeabilidad","Es receptor de CTXφ","Degrada GM1"],a:1,e:"ZOT actúa sobre la zonula occludens; ACE aumenta la secreción."},
+{t:"Virulencia",q:"Un paciente con aclorhidria se infecta con pocas bacterias. ¿Por qué?",o:["Mayor producción de TCP","Menor barrera ácida: llegan más bacterias al intestino","Más receptores GM1","Cápsula adquirida"],a:1,e:"Dosis de 10³–10⁵ frente a &gt;10⁸ con acidez normal."},
+{t:"Clínica",q:"¿Qué explica la hipopotasemia con arritmias en el cólera?",o:["Ingreso de K⁺ a las células por vómitos","Pérdida fecal de K⁺ con efecto neuromuscular y cardiaco","Hemólisis","Insulina"],a:1,e:"Murray la asocia con pérdida de potasio; la arritmia es consecuencia [ampliación]."},
+{t:"Clínica",q:"¿Cuál es la mortalidad descrita por Murray sin tratamiento y con reposición oportuna?",o:["Hasta 70 % y &lt;1 %","1 % y 70 %","20 % y 10 %","Siempre &lt;1 %"],a:0,e:"El pronóstico cambia radicalmente con la rehidratación temprana."},
+{t:"Epidemiología",q:"¿Qué biotipo causó la séptima pandemia?",o:["Classical","El Tor","Hikojima","Inaba"],a:1,e:"Classical causó la sexta; El Tor llegó a Perú en 1991."}];
+
+/* ===== Motor de cuestionarios =====
+   mode "bank": retroalimentación inmediata. mode "exam": una pregunta por pantalla, respuestas ocultas hasta finalizar. */
+function Quiz(id,data,mode){
+ const root=document.getElementById(id);let i=0,ans=Array(data.length).fill(null),done=false;
+ function render(){
+  if(done){return result()}
+  const d=data[i];
+  let h='<div class="bar"><i style="width:'+(ans.filter(x=>x!==null).length/data.length*100)+'%"></i></div><p>Pregunta '+(i+1)+' de '+data.length+' · respondidas: '+ans.filter(x=>x!==null).length+'</p><p><b>'+d.q+'</b></p>';
+  d.o.forEach((o,k)=>{let c='opt';if(mode==='bank'&&ans[i]!==null){if(k===d.a)c+=' good';else if(k===ans[i])c+=' bad'}else if(ans[i]===k)c+=' sel';
+   h+='<button class="'+c+'" data-k="'+k+'">'+'ABCD'[k]+'. '+o+'</button>'});
+  if(mode==='bank'&&ans[i]!==null)h+='<div class="fb"><b>'+(ans[i]===d.a?'Correcto.':'Incorrecto.')+'</b> '+d.e+'</div>';
+  h+='<div><button class="alt" id="'+id+'p"'+(i?'':' disabled')+'>Anterior</button><button id="'+id+'n">'+(i===data.length-1?'Finalizar':'Siguiente')+'</button><button class="alt" id="'+id+'r">Reiniciar</button></div>';
+  root.innerHTML=h;
+  root.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(mode==='bank'&&ans[i]!==null)return;ans[i]=+b.dataset.k;render()});
+  document.getElementById(id+'p').onclick=()=>{i--;render()};
+  document.getElementById(id+'n').onclick=()=>{if(i===data.length-1){if(mode==='exam'&&ans.includes(null)&&!confirm('Hay preguntas sin responder. ¿Finalizar?'))return;done=true}else i++;render()};
+  document.getElementById(id+'r').onclick=()=>{i=0;ans=Array(data.length).fill(null);done=false;render()};
+ }
+ function result(){
+  let ok=0,err={};data.forEach((d,k)=>{if(ans[k]===d.a)ok++;else err[d.t]=(err[d.t]||0)+1});
+  let h='<h3>Resultado: '+ok+' / '+data.length+(mode==='exam'?' (nota sobre '+data.length+')':'')+'</h3>';
+  h+='<p>Temas con errores: '+(Object.keys(err).length?Object.entries(err).map(e=>e[0]+' ('+e[1]+')').join(', '):'ninguno')+'</p>';
+  data.forEach((d,k)=>{h+='<details><summary>'+(k+1)+'. '+(ans[k]===d.a?'✔ ':'✘ ')+d.q+'</summary>Correcta: <b>'+'ABCD'[d.a]+'. '+d.o[d.a]+'</b><br>Tu respuesta: '+(ans[k]===null?'sin responder':'ABCD'[ans[k]])+'<br>'+d.e+'</details>'});
+  h+='<button id="'+id+'r">Repetir</button>';root.innerHTML=h;
+  document.getElementById(id+'r').onclick=()=>{i=0;ans=Array(data.length).fill(null);done=false;render()};
+ }
+ render();
+}
+/* ===== Preguntas adicionales (completan 40 y 20) ===== */
+const Q=(t,q,o,a,e)=>({t,q,o,a,e});
+bank.push(
+Q("Estructura","¿Qué función cumple el flagelo polar?",["Adherirse a GM1","Dar motilidad","Producir toxina","Resistir el ácido gástrico"],1,"Murray: los flagelos polares son importantes para la motilidad."),
+Q("Estructura","¿Cuál enunciado distingue correctamente serogrupo, serotipo y biotipo?",["Serotipo y serogrupo son sinónimos","El serogrupo depende del antígeno O; serotipo (Inaba, Ogawa, Hikojima) y biotipo (Classical, El Tor) subdividen O1","El biotipo define el antígeno O","Los serotipos solo existen en O139"],1,"Son tres niveles distintos de clasificación."),
+Q("Estructura","¿Cuál es la relación de V. cholerae con el NaCl según Murray?",["Exige 10 % de NaCl","No lo necesita en absoluto","Crece en la mayoría de medios sin sal añadida, a diferencia de otras especies halófilas","Solo crece en agua dulce"],2,"Todas las especies de Vibrio requieren NaCl, pero V. cholerae no necesita suplemento en la mayoría de medios."),
+Q("Estructura","¿Qué parte del LPS tiene actividad endotóxica?",["Lípido A","Polisacárido O","Núcleo polisacárido","Pilus"],0,"El lípido A es la endotoxina; la toxina colérica es una exotoxina proteica distinta."),
+Q("Estructura","¿Qué dice Murray sobre el genoma de V. cholerae?",["Un cromosoma lineal","Dos cromosomas circulares con genes esenciales","Solo plásmidos","ADN integrado únicamente por fagos"],1,"También pueden hallarse plásmidos en Vibrio."),
+Q("Virulencia","¿Qué aporta la isla VPI-1?",["Los genes ctxA y ctxB","Los genes del TCP","El LPS","La cápsula"],1,"VPI-1 incluye tcp; ctxA/ctxB vienen del fago CTXφ."),
+Q("Virulencia","¿Cuál es el orden de adquisición de la virulencia?",["CTXφ → VPI-1 → TCP","VPI-1/TCP → entrada de CTXφ → integración → ctxA/ctxB → toxina","ctxA → TCP → VPI-1","Toxina → fago → TCP"],1,"TCP debe existir antes porque es el receptor del fago."),
+Q("Virulencia","¿Cuál afirmación sobre TCP es correcta?",["Es la toxina que eleva el AMPc","Es un pilus de adhesión y receptor del fago","Es un gangliósido del hospedador","Es la subunidad B"],1,"No confundir con la toxina colérica."),
+Q("Virulencia","¿Por qué se llama AB5 a la toxina colérica?",["Tiene 5 subunidades A y una B","Tiene una subunidad A y un anillo de cinco B idénticas","Tiene cinco genes ctx","Une cinco receptores"],1,"Murray: un anillo de cinco subunidades B idénticas."),
+Q("Virulencia","¿Qué es GM1?",["Una adhesina bacteriana","Gangliósido receptor en el epitelio intestinal","Un gen del fago","Una enzima de V. cholerae"],1,"Es el receptor del hospedador para las subunidades B."),
+Q("Virulencia","Una cepa O1 sin gen de toxina colérica, ¿puede causar diarrea?",["No, es imposible","Sí, por ACE y ZOT","Solo por LPS","Solo si tiene cápsula"],1,"Murray: ACE aumenta la secreción y ZOT afloja las uniones estrechas."),
+Q("Virulencia","¿Cuál es la función de las proteínas CEP según Murray?",["Receptor del fago","Quimiotaxis y factor adhesina","Afloja uniones estrechas","Activa la proteína G"],1,"Las cepas no adherentes no establecen infección."),
+Q("Virulencia","¿Por qué la adherencia es indispensable aunque haya diarrea profusa?",["Para producir cápsula","Porque la pérdida de líquido arrastraría al microorganismo","Para evitar el LPS","Para entrar a la célula"],1,"Murray: la gran pérdida de fluido normalmente eliminaría los organismos del tubo digestivo."),
+Q("Virulencia","¿Por qué O139 causa una enfermedad similar a O1?",["Tiene cápsula","Posee el mismo complejo de virulencia (adherencia y toxina colérica)","Es un biotipo de El Tor","Produce hemolisina Kanagawa"],1,"Otros serogrupos no-O1 carecen de ese complejo."),
+Q("Clínica","¿Cuál es la incubación media del cólera según Murray?",["2–3 días (puede ser menor de 12 horas)","7–10 días","30 minutos siempre","3 semanas"],0,"Inicio abrupto de diarrea acuosa y vómitos."),
+Q("Clínica","En el cólera, la fiebre:",["Es siempre alta","Es rara y puede indicar infección secundaria","Define el diagnóstico","Es obligatoria"],1,"Según Murray."),
+Q("Clínica","¿Cómo son las heces «en agua de arroz»?",["Sanguinolentas y fétidas","Incoloras, inodoras, sin proteínas y con moco","Grasas y flotantes","Negras"],1,"Reflejan secreción masiva de líquido con poco material fecal."),
+Q("Clínica","¿Qué secuencia lleva de la pérdida de volumen al shock?",["↑ retorno venoso → ↑ gasto","↓ volumen → ↓ retorno venoso → ↓ gasto cardiaco → hipoperfusión","↑ AMPc → vasodilatación directa","Fiebre → sepsis"],1,"Ampliación fisiológica: la hipoperfusión puede producir insuficiencia renal."),
+Q("Clínica","¿Por qué el cólera clásico no es una colitis invasiva?",["Porque hay sangre abundante","Porque la toxina produce hipersecreción sin destrucción profunda del epitelio","Porque la bacteria invade submucosa","Porque no hay deshidratación"],1,"Es diarrea secretora mediada por AMPc."),
+Q("Clínica","¿Qué cuadro producen las cepas no-O1 (Murray)?",["Cólera grave","Diarrea acuosa leve; a veces infecciones extraintestinales, sobre todo con hepatopatía","Ninguna enfermedad","Solo heridas por mariscos"],1,"Generalmente no producen toxina colérica."),
+Q("Clínica","Paciente con cólera presenta bicarbonato sérico bajo y respiración profunda. ¿Qué alteración explica?",["Alcalosis por vómitos","Acidosis metabólica por pérdida fecal de bicarbonato","Hipernatremia","Acidosis respiratoria primaria"],1,"La respiración profunda es compensación [ampliación]."),
+Q("Clínica","¿Cuál es el origen de la posible insuficiencia renal?",["Invasión del riñón por la bacteria","Hipoperfusión por hipovolemia grave [ampliación]","Efecto directo del LPS en todos","Hiperpotasemia"],1,"Murray la lista entre las complicaciones; el mecanismo es una explicación complementaria."),
+Q("Epidemiología","¿Qué biotipo se asocia con la sexta pandemia y cuál con la séptima?",["El Tor, luego Classical","Classical, luego El Tor","Ambos con Classical","Inaba, luego Ogawa"],1,"Siete pandemias desde 1817 según Murray."),
+Q("Epidemiología","¿Cuándo llegó la cepa pandémica a Perú según Murray?",["1817","1961","1991","2010"],2,"Luego se extendió por Sudamérica y Centroamérica."),
+Q("Epidemiología","¿Qué ocurre con la hiperinfectividad de las bacterias recién eliminadas?",["Dura meses","Se pierde en unas 24 horas","Es nula","Solo existe en O139"],1,"Son 10–100 veces más infecciosas que las ambientales."),
+Q("Epidemiología","¿Cuál es el reservorio descrito?",["Solo mamíferos marinos","Ambientes estuarinos y marinos; humanos asintomáticos en zonas endémicas","Solo el suelo","Aire"],1,"Murray lo señala así."),
+Q("Epidemiología","Sobre las cifras: Murray estima 3 millones de casos y 100 000 muertes; la diapositiva indica 3–5 millones y 120 000. ¿Cómo se interpretan?",["Como estadística actual de 2026","Como estimaciones de cada fuente, no mezcladas ni actuales","Como cifras exactas de Perú","Se promedian"],1,"Son cifras de fuente y contexto."),
+Q("Tratamiento","Respecto a los antibióticos en el cólera:",["Sustituyen a la rehidratación","Son de valor secundario; pueden reducir toxina y síntomas","Están contraindicados","Se usan antes que los líquidos"],1,"La reposición de líquidos y electrolitos es lo prioritario.")
+);
+exam.push(
+Q("Estructura","¿Qué combinación describe la fisiología de V. cholerae?",["Anaerobio estricto, oxidasa negativa","Anaerobio facultativo, fermentador, oxidasa positiva","Aerobio estricto, no fermentador","Microaerófilo, catalasa negativa"],1,"Es un bacilo curvo gramnegativo móvil."),
+Q("Estructura","¿Qué serogrupos producen toxina colérica y causan epidemias?",["Todos los 200","O1 y O139","Solo Inaba","Solo no-O1"],1,"Otras cepas generalmente no producen toxina."),
+Q("Estructura","¿Qué se sabe del pH y el ácido gástrico?",["Tolera pH 6,5–9 pero es sensible al ácido gástrico","Resiste pH 1","Solo vive a pH 4","Es indiferente al pH"],0,"Por eso se necesita un inóculo alto con acidez normal."),
+Q("Estructura","Murray indica un rango de temperatura de crecimiento de Vibrio de:",["14 a 40 °C","0 a 10 °C","50 a 70 °C","Solo 37 °C"],0,"Crece en medios simples con amplio rango térmico."),
+Q("Virulencia","Tras entrar a la bacteria, el genoma de CTXφ:",["Se degrada","Se integra al genoma de V. cholerae","Forma un tercer cromosoma","Sale en 24 horas"],1,"Es un fago lisogénico."),
+Q("Virulencia","¿Cuál es el orden molecular correcto?",["Toxina → GM1 → fago","Subunidades B a GM1 → entrada de A → proteínas G → adenilato ciclasa → AMPc ↑","AMPc → GM1 → toxina","Proteína G → toxina → GM1"],1,"Secuencia de Murray."),
+Q("Virulencia","¿Qué hace la subunidad A tras internalizarse?",["Se une a GM1","Interactúa con proteínas G que controlan la adenilato ciclasa","Degrada el LPS","Produce TCP"],1,"Las subunidades B son las que reconocen GM1."),
+Q("Virulencia","¿Qué gen está relacionado con las proteínas de quimiotaxis?",["ace","zot","cep","ctxB"],2,"ace = enterotoxina accesoria; zot = zonula occludens."),
+Q("Virulencia","¿Qué efecto tiene ZOT sobre el intestino?",["Activa Gs","Afloja las uniones estrechas y aumenta la permeabilidad","Une GM1","Crea cápsula"],1,"ACE, en cambio, aumenta la secreción."),
+Q("Clínica","Un hombre de 57 años vuelve de Ecuador con diarrea acuosa de 2 días, deshidratación, acidosis e hipopotasemia. ¿Qué es lo prioritario?",["Reposición de líquidos y electrolitos","Solo loperamida","Corticoides","Cirugía"],0,"Murray: la reposición corrige la pérdida que amenaza la vida."),
+Q("Clínica","Un paciente tiene calambres, debilidad y arritmia tras diarrea profusa. ¿Qué factor contribuye?",["Hiperpotasemia","Hipopotasemia por pérdida fecal de potasio","Hipercalcemia","Alcalosis"],1,"El efecto sobre el corazón es ampliación fisiológica."),
+Q("Clínica","¿Qué hallazgo NO es típico del cólera?",["Vómitos","Heces en agua de arroz","Fiebre alta persistente con sangre en heces","Calambres"],2,"La fiebre es rara y no es una disentería invasiva."),
+Q("Clínica","¿Qué cambia el pronóstico de hasta 70 % a menos de 1 %?",["Vacuna previa","Reposición oportuna de líquidos y electrolitos","Aislamiento","Antipiréticos"],1,"Según Murray."),
+Q("Tratamiento","La diapositiva muestra «azitromicina 500 mg». ¿Cómo debe interpretarse?",["Como pauta universal","Como rótulo de la imagen, no como recomendación individualizada","Como dosis infantil","Como dosis de ciprofloxacino"],1,"Murray habla de dosis única, sin protocolo universal en estas fuentes.")
+);
+Quiz('qb',bank,'bank');Quiz('qe',exam,'exam');
+</script></body></html>

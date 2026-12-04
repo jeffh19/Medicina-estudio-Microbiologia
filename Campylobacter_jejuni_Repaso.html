@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Campylobacter jejuni – Repaso</title>
+<style>
+:root{--bg:#f2f6f7;--ink:#14303a;--teal:#0f6b73;--tl:#d8ebec;--amb:#b8741a;--al:#fbf0dc;--red:#a23b3b;--ok:#2e7d4f;--ln:#c5d4d8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Georgia,serif}
+h1,h2,h3,nav,button,th,.tag{font-family:"Segoe UI",Arial,sans-serif}
+#bar{position:fixed;top:0;left:0;height:4px;background:var(--amb);width:0;z-index:20}
+nav{position:sticky;top:0;background:var(--ink);z-index:10;display:flex;gap:2px;overflow-x:auto;padding:6px 8px;margin-top:0}
+nav a{color:#cfe3e6;text-decoration:none;font-size:13px;padding:6px 10px;white-space:nowrap;border-radius:4px}
+nav a:hover,nav a:focus{background:var(--teal);color:#fff}
+header{padding:36px 20px 20px;max-width:940px;margin:auto}
+h1{font-size:2.1rem;margin:0 0 6px}h1 i{color:var(--teal)}
+main{max-width:940px;margin:auto;padding:0 16px 80px}
+section{background:#fff;border:1px solid var(--ln);border-radius:6px;padding:8px 22px 20px;margin:22px 0}
+h2{color:var(--teal);border-bottom:2px solid var(--tl);padding-bottom:6px;font-size:1.4rem}
+h3{font-size:1.05rem;margin:18px 0 4px}
+.src{font-size:12px;color:#5b7279;font-family:"Segoe UI",sans-serif}
+.key{background:var(--al);border-left:4px solid var(--amb);padding:10px 14px;margin:12px 0;border-radius:0 4px 4px 0}
+.diff{background:#f9e9e9;border-left:4px solid var(--red);padding:10px 14px;margin:12px 0}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14.5px;margin:10px 0}
+th{background:var(--teal);color:#fff;text-align:left;padding:7px 9px}td{border:1px solid var(--ln);padding:6px 9px;vertical-align:top}
+tr:nth-child(even) td{background:#f6fafa}
+details{border:1px solid var(--ln);border-radius:4px;margin:8px 0;background:#fbfdfd}
+summary{cursor:pointer;padding:8px 12px;font-family:"Segoe UI",Arial,sans-serif;font-weight:600;color:var(--ink)}
+details>div{padding:2px 14px 10px}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:stretch;margin:12px 0;font:13.5px/1.35 "Segoe UI",Arial,sans-serif}
+.flow div{background:var(--tl);border:1px solid var(--teal);border-radius:5px;padding:7px 10px;flex:1 1 120px;text-align:center}
+.flow div.x{background:var(--al);border-color:var(--amb)}.flow b{display:block}
+.flow span.ar{align-self:center;color:var(--teal);font-weight:bold}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.fc{min-height:130px;border:1px solid var(--teal);border-radius:6px;background:#fff;padding:12px;cursor:pointer;font-size:15px;display:flex;align-items:center;text-align:left;font-family:inherit;color:inherit;width:100%}
+.fc.on{background:var(--teal);color:#fff}
+button.b,.opt{font:600 14px "Segoe UI",Arial,sans-serif}
+button.b{background:var(--teal);color:#fff;border:0;border-radius:4px;padding:9px 16px;cursor:pointer;margin:3px 4px 3px 0}
+button.b.s{background:#fff;color:var(--teal);border:1px solid var(--teal)}button.b:disabled{opacity:.4}
+.opt{display:block;width:100%;text-align:left;background:#fff;border:1px solid var(--ln);border-radius:4px;padding:9px 12px;margin:6px 0;cursor:pointer;color:var(--ink)}
+.opt.sel{border-color:var(--teal);background:var(--tl)}.opt.ok{background:#dff1e5;border-color:var(--ok)}.opt.bad{background:#f6dcdc;border-color:var(--red)}
+.stp{font:13px "Segoe UI",Arial,sans-serif;background:var(--tl);border:1px solid var(--teal);border-radius:5px;padding:7px 10px;cursor:pointer;color:var(--ink)}.stp.on{background:var(--al);border-color:var(--amb)}.fb{background:var(--bg);border-radius:4px;padding:8px 12px;margin-top:8px;font-size:15px}
+.tag{font-size:12px;background:var(--tl);padding:2px 8px;border-radius:10px;margin-right:4px}
+select{padding:6px;font-size:14px}
+#top{position:fixed;right:14px;bottom:14px;z-index:10}
+:focus-visible{outline:3px solid var(--amb)}
+@media print{nav,#top,#bar,.noprint{display:none}details{display:block}details>*{display:block}section{border:0}}
+</style></head><body>
+<div id="bar"></div>
+<nav id="nav"><a href="#m1">1 Especies</a><a href="#m2">2 Estructura</a><a href="#m3">3 Patogenia</a><a href="#m4">4 Virulencia</a><a href="#m5">5 Epidemiología</a><a href="#m6">6 Transmisión</a><a href="#m7">7 Clínica</a><a href="#m8">8 Tratamiento</a><a href="#rep">Tarjetas</a><a href="#banco">Banco</a><a href="#sim">Simulacro</a></nav>
+<header><h1><i>Campylobacter jejuni</i>: repaso de Microbiología Médica</h1>
+<div class="src">Fuente principal: Murray, Bacteriology, cap. 27 (pp. 270–272). Complementaria: diapositivas 26–30. Donde difieren, se indica. <button class="b s noprint" onclick="window.print()">Imprimir</button></div></header>
+<main>
+
+<section id="m1"><h2>1. Identificación y especies</h2>
+<p><i>Campylobacter</i> (Campylobacteraceae) agrupa bacilos pequeños, Gram negativos, curvos y móviles. Hay más de 50 especies y subespecies, pero solo cuatro son patógenos humanos frecuentes. Es la causa más común de gastroenteritis bacteriana en países desarrollados y en desarrollo; <i>C. jejuni</i> causa la mayoría de los casos <span class="src">(Murray p. 270)</span>.</p>
+<div class="tw"><table><tr><th>Especie</th><th>Reservorio</th><th>Enfermedad</th></tr>
+<tr><td><i>C. jejuni</i></td><td>Aves de corral, ganado, ovejas</td><td>Gastroenteritis; Guillain-Barré; artritis reactiva</td></tr>
+<tr><td><i>C. coli</i></td><td>Cerdos, aves, ovejas</td><td>Gastroenteritis (más en países en desarrollo)</td></tr>
+<tr><td><i>C. fetus</i></td><td>Ganado, ovejas</td><td>Infecciones sistémicas: septicemia, tromboflebitis séptica, endocarditis, meningoencefalitis</td></tr>
+<tr><td><i>C. upsaliensis</i></td><td>Perros, gatos</td><td>Gastroenteritis; también asociada a Guillain-Barré</td></tr></table></div>
+<div class="key"><b>Lo primero que debes reconocer:</b> bacilo curvo Gram negativo en «S» o ala de gaviota, microaerófilo, crece a 42 °C, de origen avícola, con diarrea inflamatoria (a veces sanguinolenta) y riesgo de Guillain-Barré (O:19) y artritis reactiva (HLA-B27).</div></section>
+
+<section id="m2"><h2>2. Fisiología y estructura <small>(prioridad alta)</small></h2>
+<h3>A. Morfología</h3>
+<p>Bacilo Gram negativo de 0,2–0,5 µm de ancho y 0,5–5 µm de largo, curvo («coma», «S»). En cultivos viejos adopta forma cocoide. Es móvil; las diapositivas indican un flagelo polar con movimiento «en sacacorchos» (Murray solo indica que es móvil). Es tan delgado que se ve mal con la tinción de Gram habitual.</p>
+<svg viewBox="0 0 640 210" role="img" aria-label="Esquema de C. jejuni" style="width:100%;background:#f6fafa;border:1px solid var(--ln);border-radius:6px">
+<path d="M130 130 Q230 40 330 110 T520 100" fill="none" stroke="#c9a766" stroke-width="44" stroke-linecap="round" opacity=".55"/>
+<path d="M130 130 Q230 40 330 110 T520 100" fill="none" stroke="#0f6b73" stroke-width="30" stroke-linecap="round"/>
+<path d="M130 130 Q230 40 330 110 T520 100" fill="none" stroke="#d8ebec" stroke-width="20" stroke-linecap="round"/>
+<path d="M112 135 Q70 170 90 190 T40 180" fill="none" stroke="#a23b3b" stroke-width="3"/>
+<g font-family="Segoe UI,Arial" font-size="13" fill="#14303a"><text x="20" y="165">Flagelo polar</text>
+<text x="190" y="22">Cápsula polisacárida (virulencia, diana vacunal)</text><line x1="260" y1="26" x2="262" y2="62" stroke="#14303a"/>
+<text x="330" y="190">Membrana externa con LOS (no LPS)</text><line x1="400" y1="176" x2="400" y2="125" stroke="#14303a"/>
+<text x="250" y="105" font-size="12">citoplasma + pared Gram negativa</text></g></svg>
+<h3>B. Fisiología</h3>
+<div class="tw"><table><tr><th>Parámetro</th><th>Valor</th></tr>
+<tr><td>Oxígeno</td><td>5–7 % (microaerófilo)</td></tr><tr><td>CO₂</td><td>5–10 %</td></tr>
+<tr><td>Temperatura</td><td>42 °C (termófilo; se usa para aislarlo)</td></tr>
+<tr><td>Carbohidratos</td><td>No los fermenta ni oxida</td></tr>
+<tr><td>Filtración</td><td>Atraviesa filtros de 0,45 µm (no se usa de rutina)</td></tr>
+<tr><td>Medios</td><td>Selectivos con sangre o carbón; crecimiento lento (≥ 48 h); Skirrow/CCDA según diapositivas</td></tr></table></div>
+<div class="diff"><b>Diferencia entre fuentes:</b> la diapositiva 27 dice que a 37 °C «no crece»; la diapositiva 30 dice que prolifera bien a 37 °C. Murray: <i>C. jejuni</i> crece <b>mejor</b> a 42 °C que a 37 °C. Respuesta de examen: 42 °C es la temperatura de aislamiento selectivo y a 37 °C crece peor.</div>
+<h3>C. Envoltura</h3>
+<div class="tw"><table><tr><th>Estructura</th><th>Composición</th><th>Función</th><th>Importancia patogénica</th></tr>
+<tr><td>Pared Gram negativa</td><td>Membrana interna, peptidoglucano fino, membrana externa</td><td>Barrera y soporte</td><td>Base de la estructura que porta LOS</td></tr>
+<tr><td>Cápsula</td><td>Polisacáridos (≈ 50 serotipos capsulares de <i>C. jejuni</i>)</td><td>Cubierta externa</td><td>Contribuye a la virulencia; diana de vacunas en desarrollo</td></tr>
+<tr><td>LOS</td><td>Lipooligosacárido en lugar de LPS</td><td>Componente de la superficie</td><td>Reemplaza al LPS; su semejanza con gangliósidos se cree responsable del Guillain-Barré [M]</td></tr>
+<tr><td>Flagelo</td><td>Proteico (diapositivas: único y polar)</td><td>Movilidad en sacacorchos</td><td>Probable aproximación al epitelio; su papel exacto no está definido en Murray</td></tr></table></div>
+<details open><summary>Cómo estas propiedades determinan el aislamiento</summary><div>Solo crece con O₂ reducido (5–7 %) y CO₂ aumentado (5–10 %), y mejor a 42 °C; no fermenta ni oxida carbohidratos, por lo que la bioquímica clásica ayuda poco [M]. Se descubrió filtrando heces para buscar virus: al medir 0,2–0,5 µm atravesó filtros de 0,45 µm [M]. Los medios selectivos llevan sangre o carbón, que eliminan radicales tóxicos de oxígeno, y antibióticos; el medio de Skirrow contiene vancomicina, polimixina B y trimetoprima [M, D]. <i>C. upsaliensis</i> puede quedar inhibida por esos antibióticos y <i>C. fetus</i> no crece a 42 °C [M]. Hábitat: tubo digestivo de aves [D].</div></details>
+<details open><summary>Cadena estructura → factor → mecanismo → clínica</summary><div class="flow"><div><b>Cápsula</b>virulencia; ≈ 50 serotipos [M]</div><span class="ar">▶</span><div class="x"><b>Diana vacunal</b></div><span class="ar">▶</span><div><b>LOS</b>semeja gangliósidos</div><span class="ar">▶</span><div class="x"><b>Reactividad cruzada</b>anticuerpos vs nervio [M: «se cree»]</div><span class="ar">▶</span><div class="x"><b>Guillain-Barré</b></div></div><div>Un solo flagelo polar con movimiento en sacacorchos figura en las diapositivas; Murray solo dice «móvil». Su papel en la invasión no está definido en Murray, y suponer que facilita atravesar la mucosa es una inferencia [C].</div></details>
+<details><summary>Estructuras que tu docente podría preguntarte</summary><div>LOS vs LPS (carece de cadena O repetitiva: dato estándar, no explícito en Murray). Cápsula como diana de vacuna. Tamaño y filtración 0,45 µm. Microaerofilia y 42 °C. Flagelo polar y movimiento en sacacorchos.</div></details></section>
+
+<section id="m3"><h2>3. Patogenia e inmunidad <small>(prioridad alta)</small></h2>
+<div class="flow"><div><b>1 Ingestión</b>pollo, leche, agua</div><span class="ar">▶</span><div><b>2 Ácido gástrico</b>destruye la bacteria</div><span class="ar">▶</span><div><b>3 Yeyuno, íleon, colon</b>colonización</div><span class="ar">▶</span><div><b>4 Invasión</b>inflamación de la mucosa</div><span class="ar">▶</span><div class="x"><b>5 Enteritis</b>diarrea, fiebre, dolor</div><span class="ar">▶</span><div class="x"><b>6 Complicaciones</b>GBS, artritis reactiva</div></div>
+<details open><summary>Etapas 1–2: ingestión y barrera ácida</summary><div>Entra por vía oral. El ácido gástrico mata la bacteria, por lo que una dosis alta (las diapositivas indican que una dosis alta sí enferma; Murray no da una cifra) supera esta barrera. Antiácidos, hipoclorhidria y alimentos que neutralizan el ácido (la leche) reducen la dosis infectante.</div></details>
+<details open><summary>Etapa 3–4: intestino, adhesión e invasión</summary><div>El daño es característico en la mucosa de yeyuno (de ahí «jejuni»), íleon y colon. Se han detectado adhesinas, enzimas citotóxicas y enterotoxinas, pero <b>su papel en la enfermedad sigue mal definido</b>; cepas sin actividad enterotoxigénica son plenamente virulentas. El cuadro inflamatorio es compatible con invasión tisular. No se debe presentar una secuencia molecular definitiva.</div></details>
+<details open><summary>Etapa 5: lesión histopatológica y síntomas</summary><div>Mucosa ulcerada, edematosa y hemorrágica; abscesos de criptas; infiltrado de neutrófilos, mononucleares y eosinófilos en la lámina propria. Úlcera y hemorragia explican la sangre en heces; el infiltrado inflamatorio explica fiebre y dolor; la pérdida de integridad epitelial explica la diarrea.</div></details>
+<details open><summary>Etapa 6: inmunidad</summary><div>En zonas endémicas hay anticuerpos séricos y secretores específicos y la enfermedad es menos grave. En hipogammaglobulinemia la enfermedad es prolongada y grave: la inmunidad humoral es clave.</div></details>
+<details open><summary>Etapa 7: complicaciones inmunológicas</summary><div>
+<b>Guillain-Barré (≈ 1 por 1000 infecciones diagnosticadas):</b>
+<div class="flow"><div>Enteritis por <i>C. jejuni</i> (sobre todo O:19)</div><span class="ar">▶</span><div>Anticuerpos contra LOS</div><span class="ar">▶</span><div class="x">Mimetismo molecular con gangliósidos</div><span class="ar">▶</span><div>Reacción cruzada con nervio periférico</div><span class="ar">▶</span><div class="x">Debilidad simétrica ascendente, arreflexia</div></div>
+Murray dice que se «cree» que la patogenia es la reactividad cruzante LOS–gangliósidos. La recuperación requiere meses o más. Caso 27.1: mujer de 74 años, 1 semana de diarrea y fiebre, luego disartria, ptosis, debilidad en brazos y piernas, arreflexia y secuelas a los 3 meses. Parestesias, riesgo respiratorio y disfunción vesical son datos clínicos de la diapositiva 29 o conocimiento general, no de Murray.<br>
+<b>Artritis reactiva:</b> dolor e hinchazón de manos, tobillos y rodillas, de 1 semana a varios meses; independiente de la gravedad de la diarrea; más frecuente en HLA-B27. Es inmunomediada, no una infección articular directa (Murray no describe cultivo articular positivo).</div></details>
+<h3>Diagrama general interactivo</h3><p class="noprint">Toca cada paso para ver qué ocurre y por qué importa.</p>
+<div class="flow noprint" id="stps" style="gap:6px">
+<button class="stp" data-t="Ingestión de alimento, leche o agua contaminados. La dosis ingerida influye en el riesgo [M].">1 Ingestión</button>
+<button class="stp" data-t="El ácido gástrico mata la bacteria; si se reduce o neutraliza (p. ej. con leche o antiácidos), una dosis menor basta [M]. Dosis alta sí enferma [D].">2 Ácido gástrico</button>
+<button class="stp" data-t="Daño típico en yeyuno (de ahí jejuni), íleon y colon [M].">3 Yeyuno, íleon, colon</button>
+<button class="stp" data-t="Adhesinas, enzimas citotóxicas y enterotoxinas detectadas, con papel mal definido; la inflamación es compatible con invasión tisular [M].">4 Adhesión e invasión</button>
+<button class="stp" data-t="Úlceras, edema, hemorragia, abscesos de criptas e infiltrado de neutrófilos, mononucleares y eosinófilos [M].">5 Lesión mucosa</button>
+<button class="stp" data-t="Anticuerpos séricos y secretores; en zonas endémicas hay enfermedad menos grave; en hipogammaglobulinemia, prolongada y grave [M].">6 Inmunidad</button>
+<button class="stp" data-t="Guillain-Barré (≈ 1 por 1000, O:19) y artritis reactiva (HLA-B27) [M]; la diapositiva 28 resume ambas como complicaciones inmunológicas.">7 Complicaciones</button></div>
+<div class="fb" id="stx">Selecciona un paso.</div>
+<details open><summary>Guillain-Barré: mecanismo frente a manifestaciones</summary><div>
+<div class="flow"><div>Enteritis por <i>C. jejuni</i> (o <i>C. upsaliensis</i>) [M]</div><span class="ar">▶</span><div>Serotipo O:19 sobre todo [M]</div><span class="ar">▶</span><div>Respuesta inmunitaria contra LOS</div><span class="ar">▶</span><div class="x">LOS semeja gangliósidos: mimetismo y reactividad cruzada [M]</div><span class="ar">▶</span><div class="x">Anticuerpos dañan nervio periférico; [D] desmielinización</div><span class="ar">▶</span><div>Debilidad simétrica en días; recuperación en meses [M]</div></div>
+<div class="tw"><table><tr><th>Mecanismo de lesión</th><th>Manifestaciones clínicas</th></tr><tr><td>Autoanticuerpos por reactividad cruzada, no invasión del nervio</td><td>Debilidad simétrica; reflejos ausentes [M]; hormigueo, dolor, disfunción vesical e intestinal [D]; en el caso 27.1 la sensibilidad al tacto fue normal</td></tr><tr><td>Daño del nervio periférico</td><td>Debilidad facial, ptosis y bulbar en el caso 27.1; compromiso respiratorio es posible por la afectación muscular [C], no descrito en las fuentes</td></tr></table></div>
+Murray plantea el mimetismo como lo que «se cree»: es la explicación aceptada, no un mecanismo demostrado paso a paso.</div></details>
+<details open><summary>Artritis reactiva: mecanismo frente a manifestaciones</summary><div>
+<div class="flow"><div>Enteritis previa</div><span class="ar">▶</span><div class="x">Respuesta inmunitaria, más frecuente con HLA-B27 [M]</div><span class="ar">▶</span><div>Dolor e hinchazón: manos, tobillos, rodillas [M]; [D] rodillas, tobillos, pies</div><span class="ar">▶</span><div>1 semana a varios meses [M]</div></div>
+Aparece tras la infección intestinal y no depende de su gravedad [M]. Se considera reactiva porque es inmunomediada y no una infección articular directa; las fuentes no describen otro mecanismo molecular [C].</div></details></section>
+
+<section id="m4"><h2>4. Factores de virulencia <small>(prioridad máxima)</small></h2>
+<div class="tw"><table><tr><th>Factor</th><th>Tipo</th><th>Qué hace</th><th>Relevancia</th></tr>
+<tr><td>Cápsula polisacárida</td><td>Estructural</td><td>Contribuye a la virulencia</td><td>Diana de vacunas</td></tr>
+<tr><td>LOS</td><td>Estructural / mimetismo</td><td>Reactividad cruzada con gangliósidos (hipótesis de Murray); su actividad endotóxica no está definida</td><td>Guillain-Barré</td></tr>
+<tr><td>Adhesinas</td><td>Adhesión</td><td>Detectadas; función poco definida</td><td>Sin evidencia clínica específica</td></tr>
+<tr><td>Flagelo y movilidad</td><td>Movilidad</td><td>Desplazamiento en sacacorchos (diapositivas)</td><td>Colonización (rol exacto no definido en Murray)</td></tr>
+<tr><td>Enzimas citotóxicas</td><td>Tóxico</td><td>Detectadas; rol no definido</td><td>Posible daño epitelial</td></tr>
+<tr><td>Enterotoxinas</td><td>Tóxico</td><td>Detectadas en algunas cepas</td><td>Cepas sin toxina siguen siendo virulentas</td></tr></table></div>
+<div class="key"><b>Repaso en 5 minutos.</b> Cápsula: protege y es diana vacunal. LOS: inflama y produce mimetismo con gangliósidos (Guillain-Barré). Flagelo: movilidad. Adhesinas, citotoxinas, enterotoxinas: detectadas, función incierta. Resultado: ulceración, abscesos de criptas, diarrea con sangre.</div>
+<p class="src">Nota: Murray no desarrolla otros factores (p. ej. toxina CDT); no se agregan aquí.</p>
+<h3>Clasificación por categoría</h3>
+<div class="tw"><table><tr><th>Categoría</th><th>Factor</th><th>Qué es</th><th>Qué hace</th><th>Qué produce</th></tr>
+<tr><td>Estructural</td><td>Cápsula</td><td>Polisacárido externo</td><td>Contribuye a la virulencia [M]</td><td>Diana vacunal</td></tr>
+<tr><td>Mimetismo molecular</td><td>LOS</td><td>Lipooligosacárido de superficie</td><td>Reactividad cruzada con gangliósidos [M]</td><td>Guillain-Barré</td></tr>
+<tr><td>Adhesión</td><td>Adhesinas</td><td>Detectadas en <i>C. jejuni</i></td><td>Papel mal definido [M]</td><td>Sin consecuencia definida</td></tr>
+<tr><td>Movilidad</td><td>Flagelo polar [D]</td><td>Apéndice móvil</td><td>Desplazamiento en sacacorchos [D]</td><td>Posible colonización [C]</td></tr>
+<tr><td>Invasión</td><td>Capacidad invasora</td><td>Inferida por la histología [M]</td><td>Mecanismo no definido</td><td>Úlceras y abscesos de criptas</td></tr>
+<tr><td>Tóxico</td><td>Citotoxinas, enterotoxinas</td><td>Detectadas en algunas cepas [M]</td><td>Papel no definido; cepas sin enterotoxina son virulentas</td><td>No atribuible con certeza</td></tr></table></div>
+<div class="key"><b>Qué es, qué hace y qué produce (5 minutos):</b> cápsula, que protege y es diana vacunal; LOS, que mimetiza gangliósidos y produce Guillain-Barré; adhesinas y toxinas, detectadas pero no definidas; invasión, que produce úlceras, abscesos de criptas y diarrea con sangre; la proteína S es de <i>C. fetus</i>, no de <i>C. jejuni</i>.</div></section>
+
+<section id="m5"><h2>5. Epidemiología</h2>
+<p>Zoonosis con distribución mundial. Es la causa bacteriana más común de diarrea en EE. UU. (≈ 1,5 millones de casos y 125 muertes al año, Murray p. 271). La incidencia es mayor en países en desarrollo, donde los lactantes y niños sufren enfermedad sintomática y los adultos suelen ser portadores asintomáticos. Hay casos esporádicos todo el año con pico en verano; el pico por edad es en lactantes y niños, y un segundo pico en adultos de 20–40 años. La diapositiva 29 destaca los menores de 5 años. No se incluyen cifras del Perú porque las fuentes no las dan.</p>
+<p>Murray estima en EE. UU. un costo anual cercano a 1700 millones de dólares y cree que los casos reales son más: muchos laboratorios no buscan <i>Campylobacter</i>, <i>C. upsaliensis</i> no se aísla con las técnicas habituales y los métodos moleculares mostraron la baja sensibilidad del cultivo. <i>C. fetus</i> causa menos de 250 casos anuales en EE. UU. y afecta sobre todo a inmunodeprimidos y ancianos. Murray estima que <i>C. upsaliensis</i> causaría cerca del 10 % de las gastroenteritis por <i>Campylobacter</i>, aunque la incidencia es desconocida.</p>
+<div class="flow"><div><b>Aves de corral</b>principal para <i>C. jejuni</i></div><div><b>Ganado, ovejas</b></div><div><b>Cerdos</b><i>C. coli</i></div><div><b>Perros, gatos</b><i>C. upsaliensis</i></div></div></section>
+
+<section id="m6"><h2>6. Transmisión</h2>
+<div class="flow"><div>Reservorio animal</div><span class="ar">▶</span><div>Alimento o agua contaminados</div><span class="ar">▶</span><div>Ingestión humana</div><span class="ar">▶</span><div class="x">Infección intestinal</div></div>
+<ul><li><b>Pollo contaminado o mal cocido:</b> responsable de más de la mitad de las infecciones en países desarrollados.</li><li><b>Leche sin pasteurizar y agua contaminada.</b></li><li><b>Contaminación cruzada</b> en cocina (inferencia de la prevención descrita).</li><li><b>Persona a persona (fecal-oral):</b> posible pero poco frecuente; los manipuladores de alimentos rara vez transmiten.</li><li><b>Contacto con perros:</b> <i>C. upsaliensis</i>.</li></ul>
+<div class="tw"><table><tr><th>Vía</th><th>Importancia</th><th>Fuente</th></tr><tr><td>Pollo contaminado</td><td>La principal: más de la mitad en países desarrollados</td><td>M</td></tr><tr><td>Leche sin pasteurizar, agua</td><td>Documentadas; la leche además neutraliza ácido y reduce la dosis</td><td>M</td></tr><tr><td>Contaminación cruzada</td><td>Se deduce de la prevención con alimentos bien preparados</td><td>C</td></tr><tr><td>Persona a persona</td><td>Posible, poco frecuente; los manipuladores rara vez transmiten</td><td>M</td></tr><tr><td>Perros</td><td>Solo <i>C. upsaliensis</i></td><td>M</td></tr></table></div></section>
+
+<section id="m7"><h2>7. Manifestaciones clínicas <small>(prioridad alta)</small></h2>
+<div class="tw"><table><tr><th>Manifestación</th><th>Mecanismo</th><th>Rasgo distintivo</th></tr>
+<tr><td>Enteritis aguda</td><td>Invasión e inflamación de yeyuno, íleon y colon</td><td>Diarrea, fiebre, dolor abdominal intenso; 10 o más deposiciones/día; a veces sangre; dura una semana o más y se autolimita</td></tr>
+<tr><td>Colitis aguda</td><td>Ulceración y hemorragia de mucosa colónica</td><td>Diarrea inflamatoria con moco y sangre, no solo acuosa</td></tr>
+<tr><td>Pseudoapendicitis</td><td>Inflamación ileal y abdominal</td><td>Dolor que simula apendicitis aguda</td></tr>
+<tr><td>Infección crónica entérica</td><td>Inmunodeficiencia (p. ej. SIDA)</td><td>Persistente en inmunocomprometidos</td></tr>
+<tr><td>Bacteriemia / infección vascular</td><td><i>C. fetus</i>: la proteína S bloquea C3b y resiste el suero</td><td>Debilitados (hepatopatía, diabetes, alcoholismo, cáncer); <i>C. jejuni</i> rara vez (1,5/1000)</td></tr>
+<tr><td>Guillain-Barré</td><td>Mimetismo LOS–gangliósidos</td><td>Debilidad simétrica, arreflexia</td></tr>
+<tr><td>Artritis reactiva</td><td>Inmunomediada, HLA-B27</td><td>Manos, tobillos, rodillas; semanas a meses</td></tr></table></div>
+<details open><summary>Gastroenteritis, colitis y pseudoapendicitis: por qué ocurren</summary><div>Murray no documenta un período de incubación. El cuadro típico es diarrea, fiebre y dolor abdominal intenso, con 10 o más deposiciones al día en el pico y sangre visible en ocasiones; suele ser autolimitado y durar una semana o más. La sangre se explica por úlceras y hemorragia de mucosa; fiebre y dolor, por la inflamación con neutrófilos [M, C]. La colitis aguda difiere de una diarrea puramente secretora porque hay lesión inflamatoria de la mucosa [C]. Murray indica que el dolor puede simular apendicitis aguda sin explicar el motivo; la afectación del íleon es una posible razón [C].</div></details>
+<details open><summary>Infecciones persistentes y <i>C. fetus</i></summary><div>Las infecciones entéricas crónicas se dan sobre todo en inmunodeprimidos, p. ej. SIDA [M]. <i>C. jejuni</i> y <i>C. coli</i> rara vez producen bacteriemia (1,5 por 1000). <i>C. fetus</i> pasa del intestino a la sangre y a focos distantes porque su proteína S impide la unión de C3b y resiste la muerte por suero; causa infecciones intravasculares (septicemia, endocarditis, tromboflebitis séptica) y extraintestinales (meningoencefalitis, abscesos), sobre todo en hepatopatía, diabetes, alcoholismo y cáncer [M].</div></details>
+<details open><summary>Caso 27.1 paso a paso</summary><div>Mujer de 74 años: 1 semana de fiebre, diarrea acuosa, náuseas, dolor abdominal y fatiga → habla arrastrada, entumecimiento perioral, ptosis bilateral, debilidad facial, pupilas no reactivas → debilidad de brazos y tórax → día 2: muslos → día 3: solo mueve el pulgar, sensibilidad normal, reflejos ausentes. Coprocultivo positivo a <i>C. jejuni</i>; déficits importantes a los 3 meses [M]. Mensaje: tras la enteritis, la debilidad progresa en días y la recuperación requiere meses.</div></details></section>
+
+<section id="m8"><h2>8. Tratamiento</h2>
+<p>La gastroenteritis suele autolimitarse: se trata con reposición de líquidos y electrolitos. Se usan antibióticos solo en enfermedad grave o septicemia.</p>
+<div class="tw"><table><tr><th>Situación</th><th>Manejo (Murray)</th><th>Justificación</th></tr>
+<tr><td>Enteritis leve</td><td>Líquidos y electrolitos</td><td>Autolimitada</td></tr>
+<tr><td>Enteritis grave</td><td>Eritromicina o azitromicina</td><td>Antibióticos de elección</td></tr>
+<tr><td>Alternativas</td><td>Tetraciclina o fluoroquinolonas</td><td>Resistencia creciente a quinolonas</td></tr>
+<tr><td>Niños pequeños</td><td>Amoxicilina/clavulanato en lugar de tetraciclina</td><td>Tetraciclina contraindicada</td></tr>
+<tr><td>Sistémica</td><td>Aminoglucósido, cloranfenicol o imipenem</td><td>Cobertura sistémica</td></tr></table></div>
+<div class="diff"><b>Diferencia entre fuentes:</b> la diapositiva 30 muestra azitromicina, eritromicina y amoxicilina sola. Murray menciona amoxicilina/clavulanato, no amoxicilina sola, y dice que la mayoría de aislados son resistentes a penicilinas. No son equivalentes. No se incluyen dosis porque las fuentes no las dan.</div>
+<details open><summary>Diagnóstico, sensibilidad y prevención</summary><div>Diagnóstico [M]: Gram con bacilos delgados en «S» (baja sensibilidad, presuntivo); inmunoensayos (sensibilidad 80–90 %, especificidad mayor de 95 %); PCR múltiple, superior al cultivo; cultivo microaerófilo a 42 °C en medios selectivos, 48 h o más; identificación presuntiva con oxidasa y catalasa positivas, definitiva con MALDI; la serología no se usa en el paciente individual. Sensibilidad [M]: macrólidos, tetraciclinas, aminoglucósidos, cloranfenicol, fluoroquinolonas, clindamicina, amoxicilina/clavulánico e imipenem; la mayoría de aislados son resistentes a penicilinas, cefalosporinas y sulfonamidas. Prevención [M]: preparar bien los alimentos, sobre todo el pollo, evitar lácteos sin pasteurizar y proteger el agua. Las vacunas dirigidas a la cápsula son una posibilidad preliminar y no existen como producto en las fuentes.</div></details></section>
+
+<section id="rep"><h2>Lo que no puedes equivocarte en el examen</h2>
+<p class="noprint">Toca una tarjeta para ver la respuesta.</p><div class="cards" id="cards"></div></section>
+
+<section id="banco"><h2>Banco de preguntas</h2>
+<div class="noprint">Tema: <select id="bt"><option value="">Todos</option></select> Dificultad: <select id="bd"><option value="">Todas</option><option>Básica</option><option>Avanzada</option></select></div>
+<div id="bq"></div><div id="bs" class="key"></div></section>
+
+<section id="sim"><h2>Simulacro de examen</h2><div id="sm"></div></section>
+</main>
+<button class="b noprint" id="top" onclick="scrollTo(0,0)">▲ Inicio</button>
+<script>
+const $=id=>document.getElementById(id);
+addEventListener("scroll",()=>{const h=document.documentElement;$("bar").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"});
+const FC=[["¿Forma y Gram?","Bacilo curvo en S o ala de gaviota, Gram negativo, 0,2–0,5 µm de ancho."],
+["¿Atmósfera de cultivo?","Microaerófilo: O₂ 5–7 %, CO₂ 5–10 %."],["¿Temperatura de aislamiento?","42 °C (crece mejor que a 37 °C)."],
+["¿Qué lo hizo difícil de descubrir?","Atmósfera especial, 42 °C, medios selectivos y crecimiento lento."],
+["¿LOS o LPS?","LOS. Tiene actividad endotóxica y mimetiza gangliósidos."],["¿Para qué sirve la cápsula?","Contribuye a la virulencia y es diana de vacunas."],
+["¿Por qué pasa filtros de 0,45 µm?","Es muy delgado (0,2–0,5 µm); así se descubrió."],["¿Reservorio principal?","Aves de corral; el pollo causa más de la mitad de los casos en países desarrollados."],
+["¿Por qué importa el ácido gástrico?","Mata la bacteria; si se neutraliza baja la dosis infectante."],["¿Qué segmentos daña?","Yeyuno, íleon y colon."],
+["¿Lesión histológica?","Úlceras, edema, hemorragia y abscesos de criptas con neutrófilos, mononucleares y eosinófilos."],
+["¿Guillain-Barré?","Serotipo O:19; reacción cruzada LOS–gangliósidos; debilidad simétrica con arreflexia."],["¿Artritis reactiva?","HLA-B27; manos, tobillos, rodillas; semanas a meses."],
+["¿Tratamiento de elección?","Eritromicina o azitromicina en enteritis grave; si no, solo líquidos."],["¿Qué especie causa bacteriemia?","C. fetus (proteína S); afecta inmunocomprometidos y ancianos."],
+["¿Qué mimetiza apendicitis?","El dolor abdominal de la enteritis por Campylobacter."]];
+$("cards").innerHTML=FC.map((c,i)=>`<button class="fc" data-i="${i}">${c[0]}</button>`).join("");
+$("cards").onclick=e=>{const b=e.target.closest(".fc");if(!b)return;const c=FC[b.dataset.i],o=b.classList.toggle("on");b.textContent=o?c[1]:c[0]};
+// [tema, dificultad, enunciado, opciones, correcta, explicación]
+const T=["Fisiología y estructura","Virulencia y patogenia","Clínica y complicaciones","Epidemiología y transmisión","Tratamiento"];
+const BANK=[
+[0,"Básica","¿Qué combinación describe mejor las condiciones de aislamiento de C. jejuni?",["Aerobio, 37 °C","Microaerófilo con CO₂ aumentado, 42 °C","Anaerobio estricto, 30 °C","Aerobio con 5 % CO₂, 25 °C"],1,"Requiere O₂ 5–7 %, CO₂ 5–10 % y 42 °C."],
+[0,"Avanzada","Una cepa de C. jejuni pierde su capa de polisacáridos externa. ¿Qué es más esperable?",["Pérdida de Gram negativo","Menor virulencia y pérdida de una diana vacunal","Mayor movilidad","Fermentación de glucosa"],1,"La cápsula contribuye a la virulencia y es diana vacunal."],
+[0,"Básica","¿Qué molécula sustituye al LPS típico en Campylobacter?",["Ácido teicoico","Lipooligosacárido","Proteína S","Peptidoglucano grueso"],1,"Campylobacter expresa LOS, que además mimetiza gangliósidos."],
+[1,"Básica","¿Qué parte del tubo digestivo da nombre a la especie por el daño que produce?",["Duodeno","Yeyuno","Esófago","Recto"],1,"jejuni: daño en la mucosa del yeyuno."],
+[1,"Avanzada","Un paciente con omeprazol enferma tras ingerir pocos organismos. ¿Por qué?",["Los IBP son antibióticos","El ácido gástrico normalmente destruye la bacteria","Se activa el flagelo","Se inhibe la cápsula"],1,"Menos ácido permite que sobreviva un inóculo menor."],
+[1,"Avanzada","¿Qué afirmación sobre enterotoxinas es correcta según Murray?",["Todas las cepas las producen","Cepas sin actividad enterotoxigénica siguen siendo plenamente virulentas","Son el único mecanismo de invasión","Explican el Guillain-Barré"],1,"Su papel preciso no está definido."],
+[2,"Básica","Mujer de 26 años con 20 deposiciones/día con moco y sangre, coprocultivo normal pero positivo en medio selectivo a 40 °C microaerófilo. ¿Agente?",["Salmonella","C. jejuni","Vibrio cholerae","Giardia"],1,"Es el caso inicial del capítulo 27."],
+[2,"Avanzada","Dos semanas tras diarrea, paciente con debilidad simétrica ascendente y arreflexia. ¿Mecanismo?",["Neurotoxina bacteriana","Anticuerpos anti-LOS con reacción cruzada con gangliósidos","Invasión directa del nervio","Complemento bloqueado por proteína S"],1,"Mimetismo molecular; se asocia a O:19."],
+[2,"Básica","Rodillas y tobillos inflamados semanas tras enteritis. ¿Factor de riesgo?",["HLA-B27","HLA-DR2","Asplenia","Diabetes"],0,"La artritis reactiva es más frecuente con HLA-B27."],
+[3,"Básica","¿Principal fuente de infección por C. jejuni en países desarrollados?",["Pescado crudo","Aves de corral","Verduras de hoja","Hielo"],1,"Más de la mitad de los casos."],
+[4,"Básica","Antibiótico de elección en enteritis grave:",["Penicilina","Azitromicina","Cefalexina","Sulfonamida"],1,"Eritromicina o azitromicina."],
+[4,"Avanzada","Niño pequeño con enteritis grave. ¿Alternativa a la tetraciclina?",["Amoxicilina/clavulanato","Amoxicilina sola, equivalente","Cefalosporina","Sulfonamida"],0,"Tetraciclina contraindicada; la amoxicilina sola no es equivalente."]];
+const SIM=[
+[0,"Avanzada","Un frotis fecal teñido con Gram muestra casi nada pese a alta sospecha. ¿Explicación más razonable?",["No es Gram negativo","Son muy delgados y poco visibles","Son Gram positivos","Son intracelulares"],1,"Medidas de 0,2–0,5 µm; baja sensibilidad."],
+[0,"Avanzada","La capacidad de recuperar la bacteria por filtración se debe a:",["Esporas","Tamaño pequeño","Cápsula","Anaerobiosis"],1,"Atraviesa filtros de 0,45 µm."],
+[1,"Avanzada","¿Qué hallazgo histológico indica compromiso inflamatorio con invasión?",["Atrofia vellositaria","Abscesos de criptas con infiltrado de neutrófilos","Granulomas caseificantes","Pseudomembranas"],1,"Es el hallazgo descrito por Murray."],
+[1,"Avanzada","¿Por qué el LOS es clave en el Guillain-Barré?",["Es una toxina neurotrópica","Comparte epítopos con gangliósidos y genera anticuerpos con reacción cruzada","Se une al HLA-B27","Bloquea C3b"],1,"Mimetismo molecular."],
+[2,"Avanzada","Alcohólico con hepatopatía presenta bacteriemia y tromboflebitis séptica por Campylobacter que no crece a 42 °C. ¿Especie?",["C. jejuni","C. coli","C. fetus","C. upsaliensis"],2,"C. fetus no es termófilo; tiene proteína S."],
+[2,"Básica","¿Qué afirmación sobre artritis reactiva es correcta?",["Depende de la gravedad de la diarrea","Es independiente de la gravedad de la diarrea","Siempre es bacteriémica","Afecta solo columna"],1,"Murray: no se relaciona con la gravedad."],
+[3,"Básica","¿Qué especie se asocia a contacto con perros?",["C. jejuni","C. upsaliensis","C. fetus","C. coli"],1,"Reservorio: perros y gatos."],
+[4,"Avanzada","Adulto sano con diarrea acuosa 3 días, sin fiebre alta ni sepsis. ¿Manejo?",["Fluoroquinolona siempre","Reposición de líquidos y electrolitos","Imipenem","Penicilina"],1,"Autolimitada; antibiótico solo si es grave."]];
+function engine(box,Q,opt){let S={i:0,a:{},done:false};
+function qh(q,i,rev){return `<div class="q"><p><span class="tag">${T[q[0]]}</span><span class="tag">${q[1]}</span><b>${i+1}. ${q[2]}</b></p>`+q[3].map((o,j)=>{let c="opt";if(rev){if(j==q[4])c+=" ok";else if(S.a[i]===j)c+=" bad"}else if(S.a[i]===j)c+=" sel";return `<button class="${c}" data-q="${i}" data-o="${j}">${"ABCD"[j]}. ${o}</button>`}).join("")+(rev?`<div class="fb"><b>Correcta: ${"ABCD"[q[4]]}.</b> ${q[5]} ${S.a[i]===undefined?"No respondiste.":S.a[i]===q[4]?"Tu respuesta fue correcta.":"Tu respuesta ("+"ABCD"[S.a[i]]+") fue incorrecta."}</div>`:"")+"</div>"}
+return {S,qh}}
+BANK.push(
+[0,"Básica","¿Qué dimensiones tiene C. jejuni?",["0,2–0,5 × 0,5–5 µm","3 × 20 µm","1 × 50 µm","10 µm esférico"],0,"Es muy delgado, por eso pasa filtros de 0,45 µm."],
+[0,"Avanzada","En cultivos envejecidos C. jejuni adopta forma:",["Esporulada","Filamentosa","Cocoide","Con cápsula gigante"],2,"Pierde la forma curva y se vuelve cocoide."],
+[0,"Básica","¿Qué CO₂ requiere para crecer?",["0 %","5–10 %","30 %","50 %"],1,"Además de O₂ 5–7 %."],
+[0,"Avanzada","Se aísla a 42 °C porque:",["Crece mejor a 42 °C que a 37 °C","No crece a 42 °C","Esporula a 42 °C","Fermenta lactosa a 42 °C"],0,"Murray: crece mejor a 42 °C; sirve de condición selectiva."],
+[0,"Avanzada","Sobre el crecimiento a 37 °C:",["Ambas fuentes coinciden","Murray dice que no crece a 42 °C","Las dos prohíben 42 °C","Murray: crece mejor a 42 °C que a 37 °C; la diapositiva 27 dice que a 37 °C no crece"],3,"Hay una diferencia entre las fuentes; prevalece Murray."],
+[1,"Avanzada","En hipogammaglobulinemia la infección es prolongada porque:",["Faltan anticuerpos específicos","Hay exceso de ácido","Hay resistencia a macrólidos","Falta la cápsula"],0,"La inmunidad humoral controla la infección."],
+[1,"Básica","Segmentos intestinales afectados:",["Esófago y estómago","Yeyuno, íleon y colon","Solo duodeno","Solo recto"],1,"Murray p. 271."],
+[1,"Avanzada","Los abscesos de criptas con neutrófilos explican:",["Neuropatía","Artritis","Lesión inflamatoria de la mucosa y diarrea inflamatoria","Bacteriemia por proteína S"],2,"Correlación histología-clínica."],
+[1,"Avanzada","Además de neutrófilos y mononucleares, infiltran la mucosa:",["Plasmocitos únicamente","Eosinófilos","Basófilos únicamente","Megacariocitos"],1,"Murray describe eosinófilos."],
+[1,"Avanzada","¿Por qué se investigan vacunas contra la cápsula?",["Es una toxina","Es intracelular","Es flagelar","Es una estructura de superficie asociada con virulencia"],3,"Diana vacunal potencial."],
+[1,"Avanzada","Un adulto de zona endémica con anticuerpos previos tiene:",["Siempre Guillain-Barré","Enfermedad más leve o asintomática","Mayor dosis infectante","Sin inmunidad"],1,"Inmunidad adquirida por exposición repetida."],
+[1,"Básica","Reducir el ácido gástrico:",["Aumenta la dosis necesaria","Elimina la bacteria","Disminuye la dosis infectante necesaria","No tiene efecto"],2,"El ácido es una barrera."],
+[1,"Avanzada","Serotipo asociado a Guillain-Barré:",["K1","Vi","O157","O:19"],3,"Murray p. 271."],
+[1,"Avanzada","Sobre las adhesinas:",["Su función está bien definida","Se han detectado, pero su función no está bien definida","No existen","Son esporas"],1,"Murray reconoce esa limitación."],
+[2,"Avanzada","Dolor en fosa ilíaca derecha con diarrea sanguinolenta puede simular:",["Colecistitis","Pancreatitis","Apendicitis aguda","Nefrolitiasis"],2,"Pseudoapendicitis."],
+[2,"Básica","Evolución habitual de la enteritis:",["Crónica obligada","Autolimitada, una semana o más","Siempre mortal","Solo neurológica"],1,"Se maneja con líquidos."],
+[2,"Avanzada","Debilidad ascendente tras diarrea: lesión en",["Corteza motora","Músculo por toxina","Médula por invasión","Nervios periféricos por reacción cruzada"],3,"Mimetismo LOS-gangliósidos."],
+[2,"Avanzada","Artritis reactiva:",["Requiere cultivo articular positivo","Es inmunomediada, sin infección articular directa","Depende de la gravedad de la diarrea","Afecta solo columna"],1,"HLA-B27; independiente de la gravedad."],
+[2,"Avanzada","¿Qué factor de C. fetus bloquea C3b?",["LOS","Flagelo","Cápsula Vi","Proteína S"],3,"Permite resistir el suero."],
+[2,"Básica","Infección entérica persistente en:",["Atletas","Inmunodeficientes, como SIDA","Lactantes sanos","Embarazadas siempre"],1,"Estado inmunitario."],
+[2,"Avanzada","Mujer de 74 años: diarrea y fiebre, luego ptosis, disartria, debilidad y arreflexia. Diagnóstico:",["Botulismo","Miastenia","Guillain-Barré","Apendicitis"],2,"Caso 27.1."],
+[3,"Básica","Casos anuales estimados en EE. UU. [M]:",["≈ 15 000","≈ 150 millones","≈ 1500","≈ 1,5 millones"],3,"Con 125 muertes."],
+[3,"Básica","Distribución estacional:",["Verano","Invierno","Primavera","Sin patrón"],0,"Mayor incidencia en verano."],
+[3,"Avanzada","Segundo pico de edad:",["60–80 años","10–12 años","20–40 años","Recién nacidos"],2,"El primero es en lactantes y niños."],
+[3,"Avanzada","En países en desarrollo, los adultos suelen ser:",["Siempre graves","Portadores asintomáticos","Inmunes absolutos","Excluidos"],1,"Por exposición repetida."],
+[3,"Básica","Reservorio característico de C. coli:",["Solo humanos","Peces","Cerdos y aves","Gatos exclusivamente"],2,"Tabla de especies."],
+[4,"Avanzada","Infección sistémica por Campylobacter:",["Solo líquidos","Solo penicilina","Solo vacuna","Aminoglucósido, cloranfenicol o imipenem"],3,"Murray."],
+[4,"Avanzada","La mayoría no necesita antibiótico porque:",["Es resistente a todos","Es viral","Es autolimitada; se tratan líquidos y electrolitos","Siempre es fatal"],2,"Antibiótico solo si es grave."]);
+SIM.push(
+[0,"Avanzada","Condiciones para aislar de heces:",["Anaerobio estricto","Microaerófilo (O₂ 5–7 %, CO₂ 5–10 %) a 42 °C","Aerobio 25 °C","CO₂ 50 %"],1,"Requisitos de Murray."],
+[0,"Avanzada","La relevancia clínica del LOS es:",["Mimetismo con gangliósidos","Esporulación","Fermentación","Toxina Shiga"],0,"Base del Guillain-Barré."],
+[0,"Difícil","El flagelo polar con movimiento en sacacorchos viene de:",["Murray exclusivamente","Las diapositivas; Murray solo indica que es móvil","Ninguna fuente","Ambas, con detalle"],1,"No atribuir a Murray."],
+[1,"Avanzada","Adulto de zona endémica y lactante nuevo difieren en gravedad por:",["Otro flagelo","Anticuerpos séricos y secretores previos","Otra temperatura","Otra cápsula"],1,"Inmunidad previa."],
+[1,"Difícil","Secuencia del Guillain-Barré:",["Toxina neurotrópica → parálisis","Invasión directa del nervio","Enteritis O:19 → anticuerpos anti-LOS → reacción cruzada con gangliósidos → lesión nerviosa","Ácido gástrico → neuropatía"],2,"Mimetismo molecular."],
+[1,"Avanzada","Sobre enterotoxinas:",["Ninguna cepa las produce","Cepas sin enterotoxina siguen siendo virulentas","Son la única causa de enfermedad","Se ven en Gram"],1,"Su papel está mal definido."],
+[1,"Avanzada","Los eosinófilos y mononucleares infiltran:",["El nervio periférico","La articulación","La mucosa intestinal junto con neutrófilos","El cerebro"],2,"Histopatología."],
+[2,"Avanzada","La colitis se distingue de la diarrea secretora por:",["Ausencia de dolor","Lesión inflamatoria de mucosa con sangre","Neuropatía","Ausencia de fiebre"],1,"Ulceración y hemorragia."],
+[2,"Avanzada","Adolescente con dolor en fosa ilíaca derecha y coprocultivo positivo a Campylobacter:",["Cuadro compatible con pseudoapendicitis","Apendicitis segura","Colecistitis","Divertículo de Meckel"],0,"Campylobacter puede simular apendicitis."],
+[2,"Difícil","Frecuencia aproximada de Guillain-Barré tras infección diagnosticada [M]:",["1 por 10","1 por 5","≈ 1 por 1000","1 por millón"],2,"Murray p. 271."],
+[2,"Avanzada","Duración de la artritis reactiva:",["24 horas","De 1 semana a varios meses","Siempre años","Permanente"],1,"Con HLA-B27."],
+[3,"Avanzada","Reservorios de C. upsaliensis y C. fetus:",["Aves; cerdos","Roedores; peces","Humanos; humanos","Perros y gatos; ganado y ovejas"],3,"Tabla de especies."]);
+(function(){let s=7;const r=()=>(s=(s*1103515245+12345)&0x7fffffff)/0x7fffffff;[BANK,SIM].forEach(A=>A.forEach(q=>{const c=q[3][q[4]],o=q[3].slice();for(let i=3;i>0;i--){const j=Math.floor(r()*(i+1));[o[i],o[j]]=[o[j],o[i]]}q[3]=o;q[4]=o.indexOf(c)}))})();
+// BANCO
+const B={a:{},done:{}};
+function renderBank(){const t=$("bt").value,d=$("bd").value;let n=0,ok=0,an=0;
+$("bq").innerHTML=BANK.map((q,i)=>{if(t!==""&&q[0]!=t)return"";if(d&&q[1]!=d)return"";n++;const r=B.done[i];if(r){an++;if(B.a[i]===q[4])ok++}
+return `<div class="q"><p><span class="tag">${T[q[0]]}</span><span class="tag">${q[1]}</span><b>${i+1}. ${q[2]}</b></p>`+q[3].map((o,j)=>{let c="opt";if(r){if(j==q[4])c+=" ok";else if(B.a[i]===j)c+=" bad"}return `<button class="${c}" data-i="${i}" data-j="${j}" ${r?"disabled":""}>${"ABCD"[j]}. ${o}</button>`}).join("")+(r?`<div class="fb"><b>Correcta: ${"ABCD"[q[4]]}.</b> ${q[5]} ${B.a[i]===q[4]?"Acertaste.":"Tu elección era incorrecta."}</div>`:"")+"</div>"}).join("");
+$("bs").textContent=`Mostradas: ${n}. Respondidas: ${an}. Puntuación: ${ok}/${an}.`}
+T.forEach((x,i)=>$("bt").add(new Option(x,i)));
+$("bt").onchange=$("bd").onchange=renderBank;
+$("bq").onclick=e=>{const b=e.target.closest(".opt");if(!b||b.disabled)return;B.a[b.dataset.i]=+b.dataset.j;B.done[b.dataset.i]=1;renderBank()};
+renderBank();
+// SIMULACRO
+let X,timer,left;
+function intro(){clearInterval(timer);$("sm").innerHTML=`<p>${SIM.length} preguntas, 25 minutos, una respuesta por pregunta. Las respuestas se muestran solo al entregar.</p><button class="b" id="go">Iniciar simulacro</button>`;$("go").onclick=start}
+function start(){X={i:0,a:{}};left=1500;timer=setInterval(()=>{left--;const e=$("tm");if(e)e.textContent=fmt(left);if(left<=0)finish()},1000);draw()}
+const fmt=s=>Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
+function draw(){const q=SIM[X.i],n=Object.keys(X.a).length;
+$("sm").innerHTML=`<p><b>Tiempo: <span id="tm">${fmt(left)}</span></b> · Respondidas: ${n}/${SIM.length}</p>`+`<div class="q"><p><span class="tag">${T[q[0]]}</span><b>${X.i+1}. ${q[2]}</b></p>`+q[3].map((o,j)=>`<button class="opt${X.a[X.i]===j?" sel":""}" data-j="${j}">${"ABCD"[j]}. ${o}</button>`).join("")+`</div><button class="b s" id="pv" ${X.i==0?"disabled":""}>Anterior</button><button class="b s" id="nx" ${X.i==SIM.length-1?"disabled":""}>Siguiente</button><button class="b" id="fn">Entregar examen</button>`;
+$("pv").onclick=()=>{X.i--;draw()};$("nx").onclick=()=>{X.i++;draw()};$("fn").onclick=()=>{if(confirm("¿Entregar el examen?"))finish()};
+$("sm").querySelectorAll(".opt").forEach(b=>b.onclick=()=>{X.a[X.i]=+b.dataset.j;draw()})}
+function finish(){clearInterval(timer);let ok=0,by={};
+SIM.forEach((q,i)=>{by[q[0]]=by[q[0]]||[0,0];by[q[0]][1]++;if(X.a[i]===q[4]){ok++;by[q[0]][0]++}});
+const nota=(ok/SIM.length*20).toFixed(1),pct=Math.round(ok/SIM.length*100);
+const dom=[],ref=[];Object.keys(by).forEach(k=>(by[k][0]/by[k][1]>=0.7?dom:ref).push(T[k]));
+$("sm").innerHTML=`<div class="key"><b>Nota: ${nota}/20</b> · Aciertos: ${pct} % (${ok} correctas, ${SIM.length-ok} incorrectas)<br>Dominados: ${dom.join(", ")||"ninguno"}<br>A reforzar: ${ref.join(", ")||"ninguno"}<br>Recomendación: repasa los módulos correspondientes y las tarjetas de memoria.</div>`+SIM.map((q,i)=>{const S={a:X.a};return `<div class="q"><p><span class="tag">${T[q[0]]}</span><b>${i+1}. ${q[2]}</b></p>`+q[3].map((o,j)=>{let c="opt";if(j==q[4])c+=" ok";else if(X.a[i]===j)c+=" bad";return `<div class="${c}">${"ABCD"[j]}. ${o}</div>`}).join("")+`<div class="fb"><b>Correcta: ${"ABCD"[q[4]]}.</b> ${q[5]} ${X.a[i]===undefined?"Sin respuesta.":X.a[i]===q[4]?"Acertaste.":"Incorrecta."}</div></div>`}).join("")+`<button class="b" id="rs">Reiniciar simulacro</button>`;
+$("rs").onclick=intro}
+intro();
+document.querySelectorAll(".stp").forEach(b=>b.onclick=()=>{document.querySelectorAll(".stp").forEach(x=>x.classList.remove("on"));b.classList.add("on");$("stx").textContent=b.dataset.t});
+</script></body></html>

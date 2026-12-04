@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clostridium botulinum — Repaso</title>
+<style>
+:root{--bg:#f5f8fa;--card:#fff;--ink:#1c2b36;--mut:#5b6b77;--pri:#0f6b7a;--acc:#b4442f;--ok:#2e7d4f;--line:#d9e2e8;--hi:#fff4d6}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+#bar{position:fixed;top:0;left:0;height:4px;background:var(--acc);width:0;z-index:20}
+nav{position:sticky;top:0;z-index:10;background:var(--pri);display:flex;flex-wrap:wrap;gap:2px;padding:6px 8px}
+nav a{color:#fff;text-decoration:none;font-size:13px;padding:6px 10px;border-radius:6px}nav a:hover{background:#0b5560}
+main{max-width:980px;margin:auto;padding:14px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin:16px 0}
+h1{margin:.3em 0}h2{color:var(--pri);margin-top:0}h3{color:#26414f;margin-bottom:.3em}
+.box{background:var(--hi);border-left:4px solid #e0a800;padding:8px 12px;border-radius:6px;margin:10px 0}
+.warn{background:#fdecea;border-left-color:var(--acc)}
+.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{background:#e6f1f4}
+details{border:1px solid var(--line);border-radius:8px;margin:8px 0;padding:6px 10px}summary{cursor:pointer;font-weight:600}
+button{background:var(--pri);color:#fff;border:0;border-radius:8px;padding:8px 14px;cursor:pointer;font-size:15px;margin:3px}button:hover{background:#0b5560}button:disabled{opacity:.4}
+button.alt{background:#fff;color:var(--pri);border:1px solid var(--pri)}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.flow span{background:#e6f1f4;border:1px solid #b7d3da;border-radius:8px;padding:5px 9px;font-size:14px}.flow i{color:var(--acc);font-style:normal;font-weight:700}
+.src{font-size:12px;color:#fff;background:var(--mut);border-radius:4px;padding:1px 6px}.src.m{background:var(--pri)}.src.s{background:#7a5a0f}.src.e{background:#6a3d8f}
+svg{max-width:100%;height:auto;background:#fbfdfe;border:1px solid var(--line);border-radius:8px}
+.fc{perspective:800px;height:150px;margin:8px 0;cursor:pointer}.fc div{height:100%;display:flex;align-items:center;justify-content:center;text-align:center;border:2px solid var(--pri);border-radius:12px;padding:14px;background:#e6f1f4;font-weight:600}.fc div.b{background:#fff;font-weight:400}
+.opt{display:block;width:100%;text-align:left;background:#fff;color:var(--ink);border:1px solid var(--line);margin:5px 0}.opt:hover{background:#eef6f8}.opt.sel{border-color:var(--pri);background:#dff0f3}.opt.ok{background:#d9f0e2;border-color:var(--ok)}.opt.bad{background:#fbdcd7;border-color:var(--acc)}
+.prog{height:8px;background:var(--line);border-radius:5px;overflow:hidden;margin:8px 0}.prog div{height:100%;background:var(--ok);width:0}
+.step{display:none}.step.on{display:block}
+@media(max-width:600px){main{padding:8px}section{padding:12px}}
+</style></head><body>
+<div id="bar"></div>
+<nav>
+<a href="#m1">1 Introducción</a><a href="#m2">2 Estructura</a><a href="#m3">3 Virulencia</a><a href="#m4">4 Patogenia</a><a href="#m5">5 Epidemiología</a><a href="#m6">6 Clínica</a><a href="#m7">7 Tratamiento</a><a href="#m8">8 Laboratorio</a><a href="#disc">Discrepancias</a><a href="#fc">Flashcards</a><a href="#bank">Banco</a><a href="#sim">Simulacro</a>
+</nav>
+<main>
+<h1>Clostridium botulinum — Botulismo</h1>
+<p>Etiquetas de fuente: <span class="src m">Murray</span> texto del libro · <span class="src s">Diapositivas</span> material de compañeros · <span class="src e">Ampliación</span> explicación didáctica (no es cita de Murray).</p>
+
+<section id="m1"><h2>1. Introducción e identificación</h2>
+<p><span class="src m">Murray</span> <b>Botulismo</b> es una enfermedad <b>neurológica mediada por toxina</b>: la neurotoxina botulínica bloquea la liberación de acetilcolina en sinapsis colinérgicas periféricas y produce parálisis flácida.</p>
+<p><span class="src e">Ampliación</span> <b>Intoxicación</b> = la toxina ya está formada (alimentario; inhalación). <b>Infección con producción de toxina in vivo</b> = la bacteria crece en el huésped (infantil: intestino del lactante; heridas: tejido contaminado). Adultos expuestos a esporas en la dieta no las mantienen en el intestino (Murray); el lactante sí, por ausencia de microbiota competidora.</p>
+<div class="tbl"><table><tr><th>Forma</th><th>Qué ingresa</th><th>Dónde se produce la toxina</th><th>Adquisición</th><th>Clave</th></tr>
+<tr><td>Alimentario</td><td>Toxina preformada</td><td>Alimento</td><td>Ingestión</td><td>&lt;25 casos/año en EE. UU.; conservas caseras (A, B), pescado conservado (E); alimento puede verse normal</td></tr>
+<tr><td>Infantil</td><td>Esporas</td><td>Intestino del lactante</td><td>Miel, leche en polvo, polvo/suelo</td><td>Más frecuente en EE. UU.; no dar miel &lt;1 año</td></tr>
+<tr><td>Heridas</td><td>Esporas</td><td>Herida contaminada</td><td>Contaminación de herida</td><td>Muy rara; incubación ≥4 días; menos síntomas GI</td></tr>
+<tr><td>Inhalación</td><td>Toxina</td><td>No se produce en el huésped</td><td>Exposición respiratoria</td><td>Inicio rápido, mortalidad potencialmente alta (preocupación de bioterrorismo)</td></tr></table></div></section>
+
+<section id="m2"><h2>2. Fisiología y estructura bacteriana</h2>
+<p><span class="src m">Murray</span> Bacilos <b>grandes</b> (0,6–1,4 × 3,0–20,2 µm), <b>anaerobios</b>, <b>formadores de esporas</b>, <b>fastidiosos</b>. Murray los agrupa en cuatro grupos fenotípicos/genéticos (en rigor, cuatro especies distintas). Pertenecen a los clostridios, descritos como bacilos <b>grampositivos</b> esporulados. <span class="src s">Diapositivas</span> rótulos: bacilos anaerobios, formadora de esporas.</p>
+<h3>Ciclo espora → toxina</h3>
+<svg viewBox="0 0 760 130" role="img" aria-label="Ciclo de la espora a la toxina">
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#b4442f"/></marker></defs>
+<g font-size="12" text-anchor="middle">
+<ellipse cx="60" cy="50" rx="38" ry="22" fill="#e8d9a8" stroke="#7a5a0f" stroke-width="3"/><text x="60" y="55">Espora</text>
+<rect x="150" y="30" width="110" height="40" rx="8" fill="#fff4d6" stroke="#e0a800"/><text x="205" y="48">Condiciones</text><text x="205" y="62">favorables</text>
+<rect x="300" y="30" width="90" height="40" rx="8" fill="#e6f1f4" stroke="#0f6b7a"/><text x="345" y="55">Germinación</text>
+<rect x="430" y="30" width="110" height="40" rx="20" fill="#cfe8d8" stroke="#2e7d4f"/><text x="485" y="48">Forma vegetativa</text><text x="485" y="62">(se multiplica)</text>
+<polygon points="650,28 690,50 650,72 610,50" fill="#fbdcd7" stroke="#b4442f"/><text x="650" y="54">Toxina</text>
+<g stroke="#b4442f" stroke-width="2" marker-end="url(#ar)"><line x1="100" y1="50" x2="148" y2="50"/><line x1="262" y1="50" x2="298" y2="50"/><line x1="392" y1="50" x2="428" y2="50"/><line x1="542" y1="50" x2="608" y2="50"/></g>
+<text x="380" y="115" fill="#5b6b77">Espora = forma de resistencia · Vegetativa = crece · Toxina = proteína (factor de virulencia)</text></g></svg>
+<div class="box"><b>Resistencia ≠ destrucción ≠ inactivación de toxina.</b> <span class="src s">Diapositivas</span> imagen: «Resisten 100 °C &gt; 5 hs. Destrucción a 116 °C × 10 min». <span class="src m">Murray</span> destruir esporas en alimentos es «virtualmente imposible» en la práctica; la <u>toxina</u> preformada se inactiva calentando a 60–100 °C por 10 min. Son temperaturas para blancos distintos.</div>
+<h3>Toxinas A, B, C1, C2, D, E, F, G</h3>
+<div class="tbl"><table><tr><th>Tipo</th><th>Enfermedad humana (Murray)</th><th>Observaciones</th></tr>
+<tr><td>A</td><td>Sí (más común, junto con B)</td><td>Suelos neutros/alcalinos al oeste del Mississippi; conservas caseras</td></tr>
+<tr><td>B</td><td>Sí</td><td>Suelo orgánico rico del este de EE. UU.</td></tr>
+<tr><td>C1, C2, D</td><td>No asociadas a enfermedad humana</td><td>Murray las lista entre las 8 toxinas antigénicamente distintas</td></tr>
+<tr><td>E</td><td>Sí</td><td>Suelo húmedo; pescado conservado. También la produce <i>C. butyricum</i> (enfermedad humana rara)</td></tr>
+<tr><td>F</td><td>Sí</td><td>También <i>C. baratii</i> (enfermedad humana rara)</td></tr>
+<tr><td>G</td><td>No demostrada</td><td><i>C. argentinense</i>: enfermedad humana no demostrada definitivamente</td></tr></table></div></section>
+
+<section id="m3"><h2>3. Factores de virulencia</h2>
+<h3>Estructura de la neurotoxina</h3>
+<p><span class="src m">Murray</span> Proteína progenitora de ~150 000 Da, toxina A-B: <b>cadena ligera (A)</b> pequeña con actividad <b>zinc-endopeptidasa</b> + <b>cadena pesada (B)</b> grande, no tóxica por sí sola. <span class="src s">Diapositivas</span> BoNT/A: dominios <b>LC, H<sub>N</sub>, H<sub>CN</sub>, H<sub>CC</sub></b> (LC: metaloproteasa; HC: interacción con el receptor).</p>
+<svg viewBox="0 0 760 120" role="img" aria-label="Cadenas y dominios de BoNT/A">
+<g font-size="12" text-anchor="middle"><rect x="20" y="20" width="160" height="40" fill="#fbdcd7" stroke="#b4442f"/><text x="100" y="45">LC (cadena ligera)</text>
+<rect x="180" y="20" width="200" height="40" fill="#e6f1f4" stroke="#0f6b7a"/><text x="280" y="45">H<tspan font-size="9" dy="3">N</tspan><tspan dy="-3"> (amino-terminal)</tspan></text>
+<rect x="380" y="20" width="170" height="40" fill="#cfe8d8" stroke="#2e7d4f"/><text x="465" y="45">H<tspan font-size="9" dy="3">CN</tspan></text>
+<rect x="550" y="20" width="190" height="40" fill="#cfe8d8" stroke="#2e7d4f"/><text x="645" y="45">H<tspan font-size="9" dy="3">CC</tspan><tspan dy="-3"> (carboxilo-terminal)</tspan></text>
+<text x="100" y="85" fill="#b4442f">Cadena A: corta SNARE</text><text x="465" y="85" fill="#2e7d4f">HC: unión a receptor</text>
+<text x="380" y="108" fill="#5b6b77">Cadena pesada (B) = H<tspan font-size="9" dy="3">N</tspan><tspan dy="-3"> + H</tspan><tspan font-size="9" dy="3">CN</tspan><tspan dy="-3"> + H</tspan><tspan font-size="9" dy="3">CC</tspan><tspan dy="-3"> · dominios ≠ cadenas completas</tspan></text></g></svg>
+<p class="box"><span class="src e">Ampliación</span> Murray atribuye a la parte <b>carboxilo-terminal</b> de la cadena pesada la unión a receptores y a la parte <b>amino-terminal</b> la liberación de LC al acidificarse el endosoma. La correspondencia exacta de cada subdominio (H<sub>CN</sub>, H<sub>CC</sub>) con esas funciones no está detallada en los textos proporcionados: verifícala en tu clase.</p>
+<div class="tbl"><table><tr><th>Factor</th><th>Naturaleza</th><th>Origen</th><th>Función</th><th>Consecuencia</th></tr>
+<tr><td>Esporas</td><td>Forma de resistencia</td><td>Bacteria / suelo, polvo, miel</td><td>Persistencia y transmisión</td><td>Germinan en condiciones favorables y producen toxina</td></tr>
+<tr><td>Neurotoxina</td><td>Proteína A-B, ~150 kDa</td><td>Bacteria (gen en fago, <span class="src m">Murray</span> tabla de exotoxinas)</td><td>Bloquea ACh periférica</td><td>Parálisis flácida</td></tr>
+<tr><td>LC</td><td>Zn-endopeptidasa</td><td>Toxina</td><td>Inactiva proteínas que regulan liberación de ACh</td><td>Sin exocitosis</td></tr>
+<tr><td>HC</td><td>Cadena pesada</td><td>Toxina</td><td>Receptores de ácido siálico y glicoproteínas; endocitosis; (N-term) libera LC</td><td>Entrada de LC a la neurona</td></tr>
+<tr><td>Complejo no tóxico</td><td>Proteínas asociadas</td><td>Bacteria</td><td>Protege la toxina en el tubo digestivo (Murray)</td><td>Toxina ingerida sobrevive</td></tr>
+<tr><td>NTNHA / PTC / hemaglutininas</td><td>Componentes del complejo</td><td>Bacteria</td><td><span class="src s">Diap.</span> NTNHA: resistencia a pH y proteasas; PTC: protección y absorción; hemaglutininas: rompen interacción intercelular</td><td>Detalle solo en diapositivas, no en Murray</td></tr>
+<tr><td>Proteínas SNARE</td><td>Proteínas <b>del huésped</b></td><td>Terminal presináptica</td><td>Fusión vesícula–membrana</td><td><b>Diana</b>, no factor bacteriano</td></tr></table></div>
+<h3>SNARE y liberación de acetilcolina</h3>
+<p><span class="src s">Diap.</span> Sinaptobrevina, SNAP-25 y sintaxina forman el complejo de fusión: la vesícula con ACh se fusiona con la membrana presináptica y libera ACh a la hendidura. <span class="src e">Ampliación</span> Cuando el potencial de acción llega a la terminal, la vesícula se ancla, el complejo SNARE acerca ambas membranas, se fusionan y la ACh se une a receptores del músculo → contracción.</p>
+<p class="box warn"><b>Asignación toxina → SNARE:</b> la diapositiva 37 dice que los tipos B, D, F, G impiden formar el complejo y que «A, C, E y tipo C» actúan sobre otras SNARE (rótulo ambiguo, «C» repetido). Murray solo dice que la LC «inactiva las proteínas que regulan la liberación de ACh». <b>No memorices una tabla serotipo → proteína sin verificarla con tu docente.</b></p></section>
+
+<section id="m4"><h2>4. Patogenia paso a paso</h2>
+<p>Pulsa «Siguiente» para recorrer el mecanismo.</p>
+<svg viewBox="0 0 760 260" id="path" role="img" aria-label="Mecanismo de acción en la terminal nerviosa">
+<rect x="20" y="20" width="720" height="110" rx="10" fill="#eef6f8" stroke="#0f6b7a"/><text x="30" y="38" font-size="12" fill="#0f6b7a">Terminal presináptica (neurona motora)</text>
+<rect x="20" y="160" width="720" height="70" rx="10" fill="#f6e4e0" stroke="#b4442f"/><text x="30" y="178" font-size="12" fill="#b4442f">Fibra muscular (receptores de ACh)</text>
+<g id="s1" opacity=".25"><circle cx="90" cy="145" r="10" fill="#b4442f"/><text x="60" y="150" font-size="11" text-anchor="end">Toxina</text><path d="M90,135 L90,130" stroke="#b4442f"/></g>
+<g id="s2" opacity=".25"><path d="M150,130 q20,-30 40,0" fill="#fbdcd7" stroke="#b4442f"/><text x="170" y="150" font-size="11" text-anchor="middle">receptor</text></g>
+<g id="s3" opacity=".25"><circle cx="270" cy="85" r="26" fill="#fff4d6" stroke="#e0a800"/><text x="270" y="82" font-size="10" text-anchor="middle">endosoma</text><text x="270" y="95" font-size="10" text-anchor="middle">pH ácido</text></g>
+<g id="s4" opacity=".25"><rect x="350" y="70" width="40" height="18" fill="#fbdcd7" stroke="#b4442f"/><text x="370" y="64" font-size="11" text-anchor="middle">LC libre (Zn)</text></g>
+<g id="s5" opacity=".25"><circle cx="500" cy="60" r="20" fill="#fff4d6" stroke="#e0a800"/><text x="500" y="64" font-size="10" text-anchor="middle">ACh</text><line x1="470" y1="45" x2="530" y2="95" stroke="#b4442f" stroke-width="4"/><text x="500" y="105" font-size="11" text-anchor="middle">SNARE cortadas</text><text x="500" y="120" font-size="11" text-anchor="middle">sin fusión</text></g>
+<g id="s6" opacity=".25"><text x="620" y="205" font-size="13" text-anchor="middle" fill="#b4442f">Sin ACh → músculo</text><text x="620" y="222" font-size="13" text-anchor="middle" fill="#b4442f">flácido (parálisis)</text></g></svg>
+<div id="stepTxt" class="box"></div>
+<button class="alt" onclick="stp(-1)">Anterior</button><button onclick="stp(1)">Siguiente</button><button class="alt" onclick="stpSet(0)">Reiniciar</button>
+<h3>Unión neuromuscular: normal vs. bloqueada</h3>
+<button onclick="nmj(0)">Fisiología normal</button><button class="alt" onclick="nmj(1)">Con toxina botulínica</button>
+<svg viewBox="0 0 760 290" role="img" aria-label="Unión neuromuscular normal y bloqueada"><g font-size="12" text-anchor="middle">
+<rect x="40" y="15" width="680" height="110" rx="14" fill="#eef6f8" stroke="#0f6b7a"/><text x="130" y="35" fill="#0f6b7a">Terminal presináptica</text>
+<rect x="40" y="195" width="680" height="75" rx="10" fill="#f6e4e0" stroke="#b4442f"/><text x="110" y="215" fill="#b4442f">Fibra muscular</text>
+<text x="640" y="165" fill="#5b6b77">hendidura sináptica</text>
+<g fill="#b4442f"><rect x="150" y="185" width="14" height="10"/><rect x="250" y="185" width="14" height="10"/><rect x="350" y="185" width="14" height="10"/><rect x="450" y="185" width="14" height="10"/></g><text x="300" y="255" fill="#b4442f">receptores de ACh</text>
+<g id="gN"><circle cx="210" cy="80" r="22" fill="#fff4d6" stroke="#e0a800"/><text x="210" y="84">vesícula</text>
+<g fill="#e0a800"><circle cx="200" cy="140" r="4"/><circle cx="220" cy="150" r="4"/><circle cx="240" cy="145" r="4"/><circle cx="262" cy="170" r="4"/><circle cx="310" cy="170" r="4"/><circle cx="355" cy="175" r="4"/></g>
+<g stroke="#b4442f" stroke-width="2" marker-end="url(#ar2)"><line x1="260" y1="150" x2="350" y2="182"/></g>
+<text x="470" y="75">1 Potencial de acción llega</text><text x="470" y="92">2 SNARE (sinaptobrevina, SNAP-25, sintaxina) fusionan vesícula</text><text x="470" y="109">3 ACh se libera y se une a receptores</text>
+<text x="560" y="235" fill="#2e7d4f" font-weight="bold">4 Contracción muscular</text></g>
+<g id="gB" style="display:none"><circle cx="210" cy="80" r="22" fill="#fff4d6" stroke="#e0a800"/><text x="210" y="84">vesícula</text>
+<g stroke="#b4442f" stroke-width="4"><line x1="190" y1="108" x2="230" y2="130"/><line x1="230" y1="108" x2="190" y2="130"/></g><text x="210" y="145" fill="#b4442f">SNARE cortadas por LC</text>
+<rect x="300" y="45" width="60" height="22" rx="6" fill="#fbdcd7" stroke="#b4442f"/><text x="330" y="60">LC (Zn)</text>
+<text x="470" y="75">1 Toxina entró por endocitosis; LC en el citosol</text><text x="470" y="92">2 SNARE inactivadas: no hay fusión</text><text x="470" y="109">3 No se libera ACh (los receptores quedan vacíos)</text>
+<text x="560" y="235" fill="#b4442f" font-weight="bold">4 Músculo sin estímulo: parálisis flácida</text></g>
+</g></svg>
+<script>function nmj(b){document.getElementById('gN').style.display=b?'none':'';document.getElementById('gB').style.display=b?'':'none'}</script>
+<h3>Normal vs. botulismo</h3>
+<div class="tbl"><table><tr><th>Etapa</th><th>Normal</th><th>Con toxina</th></tr>
+<tr><td>Potencial de acción</td><td>Llega a la terminal motora</td><td>Llega, pero sin efecto</td></tr>
+<tr><td>Vesícula–membrana</td><td>SNARE forman complejo de fusión</td><td>SNARE inactivadas por LC</td></tr>
+<tr><td>Acetilcolina</td><td>Se libera → receptores musculares</td><td>No se libera</td></tr>
+<tr><td>Músculo</td><td>Contracción</td><td>Parálisis flácida</td></tr></table></div>
+<p><span class="src m">Murray</span> La toxina <b>permanece en la unión neuromuscular</b> (a diferencia de la tetanospasmina, que viaja al sistema nervioso central). La unión es prolongada/irreversible: la enfermedad puede progresar pese al tratamiento y la recuperación exige <b>regeneración de las terminaciones nerviosas</b> (meses a años).</p>
+<h3>Botulismo vs. tétanos <span class="src m">Murray</span></h3>
+<div class="tbl"><table><tr><th></th><th>Botulismo</th><th>Tétanos</th></tr><tr><td>Toxina</td><td>Neurotoxina botulínica</td><td>Tetanospasmina</td></tr><tr><td>Acción</td><td>Unión neuromuscular; se queda en ella</td><td>Transporte axonal a neuronas inhibidoras de la médula (glicina/GABA)</td></tr><tr><td>Efecto</td><td>Bloquea ACh</td><td>Bloquea neurotransmisores inhibidores</td></tr><tr><td>Clínica</td><td>Parálisis flácida</td><td>Espasmos (espástica)</td></tr><tr><td>Complejo no tóxico</td><td>Sí (protege en el tubo digestivo)</td><td>No necesario</td></tr></table></div></section>
+
+<section id="m5"><h2>5. Epidemiología <small>(datos de Murray, contexto EE. UU.)</small></h2>
+<ul><li>Esporas en suelo y agua en todo el mundo; promedio ~110 casos/año en EE. UU., ~70 % infantiles (edad media de inicio 13 semanas); &lt;25 casos/año alimentarios.</li>
+<li>Tipo A: suelos neutros/alcalinos al oeste del Mississippi; B: suelo orgánico rico del este; E: suelo húmedo. No extrapolar a otros países ni a cifras actuales.</li>
+<li>Brote de jugo de zanahoria (2006): pH 6,0 (poco ácido) y conservado a temperatura ambiente → germinación de esporas y toxina tipo A; pacientes con parálisis descendente y falla respiratoria.</li>
+<li>El alimento puede no parecer alterado y un pequeño bocado puede causar enfermedad completa.</li></ul></section>
+
+<section id="m6"><h2>6. Manifestaciones clínicas</h2>
+<div class="flow"><span>Toxina</span><i>→</i><span>Unión HC</span><i>→</i><span>Endocitosis</span><i>→</i><span>LC libre</span><i>→</i><span>Corte de SNARE</span><i>→</i><span>Sin ACh</span><i>→</i><span>Debilidad descendente</span><i>→</i><span>Parálisis flácida</span><i>→</i><span>Falla respiratoria</span></div>
+<h3>Alimentario <span class="src m">Murray</span></h3>
+<p>Debilidad y mareo 1–3 días tras la ingesta. Primeros signos: <b>visión borrosa con pupilas dilatadas fijas, boca seca (efecto anticolinérgico), estreñimiento, dolor abdominal; sin fiebre</b>. Luego <b>debilidad descendente bilateral</b> de músculos periféricos (flácida). <b>Sensorio claro</b> (la toxina actúa sobre la unión neuromuscular, no sobre la conciencia). La muerte suele deberse a <b>parálisis respiratoria</b>. Mortalidad: antes ~70 %, hoy 5–10 % con soporte (EE. UU.).</p>
+<div class="tbl"><table><tr><th>Signo</th><th>Mecanismo</th></tr><tr><td>Boca seca, estreñimiento, pupilas dilatadas</td><td>Bloqueo colinérgico (parasimpático): efecto anticolinérgico</td></tr><tr><td>Debilidad / parálisis flácida</td><td>No se libera ACh en la unión neuromuscular</td></tr><tr><td>Falla respiratoria</td><td>Parálisis de músculos respiratorios</td></tr><tr><td>Sin fiebre</td><td>Enfermedad mediada por toxina, no por inflamación infecciosa</td></tr></table></div>
+<h3>Las cuatro formas de un vistazo</h3>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px">
+<div class="box"><b>Alimentario</b><br>🍲 Toxina preformada<br>↓ ingestión<br>Toxina ya en el alimento<br><small>Intoxicación</small></div>
+<div class="box"><b>Infantil</b><br>🍯 Esporas (miel, polvo, suelo)<br>↓ ingestión<br>Germinan en el intestino del lactante → toxina<br><small>Infección intestinal</small></div>
+<div class="box"><b>Heridas</b><br>🩹 Esporas en herida<br>↓ contaminación<br>Toxina producida en la herida<br><small>Infección local</small></div>
+<div class="box"><b>Inhalación</b><br>🌫️ Toxina<br>↓ vía respiratoria<br>No se produce en el huésped<br><small>Intoxicación</small></div></div>
+<h3>Debilidad descendente y falla respiratoria</h3>
+<svg viewBox="0 0 760 120" role="img" aria-label="Debilidad descendente hacia parálisis respiratoria"><defs><marker id="ar2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#b4442f"/></marker></defs>
+<g font-size="11" text-anchor="middle"><g stroke="#b4442f" stroke-width="2" marker-end="url(#ar2)"><line x1="132" y1="45" x2="156" y2="45"/><line x1="272" y1="45" x2="296" y2="45"/><line x1="412" y1="45" x2="436" y2="45"/><line x1="552" y1="45" x2="576" y2="45"/></g>
+<rect x="15" y="20" width="115" height="50" rx="8" fill="#fff4d6" stroke="#e0a800"/><text x="72" y="40">Visión borrosa,</text><text x="72" y="55">pupilas fijas</text>
+<rect x="158" y="20" width="113" height="50" rx="8" fill="#fde8c6" stroke="#e0a800"/><text x="214" y="40">Boca seca,</text><text x="214" y="55">disfagia</text>
+<rect x="298" y="20" width="113" height="50" rx="8" fill="#fbd3b8" stroke="#b4442f"/><text x="354" y="40">Debilidad de</text><text x="354" y="55">brazos/piernas</text>
+<rect x="438" y="20" width="113" height="50" rx="8" fill="#f6b8a6" stroke="#b4442f"/><text x="494" y="40">Músculos</text><text x="494" y="55">respiratorios</text>
+<rect x="578" y="20" width="167" height="50" rx="8" fill="#e9877a" stroke="#b4442f"/><text x="661" y="40">Insuficiencia respiratoria</text><text x="661" y="55">→ ventilación mecánica</text>
+<text x="380" y="100" fill="#5b6b77">Progresión descendente, bilateral y flácida; sensorio conservado</text></g></svg>
+<h3>Comparación de formas <span class="src m">Murray</span></h3>
+<div class="tbl"><table><tr><th>Forma</th><th>Presentación</th></tr>
+<tr><td>Infantil</td><td>Síntomas iniciales inespecíficos: estreñimiento, llanto débil, dificultad para succionar y deglutir, pérdida de expresión facial, debilidad generalizada, <i>failure to thrive</i> (no medra: crecimiento/ganancia de peso insuficientes); progresa a parálisis flácida y paro respiratorio. Caso: bebé de 10 semanas, ventilación 10 días, BIG-IV, recuperación total.</td></tr>
+<tr><td>Heridas</td><td>Igual que el alimentario, incubación ≥4 días, menos síntomas GI.</td></tr>
+<tr><td>Inhalación</td><td>Inicio rápido: parálisis flácida e insuficiencia pulmonar; mortalidad potencialmente alta.</td></tr></table></div></section>
+
+<section id="m7"><h2>7. Tratamiento y prevención <span class="src m">Murray</span></h2>
+<div class="tbl"><table><tr><th>Intervención</th><th>Objetivo</th><th>Limitación</th></tr>
+<tr><td>Antitoxina heptavalente</td><td>Inactivar toxina <b>libre</b> circulante</td><td>No revierte toxina ya unida; parálisis establecida mejora con regeneración</td></tr>
+<tr><td>Soporte ventilatorio</td><td>Mantener ventilación; reduce la mortalidad</td><td>No elimina la toxina</td></tr>
+<tr><td>Metronidazol / penicilina</td><td>Útiles en botulismo de <b>heridas</b></td><td>No recomendados en otras formas: la lisis bacteriana podría liberar más toxina</td></tr>
+<tr><td>BIG-IV</td><td>Botulismo infantil (caso clínico de Murray)</td><td>No confundir con antitoxina heptavalente; no se dan dosis en las fuentes</td></tr></table></div>
+<h3>Esquema de tratamiento</h3>
+<div class="flow"><span>Toxina libre en sangre</span><i>→</i><span>Antitoxina heptavalente la neutraliza</span></div>
+<div class="flow"><span>Toxina ya unida a terminaciones</span><i>→</i><span>No se revierte al instante</span><i>→</i><span>Soporte ventilatorio hasta la regeneración</span></div>
+<div class="flow"><span>Botulismo de heridas</span><i>→</i><span>Metronidazol o penicilina</span></div>
+<div class="flow"><span>Botulismo infantil</span><i>→</i><span>BIG-IV (caso de Murray)</span></div>
+<p class="box warn"><span class="src s">Diapositiva 39</span> muestra un frasco «Botulinum Toxin Type A – for injection»: es <b>toxina</b> (uso farmacéutico), <b>no</b> la antitoxina terapéutica.</p>
+<p><b>Prevención:</b> germinación evitada con pH ácido o almacenar a ≤4 °C; la toxina se inactiva calentando 60–100 °C por 10 min; no dar miel a menores de 1 año. No hay inmunidad protectora tras la enfermedad.</p></section>
+
+<section id="m8"><h2>8. Diagnóstico de laboratorio</h2>
+<p><span class="src s">Diap.</span> Muestras: alimentos, suero, heces, jugos gástricos, heridas. <span class="src m">Murray</span> Para aislar de muestras contaminadas (heces, heridas): calentar 10 min a 80 °C (elimina no esporulados) y cultivar en medio anaerobio enriquecido. La <b>actividad de toxina</b> se demuestra por <b>bioensayo en ratón</b> con neutralización por antitoxina (laboratorios de salud pública). En el botulismo infantil el diagnóstico se hace detectando el organismo en heces; en el alimentario, toxina en alimento, suero o heces.</p></section>
+
+<section id="disc"><h2>Discrepancias y aclaraciones entre las fuentes</h2>
+<details open><summary>Antitoxina: heptavalente vs. trivalente</summary>Murray, en el texto del capítulo, dice <b>heptavalente</b>; en una tabla de resumen de bacteriología dice «trivalent botulinum antitoxin». Para el examen usa lo que enseñe tu docente; aquí se usa heptavalente por la sección específica del capítulo.</details>
+<details><summary>Cifras térmicas</summary>Diapositiva: esporas resisten 100 °C &gt; 5 h; destrucción a 116 °C × 10 min. Murray: destruir esporas es impráctico; toxina inactivada a 60–100 °C × 10 min.</details>
+<details><summary>Asignación de serotipos a SNARE</summary>Rótulo ambiguo en las diapositivas (ver módulo 3). No inventado aquí.</details>
+<details><summary>Rótulos incompletos de la diapositiva 36</summary>«tasa de ARM», «recuperación temprana», y conexiones de <i>C. butyricum</i>/<i>C. baratii</i> no están claros; no se completaron. Murray: butyricum → toxina E, baratii → F.</details>
+<details><summary>Atribución de detalles</summary>NTNHA, PTC y hemaglutininas, y los dominios LC/H<sub>N</sub>/H<sub>CN</sub>/H<sub>CC</sub>, provienen de las diapositivas (citan a Dong et al., 2019), no de Murray.</details></section>
+
+<section id="fc"><h2>Flashcards</h2><div class="fc" onclick="flip()"><div id="fcv"></div></div>
+<button class="alt" onclick="fcMove(-1)">Anterior</button><button onclick="flip()">Voltear</button><button class="alt" onclick="fcMove(1)">Siguiente</button> <span id="fcn"></span></section>
+
+<section id="bank"><h2>Banco de preguntas (con retroalimentación inmediata)</h2><div id="bankBox"></div></section>
+<section id="sim"><h2>Simulacro de examen</h2><div id="simBox"></div></section>
+</main>
+<script>
+/* ---- Barra de progreso de lectura ---- */
+addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('bar').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'});
+
+/* ---- Diagrama por etapas ---- */
+const ST=[
+"Reconocimiento: la cadena pesada (extremo carboxilo-terminal) se une a receptores de ácido siálico/glicoproteínas en la neurona motora.",
+"Endocitosis: la toxina es internalizada; permanece en la unión neuromuscular (Murray).",
+"El endosoma se acidifica.",
+"La porción amino-terminal de la cadena pesada media la liberación de la cadena ligera al citosol.",
+"La cadena ligera (zinc-endopeptidasa) inactiva las proteínas que regulan la liberación de ACh (SNARE): no hay fusión vesicular.",
+"No se libera acetilcolina → fallo de transmisión neuromuscular → parálisis flácida; si afecta músculos respiratorios, insuficiencia respiratoria."];
+// mapa etapa -> grupos SVG iluminados
+const MAP=[["s1","s2"],["s3"],[],["s4"],["s5"],["s6"]];
+let sp=0;
+function stpSet(n){sp=Math.max(0,Math.min(ST.length,n));["s1","s2","s3","s4","s5","s6"].forEach(i=>document.getElementById(i).setAttribute('opacity',.25));
+ for(let k=0;k<sp;k++)MAP[k].forEach(i=>document.getElementById(i).setAttribute('opacity',1));
+ document.getElementById('stepTxt').textContent=sp?('Paso '+sp+'/6. '+ST[sp-1]):'Pulsa «Siguiente» para comenzar.'}
+function stp(d){stpSet(sp+d)}stpSet(0);
+
+/* ---- Flashcards ---- */
+const FC=[["Tamaño y forma de C. botulinum","Bacilo grande 0,6–1,4 × 3,0–20,2 µm; anaerobio, esporulado, fastidioso"],
+["Toxinas con enfermedad humana","A, B, E y F (Murray)"],["Peso de la neurotoxina","~150 000 Da, A-B: cadena ligera + pesada"],
+["Función de LC","Zinc-endopeptidasa: inactiva proteínas que regulan liberación de ACh (SNARE)"],["Función de HC","Unión a ácido siálico/glicoproteínas, endocitosis; N-term libera LC al acidificarse el endosoma"],
+["Dominios de BoNT/A (diapositivas)","LC, H_N, H_CN, H_CC"],["Proteínas SNARE","Sinaptobrevina, SNAP-25, sintaxina: fusión vesícula–membrana"],
+["Signos iniciales alimentario","Visión borrosa, pupilas dilatadas fijas, boca seca, estreñimiento, dolor abdominal; sin fiebre"],["Sensorio","Conservado en botulismo"],
+["Infantil: clínica","Estreñimiento, llanto débil, mala succión, pérdida de expresión facial, failure to thrive → parálisis flácida"],
+["Antibióticos","Solo útiles en heridas (metronidazol/penicilina); en otras formas la lisis puede liberar más toxina"],["Prevención","pH ácido o ≤4 °C; toxina inactivada a 60–100 °C × 10 min; sin miel <1 año"]];
+let fi=0,fb=false;function fcShow(){const e=document.getElementById('fcv');e.textContent=fb?FC[fi][1]:FC[fi][0];e.className=fb?'b':'';document.getElementById('fcn').textContent=(fi+1)+'/'+FC.length}
+function flip(){fb=!fb;fcShow()}function fcMove(d){fi=(fi+d+FC.length)%FC.length;fb=false;fcShow()}fcShow();
+
+/* ---- Preguntas: [tema, enunciado, [A,B,C,D], índice correcto, explicación] ---- */
+const T={E:"Fisiología y estructura",V:"Factores de virulencia y patogenia",C:"Manifestaciones clínicas",P:"Epidemiología y transmisión",X:"Tratamiento"};
+const BANK=[
+["E","¿Qué características morfológicas tiene C. botulinum?",["Cocos grampositivos en cadenas","Bacilo grande, anaerobio y esporulado","Bacilo gramnegativo aerobio","Coco anaerobio no esporulado"],1,"Murray: bacilos grandes, fastidiosos, esporulados, anaerobios."],
+["E","¿Qué tipos de toxina se asocian con enfermedad humana?",["C1, C2, D","A, B, E, F","D, E, G","A, C2, G"],1,"Murray: A, B, E y F; C1, C2, D y G no se asocian a enfermedad humana demostrada."],
+["E","La espora, a diferencia de la forma vegetativa:",["Produce la toxina activamente","Es la forma de resistencia que germina en condiciones favorables","Se multiplica en anaerobiosis","Es la neurotoxina"],1,"La espora es dormante y resistente; al germinar origina la forma vegetativa que se multiplica y produce toxina."],
+["E","¿Qué especie produce toxina tipo E además de C. botulinum?",["C. baratii","C. argentinense","C. butyricum","C. tetani"],2,"Murray: butyricum→E, baratii→F, argentinense→G."],
+["V","¿Qué actividad enzimática tiene la cadena ligera?",["ADP-ribosiltransferasa","Zinc-endopeptidasa","Fosfolipasa","Lipasa"],1,"La LC corta proteínas SNARE (zinc-endopeptidasa)."],
+["V","¿Qué función tiene la cadena pesada?",["Cortar SNARE","Unirse a receptores y facilitar la entrada de LC","Proteger la toxina en el estómago","Unirse a ACh"],1,"HC reconoce ácido siálico/glicoproteínas; su N-terminal libera LC del endosoma."],
+["V","Las proteínas no tóxicas asociadas a la neurotoxina:",["Cortan SNARE","Protegen la toxina en el tubo digestivo","Se unen al receptor neuronal","Son diana de la toxina"],1,"Murray: la protegen en el tránsito digestivo; innecesarias para tetanospasmina."],
+["V","Las proteínas SNARE son:",["Factores bacterianos","Proteínas del huésped que median la fusión de vesículas","Receptores de ACh","Parte de la cadena pesada"],1,"Sinaptobrevina, SNAP-25 y sintaxina: diana celular, no factor bacteriano."],
+["V","¿Qué ocurre tras el corte de SNARE por LC?",["Mayor liberación de ACh","No se fusionan membranas y no se libera ACh","Se bloquean receptores musculares","Se libera GABA"],1,"Sin complejo de fusión no hay exocitosis de ACh."],
+["V","¿Qué estimula la acidificación del endosoma?",["Unión al receptor","Liberación de la cadena ligera mediada por el N-terminal de la cadena pesada","Degradación de ACh","Transporte axonal retrógrado"],1,"Murray: el botulínico permanece en la unión neuromuscular."],
+["C","¿Por qué el botulismo produce parálisis flácida?",["Falta de inhibición central","No se libera ACh en la unión neuromuscular","Destrucción del músculo","Bloqueo de GABA"],1,"Sin ACh el músculo no se excita; el tétanos, en cambio, es espástico."],
+["C","Primeros signos de botulismo alimentario:",["Fiebre y diarrea","Visión borrosa, boca seca, estreñimiento, sin fiebre","Rigidez y trismo","Convulsiones"],1,"Efectos anticolinérgicos; fiebre ausente."],
+["C","Lactante de 10 semanas con estreñimiento, llanto débil y mala succión. Lo más probable es:",["Botulismo infantil","Tétanos neonatal","Botulismo por inhalación","Intoxicación por C. perfringens"],0,"Cuadro típico de botulismo infantil (neurotoxina producida in vivo)."],
+["P","¿Por qué la miel se relaciona con botulismo infantil?",["Contiene toxina preformada","Puede contener esporas que germinan en el intestino del lactante","Contiene C. tetani","Inactiva la microbiota adulta"],1,"Es infección intestinal con producción in vivo; no dar miel <1 año."],
+["X","¿Qué neutraliza la toxina libre circulante?",["Metronidazol","Antitoxina heptavalente","Ventilación mecánica","BIG-IV en adultos"],1,"La antitoxina no revierte la toxina ya unida."]];
+const SIM=[
+["E","El rótulo «resisten 100 °C > 5 h; destrucción 116 °C × 10 min» de las diapositivas se refiere a:",["La toxina","Las esporas","La forma vegetativa","Las proteínas SNARE"],1,"Murray aparte: la toxina se inactiva a 60–100 °C × 10 min."],
+["E","Murray describe la neurotoxina como progenitora de:",["15 000 Da","50 000 Da","150 000 Da","1 500 000 Da"],2,"Proteína A-B de ~150 000 Da."],
+["V","¿Qué se une a ácido siálico y glicoproteínas de la neurona motora?",["Cadena ligera","Extremo carboxilo-terminal de la cadena pesada","SNAP-25","Sintaxina"],1,"Reconocimiento del receptor y endocitosis."],
+["V","Diferencia clave con tetanospasmina:",["Botulínica viaja a la médula","Botulínica permanece en la unión neuromuscular y bloquea ACh","Ambas bloquean ACh","Tetanospasmina produce parálisis flácida"],1,"Tetanospasmina bloquea glicina/GABA centrales (espástica)."],
+["V","Sinaptobrevina, SNAP-25 y sintaxina forman:",["El receptor de ACh","El complejo de fusión sináptico","La cadena ligera","El complejo no tóxico"],1,"Median la fusión de la vesícula con la membrana presináptica."],
+["C","La conservación del sensorio se explica porque la toxina:",["Cruza al encéfalo pero no lo daña","Actúa en unión neuromuscular periférica","Estimula el SNC","Destruye neuronas sensitivas"],1,"Bloqueo de sinapsis colinérgicas periféricas."],
+["C","Herida contaminada, debilidad descendente, incubación de 5 días, pocos síntomas GI:",["Botulismo alimentario","Botulismo de heridas","Botulismo infantil","Tétanos generalizado"],1,"Incubación ≥4 días y menos síntomas GI."],
+["C","Causa más común de muerte en botulismo:",["Arritmia","Parálisis respiratoria","Sepsis","Hemorragia"],1,"Por eso el soporte ventilatorio reduce la mortalidad."],
+["P","Botulismo alimentario es causado por:",["Colonización intestinal","Ingestión de toxina preformada","Inhalación de esporas","Contacto con la piel"],1,"Intoxicación; el alimento puede verse normal."],
+["X","¿Por qué no se recomiendan antibióticos en botulismo alimentario/infantil?",["Son ineficaces siempre","La lisis bacteriana podría liberar más toxina","Dañan SNARE","Inactivan la antitoxina"],1,"Murray; útiles solo en heridas."]];
+
+/* Preguntas adicionales: banco 15→40 (E8,V14,C12,P4,X2) y simulacro 10→20 (E5,V7,C6,P1,X1) */
+BANK.push(
+["E","El tamaño aproximado de C. botulinum según Murray es:",["0,6–1,4 × 3,0–20,2 µm","0,5–1,9 × 3,0–17 µm","1 × 1 µm","10 × 100 µm"],0,"Bacilo grande; la segunda cifra corresponde a C. difficile."],
+["E","¿Qué toxinas no se asocian con enfermedad humana demostrada?",["A y B","E y F","C1, C2, D y G","A y E"],2,"Murray: A, B, E y F son las de relevancia humana."],
+["E","C. baratii produce toxina tipo:",["F","A","G","C1"],0,"butyricum→E, baratii→F, argentinense→G."],
+["E","¿Qué condición favorece germinación y toxina en un alimento?",["Muy ácido y refrigerado","Poco ácido a temperatura ambiente","Congelado","Hervido justo antes de comer"],1,"Caso del jugo de zanahoria: pH 6,0 sin refrigeración."],
+["V","Según las diapositivas, los dominios de BoNT/A son:",["LC, HN, HCN y HCC","LC, HA, NTNHA y PTC","A, B, C y D","VAMP, SNAP-25, sintaxina y Zn"],0,"Son dominios funcionales, no las dos cadenas completas."],
+["V","¿Qué extremo de la cadena pesada se une a los receptores neuronales (Murray)?",["Carboxilo-terminal","Amino-terminal","Ninguno","Ambos por igual"],0,"El amino-terminal participa en la liberación de LC."],
+["V","¿Cuáles son las dianas celulares de la cadena ligera?",["Proteínas SNARE","NTNHA","PTC","Hemaglutininas"],0,"NTNHA, PTC y hemaglutininas son proteínas bacterianas."],
+["V","¿Cuál es una proteína SNARE?",["Sinaptobrevina","NTNHA","Hemaglutinina","Acetilcolinesterasa"],0,"Junto con SNAP-25 y sintaxina."],
+["V","Según las diapositivas, NTNHA aporta:",["Resistencia a pH y proteasas","Corte de SNARE","Unión al receptor","Liberación de ACh"],0,"Detalle de las diapositivas, no de Murray."],
+["V","¿Qué enunciado distingue correctamente a LC y HC?",["LC corta SNARE; HC une receptor y favorece la entrada de LC","LC une receptor; HC corta SNARE","Ambas cortan SNARE","Ninguna interviene en la entrada"],0,"Función enzimática vs. unión/translocación."],
+["V","Secuencia correcta del mecanismo:",["Unión a receptor → endocitosis → liberación de LC → corte de SNARE","Corte de SNARE → unión → endocitosis","Endocitosis → corte → unión","Liberación de LC → unión → corte"],0,"Cada paso permite el siguiente."],
+["V","Respecto al complejo de proteínas no tóxicas, es correcto que:",["No son la toxina: la protegen","Cortan SNARE","Se unen a receptores neuronales","Son la cadena ligera"],0,"No confundir complejo con neurotoxina."],
+["C","¿Por qué la recuperación puede tardar meses o años?",["La unión de la toxina es prolongada y se requiere regenerar terminaciones nerviosas","Persiste la bacteria","Hay toxina libre siempre","Hay daño muscular permanente"],0,"Murray."],
+["C","Pupilas dilatadas y fijas se explican por:",["Bloqueo colinérgico parasimpático","Aumento de ACh","Daño cortical","Hipoglucemia"],0,"Efecto anticolinérgico de la toxina."],
+["C","La ausencia de fiebre indica:",["Enfermedad mediada por toxina, sin infección sistémica inflamatoria","Inmunosupresión","Error diagnóstico","Parasitosis"],0,"El cuadro es neurotóxico."],
+["C","La debilidad del botulismo es:",["Descendente y bilateral","Ascendente","Unilateral","Solo distal"],0,"Progresa hacia músculos respiratorios."],
+["C","La insuficiencia respiratoria resulta de:",["Parálisis de músculos respiratorios","Neumonía","Edema pulmonar","Broncoespasmo"],0,"Por eso se requiere ventilación."],
+["C","Failure to thrive en un lactante significa:",["Crecimiento y ganancia de peso insuficientes","Fiebre persistente","Convulsiones","Vómitos"],0,"Signo clínico inespecífico del botulismo infantil."],
+["C","Incubación del botulismo de heridas:",["4 días o más","Pocas horas","Segundos","1 hora"],0,"Con menos síntomas GI."],
+["C","El botulismo por inhalación se caracteriza por:",["Inicio rápido con parálisis flácida e insuficiencia pulmonar","Inicio lento","Fiebre alta","Predominio digestivo"],0,"Mortalidad potencialmente alta."],
+["C","Con soporte moderno, la mortalidad del botulismo es aproximadamente:",["5–10 %","70 %","0 %","50 %"],0,"Antes ~70 %."],
+["P","Alimento típicamente asociado a toxina tipo E:",["Pescado conservado","Conservas caseras de verduras","Miel","Lácteos"],0,"Tipo E: suelos húmedos."],
+["P","Edad media de inicio del botulismo infantil:",["13 semanas","1 día","2 años","10 años"],0,"Murray."],
+["P","Casos anuales de botulismo alimentario en EE. UU.:",["Menos de 25","110","1000","Ninguno"],0,"Los infantiles son ~70 % del total."],
+["X","¿Por qué la antitoxina no revierte la parálisis ya establecida?",["La toxina ya está unida a las terminaciones nerviosas","Ataca bacterias","Se degrada rápido","Solo sirve en infantil"],0,"Solo neutraliza toxina libre."]);
+SIM.push(
+["E","La neurotoxina es producida por:",["La forma vegetativa tras la germinación","La espora latente","Un fago libre","El huésped"],0,"La espora germina y la bacteria produce toxina."],
+["E","C. argentinense produce toxina:",["G","E","A","B"],0,"Enfermedad humana no demostrada definitivamente."],
+["E","¿Cuántas toxinas antigénicamente distintas describe Murray?",["Ocho","Cuatro","Dos","Quince"],0,"A, B, C1, C2, D, E, F y G."],
+["V","¿Por qué la toxina debe ser endocitosada?",["LC actúa en el citosol de la neurona","Para destruirla","Para unirse a ACh","Para salir de la célula"],0,"Las dianas SNARE son intracelulares."],
+["V","El zinc de la LC se relaciona con:",["Actividad endopeptidasa","Unión al receptor","Protección digestiva","Endocitosis"],0,"Zinc-endopeptidasa."],
+["V","¿Qué impide la fusión vesicular?",["Corte de SNARE por LC","Bloqueo de receptores musculares","Degradación de ACh","Bloqueo de canales de Na"],0,"Sin fusión no hay exocitosis."],
+["V","A las hemaglutininas las diapositivas les atribuyen:",["Alterar la interacción intercelular","Cortar SNARE","Unir al receptor","Producir esporas"],0,"Detalle de las diapositivas."],
+["C","Sensorio claro, pupilas fijas y debilidad descendente tras comer una conserva casera:",["Botulismo alimentario","Tétanos","Meningitis","Intoxicación estafilocócica"],0,"Cuadro clásico."],
+["C","En el botulismo el tono muscular está:",["Disminuido","Aumentado","Normal","Rígido"],0,"Parálisis flácida."],
+["C","Progresión en el lactante:",["Estreñimiento → llanto débil y mala succión → parálisis flácida","Fiebre → convulsiones","Diarrea → shock","Rigidez → trismo"],0,"Inicio inespecífico."]);
+// Mezcla las alternativas conservando la correcta
+[BANK,SIM].forEach(a=>a.forEach(q=>{const c=q[2][q[3]],o=q[2].map(t=>[Math.random(),t]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);q[2]=o;q[3]=o.indexOf(c)}));
+/* ---- Banco con retroalimentación ---- */
+function bankInit(){B={i:0,ok:0,ans:0,err:{}};bankShow()}
+function bankShow(){const el=document.getElementById('bankBox');
+ if(B.i>=BANK.length){const w=Object.entries(B.err).sort((a,b)=>b[1]-a[1]).map(([k,v])=>T[k]+': '+v+' error(es)').join('<br>')||'Sin errores.';
+  el.innerHTML='<h3>Resultado: '+B.ok+'/'+BANK.length+'</h3><div class="box">Temas con más errores:<br>'+w+'</div><button onclick="bankInit()">Reiniciar</button>';return}
+ const q=BANK[B.i];el.innerHTML='<div>Pregunta '+(B.i+1)+'/'+BANK.length+' · Respondidas: '+B.ans+' · Puntos: '+B.ok+'</div><div class="prog"><div style="width:'+(B.i/BANK.length*100)+'%"></div></div><p><b>'+q[1]+'</b></p>'+
+ q[2].map((o,k)=>'<button class="opt" onclick="bankPick('+k+')">'+'ABCD'[k]+'. '+o+'</button>').join('')+'<div id="fb"></div>'}
+function bankPick(k){const q=BANK[B.i];if(document.getElementById('fb').innerHTML)return;B.ans++;
+ document.querySelectorAll('#bankBox .opt').forEach((b,j)=>{if(j==q[3])b.classList.add('ok');else if(j==k)b.classList.add('bad')});
+ if(k==q[3])B.ok++;else B.err[q[0]]=(B.err[q[0]]||0)+1;
+ document.getElementById('fb').innerHTML='<div class="box '+(k==q[3]?'':'warn')+'"><b>'+(k==q[3]?'Correcto.':'Incorrecto.')+'</b> '+q[4]+'</div><button onclick="B.i++;bankShow()">Siguiente</button>'}
+let B;bankInit();
+
+/* ---- Simulacro sin retroalimentación hasta el final ---- */
+let S;
+function simInit(){S={i:0,a:Array(SIM.length).fill(-1),done:false};simShow()}
+function simShow(){const el=document.getElementById('simBox');
+ if(S.done){let sc=0;const err={};let h='';SIM.forEach((q,n)=>{const ok=S.a[n]==q[3];if(ok)sc++;else err[q[0]]=(err[q[0]]||0)+1;
+  h+='<details><summary>'+(n+1)+'. '+(ok?'✔':'✘')+' '+q[1]+'</summary>Tu respuesta: '+(S.a[n]<0?'sin responder':'ABCD'[S.a[n]]+'. '+q[2][S.a[n]])+'<br>Correcta: '+'ABCD'[q[3]]+'. '+q[2][q[3]]+'<br>'+q[4]+'</details>'});
+  el.innerHTML='<h3>Calificación: '+sc+' / '+SIM.length+'</h3><div class="box">Temas con más errores: '+(Object.entries(err).map(([k,v])=>T[k]+' ('+v+')').join(', ')||'ninguno')+'</div>'+h+'<button onclick="simInit()">Repetir examen</button>';return}
+ const q=SIM[S.i];el.innerHTML='<div>Pregunta '+(S.i+1)+' de '+SIM.length+'</div><div class="prog"><div style="width:'+((S.i+1)/SIM.length*100)+'%"></div></div><p><b>'+q[1]+'</b></p>'+
+ q[2].map((o,k)=>'<button class="opt'+(S.a[S.i]==k?' sel':'')+'" onclick="S.a[S.i]='+k+';simShow()">'+'ABCD'[k]+'. '+o+'</button>').join('')+
+ '<button class="alt" onclick="S.i--;simShow()"'+(S.i?'':' disabled')+'>Anterior</button>'+
+ (S.i<SIM.length-1?'<button onclick="S.i++;simShow()">Siguiente</button>':'<button onclick="if(confirm(\'¿Finalizar el examen?\')){S.done=true;simShow()}">Finalizar</button>')}
+simInit();
+</script></body></html>

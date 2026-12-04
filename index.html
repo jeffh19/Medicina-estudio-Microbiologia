@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biblioteca de Microbiología Médica</title>
+<style>
+:root{
+  --bg:#0b1b2b; --bg2:#102a3f; --card:#13314a; --card2:#173a56; --line:#25506f;
+  --txt:#e6f1f8; --mut:#8fb0c7; --acc:#4fd1e8; --acc2:#3b9eea; --ok:#34d3a0; --pend:#7d93a5;
+  --bact:#4fd1e8; --vir:#f0a35e; --hon:#b79af5;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 600px at 80% -10%,#15405c 0,transparent 60%),var(--bg);color:var(--txt);
+  font-family:"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.5;min-height:100vh}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px 60px}
+header{padding:48px 0 28px;display:flex;gap:20px;align-items:center}
+header svg{flex:none;width:68px;height:68px}
+h1{margin:0;font-size:clamp(1.5rem,4vw,2.4rem);letter-spacing:.02em;font-weight:700}
+header p{margin:4px 0 0;color:var(--mut);font-size:1.05rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:24px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.stat b{display:block;font-size:1.9rem;color:var(--acc);line-height:1.1}
+.stat span{color:var(--mut);font-size:.9rem}
+.tools{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:26px;display:grid;gap:12px;position:sticky;top:8px;z-index:5;backdrop-filter:blur(6px)}
+#q{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--txt);font-size:1rem}
+#q:focus,.chip:focus-visible,summary:focus-visible,a.card:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row small{color:var(--mut);min-width:86px}
+.chip{border:1px solid var(--line);background:transparent;color:var(--txt);padding:6px 13px;border-radius:999px;cursor:pointer;font-size:.88rem}
+.chip[aria-pressed="true"]{background:var(--acc2);border-color:var(--acc2);color:#05121c;font-weight:600}
+details.bloque{margin-bottom:22px;background:var(--bg2);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+details.bloque>summary{list-style:none;cursor:pointer;padding:18px 20px;display:flex;align-items:center;gap:14px;font-size:1.2rem;font-weight:700;background:linear-gradient(90deg,var(--card2),var(--bg2))}
+details.bloque>summary::-webkit-details-marker{display:none}
+summary .num{background:var(--acc);color:#05121c;border-radius:8px;padding:2px 10px;font-size:.95rem}
+summary .cnt{margin-left:auto;color:var(--mut);font-size:.85rem;font-weight:400;white-space:nowrap}
+summary .chev{transition:transform .2s;color:var(--acc)}
+details[open]>summary .chev{transform:rotate(90deg)}
+.inner{padding:6px 20px 20px}
+.sub h3{margin:18px 0 10px;font-size:1rem;color:var(--acc);font-weight:600;border-bottom:1px solid var(--line);padding-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:12px;border:1px solid var(--line);background:var(--card);text-decoration:none;color:inherit}
+.card .ic{flex:none;width:40px;height:40px;border-radius:10px;display:grid;place-items:center;background:#0b1b2b}
+.card .ic svg{width:26px;height:26px}
+.card .nm{font-weight:600;font-size:1rem;overflow-wrap:anywhere}
+.card .ct{color:var(--mut);font-size:.8rem;margin-top:2px}
+.badge{display:inline-block;margin-top:8px;font-size:.76rem;padding:2px 9px;border-radius:999px}
+.ok .badge{background:rgba(52,211,160,.15);color:var(--ok);border:1px solid var(--ok)}
+.pend .badge{background:rgba(125,147,165,.12);color:var(--pend);border:1px dashed var(--pend)}
+.note{display:block;font-size:.75rem;color:#e7c77a;margin-top:6px}
+a.card.ok{border-color:#2b7f86;transition:transform .15s,border-color .15s,background .15s}
+a.card.ok:hover{transform:translateY(-2px);border-color:var(--acc);background:var(--card2)}
+.card.pend{opacity:.6;background:transparent;border-style:dashed;cursor:default}
+.t-Bacteria .ic{color:var(--bact)} .t-Virus .ic{color:var(--vir)} .t-Hongo .ic{color:var(--hon)}
+#vacio{display:none;text-align:center;padding:40px;color:var(--mut);border:1px dashed var(--line);border-radius:14px}
+footer{color:var(--mut);font-size:.85rem;text-align:center;margin-top:30px}
+@media(max-width:560px){header{padding-top:28px}header svg{width:48px;height:48px}summary .cnt{display:none}.row small{width:100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <svg viewBox="0 0 64 64" fill="none" stroke="#4fd1e8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M22 8h12v14H22z"/><path d="M18 8h20"/><path d="M28 22v8"/><circle cx="28" cy="36" r="8"/><path d="M14 56h36"/><path d="M20 56a18 18 0 0 0 30-14"/><path d="M45 28l6 4"/>
+  </svg>
+  <div>
+    <h1>BIBLIOTECA DE MICROBIOLOGÍA MÉDICA</h1>
+    <p>Centro de estudio y repaso de microorganismos patógenos</p>
+  </div>
+</header>
+
+<section class="stats" id="stats" aria-label="Estadísticas"></section>
+
+<section class="tools" aria-label="Búsqueda y filtros">
+  <input id="q" type="search" placeholder="Buscar microorganismo…" aria-label="Buscar microorganismo" autocomplete="off">
+  <div class="row" id="f-grupo"><small>Sistema</small></div>
+  <div class="row" id="f-tipo"><small>Tipo</small></div>
+  <div class="row" id="f-disp"><small>Disponibilidad</small></div>
+</section>
+
+<main id="bloques"></main>
+<div id="vacio" role="status">No se encontraron microorganismos con ese nombre</div>
+<footer>Para añadir un tema nuevo, edita únicamente la lista <code>MICROORGANISMOS</code> en este archivo.</footer>
+</div>
+
+<script>
+/* ===== DATOS ===== (los nombres entre *asteriscos* se muestran en cursiva) */
+const GI="Tracto gastrointestinal", RE="Tracto respiratorio", PI="Piel e infecciones multisistémicas";
+const BLOQUES=[
+  {grupo:GI, titulo:"Bloque I. Microorganismos que afectan el tracto gastrointestinal", apartados:["A. Bacterias","B. Virus y hongos"]},
+  {grupo:RE, titulo:"Bloque II. Microorganismos que afectan el tracto respiratorio", apartados:["A. Bacterias","B. Virus","C. Hongos"]},
+  {grupo:PI, titulo:"Bloque III. Infecciones de la piel e infecciones multisistémicas", apartados:["A. Bacterias","B. Hongos y virus"]}
+];
+const B="Bacteria", V="Virus", H="Hongo";
+/* [grupo, apartado, tipo, nombre, archivo|null, familia?, nota?] */
+const RAW=[
+ [GI,"A. Bacterias",B,"*Campylobacter jejuni*","Campylobacter_jejuni_Repaso.html"],
+ [GI,"A. Bacterias",B,"*Salmonella typhi*","Salmonella_Typhi_Repaso.html"],
+ [GI,"A. Bacterias",B,"*Shigella dysenteriae*","Shigella_dysenteriae_Repaso.html"],
+ [GI,"A. Bacterias",B,"*Escherichia coli* enterohemorrágica","E_coli_enterohemorragica_repaso.html"],
+ [GI,"A. Bacterias",B,"*Campylobacter* (general)",null],
+ [GI,"A. Bacterias",B,"*Vibrio cholerae*","Vibrio_cholerae_repaso.html"],
+ [GI,"A. Bacterias",B,"*Clostridium botulinum*","Clostridium_botulinum_repaso.html"],
+ [GI,"A. Bacterias",B,"*Clostridium difficile*","Clostridioides_difficile_Repaso.html"],
+ [GI,"A. Bacterias",B,"*Helicobacter pylori*","Helicobacter_pylori_repaso.html"],
+ [GI,"B. Virus y hongos",V,"Rotavirus",null],
+ [GI,"B. Virus y hongos",V,"Norovirus",null],
+ [GI,"B. Virus y hongos",V,"Adenovirus y Astrovirus",null],
+ [GI,"B. Virus y hongos",V,"Virus de la hepatitis A",null],
+ [GI,"B. Virus y hongos",V,"Virus de la hepatitis B",null],
+ [GI,"B. Virus y hongos",V,"Virus de la hepatitis C",null],
+ [GI,"B. Virus y hongos",H,"*Candida albicans*",null],
+
+ [RE,"A. Bacterias",B,"*Mycobacterium tuberculosis*","Mycobacterium_tuberculosis_Repaso.html"],
+ [RE,"A. Bacterias",B,"*Streptococcus pyogenes*","Streptococcus_pyogenes_Repaso.html"],
+ [RE,"A. Bacterias",B,"*Streptococcus pneumoniae*","Streptococcus_pneumoniae_Repaso.html"],
+ [RE,"A. Bacterias",B,"*Corynebacterium diphtheriae*",null],
+ [RE,"A. Bacterias",B,"*Staphylococcus aureus*",null],
+ [RE,"A. Bacterias",B,"*Haemophilus influenzae*",null],
+ [RE,"A. Bacterias",B,"*Klebsiella pneumoniae*","Klebsiella_pneumoniae_estudio.html"],
+ [RE,"A. Bacterias",B,"*Pseudomonas aeruginosa*",null],
+ [RE,"A. Bacterias",B,"*Bordetella pertussis*",null],
+ [RE,"B. Virus",V,"Virus de la parotiditis",null,"Paramixoviridae"],
+ [RE,"B. Virus",V,"Virus de la parainfluenza humana",null,"Paramixoviridae"],
+ [RE,"B. Virus",V,"Influenza",null,"Paramixoviridae"],
+ [RE,"B. Virus",V,"Virus sincitial respiratorio",null,"Paramixoviridae"],
+ [RE,"B. Virus",V,"Adenovirus",null],
+ [RE,"B. Virus",V,"Virus de Epstein-Barr",null],
+ [RE,"B. Virus",V,"Coronavirus",null],
+ [RE,"C. Hongos",H,"Paramixovirida",null,null,"Ubicación y denominación pendientes de revisión"],
+ [RE,"C. Hongos",H,"*Aspergillus fumigatus*",null],
+ [RE,"C. Hongos",H,"*Histoplasma capsulatum*",null],
+ [RE,"C. Hongos",H,"*Blastomyces dermatitidis*",null],
+ [RE,"C. Hongos",H,"*Coccidioides immitis*",null],
+ [RE,"C. Hongos",H,"*Cryptococcus*",null],
+ [RE,"C. Hongos",H,"*Pneumocystis jirovecii*",null],
+
+ [PI,"A. Bacterias",B,"*Staphylococcus aureus*",null],
+ [PI,"A. Bacterias",B,"*Streptococcus pyogenes*","Streptococcus_pyogenes_Repaso.html"],
+ [PI,"A. Bacterias",B,"*Streptococcus viridans*",null],
+ [PI,"A. Bacterias",B,"*Mycobacterium leprae*",null],
+ [PI,"A. Bacterias",B,"*Clostridium botulinum*","Clostridium_botulinum_repaso.html"],
+ [PI,"A. Bacterias",B,"*Bacillus anthracis*",null],
+ [PI,"A. Bacterias",B,"*Yersinia pestis*",null],
+ [PI,"A. Bacterias",B,"*Brucella*",null],
+ [PI,"A. Bacterias",B,"*Rickettsia*",null],
+ [PI,"A. Bacterias",B,"*Leptospira*",null],
+ [PI,"A. Bacterias",B,"*Pasteurella*",null],
+ [PI,"B. Hongos y virus",V,"Virus del sarampión",null],
+ [PI,"B. Hongos y virus",V,"Virus de la rubéola",null],
+ [PI,"B. Hongos y virus",V,"Virus de la varicela-zóster",null],
+ [PI,"B. Hongos y virus",V,"Virus del herpes simple (VHS-1 y VHS-2)",null],
+ [PI,"B. Hongos y virus",V,"Virus del papiloma humano",null],
+ [PI,"B. Hongos y virus",V,"Poxvirus",null],
+ [PI,"B. Hongos y virus",V,"Citomegalovirus",null],
+ [PI,"B. Hongos y virus",H,"*Sporothrix schenckii*",null],
+ [PI,"B. Hongos y virus",H,"*Malassezia*",null],
+ [PI,"B. Hongos y virus",H,"*Trichophyton*",null],
+ [PI,"B. Hongos y virus",H,"*Microsporum*",null],
+ [PI,"B. Hongos y virus",H,"*Epidermophyton*",null],
+ [PI,"B. Hongos y virus",H,"*Fusarium* spp.",null],
+ [PI,"B. Hongos y virus",H,"*Aspergillus* spp.",null],
+ [PI,"B. Hongos y virus",H,"*Scytalidium* spp.",null]
+];
+const MICROORGANISMOS=RAW.map(([grupo,apartado,tipo,nombre,archivo,familia,nota])=>
+  ({nombre,grupo,apartado,tipo,archivo,disponible:!!archivo,familia:familia||null,nota:nota||null}));
+
+/* ===== ICONOS ===== */
+const ICONS={
+ Bacteria:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="5" y="8" width="14" height="8" rx="4" transform="rotate(-30 12 12)"/><path d="M4 18l-2 2M20 6l2-2M7 4V2M17 22v-2"/></svg>',
+ Virus:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>',
+ Hongo:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 8 0 0 1 18 0z"/><path d="M10 12v7a2 2 0 0 0 4 0v-7"/></svg>'
+};
+const TIPO_LABEL={Bacteria:"Bacteria",Virus:"Virus",Hongo:"Hongo"};
+
+/* ===== ESTADO ===== */
+const st={q:"",grupo:"Todos",tipo:"Todos",disp:"Todos"};
+const cerrados=new Set();
+const $=s=>document.querySelector(s);
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt=s=>esc(s).replace(/\*(.+?)\*/g,"<i>$1</i>");
+const plano=s=>s.replace(/\*/g,"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+
+/* ===== ESTADÍSTICAS (calculadas) ===== */
+function stats(){
+  const t=MICROORGANISMOS.length, d=MICROORGANISMOS.filter(m=>m.disponible).length;
+  const items=[[t,"Microorganismos registrados"],[d,"Temas disponibles"],[t-d,"Temas pendientes"],[BLOQUES.length,"Bloques temáticos"]];
+  $("#stats").innerHTML=items.map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join("");
+}
+
+/* ===== FILTROS ===== */
+function chips(id,key,opts){
+  const box=$(id);
+  opts.forEach(o=>{
+    const b=document.createElement("button");
+    b.className="chip";b.type="button";b.textContent=o;b.setAttribute("aria-pressed",o===st[key]);
+    b.onclick=()=>{st[key]=o;box.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c===b));render();};
+    box.appendChild(b);
+  });
+}
+function pasa(m){
+  if(st.grupo!=="Todos"&&m.grupo!==st.grupo)return false;
+  if(st.tipo!=="Todos"&&TIPO_LABEL[m.tipo]!==st.tipo)return false;
+  if(st.disp==="Disponibles"&&!m.disponible)return false;
+  if(st.disp==="Pendientes"&&m.disponible)return false;
+  if(st.q&&!plano(m.nombre).includes(st.q))return false;
+  return true;
+}
+
+/* ===== TARJETA ===== */
+function tarjeta(m){
+  const cat=`${m.tipo}${m.familia?" · "+m.familia:""} · ${m.grupo}`;
+  const cuerpo=`<span class="ic">${ICONS[m.tipo]}</span><span><span class="nm">${fmt(m.nombre)}</span>
+    <span class="ct" style="display:block">${esc(cat)}</span>
+    <span class="badge">${m.disponible?"Disponible":"🛠 Aún trabajando en ello"}</span>
+    ${m.nota?`<span class="note">⚠ ${esc(m.nota)}</span>`:""}</span>`;
+  return m.disponible
+    ? `<a class="card ok t-${m.tipo}" href="./${esc(m.archivo)}" target="_self">${cuerpo}</a>`
+    : `<div class="card pend t-${m.tipo}" aria-disabled="true">${cuerpo}</div>`;
+}
+
+/* ===== RENDER ===== */
+function render(){
+  const filtrando=st.q||st.grupo!=="Todos"||st.tipo!=="Todos"||st.disp!=="Todos";
+  let total=0,html="";
+  BLOQUES.forEach((b,i)=>{
+    const subs=b.apartados.map(a=>{
+      const l=MICROORGANISMOS.filter(m=>m.grupo===b.grupo&&m.apartado===a&&pasa(m));
+      return l.length?`<div class="sub"><h3>${esc(a)}</h3><div class="grid">${l.map(tarjeta).join("")}</div></div>`:"";
+    }).join("");
+    const n=MICROORGANISMOS.filter(m=>m.grupo===b.grupo&&pasa(m)).length;
+    if(!n)return;
+    total+=n;
+    const abierto=filtrando||!cerrados.has(b.grupo);
+    html+=`<details class="bloque" data-g="${esc(b.grupo)}" ${abierto?"open":""}>
+      <summary><span class="num">${["I","II","III"][i]}</span><span>${esc(b.titulo.replace(/^Bloque [IV]+\.\s*/,""))}</span>
+      <span class="cnt">${n} microorganismos</span><span class="chev">▶</span></summary>
+      <div class="inner">${subs}</div></details>`;
+  });
+  $("#bloques").innerHTML=html;
+  $("#vacio").style.display=total?"none":"block";
+  document.querySelectorAll("details.bloque").forEach(d=>d.addEventListener("toggle",()=>{
+    if(filtrando)return;
+    d.open?cerrados.delete(d.dataset.g):cerrados.add(d.dataset.g);
+  }));
+}
+
+/* ===== INICIO ===== */
+stats();
+chips("#f-grupo","grupo",["Todos",GI,RE,PI]);
+chips("#f-tipo","tipo",["Todos","Bacteria","Virus","Hongo"]);
+chips("#f-disp","disp",["Todos","Disponibles","Pendientes"]);
+$("#q").addEventListener("input",e=>{st.q=plano(e.target.value.trim());render();});
+render();
+</script>
+</body>
+</html>
