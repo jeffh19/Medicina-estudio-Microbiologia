@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Staphylococcus aureus — Repaso</title>
+<style>
+/* ===== Estilos (tema claro/oscuro) ===== */
+:root{--bg:#f6f7fb;--card:#fff;--tx:#1d2433;--mu:#5b6578;--ac:#b7791f;--ac2:#2b6cb0;--ok:#2f855a;--ko:#c53030;--bd:#dde1ea}
+@media(prefers-color-scheme:dark){:root{--bg:#12151c;--card:#1b2030;--tx:#e8ebf3;--mu:#a3adc2;--ac:#f0b429;--ac2:#63b3ed;--ok:#68d391;--ko:#fc8181;--bd:#2d3550}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,Segoe UI,sans-serif;background:var(--bg);color:var(--tx);display:flex}
+nav{position:sticky;top:0;height:100vh;width:230px;flex:none;overflow:auto;padding:14px;background:var(--card);border-right:1px solid var(--bd)}
+nav h1{font-size:16px;margin:0 0 10px;color:var(--ac)}nav button{display:block;width:100%;text-align:left;margin:2px 0;padding:8px 10px;border:0;border-radius:8px;background:none;color:var(--tx);cursor:pointer;font-size:14px}
+nav button.on,nav button:hover{background:var(--ac2);color:#fff}
+main{flex:1;padding:22px;max-width:980px;min-width:0}section{display:none}section.on{display:block}
+h2{margin-top:0}h3{color:var(--ac2);margin-bottom:4px}.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px 16px;margin:12px 0}
+.key{border-left:5px solid var(--ac);}.tag{display:inline-block;background:var(--ac);color:#000;border-radius:20px;padding:0 9px;font-size:12px;font-weight:700}
+table{border-collapse:collapse;width:100%;font-size:14px}.tw{overflow-x:auto}th,td{border:1px solid var(--bd);padding:6px 8px;text-align:left;vertical-align:top}th{background:var(--bd)}
+details{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:8px 12px;margin:8px 0}summary{cursor:pointer;font-weight:600}
+button.b{background:var(--ac2);color:#fff;border:0;border-radius:8px;padding:8px 14px;cursor:pointer;margin:4px 4px 4px 0;font-size:15px}button.b:disabled{opacity:.4;cursor:default}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px;border:2px solid var(--bd);border-radius:10px;background:var(--card);color:var(--tx);cursor:pointer;font-size:15px}
+.opt.sel{border-color:var(--ac2)}.opt.ok{border-color:var(--ok);background:rgba(47,133,90,.18)}.opt.ko{border-color:var(--ko);background:rgba(197,48,48,.15)}
+.bar{height:10px;background:var(--bd);border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ac2);width:0}
+.fc{cursor:pointer;min-height:90px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:18px}
+svg{max-width:100%;height:auto;background:var(--card);border:1px solid var(--bd);border-radius:12px}svg text{fill:var(--tx);font:12px system-ui}
+.fb{margin-top:8px;padding:10px;border-radius:8px;background:var(--bd)}
+@media(max-width:760px){body{display:block}nav{position:static;height:auto;width:auto;display:flex;flex-wrap:wrap;gap:4px}nav h1{width:100%}nav button{width:auto}}
+</style></head><body>
+<nav id="nav"><h1>S. aureus · Repaso</h1></nav>
+<main>
+
+<section id="epi" data-t="1. Epidemiología">
+<h2>1. Epidemiología y transmisión</h2>
+<div class="card key"><b>Reservorio:</b> el ser humano. Flora normal de piel y mucosas; colonización de <b>narinas anteriores</b>, orofaringe, tubo digestivo, tracto urogenital y piel/periné del recién nacido. Colonización ≠ infección. Portadores persistentes y transitorios.
+<br><span class="tag">Dato Murray</span> ≈15 % de adultos sanos son portadores nasofaríngeos persistentes (cifra del libro, no prevalencia universal).</div>
+<div class="card"><h3>Mayor riesgo</h3>Pacientes hospitalizados, personal sanitario, eccema, uso regular de agujas, hemodiálisis, catéteres intravasculares, prótesis/suturas/injertos, cirugía, antibióticos que alteran la microbiota, recién nacidos y niños pequeños, alteración inmunitaria.</div>
+<div class="card"><h3>MRSA (SARM)</h3>S. aureus resistente a meticilina. Hospitalario (HA-MRSA) vs comunitario (CA-MRSA): inicialmente con perfiles epidemiológicos distintos, hoy hay intercambio entre ambos entornos. Difícil de controlar por la colonización asintomática (portadores nasales).</div>
+<div class="card"><h3>Supervivencia ambiental</h3>Sobrevive largo tiempo en superficies secas: ropa, sábanas, objetos (fómites) → transmisión hospitalaria.</div>
+<h3>Modos de transmisión</h3>
+<div class="tw"><table><tr><th>Modo</th><th>Ejemplo</th></tr>
+<tr><td>Contacto directo</td><td>Piel con piel, lesiones, pus, manos contaminadas</td></tr>
+<tr><td>Fómites</td><td>Ropa, sábanas, superficies, dispositivos</td></tr>
+<tr><td>Autoinoculación</td><td>De narinas/piel propias a una herida</td></tr>
+<tr><td>Hospitalaria</td><td>Manos del personal, catéteres, heridas quirúrgicas, portadores de MRSA</td></tr>
+<tr><td>Alimentaria</td><td>Portador manipula alimento → el microorganismo crece y produce <b>enterotoxina</b></td></tr></table></div>
+<div class="card key"><b>Flujo:</b> colonización de piel/narinas → diseminación por contacto o fómites → entrada por lesión o dispositivo → adherencia y evasión inmunitaria → infección localizada o diseminada.</div>
+</section>
+
+<section id="est" data-t="2. Estructura">
+<h2>2. Fisiología y estructura <span class="tag">alta prioridad</span></h2>
+<div class="card"><b>Generales:</b> cocos grampositivos (0,5–1,5 µm) en <b>racimos</b> (en muestras clínicas también aislados, pares o cadenas cortas); sin esporas; <b>catalasa +</b> (los diferencia de Streptococcus); aerobio/anaerobio facultativo; tolera NaCl alto; crece ≈18–40 °C.<br>
+<b>S. aureus:</b> <b>coagulasa +</b>, pigmento amarillo-dorado por carotenoides (de ahí «aureus»), fermenta manitol, frecuente hemólisis en agar sangre.</div>
+<svg viewBox="0 0 640 250" role="img" aria-label="Estructura celular"><circle cx="150" cy="125" r="100" fill="none" stroke="#b7791f" stroke-width="3" stroke-dasharray="6 4"/><circle cx="150" cy="125" r="84" fill="none" stroke="#2b6cb0" stroke-width="10"/><circle cx="150" cy="125" r="70" fill="none" stroke="#2f855a" stroke-width="4"/><circle cx="150" cy="125" r="30" fill="#c6d4ee"/>
+<text x="128" y="129">Citoplasma</text><text x="270" y="40">Cápsula (polisacárido): antifagocítica</text><text x="270" y="75">Peptidoglucano (~50 % de la pared): NAG–NAM + puentes</text><text x="270" y="110">Ácidos teicoicos / lipoteicoicos: adhesión, fibronectina</text><text x="270" y="145">Membrana citoplasmática: barrera osmótica, enzimas</text><text x="270" y="180">Proteína A y MSCRAMM: proyectadas en la superficie</text><text x="270" y="215">Capa de limo: biopelícula en cuerpos extraños</text></svg>
+<svg viewBox="0 0 640 190" role="img" aria-label="Peptidoglucano"><g stroke="#2b6cb0" stroke-width="4"><line x1="30" y1="40" x2="330" y2="40"/><line x1="30" y1="110" x2="330" y2="110"/></g>
+<g fill="#b7791f"><rect x="40" y="32" width="18" height="16"/><rect x="100" y="32" width="18" height="16"/><rect x="160" y="32" width="18" height="16"/><rect x="220" y="32" width="18" height="16"/><rect x="280" y="32" width="18" height="16"/></g><g fill="#2f855a"><rect x="70" y="32" width="18" height="16"/><rect x="130" y="32" width="18" height="16"/><rect x="190" y="32" width="18" height="16"/><rect x="250" y="32" width="18" height="16"/></g>
+<g stroke="#c53030" stroke-width="2"><line x1="50" y1="48" x2="50" y2="102"/><line x1="170" y1="48" x2="170" y2="102"/><line x1="290" y1="48" x2="290" y2="102"/></g>
+<text x="350" y="30">Cadenas alternas de NAG (verde) y NAM (ocre)</text><text x="350" y="60">Cadenas peptídicas y puentes (rojo)</text><text x="350" y="90">→ rigidez y estabilidad osmótica</text><text x="350" y="120">→ activa complemento, recluta leucocitos</text><text x="350" y="150">→ pirógenos endógenos, absceso</text><text x="30" y="170">≈50 % del peso de la pared; también unen teicoicos y proteínas</text></svg>
+<details open><summary>Cápsula vs capa de limo (biopelícula)</summary>Cápsula: polisacárido unido a la célula, <b>antifagocítica</b>. Serotipos 1 y 2: muy gruesa, colonias mucoides, rara en enfermedad humana; 5 y 8: ≈75 % de infecciones humanas (dato del texto). Capa de limo: matriz extracelular de la comunidad bacteriana → <b>adhesión</b> a catéteres, prótesis, válvulas, derivaciones; protege de fagocitos y antibióticos (por eso las infecciones asociadas a dispositivos).</details>
+<details><summary>MSCRAMM</summary><b>M</b>icrobial <b>S</b>urface <b>C</b>omponents <b>R</b>ecognizing <b>A</b>dhesive <b>M</b>atrix <b>M</b>olecules: adhesinas que unen fibronectina (FnBP A y B), fibrinógeno (clumping factors A y B), colágeno. Función: <b>adherencia/colonización</b> (distinto de la coagulasa, que es enzima). <b>Nota:</b> el Murray llama «coagulasa» también a los clumping factors (coagulasa ligada: unen fibrinógeno y aglutinan al microorganismo en la prueba en portaobjetos).</details>
+<svg viewBox="0 0 640 170" role="img" aria-label="MSCRAMM"><rect x="20" y="100" width="130" height="40" rx="20" fill="#f0b429"/><text x="45" y="124" style="fill:#000">S. aureus</text><path d="M60 100 L60 60 M100 100 L100 60 M135 100 L135 60" stroke="#2b6cb0" stroke-width="4"/>
+<rect x="30" y="140" width="400" height="14" fill="#a0aec0"/><text x="440" y="152">Matriz extracelular del huésped</text>
+<text x="170" y="40">FnBP A/B → fibronectina</text><text x="170" y="70">Clumping factor A/B → fibrinógeno</text><text x="170" y="100">Otras adhesinas → colágeno</text><text x="170" y="125">Teicoicos → fibronectina</text></svg>
+<svg viewBox="0 0 640 170" role="img" aria-label="Biopelícula"><rect x="30" y="120" width="580" height="30" fill="#718096"/><text x="40" y="140" style="fill:#fff">Catéter / prótesis</text><rect x="30" y="60" width="580" height="60" rx="14" fill="none" stroke="#b7791f" stroke-width="3" stroke-dasharray="6 4"/>
+<circle cx="90" cy="90" r="14" fill="#f0b429"/><circle cx="140" cy="100" r="14" fill="#f0b429"/><circle cx="190" cy="85" r="14" fill="#f0b429"/><circle cx="240" cy="100" r="14" fill="#f0b429"/><circle cx="290" cy="88" r="14" fill="#f0b429"/>
+<text x="330" y="82">Matriz de limo = biopelícula</text><text x="330" y="102">Protege de fagocitos y antibióticos</text><text x="30" y="30">1 adhesión → 2 multiplicación y limo → 3 comunidad madura → infección del dispositivo</text></svg>
+<div class="tw"><table><tr><th></th><th>S. aureus</th><th>Coagulasa negativos (p. ej. S. epidermidis)</th></tr>
+<tr><td>Gram/morfología/catalasa</td><td>+ / racimos / +</td><td>+ / racimos / +</td></tr><tr><td>Coagulasa</td><td>Positiva</td><td>Generalmente negativa</td></tr>
+<tr><td>Proteína A</td><td>Característica</td><td>No es característica del grupo</td></tr><tr><td>Clínica</td><td>Supuración, invasión, toxinas</td><td>Oportunistas, asociados a dispositivos</td></tr></table></div>
+<div class="card"><b>Cultivo:</b> crecimiento rápido, colonias grandes y lisas, doradas. <b>Agar manitol-sal:</b> NaCl 7,5 % selecciona halotolerantes; S. aureus fermenta manitol y vira el indicador a amarillo.</div>
+</section>
+
+<section id="pat" data-t="3. Patogenia">
+<h2>3. Patogenia e inmunidad</h2>
+<div class="card key"><b>Secuencia:</b> colonización → adhesión (MSCRAMM, teicoicos) → entrada por herida/dispositivo → evasión inmunitaria → multiplicación → absceso/pus → toxinas y enzimas → destrucción tisular → diseminación (bacteriemia, endocarditis, neumonía, osteomielitis, artritis séptica) o enfermedad mediada por toxinas.</div>
+<svg viewBox="0 0 640 200" role="img" aria-label="Proteína A"><path d="M120 150 L120 80 L90 40 M120 80 L150 40" stroke="#2b6cb0" stroke-width="9" fill="none"/><text x="60" y="30">Fab (reconoce antígeno)</text><text x="125" y="170">Fc de la IgG</text><rect x="100" y="150" width="40" height="22" fill="#b7791f"/><text x="160" y="190">Proteína A</text>
+<text x="300" y="60">Proteína A se une al Fc (IgG1, IgG2, IgG4):</text><text x="300" y="85">el Fc queda «mal orientado» → no hay opsonización</text><text x="300" y="110">eficaz ni fagocitosis → menos eliminación por Ac;</text><text x="300" y="135">puede consumir complemento (inmunocomplejos).</text></svg>
+<svg viewBox="0 0 640 230" role="img" aria-label="Proteína A: normal vs bloqueada"><text x="20" y="20" style="font-weight:700">Opsonización normal</text><circle cx="90" cy="150" r="34" fill="#f0b429"/><path d="M70 120 L55 80 M110 120 L125 80" stroke="#2b6cb0" stroke-width="6"/><path d="M90 70 L90 40" stroke="#2f855a" stroke-width="8"/><text x="150" y="70">Fab se une al antígeno bacteriano</text><text x="150" y="95">Fc queda libre hacia afuera</text><text x="150" y="120">→ receptor Fc del fagocito → fagocitosis</text>
+<line x1="20" y1="190" x2="620" y2="190" stroke="#a0aec0"/><text x="20" y="215" style="font-weight:700">Con proteína A: Fc unido a la bacteria, orientación invertida; sin fagocitosis eficaz</text></svg>
+<div class="card"><b>Evasión:</b> cápsula (inhibe fagocitosis) · limo (protege comunidad) · <b>proteína A</b> (Fc de IgG) · <b>coagulasa</b> (fibrinógeno→fibrina: barrera alrededor del foco). <b>Absceso:</b> el peptidoglucano y las toxinas reclutan neutrófilos; pus = leucocitos muertos + bacterias + restos; la fibrina delimita el foco.</div>
+<svg viewBox="0 0 640 190" role="img" aria-label="Absceso"><circle cx="150" cy="95" r="75" fill="none" stroke="#c53030" stroke-width="3"/><circle cx="150" cy="95" r="62" fill="none" stroke="#b7791f" stroke-width="8"/><circle cx="150" cy="95" r="45" fill="#f0e6b8"/><text x="122" y="99" style="fill:#000">Pus</text>
+<text x="250" y="30">1 Bacterias + peptidoglucano/toxinas → llegan neutrófilos</text><text x="250" y="60">2 Neutrófilos mueren → pus (leucocitos, bacterias, restos)</text><text x="250" y="90">3 Coagulasa: fibrinógeno → fibrina (pared dorada)</text><text x="250" y="120">4 Nucleasa ↓ viscosidad; fibrinolisina y hialuronidasa</text><text x="250" y="150">   ayudan a romper la barrera y extender el foco</text><text x="250" y="180">Anillo rojo: inflamación del tejido vecino</text></svg>
+<div class="card key"><b>Operón agr (quorum sensing):</b> <u>baja densidad</u> → más proteínas de adhesión (colonizar); <u>alta densidad</u> → más toxinas y enzimas hidrolíticas (invadir y destruir).</div>
+<svg viewBox="0 0 640 150" role="img" aria-label="agr"><rect x="10" y="20" width="270" height="100" rx="10" fill="none" stroke="#2b6cb0" stroke-width="2"/><text x="25" y="45">BAJA densidad bacteriana</text><text x="25" y="70">Poca señal autoinductora</text><text x="25" y="95">↑ adhesinas (MSCRAMM) → colonización</text>
+<path d="M290 70 L350 70" stroke="#b7791f" stroke-width="4"/><text x="296" y="60">crece</text><rect x="360" y="20" width="270" height="100" rx="10" fill="none" stroke="#c53030" stroke-width="2"/><text x="375" y="45">ALTA densidad (quorum)</text><text x="375" y="70">Señal agr activada</text><text x="375" y="95">↑ toxinas y enzimas → invasión</text></svg>
+</section>
+
+<section id="vir" data-t="4. Virulencia">
+<h2>4. Factores de virulencia <span class="tag">máxima prioridad</span></h2>
+<h3>Estructurales</h3>
+<div class="tw"><table><tr><th>Factor</th><th>Mecanismo</th><th>Consecuencia</th></tr>
+<tr><td>Cápsula</td><td>Inhibe fagocitosis</td><td>Evasión</td></tr><tr><td>Capa de limo</td><td>Adhesión y protección</td><td>Biopelícula</td></tr>
+<tr><td>Peptidoglucano</td><td>Pirógenos endógenos, complemento, leucocitos</td><td>Inflamación, absceso</td></tr><tr><td>Ác. teicoicos</td><td>Unen fibronectina</td><td>Adherencia</td></tr>
+<tr><td>Proteína A</td><td>Une Fc de IgG</td><td>Evasión de anticuerpos</td></tr><tr><td>MSCRAMM</td><td>Reconocen matriz extracelular</td><td>Colonización</td></tr></table></div>
+<h3>Toxinas (nombre → mecanismo → enfermedad)</h3>
+<div class="tw"><table><tr><th>Toxina</th><th>Naturaleza / mecanismo</th><th>Cuadro</th></tr>
+<tr><td>Alfa</td><td>≈33 kDa; heptámero → poro 1–2 nm; sale K⁺, entra Na⁺/Ca²⁺ → edema y lisis (eritrocitos, leucocitos, hepatocitos, plaquetas)</td><td>Daño tisular</td></tr>
+<tr><td>Beta</td><td>Esfingomielinasa C: hidroliza fosfolípidos de membrana</td><td>Lesión de membranas</td></tr>
+<tr><td>Delta</td><td>Polipéptido tipo detergente; altera membranas</td><td>Citotoxicidad amplia</td></tr>
+<tr><td>Gamma</td><td>Dos componentes (S y F)</td><td>Daño celular</td></tr>
+<tr><td>PVL</td><td>Leucocidina de dos componentes (LukS-PV + LukF-PV); destruye leucocitos. No todas las cepas la producen</td><td>Infecciones cutáneas y pulmonares graves; neumonía necrosante (CA-MRSA), sin ser causa exclusiva</td></tr>
+<tr><td>ETA / ETB</td><td>Serinproteasas; cortan <b>desmogleína 1</b> en el estrato granuloso. ETA termoestable (fago); ETB termolábil (plásmido)</td><td><b>SSSS</b>: ampollas sin bacterias ni leucocitos (toxina actúa a distancia)</td></tr>
+<tr><td>Enterotoxinas</td><td>Superantígenos termoestables, resistentes a enzimas digestivas; activan linfocitos T y mastocitos</td><td>Vómitos y diarrea; A: intoxicación alimentaria; B: enterocolitis</td></tr>
+<tr><td>TSST-1</td><td>≈22 kDa, superantígeno: une MHC II + Vβ del TCR → tormenta de citocinas, ↑permeabilidad</td><td>Shock tóxico</td></tr></table></div>
+<h3>Enzimas</h3>
+<div class="tw"><table><tr><th>Enzima</th><th>Acción</th><th>Efecto</th></tr><tr><td>Coagulasa</td><td>Fibrinógeno→fibrina</td><td>Barrera; diagnóstico</td></tr><tr><td>Hialuronidasa</td><td>Hidroliza ác. hialurónico</td><td>Propagación en tejido</td></tr><tr><td>Fibrinolisina</td><td>Disuelve fibrina</td><td>Diseminación</td></tr><tr><td>Lipasas</td><td>Hidrolizan lípidos</td><td>Supervivencia en zonas sebáceas</td></tr><tr><td>Nucleasa</td><td>Hidroliza ADN</td><td>Pus menos viscoso</td></tr></table></div>
+<h3>Mapa: factor → mecanismo → diana → enfermedad</h3>
+<div class="tw"><table><tr><th>Factor</th><th>Mecanismo</th><th>Diana</th><th>Enfermedad</th></tr>
+<tr><td>Cápsula, limo</td><td>Antifagocitosis; biopelícula</td><td>Fagocitos; dispositivos</td><td>Infección de catéter o prótesis</td></tr>
+<tr><td>Proteína A</td><td>Fc de IgG</td><td>Anticuerpos</td><td>Persistencia, abscesos</td></tr>
+<tr><td>MSCRAMM</td><td>Adhesión</td><td>Matriz extracelular</td><td>Colonización, endocarditis</td></tr>
+<tr><td>Coagulasa</td><td>Fibrina</td><td>Plasma</td><td>Absceso</td></tr>
+<tr><td>Alfa toxina</td><td>Poros</td><td>Varias células</td><td>Daño tisular</td></tr>
+<tr><td>PVL</td><td>Lisis de leucocitos</td><td>Neutrófilos, monocitos</td><td>Neumonía necrosante, piel</td></tr>
+<tr><td>ETA/ETB</td><td>Corte de desmogleína 1</td><td>Estrato granuloso</td><td>SSSS</td></tr>
+<tr><td>Enterotoxinas</td><td>Superantígeno</td><td>Linfocitos T, mastocitos</td><td>Intoxicación alimentaria</td></tr>
+<tr><td>TSST-1</td><td>Superantígeno</td><td>MHC II + Vβ</td><td>Shock tóxico</td></tr></table></div>
+<svg viewBox="0 0 640 170" role="img" aria-label="PVL"><circle cx="100" cy="85" r="45" fill="#cbd5e0"/><text x="70" y="89" style="fill:#000">Leucocito</text><rect x="20" y="20" width="40" height="22" fill="#b7791f"/><text x="22" y="35" style="fill:#000">LukS</text><rect x="75" y="20" width="40" height="22" fill="#2f855a"/><text x="78" y="35" style="fill:#000">LukF</text>
+<text x="200" y="40">1 LukS-PV y LukF-PV se unen a la membrana del leucocito</text><text x="200" y="70">2 Se ensamblan y forman un poro</text><text x="200" y="100">3 Lisis: salen enzimas y mediadores</text><text x="200" y="130">4 Inflamación y necrosis (piel, pulmón)</text><text x="200" y="160" style="font-weight:700">Solo algunas cepas la producen</text></svg>
+<svg viewBox="0 0 640 150" role="img" aria-label="Enterotoxinas"><text x="10" y="25">Alimento contaminado → enterotoxina preformada (resiste calor y enzimas digestivas)</text><text x="10" y="55">→ intestino: activación inespecífica de linfocitos T y mastocitos</text><text x="10" y="85">→ citocinas y mediadores inflamatorios</text><text x="10" y="115">→ vómitos, cólicos, diarrea acuosa; sin fiebre, &lt;24 h</text><text x="10" y="143" style="font-weight:700">A: intoxicación alimentaria · B: enterocolitis · C, D: lácteos</text></svg>
+</section>
+
+<section id="cli" data-t="5. Clínica">
+<h2>5. Manifestaciones clínicas <span class="tag">máxima prioridad</span></h2>
+<details open><summary>A. Piógenas cutáneas</summary><ul><li><b>Impétigo:</b> niños; cara y extremidades; mácula → vesícula/pústula → costra. También lo causa S. pyogenes (el Murray cita 20–30 % de los casos).</li><li><b>Foliculitis:</b> pus bajo la epidermis en el folículo.</li><li><b>Forúnculo:</b> foliculitis profunda, nódulo doloroso, necrosis local.</li><li><b>Carbunco (carbuncle):</b> varios forúnculos confluentes, trayectos sinusales, fiebre; no es el ántrax de B. anthracis.</li><li><b>Herida:</b> pus, eritema; favorecida por suturas y cuerpos extraños.</li></ul></details>
+<details><summary>B. Invasivas</summary><ul><li><b>Bacteriemia:</b> hemocultivos +, riesgo de focos metastásicos.</li><li><b>Endocarditis:</b> vegetaciones valvulares.</li><li><b>Neumonía:</b> a menudo tras virosis; abscesos, necrosis, empiema.</li><li><b>Neumonía necrosante:</b> necrosis, cavitación, hemoptisis, shock; asociada a CA-MRSA/PVL.</li><li><b>Empiema:</b> pus en la pleura.</li><li><b>Osteomielitis:</b> metáfisis de huesos largos.</li><li><b>Artritis séptica:</b> articulación caliente, dolorosa, con pus.</li></ul></details>
+<details><summary>C. Mediadas por toxinas</summary><ul><li><b>SSSS:</b> lactantes; eritema perioral, ampollas, Nikolsky +, descamación (ETA/ETB). Ampollas estériles de líquido claro, a diferencia del impétigo ampolloso (localizado, con bacterias).</li><li><b>Intoxicación alimentaria:</b> toxina preformada; incubación ≈4 h; náuseas, vómitos, cólicos, diarrea acuosa, sin fiebre, resuelve en &lt;24 h. Alimentos: carnes procesadas, jamón, pasteles de crema, ensalada de papa, helados. Sin antibióticos: líquidos y sintomático. El calor mata la bacteria pero no inactiva la enterotoxina termoestable. (Enterocolitis: crecimiento en colon.)</li><li><b>Shock tóxico (TSST-1):</b> fiebre, hipotensión, exantema difuso, afectación multisistémica, descamación tardía en palmas y plantas; foco local (tampón, herida) y a menudo sin bacteriemia.</li></ul></details>
+<svg viewBox="0 0 640 170" role="img" aria-label="ETA ETB"><rect x="20" y="20" width="280" height="22" fill="#cbd5e0"/><text x="30" y="36" style="fill:#000">Estrato corneo</text><rect x="20" y="42" width="280" height="22" fill="#a0aec0"/><text x="30" y="58" style="fill:#000">Estrato granuloso (desmogleína 1)</text><rect x="20" y="64" width="280" height="22" fill="#718096"/><text x="30" y="80" style="fill:#fff">Capas inferiores</text>
+<path d="M20 53 L300 53" stroke="#c53030" stroke-width="3" stroke-dasharray="4 3"/><text x="320" y="45">ETA/ETB cortan desmogleína 1</text><text x="320" y="70">→ separación → ampolla estéril</text><text x="20" y="120">Foco infeccioso distante → toxina por sangre → piel intacta de bacterias</text></svg>
+<svg viewBox="0 0 640 110" role="img" aria-label="Intoxicación alimentaria"><line x1="30" y1="50" x2="610" y2="50" stroke="#2b6cb0" stroke-width="4"/><circle cx="30" cy="50" r="7" fill="#b7791f"/><circle cx="200" cy="50" r="7" fill="#b7791f"/><circle cx="400" cy="50" r="7" fill="#b7791f"/><circle cx="600" cy="50" r="7" fill="#b7791f"/>
+<text x="10" y="30">Portador contamina</text><text x="150" y="30">Bacteria crece y</text><text x="150" y="85">produce toxina</text><text x="355" y="30">Se come (≈4 h)</text><text x="355" y="85">vómitos, diarrea</text><text x="530" y="30">&lt;24 h resuelve</text><text x="530" y="85">sin fiebre</text></svg>
+<h3>Esquemas clínicos</h3>
+<svg viewBox="0 0 640 150" role="img" aria-label="Lesiones cutáneas"><text x="10" y="20">Epidermis</text><line x1="10" y1="28" x2="630" y2="28" stroke="#a0aec0"/>
+<circle cx="70" cy="45" r="8" fill="#f0e6b8"/><text x="20" y="100">Foliculitis</text><text x="20" y="118">pus superficial</text>
+<circle cx="230" cy="70" r="22" fill="#f0e6b8"/><text x="185" y="120">Forúnculo</text><text x="170" y="138">nódulo profundo</text>
+<g fill="#f0e6b8"><circle cx="420" cy="60" r="20"/><circle cx="460" cy="80" r="20"/><circle cx="500" cy="60" r="20"/></g><path d="M420 80 L420 120 M460 100 L460 125" stroke="#c53030" stroke-width="3"/><text x="400" y="145">Carbunco: forúnculos unidos + trayectos</text><text x="560" y="50">Impétigo:</text><text x="560" y="68">costra</text></svg>
+<svg viewBox="0 0 640 180" role="img" aria-label="Neumonía y empiema"><ellipse cx="130" cy="90" rx="90" ry="70" fill="none" stroke="#2b6cb0" stroke-width="3"/><circle cx="110" cy="80" r="26" fill="#f0e6b8"/><text x="80" y="84" style="fill:#000">absceso</text><path d="M220 90 Q250 90 250 140" stroke="#c53030" stroke-width="12" fill="none"/>
+<text x="270" y="40">Neumonía: consolidación, abscesos, necrosis</text><text x="270" y="70">Empiema: pus en espacio pleural (línea roja)</text><text x="270" y="100">Fiebre, dolor torácico, disnea</text><text x="270" y="130">Derrame no purulento ≠ empiema (pus)</text></svg>
+<svg viewBox="0 0 640 140" role="img" aria-label="Neumonía necrosante"><text x="10" y="25">CA-MRSA ± PVL → lisis de leucocitos → liberación de enzimas</text><text x="10" y="55">→ necrosis del parénquima → cavitación y abscesos</text><text x="10" y="85">→ hemoptisis, insuficiencia respiratoria → shock séptico</text><text x="10" y="115" style="font-weight:700">PVL se asocia, pero no explica todos los casos.</text></svg>
+<svg viewBox="0 0 640 160" role="img" aria-label="Shock tóxico"><text x="10" y="25">Foco local (tampón, herida) → TSST-1 a sangre</text><text x="10" y="55">→ MHC II + Vβ del TCR → activación masiva de linfocitos T</text><text x="10" y="85">→ tormenta de citocinas → ↑ permeabilidad endotelial</text><text x="10" y="115">→ hipotensión, exantema, fallo multiorgánico → descamación tardía</text><text x="10" y="145" style="font-weight:700">Puede ocurrir sin bacteriemia.</text></svg>
+<h3>Tabla comparativa de enfermedades</h3>
+<div class="tw"><table><tr><th>Enfermedad</th><th>Tipo</th><th>Factor</th><th>Lugar</th><th>Dato que ayuda</th></tr>
+<tr><td>Impétigo</td><td>Piógena</td><td>Adhesinas, enzimas</td><td>Cara, extremidades</td><td>Costra; niños</td></tr>
+<tr><td>Foliculitis</td><td>Piógena</td><td>Enzimas, toxinas</td><td>Folículo</td><td>Pústula pequeña</td></tr>
+<tr><td>Forúnculo</td><td>Piógena</td><td>Coagulasa</td><td>Folículo profundo</td><td>Nódulo doloroso</td></tr>
+<tr><td>Carbunco</td><td>Piógena</td><td>Coagulasa</td><td>Subcutáneo</td><td>Trayectos y fiebre</td></tr>
+<tr><td>Herida</td><td>Piógena</td><td>Cuerpo extraño + limo</td><td>Herida o cirugía</td><td>Pus, eritema</td></tr>
+<tr><td>Bacteriemia</td><td>Invasiva</td><td>Adhesinas, evasión</td><td>Sangre</td><td>Hemocultivo +</td></tr>
+<tr><td>Endocarditis</td><td>Invasiva</td><td>MSCRAMM</td><td>Válvulas</td><td>Vegetaciones</td></tr>
+<tr><td>Neumonía</td><td>Invasiva</td><td>Toxinas, PVL (algunas)</td><td>Pulmón</td><td>Tras virosis</td></tr>
+<tr><td>Empiema</td><td>Invasiva</td><td>Pus</td><td>Pleura</td><td>Pus pleural</td></tr>
+<tr><td>Osteomielitis</td><td>Invasiva</td><td>Adhesinas</td><td>Metáfisis</td><td>Dolor óseo y fiebre</td></tr>
+<tr><td>Artritis séptica</td><td>Invasiva</td><td>Adhesinas</td><td>Articulación</td><td>Pus articular</td></tr>
+<tr><td>SSSS</td><td>Toxina</td><td>ETA/ETB</td><td>Epidermis</td><td>Nikolsky +, estéril</td></tr>
+<tr><td>Intoxicación alimentaria</td><td>Toxina</td><td>Enterotoxinas</td><td>Intestino</td><td>4 h, sin fiebre</td></tr>
+<tr><td>Shock tóxico</td><td>Toxina</td><td>TSST-1</td><td>Sistémico</td><td>Hipotensión, exantema</td></tr></table></div>
+<h3>Mapa de manifestaciones</h3>
+<svg viewBox="0 0 640 200" role="img" aria-label="Mapa clínico"><rect x="240" y="10" width="160" height="34" rx="10" fill="#b7791f"/><text x="262" y="32" style="fill:#000">S. aureus</text>
+<g fill="none" stroke="#a0aec0"><path d="M320 44 L110 90"/><path d="M320 44 L320 90"/><path d="M320 44 L530 90"/></g>
+<text x="40" y="105" style="font-weight:700">Piógenas</text><text x="30" y="125">Impétigo, foliculitis</text><text x="30" y="145">Forúnculo, carbunco</text><text x="30" y="165">Heridas</text>
+<text x="250" y="105" style="font-weight:700">Invasivas</text><text x="230" y="125">Bacteriemia, endocarditis</text><text x="230" y="145">Neumonía, empiema</text><text x="230" y="165">Osteomielitis, artritis</text>
+<text x="460" y="105" style="font-weight:700">Toxinas</text><text x="450" y="125">SSSS (ETA/ETB)</text><text x="450" y="145">Intoxicación (entero.)</text><text x="450" y="165">Shock tóxico (TSST-1)</text></svg>
+</section>
+
+<section id="tto" data-t="6. Tratamiento">
+<h2>6. Tratamiento, prevención y diagnóstico</h2>
+<div class="tw"><table><tr><th>Situación</th><th>Manejo</th><th>Clave</th></tr>
+<tr><td>Absceso</td><td>Incisión y drenaje; orales según antibiograma: TMP-SMX, doxiciclina, minociclina, clindamicina, linezolid</td><td>Control del foco</td></tr>
+<tr><td>MSSA</td><td>Penicilinas resistentes a penicilinasa (oxacilina, nafcilina, dicloxacilina, cloxacilina)</td><td>Penicilinasa = β-lactamasa</td></tr>
+<tr><td>MRSA</td><td>Vancomicina IV (elección); daptomicina o linezolid según contexto</td><td>mecA/mecC → PBP2a (baja afinidad por β-lactámicos)</td></tr>
+<tr><td>Intoxicación alimentaria</td><td>Líquidos y sintomático</td><td>Sin antibióticos</td></tr>
+<tr><td>SSSS / shock tóxico</td><td>Soporte médico, control del foco, antimicrobiano según sensibilidad</td><td>Efecto de toxinas</td></tr></table></div>
+<h3>Mecanismos de resistencia</h3>
+<svg viewBox="0 0 640 230" role="img" aria-label="Resistencia"><text x="10" y="22" style="font-weight:700">Penicilinasa (β-lactamasa)</text><text x="10" y="45">Penicilina → β-lactamasa hidroliza el anillo β-lactámico → inactiva</text><text x="10" y="65">Solución: oxacilina, nafcilina, dicloxacilina, cloxacilina (resistentes)</text>
+<line x1="10" y1="85" x2="630" y2="85" stroke="#a0aec0"/><text x="10" y="110" style="font-weight:700">PBP2a (mecA / mecC) → MRSA</text><text x="10" y="132">mecA/mecC → PBP2a, baja afinidad por meticilina y otros β-lactámicos</text><text x="10" y="152">La pared se sigue sintetizando → β-lactámicos ineficaces</text>
+<line x1="10" y1="170" x2="630" y2="170" stroke="#a0aec0"/><text x="10" y="195">MSSA: sin mecA/mecC; sensible a meticilina → penicilinas antiestafilocócicas</text><text x="10" y="217">MRSA: con mecA/mecC; usar vancomicina, daptomicina o linezolid según sitio</text></svg>
+<div class="card"><b>Prevención:</b> higiene de manos, limpieza y cobertura de heridas, desinfectantes, control de fómites, precauciones de contacto, control de portadores de MRSA.</div>
+<div class="card"><b>Diagnóstico:</b> Gram (cocos en racimos; poco útil en bacteriemia o enfermedad por toxina) · agar sangre · manitol-sal · <b>coagulasa</b> (ligada en portaobjetos, libre en tubo) · cromogénico, PCR, MALDI-TOF · antibiograma y mecA/mecC. <b>Antibiograma:</b> describe una cepa concreta (p. ej. el aislamiento de sangre de la diapositiva 71); no es el patrón universal de la especie.</div>
+</section>
+
+<section id="rep" data-t="7. Lo que no puedo olvidar">
+<h2>Lo que no puedo olvidar</h2>
+<div class="tw"><table><tr><th>No confundir</th><th>Diferencia</th></tr>
+<tr><td>Cápsula vs limo</td><td>Antifagocítica vs adhesión/biopelícula</td></tr><tr><td>Coagulasa vs proteína A</td><td>Fibrina vs unión a Fc de IgG</td></tr><tr><td>Alfa toxina vs PVL</td><td>Poros en varias células vs leucocitos</td></tr><tr><td>ETA/ETB vs enterotoxinas</td><td>Piel vs intestino</td></tr><tr><td>Intoxicación vs enterocolitis</td><td>Toxina preformada vs crecimiento en colon</td></tr><tr><td>SSSS vs impétigo ampolloso</td><td>Toxina a distancia vs infección local</td></tr><tr><td>MSSA vs MRSA</td><td>Sensibilidad a meticilina (PBP2a)</td></tr><tr><td>Bacteriemia vs shock tóxico</td><td>Bacterias en sangre vs efecto de toxina</td></tr></table></div>
+<h3>Cadenas toxina → enfermedad</h3>
+<svg viewBox="0 0 640 200" role="img" aria-label="Cadenas"><text x="8" y="25">ETA/ETB → serinproteasas → desmogleína 1 → estrato granuloso → ampollas → SSSS</text>
+<text x="8" y="65">Enterotoxina → superantígeno termoestable → T y mastocitos → citocinas → vómitos/diarrea</text>
+<text x="8" y="105">TSST-1 → superantígeno → MHC II + Vβ → tormenta de citocinas → hipotensión → shock tóxico</text>
+<text x="8" y="145">PVL → LukS + LukF → lisis de leucocitos → necrosis tisular → neumonía necrosante</text>
+<text x="8" y="185">Alfa toxina → heptámero → poro → salida de K⁺, edema → lisis celular</text></svg>
+<h3>Autoevaluación (clic para ver la respuesta)</h3>
+<details><summary>¿Qué une la proteína A?</summary>El Fc de IgG1, IgG2 e IgG4.</details>
+<details><summary>¿Qué hace la coagulasa?</summary>Fibrinógeno → fibrina; barrera en el absceso.</details>
+<details><summary>¿Qué significa MSCRAMM?</summary>Microbial Surface Components Recognizing Adhesive Matrix Molecules.</details>
+<details><summary>¿Diana de ETA/ETB?</summary>Desmogleína 1 (estrato granuloso).</details>
+<details><summary>¿Por qué las ampollas del SSSS son estériles?</summary>La toxina actúa a distancia del foco.</details>
+<details><summary>¿Cuál toxina une MHC II y Vβ?</summary>TSST-1 (y en general los superantígenos).</details>
+<details><summary>¿Intoxicación alimentaria: antibióticos?</summary>No; toxina preformada, incubación ≈4 h, líquidos.</details>
+<details><summary>¿Qué codifican mecA y mecC?</summary>PBP2a, de baja afinidad por β-lactámicos.</details>
+<details><summary>¿Cápsula vs limo?</summary>Antifagocítica vs adhesión y biopelícula.</details>
+<details><summary>¿Qué ocurre a alta densidad con agr?</summary>Más toxinas y enzimas hidrolíticas.</details>
+<h3>Tarjetas de memoria (clic para voltear)</h3>
+<div class="card fc" id="fc"></div>
+<button class="b" onclick="fcMove(-1)">←</button><button class="b" onclick="fcMove(1)">→</button> <span id="fcn"></span>
+</section>
+
+<section id="ban" data-t="8. Banco de preguntas">
+<h2>Banco de preguntas</h2><div id="bank"></div>
+</section>
+
+<section id="sim" data-t="9. Simulacro">
+<h2>Simulacro</h2><div id="simbox"></div>
+</section>
+</main>
+<script>
+/* ===== Navegación ===== */
+const nav=document.getElementById('nav');
+document.querySelectorAll('section').forEach((s,i)=>{const b=document.createElement('button');b.textContent=s.dataset.t;b.onclick=()=>show(s.id);b.dataset.id=s.id;nav.appendChild(b)});
+function show(id){document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===id));nav.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.id===id));scrollTo(0,0)}
+show('epi');
+
+/* ===== Tarjetas ===== */
+const FC=[["Proteína A","Se une al Fc de IgG (IgG1, 2, 4): evade opsonización"],["Coagulasa","Fibrinógeno → fibrina: barrera del absceso; prueba diagnóstica"],["MSCRAMM","Adhesinas a fibronectina, fibrinógeno, colágeno"],["Alfa toxina","Heptámero → poro 1–2 nm → lisis"],["Beta toxina","Esfingomielinasa C"],["PVL","LukS-PV + LukF-PV; destruye leucocitos; neumonía necrosante"],["ETA / ETB","Serinproteasas; desmogleína 1; SSSS"],["Enterotoxinas","Superantígenos termoestables; vómitos y diarrea"],["TSST-1","Superantígeno: MHC II + Vβ; shock tóxico"],["agr","Poca densidad: adhesinas; mucha: toxinas y enzimas"],["mecA/mecC","Codifican PBP2a: resistencia a meticilina"]];
+let fi=0,fb=false;const fc=document.getElementById('fc');
+function fcDraw(){fc.textContent=FC[fi][fb?1:0];fc.style.fontWeight=fb?400:700;document.getElementById('fcn').textContent=(fi+1)+'/'+FC.length}
+fc.onclick=()=>{fb=!fb;fcDraw()};function fcMove(d){fi=(fi+d+FC.length)%FC.length;fb=false;fcDraw()}fcDraw();
+
+/* ===== Preguntas: [tema, enunciado, 5 opciones, índice correcto, explicación] ===== */
+const T={est:'Estructura',vir:'Virulencia',pat:'Patogenia',cli:'Clínica',epi:'Epidemiología',tto:'Tratamiento'};
+const MOD={est:'2. Estructura',vir:'4. Virulencia',pat:'3. Patogenia',cli:'5. Clínica',epi:'1. Epidemiología',tto:'6. Tratamiento'};
+const Q=[
+['est','¿Qué prueba diferencia Staphylococcus de Streptococcus?',['Coagulasa','Catalasa','Oxidasa','Bilis-esculina','Optoquina'],1,'Staphylococcus es catalasa positivo; Streptococcus es negativo. La coagulasa distingue S. aureus de otros estafilococos.'],
+['est','Según el Murray, ¿qué serotipos capsulares se asocian a ≈75 % de las infecciones humanas?',['1 y 2','3 y 4','5 y 8','6 y 7','9 y 10'],2,'Los serotipos 5 y 8. Los 1 y 2 tienen cápsula muy gruesa y colonias mucoides, y rara vez causan enfermedad.'],
+['est','¿Qué diferencia a la capa de limo de la cápsula?',['Es antifagocítica por naturaleza proteica','Favorece adhesión a dispositivos y forma biopelícula','Es la diana de la penicilina','Solo existe en estafilococos coagulasa positivos','Es el pigmento dorado'],1,'La cápsula es polisacárido antifagocítico; el limo cohesiona la comunidad, adhiere a catéteres/prótesis y protege de fagocitos y antibióticos.'],
+['est','MSCRAMM se refiere a:',['Toxinas formadoras de poros','Adhesinas que reconocen moléculas de la matriz extracelular','Enzimas que degradan fibrina','Proteínas que unen Fc','Genes de resistencia'],1,'Son adhesinas (FnBP, clumping factors) que unen fibronectina, fibrinógeno y colágeno.'],
+['est','En agar manitol-sal S. aureus produce colonias que:',['No crecen','Crecen y fermentan manitol (viran a amarillo)','Crecen sin fermentar manitol','Crecen solo con sangre','Son transparentes por hemólisis beta'],1,'El NaCl 7,5 % selecciona halotolerantes y la fermentación del manitol cambia el indicador.'],
+['est','El color dorado de S. aureus se debe a:',['Hemólisis','Carotenoides','Coagulasa','Cápsula','Peptidoglucano'],1,'Los carotenoides dan el pigmento que origina el nombre «aureus».'],
+['vir','La proteína A actúa:',['Convirtiendo fibrinógeno en fibrina','Uniéndose al Fc de IgG','Cortando desmogleína 1','Formando poros','Hidrolizando ADN'],1,'Impide la opsonización eficaz y la eliminación mediada por anticuerpos; puede consumir complemento.'],
+['vir','La coagulasa:',['Une el Fc de IgG','Convierte fibrinógeno en fibrina, favoreciendo una barrera en el foco','Es un superantígeno','Es una adhesina','Hidroliza esfingomielina'],1,'Es una enzima, no una adhesina; además sirve para identificar S. aureus.'],
+['vir','La toxina que forma heptámeros con poros de 1–2 nm es:',['Beta','Delta','Alfa','TSST-1','ETA'],2,'La alfa toxina (≈33 kDa) provoca salida de K⁺, entrada de Na⁺/Ca²⁺, edema y lisis.'],
+['vir','La beta toxina es:',['Esfingomielinasa C','Leucocidina','Superantígeno','Serinproteasa','Nucleasa'],0,'Hidroliza fosfolípidos de membrana (esfingomielina).'],
+['vir','La PVL se asocia a:',['Todas las cepas de S. aureus','Destrucción de leucocitos y neumonía necrosante (CA-MRSA)','Descamación de piel','Vómitos','Hipotensión por MHC II'],1,'Es una leucocidina de dos componentes (LukS-PV/LukF-PV); no todas las cepas la producen ni explica todos los casos.'],
+['vir','ETA y ETB producen SSSS al:',['Formar poros','Cortar desmogleína 1','Unir MHC II','Activar mastocitos','Degradar fibrina'],1,'Son serinproteasas que separan el estrato granuloso. ETA es termoestable (fago); ETB, termolábil (plásmido).'],
+['vir','Las enterotoxinas se caracterizan por:',['Ser termolábiles','Ser destruidas por enzimas digestivas','Ser termoestables y actuar como superantígenos','Cortar desmogleína 1','Ser enzimas de diseminación'],2,'Por eso el recalentamiento no elimina el riesgo si la toxina ya está formada.'],
+['vir','TSST-1 produce shock porque:',['Lisa eritrocitos','Une MHC II y Vβ del TCR, causando liberación masiva de citocinas','Forma ampollas','Degrada ADN','Une fibronectina'],1,'Es un superantígeno: activación policlonal de linfocitos T, ↑permeabilidad vascular, hipotensión.'],
+['vir','¿Qué enzima disminuye la viscosidad del pus?',['Nucleasa','Lipasa','Coagulasa','Hialuronidasa','Fibrinolisina'],0,'La nucleasa hidroliza ADN. La hialuronidasa degrada matriz y propaga.'],
+['pat','El operón agr, a alta densidad bacteriana:',['Aumenta adhesinas','Aumenta toxinas y enzimas hidrolíticas','Apaga la virulencia','Produce mecA','Forma cápsula'],1,'Baja densidad: adhesinas (colonizar). Alta: toxinas/enzimas (invadir y destruir).'],
+['pat','Las ampollas del SSSS no contienen bacterias porque:',['Las destruye la penicilina','La toxina actúa a distancia del foco infeccioso','Son por reacción alérgica','La proteína A las elimina','Se infectan secundariamente'],1,'Líquido claro, sin leucocitos ni bacterias, a diferencia del impétigo ampolloso.'],
+['cli','Mujer con tampón: fiebre, hipotensión y exantema difuso. Lo más probable:',['Intoxicación alimentaria','SSSS','Shock tóxico por TSST-1','Impétigo','Endocarditis'],2,'Foco local productor de TSST-1; la bacteriemia no es necesaria.'],
+['cli','Vómitos intensos 4 h tras comer ensalada de papa, sin fiebre. Tratamiento:',['Vancomicina IV','Líquidos y manejo sintomático','Oxacilina','Clindamicina','Drenaje'],1,'Toxina preformada: no se indican antibióticos.'],
+['cli','El carbunco (carbuncle) es:',['Infección por B. anthracis','Confluencia de forúnculos con trayectos sinusales','Foliculitis superficial','Impétigo bulloso','Artritis'],1,'Afecta tejido subcutáneo y puede dar fiebre y bacteriemia; no es el ántrax del Bacillus.'],
+['cli','La osteomielitis por S. aureus afecta con preferencia:',['Epífisis','Metáfisis de huesos largos','Cráneo','Costillas','Columna exclusivamente'],1,'Preferencia señalada por el Murray.'],
+['epi','Los portadores persistentes de S. aureus colonizan sobre todo:',['Intestino delgado','Narinas anteriores','Pulmón','Uretra','Oído medio'],1,'≈15 % de adultos según el Murray (no prevalencia universal).'],
+['tto','La resistencia a meticilina se debe a:',['β-lactamasa','PBP2a codificada por mecA/mecC','Cápsula','Proteína A','Bomba de TSST-1'],1,'PBP2a tiene baja afinidad por β-lactámicos; es distinta de la penicilinasa.'],
+['tto','Infección por MSSA confirmada. Opción razonable:',['Cloxacilina/oxacilina','Penicilina G','Ninguna','Solo drenaje siempre','Solo clindamicina'],0,'Las penicilinas resistentes a penicilinasa son activas frente a MSSA; confirmar con antibiograma.'],
+['tto','El antibiograma de un aislamiento:',['Define la sensibilidad de toda la especie','Describe esa cepa frente a los antibióticos probados','Reemplaza al cultivo','Detecta toxinas','Es igual en todo MRSA'],1,'No es un patrón universal.'],
+['est','El peptidoglucano de la pared de S. aureus aporta:',['Rigidez, estabilidad osmótica y estímulo inflamatorio','Unión al Fc de IgG','Formación de poros','Fermentación del manitol','Pigmento dorado'],0,'Es ≈50 % de la pared (NAG–NAM con puentes peptídicos); activa complemento, recluta leucocitos y estimula pirógenos endógenos.'],
+['est','Los ácidos teicoicos participan en:',['Adherencia, con unión a fibronectina','Hidrólisis de ADN','Degradación de fibrina','Escisión de desmogleína','Formación de cápsula'],0,'Son polímeros de la envoltura que favorecen la adhesión; no son toxinas ni enzimas.'],
+['vir','La hialuronidasa favorece:',['La propagación por el tejido conectivo','La adherencia a catéteres','La opsonización','El superantígeno','La formación de pigmento'],0,'Hidroliza ácido hialurónico de la matriz.'],
+['vir','Las lipasas de S. aureus ayudan sobre todo a:',['Sobrevivir en zonas sebáceas de la piel','Formar poros','Unir IgG','Activar linfocitos T','Producir fibrina'],0,'Hidrolizan lípidos.'],
+['vir','La delta toxina actúa como:',['Agente tipo detergente sobre membranas','Serinproteasa epidérmica','Superantígeno','Coagulasa','Adhesina'],0,'Polipéptido citolítico amplio que altera membranas.'],
+['pat','¿Por qué la adhesión es el primer paso de la infección?',['Permite que MSCRAMM y teicoicos fijen la bacteria a células y matriz antes de invadir','Porque produce la toxina','Porque activa el complemento','Porque forma esporas','Porque inactiva mecA'],0,'Sin adherencia la bacteria es arrastrada; la fijación permite colonizar y luego multiplicarse.'],
+['pat','El papel de la coagulasa en el absceso es:',['Formar una barrera de fibrina alrededor del foco','Lisar neutrófilos','Cortar desmogleína 1','Inactivar penicilina','Unir Fc'],0,'La fibrina delimita el foco y protege a la bacteria.'],
+['pat','Un fallo de opsonización por anticuerpos en S. aureus se explica sobre todo por:',['Proteína A','Alfa toxina','Nucleasa','ETB','Lipasas'],0,'La proteína A une el Fc y deja el anticuerpo mal orientado para la fagocitosis.'],
+['cli','Lactante con eritema perioral, ampollas y Nikolsky +; el líquido es claro y estéril. Diagnóstico:',['SSSS','Impétigo ampolloso','Shock tóxico','Foliculitis','Carbunco'],0,'ETA/ETB cortan desmogleína 1 a distancia; en el impétigo ampolloso las ampollas sí contienen bacterias.'],
+['cli','Neumonía grave tras gripe, con cavitación y hemoptisis, en un joven. Se piensa en:',['S. aureus (CA-MRSA/PVL) con neumonía necrosante','Intoxicación alimentaria','SSSS','Impétigo','Osteomielitis'],0,'La asociación con PVL es frecuente pero no exclusiva.'],
+['cli','Nódulo doloroso con pus que extiende un folículo piloso hacia la profundidad:',['Forúnculo','Foliculitis','Impétigo','SSSS','Shock tóxico'],0,'Foliculitis es superficial; la unión de varios forúnculos forma el carbunco.'],
+['cli','Diferencia entre bacteriemia y shock tóxico:',['La bacteriemia tiene bacterias en sangre; el shock tóxico es efecto de toxina desde un foco local','Son lo mismo','El shock tóxico siempre tiene hemocultivo +','La bacteriemia se debe a TSST-1','Ninguna cursa con fiebre'],0,'El shock tóxico puede ocurrir sin bacteriemia.'],
+['cli','Fiebre persistente, soplo nuevo y hemocultivos + para S. aureus en un usuario de drogas IV:',['Endocarditis','Foliculitis','Intoxicación alimentaria','SSSS','Impétigo'],0,'La bacteriemia puede llegar al endocardio y formar vegetaciones.'],
+['epi','Un portador nasal que se contamina una herida con sus propias manos ilustra:',['Autoinoculación','Transmisión alimentaria','Transmisión aérea','Zoonosis','Transfusión'],0,'S. aureus de narinas o piel se traslada a una zona susceptible.'],
+['epi','Las sábanas y la ropa contaminadas son importantes porque S. aureus:',['Sobrevive mucho tiempo en superficies secas','Forma esporas','Se multiplica en tejido','Se inactiva con el aire','Es anaerobio estricto'],0,'Esto los convierte en fómites en la transmisión hospitalaria.']
+];
+/* ===== Motor de cuestionario ===== */
+function Quiz(box,list,mode){
+ list=list.map(q=>{const o=q[2].map((t,k)=>[t,k]).sort(()=>Math.random()-.5);return [q[0],q[1],o.map(x=>x[0]),o.findIndex(x=>x[1]===q[3]),q[4]]});
+ let i=0,ans=Array(list.length).fill(null),chk=Array(list.length).fill(false),done=false;
+ const $=(h)=>{box.innerHTML=h};
+ function draw(){
+  const q=list[i],lab='ABCDE';
+  let h=`<div class="bar"><i style="width:${(i+1)/list.length*100}%"></i></div><p>Pregunta ${i+1} de ${list.length} · <span class="tag">${T[q[0]]}</span></p><p><b>${q[1]}</b></p>`;
+  q[2].forEach((o,k)=>{let c='opt';if(mode==='bank'&&chk[i]){if(k===q[3])c+=' ok';else if(k===ans[i])c+=' ko'}else if(ans[i]===k)c+=' sel';
+   h+=`<button class="${c}" data-k="${k}">${lab[k]}. ${o}</button>`});
+  if(mode==='bank'){h+=`<button class="b" id="ck" ${ans[i]===null||chk[i]?'disabled':''}>Comprobar</button>`;
+   if(chk[i])h+=`<div class="fb">${ans[i]===q[3]?'✅ Correcto.':'❌ Incorrecto.'} ${q[4]}</div>`;
+   const n=chk.filter(Boolean).length,ok=chk.reduce((a,c,j)=>a+(c&&ans[j]===list[j][3]?1:0),0);
+   h+=`<p>Aciertos: ${ok}/${n} (${n?Math.round(ok/n*100):0} %)</p>`}
+  h+=`<button class="b" id="pv" ${i?'':'disabled'}>← Anterior</button><button class="b" id="nx" ${i<list.length-1?'':'disabled'}>Siguiente →</button>`;
+  h+=mode==='bank'?`<button class="b" id="rs">Reiniciar</button>`:`<button class="b" id="en">Entregar examen</button>`;
+  $(h);
+  box.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(mode==='bank'&&chk[i])return;ans[i]=+b.dataset.k;draw()});
+  const g=id=>box.querySelector('#'+id);
+  g('pv').onclick=()=>{i--;draw()};g('nx').onclick=()=>{i++;draw()};
+  if(g('ck'))g('ck').onclick=()=>{chk[i]=true;draw()};
+  if(g('rs'))g('rs').onclick=()=>{i=0;ans.fill(null);chk.fill(false);draw()};
+  if(g('en'))g('en').onclick=()=>{const un=ans.filter(a=>a===null).length;if(un&&!confirm('Tienes '+un+' sin responder. ¿Entregar?'))return;result()};
+ }
+ function result(){
+  const ok=list.reduce((a,q,j)=>a+(ans[j]===q[3]?1:0),0),n=list.length,per={};
+  list.forEach((q,j)=>{per[q[0]]=per[q[0]]||[0,0];per[q[0]][1]++;if(ans[j]===q[3])per[q[0]][0]++});
+  let h=`<div class="card key"><h3>Nota: ${(ok/n*20).toFixed(1)} / 20 · ${Math.round(ok/n*100)} % (${ok}/${n})</h3></div><div class="tw"><table><tr><th>Tema</th><th>Aciertos</th><th>Repasar</th></tr>`;
+  for(const k in per){const p=per[k];h+=`<tr><td>${T[k]}</td><td>${p[0]}/${p[1]}</td><td>${p[0]/p[1]<0.6?'⚠️ Repasar módulo '+MOD[k]:'OK'}</td></tr>`}
+  const weak=Object.keys(per).filter(k=>per[k][0]/per[k][1]<0.6).sort((a,b)=>per[a][0]/per[a][1]-per[b][0]/per[b][1]);
+  h+='</table></div><div class="card key">'+(weak.length?'<b>Prioridad de repaso:</b> '+weak.map(k=>MOD[k]+' ('+per[k][0]+'/'+per[k][1]+')').join(' → '):'<b>Buen rendimiento en todos los temas.</b> Repite el simulacro para consolidar.')+'</div><h3>Revisión</h3>';
+  list.forEach((q,j)=>{const good=ans[j]===q[3];h+=`<details ${good?'':'open'}><summary>${good?'✅':'❌'} ${j+1}. ${q[1]}</summary><p>Tu respuesta: ${ans[j]===null?'—':'ABCDE'[ans[j]]+'. '+q[2][ans[j]]}<br>Correcta: ${'ABCDE'[q[3]]}. ${q[2][q[3]]}</p><p>${q[4]}</p></details>`});
+  h+='<button class="b" id="again">Nuevo simulacro</button>';$(h);box.querySelector('#again').onclick=startSim;
+ }
+ draw();
+}
+Quiz(document.getElementById('bank'),Q,'bank');
+/* Simulacro: 20 preguntas propias (4 est, 6 vir, 2 pat, 6 cli, 1 epi, 1 tto), distintas del banco */
+const S=[
+['est','Cocos en racimos, catalasa +, coagulasa −, aislados de un catéter. Lo más probable:',['S. aureus','Estafilococo coagulasa negativo (S. epidermidis)','S. pyogenes','Enterococcus','Bacillus'],1,'Los coagulasa negativos son oportunistas asociados a dispositivos; la coagulasa identifica a S. aureus.'],
+['est','Colonias mucoides con cápsula muy gruesa corresponden a los serotipos:',['1 y 2','5 y 8','3 y 4','Todos','Ninguno'],0,'Los serotipos 1 y 2 rara vez causan enfermedad humana; 5 y 8 se asocian a la mayoría.'],
+['est','La coagulasa ligada (clumping factor) se detecta en:',['Prueba en portaobjetos','Prueba en tubo','Catalasa','Agar manitol','Gram'],0,'La libre se detecta en tubo; ambas forman fibrina a partir de fibrinógeno.'],
+['est','La membrana citoplasmática sirve para:',['Barrera osmótica y anclaje de enzimas','Unir Fc','Formar cápsula','Producir β-lactamasa solo','Teñirse con safranina'],0,'Contiene proteínas, lípidos y poco carbohidrato; ancla enzimas biosintéticas y respiratorias.'],
+['vir','¿Cuál NO es superantígeno?',['TSST-1','Enterotoxina A','Enterotoxina B','Alfa toxina','Enterotoxina C'],3,'La alfa toxina forma poros; las otras activan masivamente linfocitos T.'],
+['vir','Sobre ETA y ETB es cierto que:',['ETA es termoestable y su gen está en un fago; ETB es termolábil y de plásmido','Ambas son superantígenos','Ambas forman poros','Ambas son nucleasas','Ambas son adhesinas'],0,'Ambas son serinproteasas que cortan desmogleína 1.'],
+['vir','La gamma toxina se caracteriza por:',['Dos componentes (S y F)','Ser serinproteasa','Ser superantígeno','Ser enzima de diseminación','Ser cápsula'],0,'Es una toxina bicomponente con efecto citolítico.'],
+['vir','La estafilocinasa (fibrinolisina):',['Disuelve fibrina y favorece la extensión','Forma fibrina','Hidroliza ADN','Une IgG','Lisa eritrocitos'],0,'Contrarresta la barrera de fibrina que forma la coagulasa.'],
+['vir','La toxina dirigida específicamente a leucocitos es:',['PVL','Alfa toxina','Beta toxina','ETA','Enterotoxina'],0,'La PVL (LukS-PV/LukF-PV) destruye leucocitos; la alfa toxina es de espectro amplio.'],
+['vir','La proteína A une las subclases:',['IgG1, IgG2 e IgG4','IgM','IgA','IgE','IgG3 solamente'],0,'Según el Murray; se une al Fc y evita la opsonización.'],
+['pat','Orden correcto de la patogenia:',['Adhesión → evasión → multiplicación → absceso → diseminación','Absceso → adhesión → colonización','Diseminación → adhesión','Toxina → adhesión → evasión','Evasión → adhesión → absceso'],0,'Primero se fija; luego evade y se multiplica; después supura y puede diseminar.'],
+['pat','A baja densidad bacteriana, agr favorece:',['Adhesinas y colonización','Toxinas hidrolíticas','Lisis de leucocitos','Superantígenos','mecA'],0,'La alta densidad activa toxinas y enzimas.'],
+['cli','Impétigo en niño: ¿qué otro agente puede participar?',['S. pyogenes','E. coli','Candida','P. aeruginosa','Salmonella'],0,'El Murray indica que S. pyogenes puede participar en parte de los casos.'],
+['cli','Diferencia clave entre intoxicación alimentaria y enterocolitis:',['Toxina preformada vs crecimiento bacteriano en colon','Fiebre vs no fiebre','Pus vs agua','Ninguna','Antibióticos siempre'],0,'La enterocolitis implica crecimiento en el colon (enterotoxina B).'],
+['cli','El carbuncle estafilocócico se diferencia del ántrax en que:',['No lo causa B. anthracis','Es lo mismo','Es una toxina','Es un virus','Solo afecta pulmón'],0,'Es la confluencia de forúnculos; el ántrax lo causa Bacillus anthracis.'],
+['cli','Niño con rodilla caliente, dolorosa e inmóvil, fiebre y pus articular:',['Artritis séptica','Osteomielitis crónica','SSSS','Impétigo','Foliculitis'],0,'Infección del espacio articular con limitación funcional.'],
+['cli','Ampollas con cocos grampositivos y neutrófilos en un niño sugieren:',['Impétigo ampolloso','SSSS','Shock tóxico','Intoxicación','Carbunco'],0,'En el SSSS las ampollas son estériles porque la toxina actúa a distancia.'],
+['cli','Descamación de palmas y plantas días después de fiebre, hipotensión y exantema:',['Shock tóxico','SSSS','Foliculitis','Empiema','Impétigo'],0,'Es característica tardía del síndrome de shock tóxico por TSST-1.'],
+['epi','Sobre MRSA comunitario y hospitalario:',['Inicialmente diferían, pero hay intercambio entre ambos entornos','Nunca se mezclan','Solo hospital','Solo comunidad','Son especies distintas'],0,'La colonización asintomática dificulta el control.'],
+['tto','Bacteriemia por MRSA grave. Opción de elección del capítulo:',['Vancomicina IV','Cloxacilina','Penicilina G','Solo líquidos','Amoxicilina'],0,'Daptomicina o linezolid son alternativas según el sitio; mecA/mecC → PBP2a.']
+];
+function startSim(){Quiz(document.getElementById('simbox'),S.slice().sort(()=>Math.random()-.5),'sim')}
+startSim();
+</script></body></html>
