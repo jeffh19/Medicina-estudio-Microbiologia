@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shigella dysenteriae — Repaso</title>
+<style>
+:root{--bg:#f6f8f9;--card:#fff;--ink:#1c2b33;--mut:#5b6b73;--ac:#0f6b6e;--ac2:#b3402f;--ln:#d5dee2;--warn:#fff4d6}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 Georgia,'Times New Roman',serif;background:var(--bg);color:var(--ink)}
+#bar{position:fixed;top:0;left:0;height:4px;background:var(--ac2);width:0;z-index:20}
+nav{position:fixed;top:0;left:0;bottom:0;width:230px;background:#12343b;color:#dbe9eb;padding:16px 0;overflow:auto;font:14px system-ui,sans-serif}
+nav h2{font-size:15px;margin:0 16px 10px}nav a{display:block;padding:7px 16px;color:#dbe9eb;text-decoration:none}nav a:hover{background:#1d4b54}
+main{margin-left:230px;padding:24px 32px 80px;max-width:1000px}
+h1{font-size:30px;margin:0}h2.m{font-size:22px;color:var(--ac);border-bottom:2px solid var(--ln);padding-bottom:4px;margin-top:40px}
+details{background:var(--card);border:1px solid var(--ln);border-radius:6px;margin:10px 0;padding:0 14px}summary{cursor:pointer;font:600 15px system-ui,sans-serif;padding:10px 0}
+.warn{background:var(--warn);border-left:4px solid #d9a400;padding:8px 12px;margin:10px 0;font-size:14px;border-radius:4px}
+.key{background:#e6f2f2;border-left:4px solid var(--ac);padding:8px 12px;margin:10px 0;border-radius:4px}
+table{border-collapse:collapse;width:100%;font:14px system-ui,sans-serif;background:var(--card);margin:10px 0;display:block;overflow-x:auto}th,td{border:1px solid var(--ln);padding:6px 9px;text-align:left;vertical-align:top}th{background:#e3edf0}
+svg{max-width:100%;height:auto;background:#fff;border:1px solid var(--ln);border-radius:6px;margin:8px 0}
+.btn{font:600 14px system-ui,sans-serif;border:1px solid var(--ac);background:var(--ac);color:#fff;padding:7px 14px;border-radius:5px;cursor:pointer;margin:3px}.btn.o{background:#fff;color:var(--ac)}
+.fc{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}.fc div{background:#fff;border:1px solid var(--ln);border-radius:6px;padding:12px;min-height:90px;cursor:pointer;font:14px system-ui,sans-serif}.fc div.on{background:#e6f2f2}
+.opt{display:block;width:100%;text-align:left;margin:5px 0;padding:8px 10px;background:#fff;border:1px solid var(--ln);border-radius:5px;font:15px system-ui,sans-serif;cursor:pointer}.opt.sel{border-color:var(--ac);background:#e6f2f2}.opt.ok{background:#d9f0dd;border-color:#2e8b3d}.opt.bad{background:#f8dcd7;border-color:var(--ac2)}
+.fb{font:14px system-ui,sans-serif;background:#f1f4f5;padding:8px 10px;border-radius:5px;margin-top:6px}
+#top{position:fixed;right:16px;bottom:16px;z-index:10}
+.flow{display:flex;flex-wrap:wrap;gap:4px;align-items:center;font:13px system-ui,sans-serif}.flow span{background:#fff;border:1px solid var(--ac);border-radius:14px;padding:4px 10px;cursor:pointer}.flow span.on{background:var(--ac);color:#fff}.flow i{color:var(--mut)}
+@media(max-width:800px){nav{position:static;width:auto}main{margin:0;padding:16px}}
+@media print{nav,#bar,#top,.np{display:none}main{margin:0}details{display:block}}
+</style></head><body>
+<div id="bar"></div>
+<nav><h2>Shigella dysenteriae</h2>
+<a href="#m1">1 Clasificación</a><a href="#m2">2 Estructura y fisiología</a><a href="#m3">3 Patogenia</a><a href="#m4">4 Virulencia y toxina Shiga</a><a href="#m5">5 Epidemiología y transmisión</a><a href="#m7">7 Clínica y SHU</a><a href="#m8">8 Tratamiento y diagnóstico</a><a href="#dx">Diagnóstico</a><a href="#conf">Conceptos que no confundir</a><a href="#doc">Si mi docente pregunta…</a><a href="#inten">Repaso intensivo</a><a href="#rep">Repaso</a><a href="#bank">Banco de preguntas</a><a href="#sim">Simulacro</a></nav>
+<main>
+<h1>Shigella dysenteriae — shigelosis y disentería bacilar</h1>
+<p style="color:var(--mut);font:14px system-ui">Secuencia clave: estructura → factor de virulencia → mecanismo molecular → lesión celular → alteración fisiopatológica → clínica → complicación. Fuentes: <b>Murray</b> (cap. 24, Shigella) y <b>Diapositivas 15–19</b> (tema 3). <button class="btn o np" onclick="print()">Imprimir</button></p>
+<div class="warn"><b>Convención:</b> [M] = dato de Murray; [D] = dato solo de las diapositivas; [M+D] = coinciden. Lo que ninguna fuente caracteriza no se inventa.</div>
+
+<h2 class="m" id="m1">Módulo 1. Clasificación</h2>
+<details open><summary>Género, especies y particularidad genómica</summary>
+<p>Shigella pertenece a Enterobacterales. [M] Clasificación tradicional: cuatro especies (también llamadas serogrupos), casi 50 serotipos según antígeno O: <i>S. dysenteriae, S. flexneri, S. boydii, S. sonnei</i>. El ADN muestra que son <b>biogrupos dentro de <i>E. coli</i></b>; se conservan los nombres históricos para no confundir clínicamente. [D] Las diapositivas la ubican como serogrupo A y «patovar de E. coli».</p>
+<div class="warn">Diferencia de presentación: Murray llama «serogrupos» a las cuatro especies; las diapositivas asignan «Serogrupo A» a <i>S. dysenteriae</i>. Especie = <i>S. dysenteriae</i>; serogrupo = agrupación antigénica; serotipo = variante dentro del grupo definida por antígeno O (p. ej. tipo 1).</div>
+<table><tr><th>Especie</th><th>Importancia epidemiológica</th><th>Clínica</th></tr>
+<tr><td><i>S. dysenteriae</i> (tipo 1)</td><td>[M] Epidemias periódicas (África Occidental, Centroamérica); letalidad 5–15 % en esas epidemias</td><td>[D] Brotes graves, cuadros tóxicos, disentería fulminante; produce toxina Shiga [M]</td></tr>
+<tr><td><i>S. flexneri</i></td><td>[M] Predomina en países en desarrollo</td><td>Murray: predomina en países en desarrollo; no se le atribuye toxina Shiga en el texto</td></tr>
+<tr><td><i>S. sonnei</i></td><td>[M] ≈85 % de infecciones en EE. UU.</td><td>Shigelosis; Murray cita un brote multirresistente en guarderías (2005)</td></tr>
+<tr><td><i>S. boydii</i></td><td>Poco mencionada en las fuentes</td><td>No caracterizada en las fuentes</td></tr></table>
+<details open><summary>Antígenos O: especie, serogrupo y serotipo</summary>
+<p>Murray: cuatro «especies» (también llamadas serogrupos) con casi 50 serotipos basados en el antígeno O: <i>S. dysenteriae, S. flexneri, S. boydii</i> y <i>S. sonnei</i>. El antígeno O es el polisacárido más externo del LPS, por lo que la serotipificación se basa en un componente de la envoltura. Las diapositivas ubican a <i>S. dysenteriae</i> en el <b>serogrupo A</b>. Para el examen: especie = nombre histórico; serogrupo = grupo antigénico; serotipo = variante dentro del grupo (p. ej. tipo 1).</p></details>
+<details open><summary>Importancia médica de <i>S. dysenteriae</i> y de su tipo 1</summary>
+<p>Murray: las cepas de <i>S. dysenteriae</i> producen la toxina Shiga y se asocian a epidemias periódicas con mortalidad de 5–15 % en esas epidemias; esa cifra no se aplica a toda shigelosis. Las diapositivas destacan brotes graves y disentería fulminante en el tipo 1. Murray no desarrolla en este apartado una clasificación por tipos más allá de la que se cita.</p></details>
+<details><summary>Shigelosis frente a otras gastroenteritis bacterianas (solo con datos de las fuentes)</summary>
+<table><tr><th>Rasgo</th><th><i>Shigella</i></th><th>STEC/EHEC</th><th><i>Salmonella</i></th></tr>
+<tr><td>Dónde actúa</td><td>Invade y se replica en las células del colon [M]</td><td>Intestino grueso [M, tabla]</td><td>—</td></tr>
+<tr><td>Dónde se replica</td><td>Citoplasma de la célula [M]</td><td>Adherida, con lesión A/E en cepas LEE+ [M]</td><td>Dentro de la vacuola [M]</td></tr>
+<tr><td>Movilidad</td><td>Inmóvil; usa actina intracelular</td><td>—</td><td>Móvil (flagelos)</td></tr>
+<tr><td>Dosis infectante</td><td>100–200 [M]</td><td>&lt;100 [M]</td><td>—</td></tr>
+<tr><td>Fiebre</td><td>Presente [D]</td><td>Poca o ninguna [M]</td><td>—</td></tr></table>
+<p style="font-size:14px">Las celdas con «—» no están desarrolladas en las fuentes entregadas.</p></details>
+<div class="key"><b>Lo primero que debes reconocer:</b> bacilo Gram negativo inmóvil, lactosa negativo, de dosis infectante muy baja, invasor del colon y productor de toxina Shiga (<i>S. dysenteriae</i>).</div></details>
+
+<h2 class="m" id="m2">Módulo 2. Fisiología y estructura</h2>
+<h3>Figura: estructura de <i>Shigella dysenteriae</i></h3>
+<svg viewBox="0 0 640 200"><g font-size="12"><rect x="140" y="50" width="360" height="100" rx="50" fill="#e3edf0" stroke="#e8b4a8" stroke-width="8"/><rect x="146" y="56" width="348" height="88" rx="44" fill="none" stroke="#a9d1d3" stroke-width="5"/>
+<text x="250" y="105">Citoplasma, ADN y plásmido de virulencia</text>
+<text x="20" y="30" font-weight="bold">Bacilo Gram negativo, sin flagelos (inmóvil), sin esporas</text>
+<line x1="500" y1="70" x2="580" y2="40" stroke="#b3402f"/><text x="520" y="34">Membrana externa y LPS (antígeno O)</text>
+<line x1="494" y1="100" x2="580" y2="100" stroke="#12343b"/><text x="520" y="94">Peptidoglucano delgado en el periplasma</text>
+<line x1="494" y1="132" x2="580" y2="160" stroke="#12343b"/><text x="520" y="174">Membrana citoplasmática</text>
+<text x="20" y="190">T3SS: atraviesa las membranas (ver figura de T3SS).</text></g></svg>
+<details open><summary>Morfología y bioquímica</summary>
+<p>Bacilo Gram negativo, no esporulado, <b>sin flagelos → inmóvil, antígeno H negativo</b> [D]; Murray indica que Shigella está entre los Enterobacterales no móviles. No se confunde con <i>Salmonella</i> (móvil, peritrica). Por eso no usa motilidad flagelar: su movimiento es <b>intracelular, por actina</b>.</p>
+<table><tr><th>Característica</th><th>Resultado</th><th>Utilidad diagnóstica</th></tr>
+<tr><td>Anaerobio facultativo [D]</td><td>Sí</td><td>Crece en aerobiosis y anaerobiosis</td></tr>
+<tr><td>Oxidasa [D]</td><td>Negativa</td><td>Distingue de Vibrio (oxidasa +)</td></tr>
+<tr><td>Lactosa (MacConkey/XLD)</td><td>Negativa: colonias incoloras [M+D]</td><td>Sospecha de patógeno entérico</td></tr>
+<tr><td>TSI: H₂S, gas [D]</td><td>Negativo / sin gas</td><td>Orienta frente a Salmonella</td></tr>
+<tr><td>Ureasa [D]</td><td>Negativa</td><td>Descarta Proteus</td></tr></table>
+<p style="font-size:14px">Resultados de TSI y ureasa provienen de las diapositivas; no se extienden a las otras especies.</p></details>
+<details><summary>Envoltura Gram negativa (esquema)</summary>
+<svg viewBox="0 0 640 210"><text x="10" y="20" font-size="14" font-weight="bold">Envoltura bacteriana Gram negativa</text>
+<rect x="40" y="40" width="560" height="22" fill="#e8b4a8"/><text x="50" y="56" font-size="12">Membrana externa — LPS: lípido A (endotoxina) · núcleo · <tspan font-weight="bold">antígeno O</tspan> (cadena larga, serotipo)</text>
+<rect x="40" y="62" width="560" height="38" fill="#f4e7b5"/><text x="50" y="86" font-size="12">Espacio periplásmico con capa delgada de peptidoglucano</text>
+<rect x="40" y="100" width="560" height="22" fill="#a9d1d3"/><text x="50" y="116" font-size="12">Membrana citoplasmática (T3SS atraviesa ambas membranas)</text>
+<rect x="40" y="122" width="560" height="60" fill="#eef3f4"/><text x="50" y="150" font-size="12">Citoplasma · plásmido de virulencia · sin flagelos</text>
+<g stroke="#12343b" stroke-width="3"><line x1="540" y1="30" x2="540" y2="110"/></g><text x="505" y="34" font-size="11">T3SS</text></svg>
+<p>El LPS/antígeno O define el serotipo y es blanco de la respuesta inmunitaria; la membrana externa protege de agentes del hospedador (Murray no desarrolla detalles adicionales aquí).</p></details>
+<details open><summary>Toxina Shiga: estructura AB₅</summary>
+<svg viewBox="0 0 640 200"><text x="10" y="20" font-size="14" font-weight="bold">Toxina Shiga (AB₅)</text>
+<circle cx="200" cy="100" r="30" fill="#b3402f"/><text x="188" y="105" fill="#fff" font-size="14">A</text>
+<g fill="#2c6fb0"><circle cx="130" cy="150" r="20"/><circle cx="170" cy="165" r="20"/><circle cx="215" cy="165" r="20"/><circle cx="255" cy="150" r="20"/><circle cx="270" cy="120" r="20"/></g>
+<text x="300" y="70" font-size="13">A (×1): N-glicosidasa; quita adenina del ARNr 28S (60S)</text><text x="300" y="100" font-size="13">B (×5): se unen a Gb3 y facilitan la entrada de A</text><text x="300" y="130" font-size="13">Efecto: bloquea síntesis proteica → muerte celular</text></svg>
+<div class="warn"><b>Inconsistencia en diapositivas:</b> un rótulo dice «AB₃»; el mismo material describe 1 A + 5 B y Murray dice 1 A + 5 B. Correcto: <b>AB₅</b>.</div>
+<div class="key"><b>Puede preguntar tu docente:</b> ¿Cuántas subunidades B? 5. ¿Receptor? Gb3. ¿Qué hace A? N-glicosidasa sobre ARNr 28S. ¿Por qué no se mueve? No tiene flagelos.</div></details>
+
+<details open><summary>Envoltura bacteriana y respuesta inmunitaria</summary>
+<p><b>Membrana externa y LPS:</b> el LPS (endotoxina) estimula con fuerza la inmunidad innata [M]; su antígeno O define el serotipo. <b>Espacio periplásmico y peptidoglucano:</b> la pared Gram negativa tiene una capa delgada, por debajo de la membrana externa. <b>Membrana citoplasmática:</b> sostiene el T3SS junto con la membrana externa. <b>Proteínas de membrana:</b> las fuentes entregadas no detallan cuáles son; no se enumeran aquí. Relación con la clínica: la inflamación de la disentería es la respuesta del hospedador a la invasión y al LPS.</p></details>
+<details open><summary>Ausencia de flagelos, inmovilidad e identificación</summary>
+<p>Shigella no tiene flagelos: por eso es <b>inmóvil</b> y el antígeno H es negativo [D]. En el laboratorio, la inmovilidad ayuda a distinguirla de bacterias móviles como <i>Salmonella</i>. Su desplazamiento ocurre dentro de la célula hospedadora mediante polimerización de actina [M], no con flagelos; por lo tanto no se le atribuye ningún mecanismo dependiente de flagelos (quimiotaxis, natación).</p>
+<div class="w">Tamaño de la bacteria: los fragmentos de las fuentes que usamos no dan dimensiones; no se incluyen cifras.</div></details>
+<div class="w">Las pruebas bioquímicas de la tabla provienen de las diapositivas para <i>S. dysenteriae</i>; Murray no las lista en el apartado de Shigella, así que no se extienden automáticamente a las otras especies.</div>
+<div class="key"><b>Estructuras que tu docente puede preguntar directamente:</b> Gram negativo; sin flagelos (H negativo) → inmóvil; sin esporas; anaerobio facultativo; oxidasa, lactosa, H₂S y ureasa negativos; LPS con antígeno O; T3SS; plásmido de virulencia; toxina AB₅ (A ×1, B ×5) con receptor Gb3; ARNr 28S de la subunidad 60S.</div>
+<h2 class="m" id="m3">Módulo 3. Patogenia (diagrama interactivo)</h2>
+<div class="flow np" id="flow"></div><div class="key" id="fdesc">Pulsa una etapa.</div>
+<h3>Figura: epitelio intestinal y puerta de entrada</h3>
+<svg viewBox="0 0 640 230"><g font-size="12"><text x="10" y="18" font-weight="bold">Luz intestinal</text>
+<ellipse cx="320" cy="42" rx="36" ry="11" fill="#a9d1d3"/><text x="288" y="46">Shigella</text>
+<rect x="20" y="70" width="110" height="40" fill="#e3edf0" stroke="#0f6b6e"/><text x="28" y="94">Enterocito</text>
+<rect x="130" y="70" width="110" height="40" fill="#e3edf0" stroke="#0f6b6e"/><text x="138" y="94">Enterocito</text>
+<rect x="260" y="70" width="120" height="40" fill="#f4e7b5" stroke="#b3402f" stroke-width="2"/><text x="272" y="94">Célula M</text>
+<rect x="400" y="70" width="110" height="40" fill="#e3edf0" stroke="#0f6b6e"/><text x="408" y="94">Enterocito</text>
+<g stroke="#12343b" stroke-width="3"><line x1="130" y1="70" x2="130" y2="110"/><line x1="240" y1="70" x2="240" y2="110"/><line x1="380" y1="70" x2="380" y2="110"/></g><text x="525" y="94">Uniones estrechas</text>
+<rect x="20" y="130" width="560" height="80" fill="#f8f2e3" stroke="#bbb"/><text x="28" y="148">Espacio subepitelial / lámina propia</text>
+<circle cx="320" cy="180" r="24" fill="#e8b4a8" stroke="#b3402f"/><text x="296" y="184">Macrófago</text>
+<text x="390" y="170">Placa de Peyer ([M]: sitio de entrada)</text><text x="390" y="188">[D]: células M colónicas</text></g>
+<path d="M320 53 L320 70 M320 110 L320 156" stroke="#b3402f" stroke-width="3" fill="none"/></svg>
+<details open><summary>¿Qué son las células M y por qué son una puerta de entrada?</summary>
+<p>[Concepto general, no de Murray] Las células M son células epiteliales especializadas que cubren los folículos linfoides (como las placas de Peyer) y transportan material de la luz hacia el tejido inmunitario. [M] <i>Shigella</i> parece incapaz de adherirse a las células mucosas diferenciadas; primero se une a las células M y las invade, y así llega al espacio subepitelial, donde encuentra macrófagos. [D] Las diapositivas hablan de células M colónicas: es una diferencia de localización con Murray, que cita las placas de Peyer.</p></details>
+<details><summary>Etapa 1: dosis infectante y barrera gástrica</summary>
+<p>Vía fecal-oral. Murray señala una dosis de 100 a 200 bacterias; las diapositivas, 10–100 UFC (con texto cortado en el original). No se fija una cifra definitiva: la conclusión común es que la dosis es muy baja. Las diapositivas indican resistencia al pH gástrico; Murray no desarrolla ese punto.</p></details>
+<details><summary>Etapa 5: distinguir lo que dicen las fuentes</summary>
+<p>Murray: la apoptosis libera IL-1β, que atrae PMN y desestabiliza la integridad de la pared intestinal, lo que permite llegar a células epiteliales más profundas. Diapositivas: además IL-18, IL-8 y alteración de uniones estrechas con invasión por la cara basolateral. Los PMN dañan la barrera mientras combaten la infección; el daño favorece la entrada de más bacterias.</p></details>
+<h3>Figura: célula M, macrófago y apoptosis</h3>
+<svg viewBox="0 0 640 250"><g font-size="11"><text x="8" y="16" font-weight="bold" font-size="13">Entrada y respuesta inflamatoria</text>
+<text x="20" y="40">Luz intestinal</text><ellipse cx="90" cy="62" rx="40" ry="12" fill="#a9d1d3"/><text x="52" y="66">Shigella</text>
+<rect x="20" y="90" width="140" height="26" fill="#f4e7b5" stroke="#999"/><text x="26" y="107">Célula M (epitelio)</text><path d="M90 74 L90 90" stroke="#b3402f" stroke-width="3"/>
+<rect x="20" y="116" width="140" height="22" fill="#e3edf0"/><text x="26" y="131">Espacio subepitelial</text>
+<circle cx="260" cy="145" r="38" fill="#e8b4a8" stroke="#b3402f"/><text x="226" y="142">Macrófago</text><text x="222" y="156">(fagocitosis)</text>
+<text x="330" y="132" font-weight="bold">Vacuola lisada → apoptosis</text><text x="330" y="150">→ liberación de IL-1β [M] e IL-18 [D]</text><text x="330" y="168">→ IL-8 [D] → llegada de PMN</text><text x="330" y="186">→ uniones estrechas alteradas → invasión basolateral</text>
+<text x="20" y="220">[M] células M de placas de Peyer; [D] células M colónicas.</text></g><g stroke="#12343b" fill="none"><path d="M120 128 L222 145"/></g></svg>
+<h3>Figura: proteínas IpaA–IpaD (qué dicen las fuentes)</h3>
+<svg viewBox="0 0 640 160"><g font-size="12"><rect x="20" y="20" width="100" height="40" fill="#e3edf0" stroke="#0f6b6e"/><text x="50" y="45">IpaA</text><rect x="140" y="20" width="100" height="40" fill="#e3edf0" stroke="#0f6b6e"/><text x="170" y="45">IpaB</text><rect x="260" y="20" width="100" height="40" fill="#e3edf0" stroke="#0f6b6e"/><text x="290" y="45">IpaC</text><rect x="380" y="20" width="100" height="40" fill="#e3edf0" stroke="#0f6b6e"/><text x="410" y="45">IpaD</text>
+<text x="20" y="85">Secretadas por el T3SS hacia células epiteliales y macrófagos [M]</text>
+<rect x="20" y="100" width="460" height="40" fill="#f4e7b5" stroke="#999"/><text x="28" y="124">Efecto conjunto: ondulación de membrana → captación de la bacteria [M]</text>
+<text x="500" y="38">Función</text><text x="500" y="54">individual:</text><text x="500" y="70">no especificada</text></g></svg>
+<h3>Figura: apoptosis del macrófago</h3>
+<svg viewBox="0 0 640 150"><g font-size="12"><rect x="5" y="40" width="115" height="60" fill="#e3edf0" stroke="#0f6b6e"/><text x="10" y="65">Macrófago</text><text x="10" y="82">fagocita a Shigella</text>
+<rect x="140" y="40" width="115" height="60" fill="#e3edf0" stroke="#0f6b6e"/><text x="145" y="65">Lisis de la</text><text x="145" y="82">vacuola</text>
+<rect x="275" y="40" width="115" height="60" fill="#f8dcd7" stroke="#b3402f"/><text x="280" y="65">Apoptosis del</text><text x="280" y="82">macrófago</text>
+<rect x="410" y="40" width="105" height="60" fill="#f8dcd7" stroke="#b3402f"/><text x="415" y="65">IL-1β [M]</text><text x="415" y="82">IL-18 [D]</text>
+<rect x="530" y="40" width="105" height="60" fill="#f4e7b5" stroke="#999"/><text x="535" y="65">Inflamación</text><text x="535" y="82">y PMN</text></g>
+<g stroke="#12343b"><line x1="120" y1="70" x2="140" y2="70"/><line x1="255" y1="70" x2="275" y2="70"/><line x1="390" y1="70" x2="410" y2="70"/><line x1="515" y1="70" x2="530" y2="70"/></g></svg>
+<details open><summary>Discrepancias entre fuentes</summary>
+<table><tr><th>Tema</th><th>Murray</th><th>Diapositivas</th></tr>
+<tr><td>Dosis infectante</td><td>100 a 200 bacterias</td><td>10–100 UFC (texto cortado en la diapositiva)</td></tr>
+<tr><td>Células M</td><td>Células M de las placas de Peyer</td><td>Células M colónicas</td></tr>
+<tr><td>Citocinas</td><td>IL-1β</td><td>IL-1β e IL-18; IL-8 para PMN</td></tr>
+<tr><td>IcsA</td><td>No lo nombra; describe reordenamiento de actina</td><td>IcsA e IpaA-D polimerizan actina</td></tr></table>
+No se fija una cifra definitiva: ambas coinciden en que es muy baja.</details>
+<h3>Figura: T3SS y proteínas Ipa</h3>
+<svg viewBox="0 0 640 210"><g font-size="12"><rect x="20" y="20" width="250" height="170" fill="#e3edf0" stroke="#0f6b6e"/><text x="28" y="38" font-weight="bold">Shigella</text>
+<rect x="30" y="85" width="230" height="12" fill="#a9d1d3"/><rect x="30" y="130" width="230" height="12" fill="#a9d1d3"/><rect x="130" y="75" width="30" height="75" fill="#b3402f"/><text x="136" y="170">T3SS</text>
+<rect x="280" y="20" width="340" height="170" fill="#f4e7b5" stroke="#999"/><text x="288" y="38" font-weight="bold">Célula del hospedador</text>
+<text x="288" y="75">IpaA, IpaB, IpaC e IpaD llegan a la célula</text><text x="288" y="95">→ ondulación de la membrana</text><text x="288" y="115">→ captación de la bacteria</text><text x="288" y="140">Funciones individuales: no especificadas</text><text x="288" y="156">en las fuentes.</text></g><line x1="160" y1="110" x2="280" y2="110" stroke="#b3402f" stroke-width="3"/></svg>
+<details><summary>T3SS, Ipa e IcsA (diseminación)</summary>
+<p>[M] El T3SS es una «jeringa molecular» de ≈20 proteínas que inyecta factores a la célula del hospedador; sin él, la virulencia disminuye. Secreta <b>IpaA, IpaB, IpaC e IpaD</b> hacia células epiteliales y macrófagos; inducen <b>ondulación de membrana</b> que lleva a la captación bacteriana. Murray <b>no asigna una función distinta a cada Ipa</b>; tampoco debe hacerse aquí. Shigella lisa la vacuola, <b>se replica en el citoplasma</b> (a diferencia de Salmonella) y, con reordenamiento de actina, avanza a células vecinas, protegida de la depuración inmunitaria. [D] IcsA participa en la cola de actina.</p>
+<svg viewBox="0 0 640 130"><text x="10" y="18" font-size="13" font-weight="bold">Diseminación por actina</text>
+<g font-size="12"><rect x="10" y="40" width="120" height="50" fill="#e3edf0" stroke="#0f6b6e"/><text x="18" y="70">Célula infectada</text>
+<rect x="150" y="40" width="130" height="50" fill="#f4e7b5" stroke="#999"/><text x="156" y="70">Polimerización actina</text>
+<rect x="300" y="40" width="130" height="50" fill="#e8b4a8" stroke="#999"/><text x="306" y="70">Propulsión (IcsA)</text>
+<rect x="450" y="40" width="170" height="50" fill="#e3edf0" stroke="#0f6b6e"/><text x="456" y="70">Célula vecina infectada</text></g>
+<g stroke="#12343b"><line x1="130" y1="65" x2="150" y2="65"/><line x1="280" y1="65" x2="300" y2="65"/><line x1="430" y1="65" x2="450" y2="65"/></g></svg>
+<p>Apoptosis del macrófago: libera IL-1β [M] (+ IL-18 [D]) → llegan PMN (IL-8 [D]) → se alteran las uniones estrechas → acceso a la cara basolateral → destrucción del epitelio.</p></details>
+
+<h3>Patogenia etapa por etapa</h3>
+<table><tr><th>Etapa</th><th>Qué sucede</th><th>Estructura o factor</th><th>Célula</th><th>Consecuencia y clínica</th></tr>
+<tr><td>1 Ingestión</td><td>Vía fecal-oral; dosis infectante baja; resiste el pH gástrico [D]</td><td>—</td><td>—</td><td>Llega al intestino; incubación 1–3 días [M]</td></tr>
+<tr><td>2 Mucosa</td><td>Contacto con el epitelio intestinal</td><td>Plásmido de virulencia</td><td>Epitelio</td><td>Inicio de la colonización</td></tr>
+<tr><td>3 Células M</td><td>Atraviesa la célula M hacia el espacio subepitelial</td><td>—</td><td>Célula M ([M] placas de Peyer; [D] colónicas)</td><td>Acceso a los macrófagos</td></tr>
+<tr><td>4 Macrófago</td><td>Fagocitosis, lisis de la vacuola y apoptosis</td><td>Factores del plásmido y T3SS</td><td>Macrófago</td><td>Libera IL-1β [M] e IL-18 [D]; arranca la inflamación</td></tr>
+<tr><td>5 Inflamación</td><td>IL-8 [D] recluta PMN; se alteran las uniones estrechas</td><td>Citocinas</td><td>PMN, epitelio</td><td>La bacteria accede a la cara basolateral; neutrófilos en heces</td></tr>
+<tr><td>6 T3SS</td><td>Inyecta IpaA–IpaD en la célula</td><td>T3SS, Ipa</td><td>Enterocito</td><td>Ondulación de membrana y captación bacteriana</td></tr>
+<tr><td>7 Replicación y diseminación</td><td>Lisa la vacuola, se replica en el citoplasma y avanza con actina a la célula vecina</td><td>Reordenamiento de actina (IcsA [D])</td><td>Enterocitos vecinos</td><td>Se extiende sin salir al medio extracelular</td></tr>
+<tr><td>8 Destrucción</td><td>Muerte celular e inflamación intensa del colon</td><td>Invasión + respuesta inflamatoria</td><td>Epitelio</td><td>Úlceras, moco, pus, sangre → disentería y tenesmo</td></tr></table>
+<div class="w">La toxina Shiga (<i>S. dysenteriae</i> tipo 1) tiene su propio mecanismo y no forma parte de la invasión: actúa sobre la síntesis proteica.</div>
+<h2 class="m" id="m4">Módulo 4. Factores de virulencia</h2>
+<table><tr><th>Factor</th><th>Naturaleza</th><th>Mecanismo</th><th>Consecuencia</th></tr>
+<tr><td>Plásmido de virulencia</td><td>ADN; genes de adhesión, invasión, replicación y paso célula-célula [M]; regulado por genes cromosómicos</td><td>Codifica el aparato de invasión</td><td>Tener el plásmido no garantiza genes activos</td></tr>
+<tr><td>T3SS</td><td>Complejo proteico (≈20 proteínas)</td><td>Inyecta efectores</td><td>Entrada en epitelio y macrófagos</td></tr>
+<tr><td>IpaA, B, C, D</td><td>Proteínas secretadas</td><td>Ondulación de membrana, engullimiento</td><td>Invasión celular</td></tr>
+<tr><td>IcsA [D]</td><td>Proteína bacteriana ligada a actina</td><td>Polimeriza actina, propulsa</td><td>Diseminación célula-célula, evasión de anticuerpos</td></tr>
+<tr><td>Apoptosis de macrófagos</td><td>Efecto sobre el hospedador</td><td>Lisis de vacuola, IL-1β (IL-18 [D])</td><td>Inflamación y PMN que desestabilizan la barrera</td></tr>
+<tr><td>Toxina Shiga</td><td>Exotoxina AB₅, cromosómica [M]</td><td>B→Gb3; A corta ARNr 28S</td><td>Daño epitelial; SHU en pocos casos</td></tr></table>
+<h3>Figura: Stx, Gb3 y lesión del ARNr 28S</h3>
+<svg viewBox="0 0 640 220"><g font-size="12"><circle cx="70" cy="50" r="20" fill="#b3402f"/><text x="63" y="55" fill="#fff">A</text><g fill="#2c6fb0"><circle cx="30" cy="100" r="14"/><circle cx="56" cy="112" r="14"/><circle cx="84" cy="112" r="14"/><circle cx="110" cy="100" r="14"/><circle cx="118" cy="76" r="14"/></g><text x="20" y="145">AB₅ (A ×1, B ×5)</text>
+<rect x="200" y="40" width="420" height="18" fill="#f4e7b5"/><text x="206" y="53">Membrana con Gb3</text><text x="200" y="30">Las subunidades B se unen a Gb3 →</text>
+<text x="200" y="90">→ internalización → A (N-glicosidasa)</text><rect x="200" y="110" width="420" height="60" fill="#eef3f4" stroke="#999"/><text x="210" y="132" font-weight="bold">Ribosoma, subunidad 60S</text><text x="210" y="150" fill="#b3402f">A quita una adenina del ARNr 28S → bloqueo de la síntesis proteica</text></g></svg>
+<h3>Cada factor en detalle</h3>
+<details open><summary>A. Plásmido de virulencia</summary>
+<p><b>Qué es:</b> un plásmido grande (ADN extracromosómico) [M]. <b>Qué codifica:</b> genes estructurales para adhesión, invasión, replicación intracelular y paso de célula a célula, regulados por genes cromosómicos [M]. <b>Etapa:</b> toda la invasión. <b>Efecto:</b> hace posible entrar y moverse en las células. <b>Clínica:</b> sin invasión no hay disentería. <b>Dato clave:</b> tener el plásmido no asegura que los genes estén activos.</p></details>
+<details open><summary>B. Sistema de secreción tipo III (T3SS)</summary>
+<p><b>Qué es:</b> «jeringa molecular» proteica que atraviesa las membranas bacterianas. <b>Función:</b> secreta IpaA, IpaB, IpaC e IpaD hacia células epiteliales y macrófagos [M]. <b>Etapa:</b> interacción con el epitelio y con los macrófagos. <b>Efecto:</b> ondulación de la membrana y captación. <b>Clínica:</b> permite la invasión que causa inflamación del colon.</p></details>
+<details open><summary>C. Proteínas IpaA, IpaB, IpaC e IpaD</summary>
+<p>Cuatro proteínas secretadas por el T3SS. En conjunto inducen ondulación de membrana (membrane ruffling), que lleva a la captación de la bacteria [M]. Ni Murray ni las diapositivas asignan una función propia a cada una; no se inventa. <b>Clínica:</b> la entrada al epitelio origina la lesión de la mucosa.</p></details>
+<details open><summary>D. IcsA [solo en diapositivas]</summary>
+<p>Factor bacteriano relacionado con el movimiento basado en actina [D]. Murray no nombra IcsA, pero describe el reordenamiento de los filamentos de actina que propulsa la bacteria por el citoplasma hasta células vecinas, protegida de la depuración inmunitaria [M]. <b>Clínica:</b> la diseminación entre células amplía la destrucción del epitelio. Las diapositivas agrupan «IpaA-D e IcsA» como efectores que polimerizan actina y propulsan la bacteria; Murray habla del reordenamiento de actina sin nombrar IcsA.</p></details>
+<details open><summary>E. Apoptosis del macrófago</summary>
+<p><b>Qué hace:</b> la bacteria sobrevive a la fagocitosis induciendo muerte celular programada [M]. <b>Mediadores:</b> IL-1β [M]; IL-18 [D]. <b>Efecto:</b> atrae PMN, que desestabilizan la pared intestinal y permiten llegar a células epiteliales más profundas. <b>Clínica:</b> inflamación y pus.</p></details>
+<details open><summary>F. Toxina Shiga</summary>
+<p><b>Qué es:</b> exotoxina AB₅ que producen las cepas de <i>S. dysenteriae</i> [M]. <b>Mecanismo:</b> las B se unen a Gb3 y facilitan la entrada de A; A actúa sobre el ARNr 28S de la subunidad 60S, impide la unión del aminoacil-ARNt y detiene la síntesis proteica [M]. <b>Efecto principal:</b> daño del epitelio intestinal; en un subgrupo pequeño, daño del endotelio glomerular y SUH [M]. No es el mecanismo de invasión.</p></details>
+<h3>Tabla integradora: factor de virulencia → función → consecuencia clínica</h3>
+<table><tr><th>Factor</th><th>Tipo</th><th>Función</th><th>Consecuencia clínica</th></tr>
+<tr><td>Plásmido de virulencia</td><td>Invasión y diseminación</td><td>Codifica adhesión, invasión, replicación y paso célula a célula [M]</td><td>Sin él no hay invasión eficaz</td></tr>
+<tr><td>T3SS</td><td>Secreción</td><td>Inyecta proteínas en las células</td><td>Entrada a epitelio y macrófagos</td></tr>
+<tr><td>IpaA–IpaD</td><td>Invasión</td><td>Ondulación de membrana y captación</td><td>Invasión del epitelio</td></tr>
+<tr><td>IcsA [D]</td><td>Diseminación intracelular</td><td>Polimerización de actina y propulsión</td><td>Propagación; lesión extensa</td></tr>
+<tr><td>Apoptosis del macrófago</td><td>Apoptosis</td><td>Libera IL-1β [M], IL-18 [D]</td><td>Inflamación, PMN, pus</td></tr>
+<tr><td>Toxina Shiga</td><td>Toxina</td><td>Bloquea la síntesis proteica (ARNr 28S)</td><td>Daño celular; SHU en una minoría</td></tr></table>
+<details open><summary>Toxina Shiga paso a paso</summary>
+<div class="flow"><span class="on">AB₅</span><i>→</i><span class="on">B se une a Gb3</span><i>→</i><span class="on">Internalización</span><i>→</i><span class="on">A: N-glicosidasa</span><i>→</i><span class="on">ARNr 28S (60S)</span><i>→</i><span class="on">Bloqueo de síntesis proteica</span><i>→</i><span class="on">Muerte celular</span></div>
+<p>[M] Impide la unión del aminoacil-ARNt. Daño principal: epitelio intestinal; en un subconjunto de pacientes, endotelio glomerular → SHU.</p></details>
+
+<div class="key"><b>FACTORES DE VIRULENCIA: QUÉ SON, QUÉ HACEN Y QUÉ PRODUCEN.</b><br>
+Invasión: plásmido + T3SS + Ipa → entrada al epitelio.<br>Diseminación: actina (IcsA [D]) → paso de célula a célula.<br>Apoptosis: IL-1β (IL-18 [D]) → PMN → pus.<br>Toxina: Shiga AB₅ → Gb3 → ARNr 28S → síntesis proteica bloqueada → daño epitelial ± SHU.</div>
+<h2 class="m" id="m5">Módulos 5–6. Epidemiología y transmisión</h2>
+<table><tr><th>Dato</th><th>Información</th><th>Fuente</th></tr>
+<tr><td>Reservorio</td><td>Solo humano; portadores asintomáticos persisten</td><td>M</td></tr>
+<tr><td>Casos/año</td><td>≈90 millones (género Shigella, no solo <i>S. dysenteriae</i>)</td><td>M+D</td></tr>
+<tr><td>Niños &lt;10 años</td><td>≈60 %</td><td>M+D</td></tr>
+<tr><td>Letalidad en epidemias de <i>S. dysenteriae</i></td><td>5–15 % (no extrapolar a toda shigelosis)</td><td>M</td></tr>
+<tr><td>Perú</td><td>Loreto y Ucayali; periurbano de Lima; poco agua/saneamiento; sin cifras</td><td>D</td></tr>
+<tr><td>Resistencia</td><td>Ampicilina, TMP-SMX; sensibilidad decreciente a fluoroquinolonas y azitromicina</td><td>D</td></tr></table>
+<p>Transmisión: fecal-oral, persona a persona (vía principal [M]), manos, fómites, alimentos y agua. Cadena: persona infectada → heces → manos/objetos/agua/alimentos → ingestión → nueva infección. Brotes en guarderías por la baja dosis infectante.</p>
+
+<h3>Epidemiología ampliada</h3>
+<details open><summary>Reservorio y portadores</summary>
+<p>El ser humano es el único reservorio [M]. La eliminación fecal de los infectados mantiene la cadena. Murray menciona la enfermedad endémica en adultos (hombres que tienen sexo con hombres y contactos domésticos de niños infectados) y los brotes en guarderías, salas cuna e instituciones cerradas.</p></details>
+<details open><summary>Distribución y diferencias entre especies</summary>
+<table><tr><th>Dato</th><th>Información</th><th>Alcance</th></tr>
+<tr><td>90 millones de casos anuales</td><td>Mundial [M+D]</td><td>Género <i>Shigella</i></td></tr>
+<tr><td>≈500 000 casos anuales en EE. UU.</td><td>[M]</td><td>Género</td></tr>
+<tr><td>60 % en menores de 10 años</td><td>Enfermedad predominantemente pediátrica [M]</td><td>Género</td></tr>
+<tr><td><i>S. sonnei</i></td><td>≈85 % de infecciones en EE. UU. [M]</td><td>Especie</td></tr>
+<tr><td><i>S. flexneri</i></td><td>Predomina en países en desarrollo [M]</td><td>Especie</td></tr>
+<tr><td><i>S. dysenteriae</i></td><td>Epidemias periódicas (África Occidental y Centroamérica); letalidad 5–15 % [M]; brotes graves y disentería fulminante en el tipo 1 [D]</td><td>Especie</td></tr>
+<tr><td><i>S. boydii</i></td><td>Poco mencionada en las fuentes</td><td>Especie</td></tr></table></details>
+<details open><summary>Perú (solo diapositivas)</summary>
+<p>[D] Loreto y Ucayali figuran como regiones de mayor prevalencia (Amazonía peruana); también zonas periurbanas de Lima con acceso limitado a agua y saneamiento (CDC Perú/INS). Las fuentes no dan cifras ni porcentajes peruanos y aquí no se inventan; Murray no aporta estadísticas de Perú. Las diapositivas añaden que <i>S. flexneri</i> y <i>S. sonnei</i> son más frecuentes en los coprocultivos, y que <i>S. dysenteriae</i> tipo 1 se asocia a brotes de mayor gravedad con disentería fulminante.</p></details>
+<details open><summary>Resistencia antimicrobiana</summary>
+<p>[D] Alerta de resistencia a ampicilina y trimetoprima-sulfametoxazol, con sensibilidad decreciente a fluoroquinolonas y azitromicina. [M] En 2005, un brote de <i>S. sonnei</i> multirresistente en guarderías tuvo 89 % de aislados resistentes a ampicilina y TMP-SMX, y en 2022 el 5 % de las infecciones en EE. UU. fueron por cepas XDR. Resistencia: la bacteria sobrevive al fármaco; por eso se elige el antibiótico según el antibiograma.</p></details>
+<h3>Vías de transmisión</h3>
+<table><tr><th>Vía</th><th>Explicación</th><th>Fuente</th></tr>
+<tr><td>Fecal-oral, persona a persona</td><td>Vía principal; ocurre sobre todo por manos contaminadas</td><td>M</td></tr>
+<tr><td>Contacto directo y manos</td><td>Contaminación fecal de las manos</td><td>M+D</td></tr>
+<tr><td>Fómites</td><td>Superficies y objetos contaminados</td><td>D</td></tr>
+<tr><td>Alimentos y agua</td><td>Menos frecuentes que el contacto directo</td><td>M</td></tr></table>
+<p>Como bastan 100–200 bacterias (10–100 UFC según las diapositivas), la shigelosis se propaga rápido donde la higiene y el saneamiento son bajos. Prevención [D]: lavado de manos, agua segura y saneamiento (enfoque WASH).</p>
+<h3>Figura: cadena epidemiológica</h3>
+<svg viewBox="0 0 640 120"><g font-size="12"><rect x="5" y="30" width="95" height="55" fill="#e3edf0" stroke="#0f6b6e"/><text x="10" y="53">Reservorio</text><text x="10" y="70">humano</text>
+<rect x="115" y="30" width="95" height="55" fill="#e3edf0" stroke="#0f6b6e"/><text x="120" y="53">Puerta de</text><text x="120" y="70">salida: heces</text>
+<rect x="225" y="30" width="150" height="55" fill="#e3edf0" stroke="#0f6b6e"/><text x="230" y="53">Vías: manos, fómites,</text><text x="230" y="70">alimentos, agua</text>
+<rect x="390" y="30" width="105" height="55" fill="#e3edf0" stroke="#0f6b6e"/><text x="395" y="53">Puerta de</text><text x="395" y="70">entrada: boca</text>
+<rect x="510" y="30" width="120" height="55" fill="#f8dcd7" stroke="#b3402f"/><text x="515" y="53">Hospedador</text><text x="515" y="70">susceptible</text></g><g stroke="#12343b"><line x1="100" y1="58" x2="115" y2="58"/><line x1="210" y1="58" x2="225" y2="58"/><line x1="375" y1="58" x2="390" y2="58"/><line x1="495" y1="58" x2="510" y2="58"/></g></svg>
+<h2 class="m" id="m7">Módulo 7. Clínica</h2>
+<table><tr><th>Manifestación</th><th>Mecanismo</th><th>Hallazgo</th></tr>
+<tr><td>Incubación 1–3 días [M]</td><td>Colonización y multiplicación</td><td>Asintomático</td></tr>
+<tr><td>Diarrea acuosa inicial</td><td>Enterotoxina (no caracterizada en las fuentes), sin invasión histológica [M]; fiebre/inflamación [D]</td><td>Heces líquidas profusas</td></tr>
+<tr><td>Disentería</td><td>Invasión del colon y destrucción epitelial</td><td>Heces escasas con moco, pus, sangre</td></tr>
+<tr><td>Cólicos y tenesmo</td><td>Inflamación del colon distal [M: cólico bajo y tenesmo por invasión del colon]</td><td>Deseo persistente de defecar</td></tr>
+<tr><td>Neutrófilos fecales</td><td>Reclutamiento de PMN (IL-1β, IL-8 [D])</td><td>Frotis con PMN abundantes</td></tr>
+<tr><td>SHU</td><td>Stx daña endotelio glomerular</td><td>Anemia hemolítica microangiopática, trombocitopenia, insuficiencia renal aguda</td></tr></table>
+<h3>Cuadro clínico explicado</h3>
+<details open><summary>Incubación y colonización inicial</summary>
+<p>Los síntomas aparecen 1–3 días después de la ingestión [M]. Murray indica que las shigelas colonizan inicialmente el intestino delgado y empiezan a multiplicarse en las primeras 12 horas. Esto prepara la primera fase.</p></details>
+<details open><summary>Fase 1: diarrea acuosa</summary>
+<p>Murray: diarrea acuosa profusa sin evidencia histológica de invasión de la mucosa, mediada por una <b>enterotoxina</b> (las fuentes no nombran su composición). Diapositivas: fiebre y diarrea acuosa profusa por inflamación y enterotoxinas. No se inventa el nombre ni la estructura de la enterotoxina.</p></details>
+<details open><summary>Fase 2: disentería</summary>
+<p>Rasgo cardinal [M]: cólicos abdominales bajos y <b>tenesmo</b> (esfuerzo por defecar), con abundante pus y sangre en las heces, por invasión de la mucosa colónica. Hay abundantes neutrófilos, eritrocitos y moco en las heces [M]. Diapositivas: deposiciones escasas con moco, pus y sangre, dolor cólico y tenesmo rectal. Cada hallazgo corresponde a una lesión: la sangre, a la mucosa dañada; el moco, a la mucosa inflamada; el pus, a los neutrófilos; el tenesmo, a la inflamación del colon distal.</p></details>
+<details open><summary>Evolución, portadores y diferencia con la lesión sistémica</summary>
+<p>La infección suele ser autolimitada [M]. Una pequeña parte de los pacientes queda con colonización asintomática del colon, que es un reservorio persistente de infección [M]. La lesión intestinal directa es consecuencia de la invasión; la lesión endotelial sistémica y la renal dependen de la toxina Shiga, y el SHU no es obligatorio.</p></details>
+<h3>Figura: de la diarrea acuosa a la disentería</h3>
+<svg viewBox="0 0 640 120"><g font-size="12"><rect x="10" y="25" width="140" height="70" fill="#e3edf0" stroke="#0f6b6e"/><text x="16" y="50">Incubación</text><text x="16" y="68">1–3 días [M]</text>
+<rect x="175" y="25" width="140" height="70" fill="#e3edf0" stroke="#0f6b6e"/><text x="181" y="50">Diarrea acuosa</text><text x="181" y="68">fiebre, enterotoxinas</text>
+<rect x="340" y="25" width="140" height="70" fill="#f8dcd7" stroke="#b3402f"/><text x="346" y="50">Invasión del colon</text><text x="346" y="68">inflamación y PMN</text>
+<rect x="505" y="25" width="125" height="70" fill="#f8dcd7" stroke="#b3402f"/><text x="511" y="50">Disentería</text><text x="511" y="68">moco, pus, sangre,</text><text x="511" y="84">tenesmo</text></g><g stroke="#12343b"><line x1="150" y1="60" x2="175" y2="60"/><line x1="315" y1="60" x2="340" y2="60"/><line x1="480" y1="60" x2="505" y2="60"/></g></svg>
+<h3>Figura: SHU por toxina Shiga</h3>
+<svg viewBox="0 0 640 140"><g font-size="12"><rect x="5" y="30" width="110" height="60" fill="#f4e7b5" stroke="#999"/><text x="11" y="55">Stx a la sangre</text><text x="11" y="72">se une a Gb3</text>
+<rect x="135" y="30" width="120" height="60" fill="#f4e7b5" stroke="#999"/><text x="141" y="55">Daño del</text><text x="141" y="72">endotelio glomerular</text>
+<rect x="275" y="30" width="110" height="60" fill="#f4e7b5" stroke="#999"/><text x="281" y="55">Microtrombos</text>
+<rect x="405" y="20" width="225" height="26" fill="#f8dcd7" stroke="#b3402f"/><text x="411" y="38">Anemia hemolítica microangiopática</text>
+<rect x="405" y="54" width="225" height="26" fill="#f8dcd7" stroke="#b3402f"/><text x="411" y="72">Trombocitopenia</text>
+<rect x="405" y="88" width="225" height="26" fill="#f8dcd7" stroke="#b3402f"/><text x="411" y="106">Insuficiencia renal aguda</text></g><g stroke="#12343b"><line x1="115" y1="60" x2="135" y2="60"/><line x1="255" y1="60" x2="275" y2="60"/><line x1="385" y1="60" x2="405" y2="60"/></g></svg>
+<div class="key">SHU: Gb3 → subunidad A → ARNr 28S → muerte endotelial → microtrombos → fragmentación eritrocitaria (anemia), consumo plaquetario (trombocitopenia), daño glomerular (insuficiencia renal). <b>Es una complicación en una minoría, no obligatoria.</b></div>
+
+<h3>Tabla: síntoma → explicación fisiopatológica</h3>
+<table><tr><th>Síntoma</th><th>Explicación</th></tr>
+<tr><td>Diarrea acuosa inicial</td><td>Enterotoxinas no caracterizadas en las fuentes y respuesta inflamatoria</td></tr>
+<tr><td>Fiebre</td><td>Respuesta inflamatoria [D]</td></tr>
+<tr><td>Disentería</td><td>Invasión y destrucción del epitelio colónico</td></tr>
+<tr><td>Cólicos</td><td>Inflamación y lesión de la mucosa</td></tr>
+<tr><td>Tenesmo</td><td>Inflamación del colon distal</td></tr>
+<tr><td>Pus</td><td>Abundantes neutrófilos reclutados</td></tr>
+<tr><td>Sangre</td><td>Lesión de la mucosa y daño vascular local</td></tr>
+<tr><td>Moco</td><td>Mucosa inflamada</td></tr>
+<tr><td>SHU</td><td>Stx daña endotelio glomerular (Gb3); es una complicación en pocos pacientes</td></tr></table>
+<h2 class="m" id="m8">Módulo 8. Tratamiento y diagnóstico</h2>
+<p>[M] La infección suele ser autolimitada; el antibiótico se recomienda para reducir transmisión secundaria; no se especifican fármacos. [D] Azitromicina, ceftriaxona, ciprofloxacino «según antibiograma» (objetivo: aliviar síntomas y erradicar excreción fecal). Murray menciona un brote de S. sonnei (2005) con 89 % de aislados resistentes a ampicilina y TMP-SMX, y cepas XDR en EE. UU.; por eso la elección debe basarse en el antibiograma. No se indican dosis ni duraciones.</p>
+<table><tr><th>Fármaco</th><th>Clase</th><th>Mecanismo general</th><th>Utilidad según las fuentes</th></tr>
+<tr><td>Azitromicina</td><td>Macrólido</td><td>Inhibe la subunidad 50S</td><td>[D] Opción según antibiograma; sensibilidad decreciente</td></tr>
+<tr><td>Ceftriaxona</td><td>Cefalosporina 3.ª gen.</td><td>Inhibe la síntesis de pared</td><td>[D] Opción según antibiograma</td></tr>
+<tr><td>Ciprofloxacino</td><td>Fluoroquinolona</td><td>Inhibe ADN girasa y topoisomerasa IV</td><td>[D] Opción según antibiograma; sensibilidad decreciente</td></tr>
+<tr><td>Ampicilina / TMP-SMX</td><td>—</td><td>—</td><td>[D] Resistencia señalada; no usar sin antibiograma</td></tr>
+</table>
+<h3>Principios del manejo</h3>
+<p>[M] La infección suele ser autolimitada; se recomienda tratar con antibióticos para reducir la transmisión secundaria a familiares y contactos. [D] Objetivo del tratamiento: aliviar los síntomas y erradicar la excreción fecal. Evaluar la gravedad, la hidratación y la reposición de líquidos y electrolitos son principios generales de manejo que <b>no se desarrollan en las fuentes</b>; se mencionan solo como recordatorio y no se dan dosis ni esquemas. El coprocultivo identifica el agente; el antibiograma orienta la elección porque hay resistencia.</p>
+<div class="key"><b>Qué recordar:</b> según Murray, tratar reduce la transmisión secundaria; según las diapositivas, azitromicina, ceftriaxona o ciprofloxacino <i>según antibiograma</i>. No afirmar dosis, duración ni esquema universal.</div><p><b>Diagnóstico [D]:</b> heces, Cary-Blair; frotis con PMN; MacConkey/XLD con colonias incoloras (lactosa −, H₂S −).</p>
+
+<h2 class="m" id="doc">Si mi docente pregunta esto, debo responder esto</h2>
+<details><summary>¿Por qué Shigella es inmóvil?</summary><p>Carece de flagelos (antígeno H negativo). Se mueve dentro de la célula mediante actina, no con flagelos.</p></details>
+<details><summary>¿Cómo entra al epitelio?</summary><p>Por células M hacia macrófagos; la apoptosis libera IL-1β (IL-18) y recluta PMN; las uniones estrechas se alteran y accede por la cara basolateral. Luego T3SS e Ipa promueven la captación.</p></details>
+<details><summary>¿Qué hace el T3SS?</summary><p>Inyecta proteínas, entre ellas IpaA–IpaD, en la célula hospedadora. Murray no atribuye una función propia a cada Ipa.</p></details>
+<details><summary>¿Cómo se disemina?</summary><p>Lisa la vacuola, se replica en el citoplasma y reorganiza la actina para pasar a células vecinas. Las diapositivas nombran IcsA; Murray no lo nombra.</p></details>
+<details><summary>¿Cómo actúa la toxina Shiga?</summary><p>AB₅: las cinco B se unen a Gb3; A, N-glicosidasa, quita una adenina del ARNr 28S (60S) y bloquea la síntesis proteica.</p></details>
+<details><summary>¿Cómo se produce el SHU?</summary><p>Stx daña el endotelio glomerular → microtrombos → anemia hemolítica microangiopática, trombocitopenia e insuficiencia renal. No es obligatorio.</p></details>
+<details><summary>¿Por qué pasa de acuosa a disentería?</summary><p>Primero diarrea acuosa; después, la invasión del colon con inflamación produce heces escasas con moco, pus y sangre, y tenesmo.</p></details>
+<details><summary>¿Qué se recuerda del tratamiento?</summary><p>Según Murray, los antibióticos reducen la transmisión secundaria. Las diapositivas mencionan azitromicina, ceftriaxona y ciprofloxacino según antibiograma. Sin dosis ni esquemas.</p></details>
+<h2 class="m" id="dx">Diagnóstico microbiológico</h2>
+<details open><summary>A. Muestra</summary><p>Heces: coprocultivo directo y en medio de transporte Cary-Blair [D]. Las diapositivas anotan que la bacteria es lábil al pH ácido.</p></details>
+<details open><summary>B. Examen directo</summary><p>Frotis fecal con abundantes leucocitos PMN [D]. Se relaciona con la inflamación del colon: Murray señala abundantes neutrófilos, eritrocitos y moco en las heces.</p></details>
+<details open><summary>C. Cultivo</summary><p>Agar MacConkey y XLD: colonias incoloras por lactosa negativa y H₂S negativo [D]. En TSI, sin H₂S ni gas, y ureasa negativa [D].</p></details>
+<details open><summary>D. Interpretación</summary><p>Colonias incoloras en medios diferenciales, bacilo Gram negativo, oxidasa negativa y <b>inmóvil</b> orientan a Shigella; las pruebas bioquímicas citadas son las de <i>S. dysenteriae</i> según las diapositivas. No se añaden resultados que las fuentes no den; la identificación de especie o serotipo no se desarrolla aquí.</p></details>
+<h2 class="m" id="conf">Conceptos que no debes confundir</h2>
+<table><tr><th>Par</th><th>Diferencia</th></tr>
+<tr><td>Especie / serogrupo / serotipo</td><td>Especie: <i>S. dysenteriae</i>. Serogrupo: grupo antigénico (serogrupo A según las diapositivas). Serotipo: variante por antígeno O (tipo 1)</td></tr>
+<tr><td>Género / <i>S. dysenteriae</i></td><td>Los 90 millones de casos y el 60 % en menores de 10 años son del género. El ≈85 % de infecciones en EE. UU. corresponde a <i>S. sonnei</i>, no a <i>S. dysenteriae</i></td></tr>
+<tr><td>Invasión / toxina</td><td>Invasión: T3SS, Ipa, actina, inflamación. Toxina Shiga: bloqueo de la síntesis proteica; actúa aparte</td></tr>
+<tr><td>Ipa / IcsA</td><td>Ipa: entrada. IcsA [D]: actina y diseminación. Murray no nombra IcsA ni asigna función propia a cada Ipa</td></tr>
+<tr><td>Dosis infectante</td><td>Murray: 100 a 200 bacterias; diapositivas: 10–100 UFC (texto cortado). No se fija una cifra definitiva</td></tr>
+<tr><td>Células M</td><td>Murray: placas de Peyer; diapositivas: colónicas</td></tr>
+<tr><td>Mortalidad 5–15 %</td><td>Solo epidemias por <i>S. dysenteriae</i> según Murray; no extrapolar</td></tr>
+<tr><td>Murray / diapositivas (tratamiento)</td><td>Murray: tratar reduce la transmisión secundaria, sin fármacos. Diapositivas: azitromicina, ceftriaxona, ciprofloxacino según antibiograma</td></tr></table>
+<h3>Por qué la transmisión persona a persona es tan eficiente</h3>
+<p>Con una dosis infectante de 100–200 bacterias [M] (10–100 UFC [D]), las manos contaminadas, los fómites, el agua y los alimentos bastan para infectar. Los infectados y los portadores asintomáticos eliminan la bacteria en las heces, y el humano es el único reservorio. Por eso se producen brotes en guarderías [M, <i>S. sonnei</i>].</p>
+<h2 class="m" id="inten">Repaso intensivo por categorías</h2>
+<details><summary>Estructura</summary><p>Bacilo Gram negativo · anaerobio facultativo · sin esporas · sin flagelos (inmóvil, H negativo) · oxidasa, lactosa, H₂S y ureasa negativos · serogrupo A [D].</p></details>
+<details><summary>Factores de virulencia</summary><p>Plásmido de virulencia · T3SS · IpaA–D · IcsA [D] · apoptosis de macrófagos · diseminación por actina · toxina Shiga AB₅.</p></details>
+<details><summary>Patogenia</summary><p>Células M → macrófagos → apoptosis (IL-1β; IL-18 [D]) → IL-8 [D] y PMN → invasión del epitelio (T3SS, Ipa) → replicación en el citoplasma → actina y diseminación célula a célula → destrucción del epitelio.</p></details>
+<details><summary>Toxina Shiga</summary><p>AB₅ · B se une a Gb3 · A (N-glicosidasa) actúa sobre ARNr 28S de la subunidad 60S · bloqueo de la síntesis proteica · SHU en una minoría.</p></details>
+<details><summary>Clínica</summary><p>Incubación 1–3 días · diarrea acuosa · disentería · cólicos · tenesmo · sangre, pus, moco · neutrófilos · SHU.</p></details>
+<details><summary>Epidemiología</summary><p>Reservorio humano · transmisión fecal-oral · dosis baja · menores de 10 años · <i>S. dysenteriae</i> tipo 1 y brotes · contexto sanitario · resistencia antimicrobiana.</p></details>
+<h2 class="m" id="rep">Repaso: tarjetas</h2><div class="fc" id="cards"></div>
+
+<h2 class="m" id="bank">Banco de preguntas</h2>
+<div class="np"><select id="bf" onchange="bankStart()"><option value="all">Todos los módulos</option><option>Estructura</option><option>Virulencia</option><option>Clínica</option><option>Epidemiología</option><option>Tratamiento</option></select><select id="bd" onchange="bankStart()"><option value="all">Toda dificultad</option><option value="1">Dificultad 1</option><option value="2">Dificultad 2</option><option value="3">Dificultad 3</option><option value="4">Dificultad 4</option></select>
+<button class="btn o" onclick="bankStart(true)">Repetir falladas</button></div><div id="bankbox"></div>
+
+<h2 class="m" id="sim">Simulacro (tiempo: 25 min)</h2><div id="simbox"></div>
+</main>
+<button class="btn np" id="top" onclick="scrollTo({top:0,behavior:'smooth'})">↑ Inicio</button>
+<script>
+const $=id=>document.getElementById(id);
+addEventListener('scroll',()=>{const h=document.documentElement;$('bar').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'});
+const F=[["Ingestión","Vía fecal-oral, dosis baja, resiste pH gástrico [D]."],["Células M","[M] placas de Peyer; [D] células M colónicas."],["Macrófago","Fagocitosis, lisis de vacuola, apoptosis."],["IL-1β/IL-18","Liberadas por apoptosis; inflaman."],["PMN (IL-8)","Rompen uniones estrechas; invasión basolateral."],["T3SS + Ipa","Inyectan efectores; ondulación de membrana."],["Replicación citoplasmática","Tras lisar la vacuola."],["Actina/IcsA","Propulsión, paso célula-célula."],["Destrucción del epitelio","Úlceras, sangre, moco, pus."],["Disentería","Tenesmo, heces con PMN."]];
+$('flow').innerHTML=F.map((f,i)=>`<span onclick="fl(${i})" id="f${i}">${f[0]}</span>${i<F.length-1?'<i>→</i>':''}`).join('');
+function fl(i){F.forEach((_,j)=>$('f'+j).classList.toggle('on',j==i));$('fdesc').textContent=F[i][0]+': '+F[i][1]}
+const C=[["¿Flagelos?","No: inmóvil, H negativo."],["Gram","Gram negativo, no esporulado."],["Oxidasa","Negativa."],["Lactosa","Negativa; colonias incoloras."],["H₂S en TSI","Negativo [D]."],["Ureasa","Negativa [D]."],["Dosis infectante","Muy baja (100–200 [M]; 10–100 UFC [D])."],["Reservorio","Solo humano."],["T3SS","Jeringa que inyecta efectores."],["Ipa","IpaA, B, C, D: ondulación y entrada."],["Replicación","En el citoplasma."],["IcsA","Cola de actina [D]."],["Apoptosis","Libera IL-1β (IL-18 [D])."],["IL-8","Recluta PMN [D]."],["Stx","AB₅."],["Receptor","Gb3 (subunidades B)."],["Subunidad A","N-glicosidasa en ARNr 28S."],["Ribosoma","Subunidad 60S."],["SHU","Anemia hemolítica, trombocitopenia, IRA."],["Tenesmo","Colon distal inflamado."],["Fase 1","Diarrea acuosa."],["Fase 2","Disentería."]];
+$('cards').innerHTML=C.map(c=>`<div onclick="this.classList.toggle('on');this.innerHTML=this.classList.contains('on')?'${c[1].replace(/'/g,"\\'")}':'<b>${c[0]}</b>'"><b>${c[0]}</b></div>`).join('');
+// q=[módulo, dificultad, enunciado, [A,B,C,D], correcta, explicación]
+const Q=[
+["Estructura",1,"Un bacilo Gram negativo, lactosa negativo, H₂S negativo e inmóvil. ¿Qué explica la inmovilidad?",["Cápsula gruesa","Ausencia de flagelos","Esporas","Ureasa positiva"],1,"Shigella carece de flagelos (antígeno H negativo)."],
+["Estructura",2,"¿Qué componente de la envoltura define el serotipo?",["Peptidoglucano","Antígeno O del LPS","Membrana citoplasmática","Espacio periplásmico"],1,"El antígeno O se usa para tipificar serotipos."],
+["Estructura",2,"La subunidad B de la toxina Shiga:",["Corta ARNr","Se une a Gb3","Inyecta T3SS","Polimeriza actina"],1,"Las 5 subunidades B se unen a Gb3; la A es catalítica."],
+["Virulencia",2,"¿Qué estructura inyecta IpaA-D?",["Fimbria","Flagelo","T3SS","Cápsula"],2,"El T3SS (jeringa molecular) las secreta."],
+["Virulencia",2,"Shigella a diferencia de Salmonella se replica en:",["Vacuola","Citoplasma","Núcleo","Lámina propia extracelular"],1,"Lisa la vacuola y se replica en el citoplasma."],
+["Virulencia",3,"La apoptosis del macrófago provoca directamente:",["Liberación de IL-1β y reclutamiento de PMN","Síntesis de Stx","Aumento de la dosis infectante","Formación de esporas"],0,"IL-1β atrae PMN que debilitan la barrera."],
+["Virulencia",3,"Según las diapositivas, ¿qué factor promueve la cola de actina?",["IcsA","Gb3","Ureasa","Oxidasa"],0,"IcsA se asocia con polimerización de actina."],
+["Virulencia",3,"La subunidad A de Stx actúa sobre:",["ARNr 28S de la subunidad 60S","ARNr 16S 30S","ADN girasa","Peptidoglucano"],0,"N-glicosidasa; bloquea síntesis proteica."],
+["Clínica",2,"Niño con fiebre, cólicos, tenesmo y heces con moco, pus y sangre. ¿Qué hallazgo esperas en frotis fecal?",["PMN abundantes","Eosinófilos","Quistes","Nada"],0,"Invasión colónica con inflamación."],
+["Clínica",3,"Tras una disentería por S. dysenteriae 1 aparece anemia, trombocitopenia e insuficiencia renal. Mecanismo:",["Stx daña endotelio glomerular","Ipa en riñón","Apoptosis epitelial","Ureasa"],0,"SHU por daño endotelial por Stx."],
+["Epidemiología",1,"Reservorio de Shigella:",["Aves","Bovinos","Ser humano","Agua dulce"],2,"Solo humanos."],
+["Epidemiología",2,"Mortalidad de 5–15 % de Murray corresponde a:",["Toda la shigelosis","Epidemias de S. dysenteriae","S. sonnei","Portadores"],1,"No extrapolar."],
+["Tratamiento",2,"Medicamento listado en diapositivas (según antibiograma):",["Ceftriaxona","Penicilina","Vancomicina","Metronidazol"],0,"Azitromicina, ceftriaxona y ciprofloxacino."]
+,
+["Estructura",2,"Genómicamente, Shigella se considera:",["Un género de Vibrionaceae","Un biogrupo dentro de E. coli","Un Gram positivo","Una Pseudomonas"],1,"Murray: las especies históricas son biogrupos dentro de E. coli."],
+["Estructura",2,"En TSI, S. dysenteriae (diapositivas):",["Produce H₂S abundante","Produce gas","No produce H₂S ni gas","Hidroliza urea"],2,"H₂S negativo y sin gas."],
+["Estructura",2,"Que el antígeno H sea negativo indica:",["Ausencia de flagelos","Ausencia de LPS","Ausencia de pared","Presencia de cápsula"],0,"H es antígeno flagelar; Shigella no tiene flagelos."],
+["Estructura",1,"En MacConkey, Shigella forma colonias:",["Rosadas","Verdes","Incoloras","Mucoides rojas"],2,"Lactosa negativa."],
+["Estructura",3,"¿Qué rasgo distingue a Shigella de Salmonella?",["Gram negativa","Inmóvil","Anaerobia facultativa","Enterobacterales"],1,"Shigella es inmóvil; Salmonella es móvil."],
+["Virulencia",2,"IpaA–IpaD son secretadas por:",["Flagelo","Fimbria","Cápsula","T3SS"],3,"El T3SS las inyecta."],
+["Virulencia",3,"Murray atribuye a las Ipa en conjunto:",["Producir Stx","Ondulación de membrana y captación","Fermentar lactosa","Formar esporas"],1,"No asigna funciones individuales."],
+["Virulencia",2,"Tras lisar la vacuola, Shigella:",["Muere","Sale al lumen","Se replica en el citoplasma","Permanece en la vacuola"],2,"Replicación intracelular citoplasmática."],
+["Virulencia",3,"Según las diapositivas, IL-8:",["Es una toxina","Recluta PMN","Es una adhesina","Polimeriza actina"],1,"Atrae neutrófilos."],
+["Virulencia",3,"Las células M facilitan:",["La producción de Stx","El paso al espacio subepitelial","La fermentación","La formación de esporas"],1,"Puerta de entrada hacia macrófagos."],
+["Virulencia",3,"Los PMN reclutados contribuyen a:",["Reparar uniones estrechas","Alterar uniones estrechas y facilitar la invasión basolateral","Eliminar la bacteria sin daño","Producir Gb3"],1,"Según las diapositivas."],
+["Virulencia",4,"La toxina Shiga bloquea la síntesis proteica porque A:",["Inhibe la ADN girasa","Actúa sobre el ARNr 28S de la subunidad 60S","Daña la pared","Degrada actina"],1,"N-glicosidasa sobre ARNr 28S."],
+["Clínica",1,"Incubación según Murray:",["1–3 días","1–3 semanas","1–3 meses","Horas"],0,"1–3 días."],
+["Clínica",2,"La primera fase es:",["Disentería","Diarrea acuosa","Estreñimiento","Ictericia"],1,"Luego evoluciona a disentería."],
+["Clínica",2,"Heces de la segunda fase:",["Voluminosas y acuosas","Escasas con moco, pus y sangre","Grasas","Blancas"],1,"Disentería."],
+["Clínica",3,"Tenesmo es:",["Vómito","Sensación persistente de necesidad de defecar","Fiebre","Dolor torácico"],1,"Inflamación del colon distal."],
+["Clínica",3,"El pus fecal se debe a:",["Eritrocitos","Abundantes neutrófilos","Bilis","Moco únicamente"],1,"Reclutamiento de PMN."],
+["Clínica",3,"El SHU en shigelosis es:",["Obligatorio","Una complicación en una minoría por toxina Shiga","Siempre mortal","Causado por Ipa"],1,"Pocos pacientes."],
+["Clínica",3,"Stx daña el endotelio glomerular porque este:",["Expresa Gb3","Expresa IcsA","Carece de receptores","Produce T3SS"],0,"Gb3 es el receptor."],
+["Clínica",4,"Heces mucopiosanguinolentas, cólicos y tenesmo. Frotis fecal:",["Eosinófilos","PMN","Quistes","Huevos"],1,"Inflamación colónica."],
+["Epidemiología",1,"¿Existe un reservorio animal establecido para Shigella?",["Sí, bovino","No: el ser humano es el reservorio","Sí, aves","Sí, el suelo"],1,"Solo humano."],
+["Epidemiología",2,"≈90 millones de infecciones corresponden a:",["Solo S. dysenteriae","Al género Shigella","Solo S. sonnei","Solo Perú"],1,"Cifra del género."],
+["Epidemiología",2,"S. sonnei predomina en:",["EE. UU.","Países en desarrollo","Solo en brotes","África únicamente"],0,"S. flexneri predomina en países en desarrollo."],
+["Epidemiología",3,"La dosis infectante baja implica:",["Necesidad de gran inóculo","Fácil transmisión persona a persona","Ausencia de brotes","Solo vía acuática"],1,"Favorece brotes."],
+["Tratamiento",2,"Murray recomienda antibióticos para:",["Reducir transmisión secundaria","Eliminar Stx","Prevenir SHU","Todo caso grave"],0,"No especifica fármacos."],
+["Tratamiento",3,"¿Por qué elegir el antibiótico según susceptibilidad?",["Hay tendencia de resistencia a ampicilina y TMP-SMX","Todo es sensible","Nunca hay resistencia","Es irrelevante"],0,"Resistencia creciente [D]."],
+["Tratamiento",3,"Azitromicina es:",["Fluoroquinolona","Macrólido","Cefalosporina","Sulfonamida"],1,"Inhibe subunidad 50S."]
+];
+const WHY=["Cápsula, esporas y ureasa no explican la inmovilidad: Shigella no forma esporas, su ureasa es negativa y carece de flagelos.", "El peptidoglucano, el periplasma y la membrana citoplasmática no definen serotipos; el antígeno O del LPS sí.", "Cortar el ARNr es función de la subunidad A; el T3SS y la actina no pertenecen a la toxina.", "Fimbria, flagelo y cápsula no secretan efectores; Shigella no tiene flagelos.", "Shigella lisa la vacuola; no se replica en el núcleo ni en la lámina propia extracelular.", "Stx, las esporas y la dosis infectante no son consecuencia de la apoptosis del macrófago.", "Gb3 es el receptor de Stx; ureasa y oxidasa son pruebas bioquímicas.", "La ADN girasa es diana de quinolonas; 16S/30S no es la diana de Stx; la toxina no actúa sobre la pared.", "Eosinófilos, quistes o ausencia de células no corresponden a la inflamación neutrofílica de la disentería.", "Ipa actúa en la invasión, no en el riñón; la apoptosis epitelial no explica la lesión glomerular.", "Aves, bovinos y agua dulce no son reservorios establecidos de Shigella.", "El 5–15 % corresponde a epidemias por S. dysenteriae, no a toda la shigelosis ni a S. sonnei.", "Penicilina, vancomicina y metronidazol no se mencionan en las diapositivas.", "Vibrionaceae, Gram positivos y Pseudomonas no corresponden; Murray señala biogrupos de E. coli.", "Shigella no produce H₂S ni gas, ni hidroliza urea.", "No indica ausencia de LPS ni de pared ni cápsula; H es el antígeno flagelar.", "Las colonias rosadas serían lactosa positivas; verdes y mucoides rojas no aplican.", "Ambas son Gram negativas, anaerobias facultativas y Enterobacterales; solo la inmovilidad distingue a Shigella.", "Flagelo, fimbria y cápsula no secretan efectores.", "Stx es otra toxina; fermentar lactosa y formar esporas no son funciones de Ipa.", "No muere ni permanece en la vacuola (la lisa) ni sale al lumen como mecanismo de propagación.", "IL-8 no es toxina ni adhesina ni polimeriza actina; atrae neutrófilos.", "Stx, la fermentación y las esporas no dependen de las células M.", "Los PMN no reparan uniones ni eliminan sin daño ni producen Gb3.", "La ADN girasa es diana de quinolonas; la pared y la actina no son dianas de Stx.", "Semanas, meses u horas no coinciden con 1–3 días.", "La disentería es la segunda fase; estreñimiento e ictericia no se describen.", "Las heces voluminosas y acuosas son de la primera fase; grasas y blancas no se describen.", "Vómito, fiebre y dolor torácico son otros síntomas.", "Los eritrocitos explican la sangre; la bilis no; el moco no es pus.", "No es obligatorio, ni siempre mortal, ni lo causa Ipa.", "IcsA no es receptor; sin receptores no habría lesión; el endotelio no produce T3SS.", "Eosinófilos, quistes y huevos orientan a otras etiologías.", "Murray indica que el reservorio es solo humano; no hay reservorio animal establecido.", "La cifra corresponde al género, no a una sola especie ni a Perú.", "S. flexneri predomina en países en desarrollo; los otros enunciados no se respaldan.", "Una dosis baja no requiere gran inóculo; favorece los brotes por varias vías, no solo el agua.", "Murray no asocia los antibióticos con eliminar Stx, prevenir SHU ni tratar todo caso.", "La resistencia existe; no es verdad que todo sea sensible ni que el antibiograma sea irrelevante.", "No es fluoroquinolona, cefalosporina ni sulfonamida."];Q.forEach((q,i)=>q[6]=WHY[i]);
+const E=[
+["Estructura",3,"Una cepa lactosa negativa, H₂S negativa, ureasa negativa e inmóvil sugiere:",["Salmonella Typhi","Shigella","Proteus","Klebsiella"],1,"Shigella: inmóvil, sin H₂S."],
+["Virulencia",3,"¿Qué permite el movimiento intracelular de Shigella?",["Flagelos","Polimerización de actina","Pili","Quimiotaxis"],1,"Shigella se mueve por polimerización de actina."],
+["Virulencia",3,"Gb3 es relevante porque:",["Es receptor de Stx en células hospedadoras","Es una Ipa","Es componente del LPS","Es una enterotoxina"],0,"Es un glucolípido del hospedador."],
+["Clínica",3,"La diarrea acuosa inicial se explica por:",["Enterotoxina sin invasión histológica [M]","SHU","Tenesmo","Cola de actina"],0,"Murray: primera fase por enterotoxina."],
+["Clínica",3,"¿Cuál es componente de la tríada del SHU?",["Trombocitosis","Trombocitopenia","Leucopenia","Neutropenia"],1,"Anemia hemolítica, trombocitopenia, IRA."],
+["Epidemiología",3,"¿Por qué se propaga en guarderías?",["Reservorio animal","Dosis infectante baja y transmisión manos-boca","Esporas","Flagelos"],1,"Baja dosis y vía fecal-oral."],
+["Tratamiento",3,"El antibiograma es clave porque:",["Hay resistencia a ampicilina y TMP-SMX","Todo es sensible","No hay tratamiento","Solo hay vacuna"],0,"Resistencia creciente."],
+["Virulencia",4,"Con IcsA mutado y Ipa normales, esperarías:",["Invasión pero menos diseminación por actina","Sin invasión","Más Stx","Sin T3SS"],0,"IcsA se relaciona con actina; Ipa con entrada."]
+,
+["Estructura",3,"¿Qué explica que no se desplace en medio móvil?",["Ausencia de flagelos","Cápsula","Esporas","Pili"],0,"Es inmóvil."],
+["Estructura",3,"Shigella respecto de la oxidasa:",["Positiva","Negativa","Variable","No evaluable"],1,"Oxidasa negativa [D]."],
+["Estructura",4,"Bacilo Gram negativo oxidasa −, lactosa −, H₂S −, ureasa − e inmóvil:",["Proteus","Salmonella","Shigella","Vibrio"],2,"Perfil de Shigella."],
+["Estructura",4,"Las diapositivas asignan serogrupo A a:",["S. flexneri","S. dysenteriae","S. sonnei","S. boydii"],1,"Dato de las diapositivas."],
+["Virulencia",4,"¿Qué sigue directamente a la apoptosis del macrófago?",["Liberación de IL-1β","Producción de Stx","Formación de esporas","Fermentación de lactosa"],0,"Desencadena inflamación."],
+["Virulencia",4,"Diferencia entre IcsA e Ipa:",["IcsA: actina y diseminación; Ipa: entrada","IcsA es toxina; Ipa receptor","Ambas son toxinas","Ninguna es proteína"],0,"IcsA según las diapositivas."],
+["Virulencia",4,"Sin plásmido de virulencia:",["Mantiene T3SS","Se pierde la invasión mediada por T3SS","Produce más Stx","Se vuelve móvil"],1,"El plásmido codifica invasión."],
+["Clínica",4,"Heces líquidas profusas 24 h y luego escasas con sangre. Mecanismo de la transición:",["Invasión del colon con inflamación","Esporas","Toxina preformada","Intoxicación alimentaria"],0,"Pasa a disentería."],
+["Clínica",4,"¿Qué hallazgo fecal apoya inflamación?",["PMN abundantes","Eosinófilos","Quistes","Bacterias sin células"],0,"Neutrófilos."],
+["Clínica",4,"SHU en un paciente con disentería indica:",["Efecto sistémico de la toxina Shiga","Fallo de T3SS","Infección por actina","Resistencia a azitromicina"],0,"Stx en endotelio."],
+["Clínica",4,"El tenesmo se explica por:",["Inflamación del colon distal","Hemólisis","Hipovolemia","Esteatorrea"],0,"Compromiso distal."],
+["Epidemiología",3,"¿Qué cifra NO extrapolar a toda shigelosis?",["Mortalidad 5–15 % en epidemias","Reservorio humano","Transmisión fecal-oral","Dosis baja"],0,"Es de epidemias por S. dysenteriae."]
+];
+const WHYE=["Salmonella es móvil; el conjunto de inmovilidad y ureasa negativa orienta a Shigella, y Proteus y Klebsiella no se desarrollan en las fuentes.", "Shigella carece de flagelos; pili y quimiotaxis no explican la propulsión intracelular.", "Gb3 es un glucolípido del hospedador: no es una Ipa, ni parte del LPS ni una enterotoxina.", "El SHU y el tenesmo aparecen más tarde; la cola de actina es un mecanismo de diseminación.", "Trombocitosis, leucopenia y neutropenia no forman parte de la tríada (anemia hemolítica microangiopática, trombocitopenia, insuficiencia renal aguda).", "No hay reservorio animal establecido; Shigella no forma esporas ni tiene flagelos.", "Que todo sea sensible, que no haya tratamiento o que solo exista vacuna contradice las fuentes.", "Con Ipa normales se mantiene la invasión; la mutación no cambia la producción de Stx ni el T3SS.", "La cápsula, las esporas y los pili no explican la inmovilidad.", "La oxidasa se evalúa y es negativa según las diapositivas; no es positiva ni variable.", "Salmonella es móvil; los demás microorganismos no coinciden con el conjunto de resultados.", "S. flexneri, S. sonnei y S. boydii no se asignan al serogrupo A en las diapositivas.", "Stx, esporas y fermentación de lactosa no siguen a la apoptosis del macrófago.", "IcsA no es toxina ni Ipa un receptor; ambas son proteínas bacterianas.", "El plásmido codifica genes de invasión; sin él no se mantiene el T3SS, ni aumenta Stx, ni se adquiere motilidad.", "Esporas, toxina preformada e intoxicación alimentaria no explican heces escasas con sangre.", "Eosinófilos y quistes no indican inflamación bacteriana invasiva; sin células no hay inflamación.", "El SHU no se debe a un fallo del T3SS, a la actina ni a la resistencia a azitromicina.", "Hemólisis, hipovolemia y esteatorrea no explican el tenesmo.", "Reservorio humano, transmisión fecal-oral y dosis baja son rasgos generales del género y sí son válidos."];E.forEach((q,i)=>q[6]=WHYE[i]);
+function shuf(a){a.forEach(q=>{const c=q[3][q[4]],o=q[3].slice();for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}q[3]=o;q[4]=o.indexOf(c)})}
+shuf(Q);shuf(E);
+const L='ABCD';let bank=[],bi=0,bs=0,wrong=new Set(),fails=[],ans={};
+function render(box,arr,i,onPick,sel,showFb){const q=arr[i];box.innerHTML=`<div style="background:#fff;border:1px solid var(--ln);padding:14px;border-radius:6px"><b>${i+1}/${arr.length} · ${q[0]} · dificultad ${q[1]}</b><p>${q[2]}</p>`+q[3].map((o,k)=>`<button class="opt ${showFb?(k==q[4]?'ok':(k==sel?'bad':'')):(k==sel?'sel':'')}" ${showFb?'disabled':''} onclick="${onPick}(${k})">${L[k]}. ${o}</button>`).join('')+(showFb?`<div class="fb"><b>Correcta: ${L[q[4]]}.</b> ${q[5]}${q[6]?'<br><b>Por qué las demás no:</b> '+q[6]:''}</div>`:'')+'</div>'}
+function bankStart(f){const v=$('bf').value;bank=f?fails.slice():Q.filter(q=>(v=='all'||q[0]==v)&&($('bd').value=='all'||q[1]==$('bd').value));bi=0;bs=0;fails=[];if(!bank.length){$('bankbox').innerHTML='<p>No hay preguntas.</p>';return}bankShow()}
+function bankShow(sel,done){render($('bankbox'),bank,bi,'bankPick',sel,done)}
+function bankPick(k){const q=bank[bi];if(k==q[4])bs++;else fails.push(q);bankShow(k,true);$('bankbox').insertAdjacentHTML('beforeend',`<button class="btn" onclick="bankNext()">${bi==bank.length-1?'Ver informe':'Siguiente'}</button>`)}
+function bankNext(){bi++;if(bi>=bank.length){$('bankbox').innerHTML=`<div class="key">Puntuación: ${bs}/${bank.length} (${Math.round(bs/bank.length*100)} %). Falladas: ${fails.length}. Usa «Repetir falladas».</div>`;return}bankShow()}
+bankStart();
+// Simulacro
+let sq,sa,sm,si,st,stm;
+$('simbox').innerHTML='<p>'+E.length+' preguntas, una por pantalla, sin respuestas hasta finalizar. Calificación sobre 20.</p><button class="btn" onclick="simStart()">Iniciar simulacro</button>';
+function simStart(){sq=E.slice();sa=Array(sq.length).fill(null);sm=Array(sq.length).fill(false);si=0;st=25*60;clearInterval(stm);stm=setInterval(()=>{st--;const t=$('tm');if(t)t.textContent=Math.floor(st/60)+':'+String(st%60).padStart(2,'0');if(st<=0)simEnd()},1000);simShow()}
+function simShow(){const q=sq[si];$('simbox').innerHTML=`<div>Tiempo: <b id="tm">${Math.floor(st/60)}:${String(st%60).padStart(2,'0')}</b> · Respondidas ${sa.filter(x=>x!=null).length}/${sq.length}</div><progress value="${si+1}" max="${sq.length}" style="width:100%"></progress><div id="sq"></div><button class="btn o" onclick="simGo(-1)">Anterior</button><button class="btn o" onclick="simMark()">${sm[si]?'Desmarcar':'Marcar'} revisión</button><button class="btn o" onclick="simGo(1)">Siguiente</button><button class="btn" onclick="simEnd()">Finalizar</button><div>Marcadas: ${sm.map((m,i)=>m?i+1:'').filter(Boolean).join(', ')||'—'}</div>`;render($('sq'),sq,si,'simPick',sa[si],false)}
+function simPick(k){sa[si]=k;simShow()}function simMark(){sm[si]=!sm[si];simShow()}function simGo(d){si=Math.max(0,Math.min(sq.length-1,si+d));simShow()}
+function simEnd(){clearInterval(stm);let ok=0;const by={};sq.forEach((q,i)=>{by[q[0]]=by[q[0]]||[0,0];by[q[0]][1]++;if(sa[i]==q[4]){ok++;by[q[0]][0]++}});const note=(ok/sq.length*20).toFixed(1);
+$('simbox').innerHTML=`<div class="key"><b>Nota: ${note}/20</b> · ${Math.round(ok/sq.length*100)} % · Aciertos ${ok} · Errores ${sq.length-ok}<br>Dominados: ${Object.keys(by).filter(k=>by[k][0]==by[k][1]).join(', ')||'ninguno'}<br>Deficientes (repasar): ${Object.keys(by).filter(k=>by[k][0]<by[k][1]).join(', ')||'ninguno'}</div>`+sq.map((q,i)=>`<div class="fb"><b>${i+1}. ${q[2]}</b><br>Tu respuesta: ${sa[i]==null?'sin responder':L[sa[i]]+'. '+q[3][sa[i]]} ${sa[i]==q[4]?'✔':'✘'}<br>Correcta: ${L[q[4]]}. ${q[3][q[4]]} — ${q[5]}${q[6]?'<br><b>Por qué las demás no:</b> '+q[6]:''}</div>`).join('')+'<button class="btn" onclick="simStart()">Repetir examen</button>'}
+</script></body></html>
