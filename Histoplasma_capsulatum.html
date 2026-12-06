@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Histoplasma capsulatum – Guía de estudio</title>
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--tx:#1d2a2e;--mu:#5b6b70;--ac:#0f6b6e;--ac2:#b5502b;--bd:#d9d4c8;--ok:#1f7a45;--no:#b3261e;--hl:#e8f2f1}
+@media(prefers-color-scheme:dark){:root{--bg:#14191a;--card:#1d2527;--tx:#e8ecea;--mu:#9fb0b3;--ac:#59c0c3;--ac2:#f0956f;--bd:#34413f;--ok:#6fd199;--no:#ff8a80;--hl:#223536}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.65 Georgia,'Times New Roman',serif}
+header,nav,main{max-width:980px;margin:auto;padding:0 18px}
+h1{font-size:2rem;margin:.6em 0 .1em;color:var(--ac)}h2{color:var(--ac);border-bottom:2px solid var(--bd);padding-bottom:.2em;margin-top:2em}h3{color:var(--ac2);margin-bottom:.2em}
+#bar{position:fixed;top:0;left:0;height:4px;background:var(--ac2);width:0;z-index:9}
+nav{position:sticky;top:0;background:var(--bg);z-index:5;padding:8px 18px;display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--bd)}
+nav a{font:600 .8rem system-ui,sans-serif;color:var(--ac);text-decoration:none;padding:4px 9px;border:1px solid var(--bd);border-radius:14px;background:var(--card)}
+.card,details{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:12px 16px;margin:12px 0}
+summary{cursor:pointer;font:600 1rem system-ui,sans-serif;color:var(--ac)}
+.key{background:var(--hl);border-left:5px solid var(--ac);padding:10px 14px;border-radius:6px;margin:12px 0}
+.warn{background:#fdf0e9;color:#4a2412;border-left:5px solid var(--ac2);padding:10px 14px;border-radius:6px;margin:12px 0}
+.comp{font:italic .85rem system-ui;color:var(--mu)}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font:.88rem/1.4 system-ui,sans-serif;min-width:560px}
+th,td{border:1px solid var(--bd);padding:7px 9px;text-align:left;vertical-align:top}th{background:var(--hl)}
+.flow{display:flex;flex-direction:column;gap:6px;font:.92rem system-ui}
+.flow div{background:var(--card);border:1px solid var(--bd);border-left:5px solid var(--ac);padding:8px 12px;border-radius:6px}
+.flow div b{color:var(--ac2)}
+.fc{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.fc button{min-height:92px;padding:10px;border:1px solid var(--bd);border-radius:10px;background:var(--card);color:var(--tx);font:.9rem/1.35 system-ui;cursor:pointer;text-align:left}
+.fc button.on{background:var(--hl);border-color:var(--ac)}
+.q{margin:14px 0}.q p{font-weight:600}.opt{display:block;width:100%;text-align:left;margin:4px 0;padding:8px 10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:8px;font:.92rem system-ui;cursor:pointer}
+.opt.sel{border-color:var(--ac);background:var(--hl)}.opt.good{border-color:var(--ok);background:var(--hl)}.opt.bad{border-color:var(--no)}
+.btn{font:600 .9rem system-ui;padding:8px 14px;border-radius:8px;border:1px solid var(--ac);background:var(--ac);color:#fff;cursor:pointer;margin:4px 4px 4px 0}
+.btn.alt{background:transparent;color:var(--ac)}.ans{display:none;margin-top:6px;font:.9rem system-ui}.ans.show{display:block}
+#top{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));padding:9px 12px;border-radius:50%}
+svg{max-width:100%;height:auto}svg text{font:12px system-ui;fill:currentColor}
+</style></head><body>
+<div id="bar"></div>
+<nav id="toc"><a href="#s1">1 Generalidades</a><a href="#s2">2 Epidemiología</a><a href="#s3">3 Estructura</a><a href="#s4">4 Patogenia</a><a href="#s5">5 Transmisión</a><a href="#s6">6 Virulencia</a><a href="#s7">7 Clínica</a><a href="#s8">8 Dx y Tto</a><a href="#s8b">Integración</a><a href="#s9">Imprescindible</a><a href="#s10">Banco</a><a href="#s11">Simulacro</a></nav>
+<header><h1>Histoplasma capsulatum</h1>
+<p class="comp">Fuente principal: Murray (Cap. 58, 60, 61, 64 y resumen). Complementaria: diapositivas de la exposición (Llavilla Chañi). Lo marcado «Complemento» no está en las fuentes y debe verificarse.</p></header>
+<main>
+
+<h2 id="s1">1. Introducción y generalidades</h2>
+<div class="card"><b>Ficha rápida</b>
+<table><tr><th>Dato</th><th>Contenido</th></tr>
+<tr><td>Tipo</td><td>Hongo ascomiceto, <b>dimórfico térmico</b>; patógeno primario endémico (Murray 58). Teleomorfo <i>Ajellomyces capsulatum</i>; anamorfo <i>H. capsulatum</i> (Murray 57).</td></tr>
+<tr><td>Enfermedad</td><td>Histoplasmosis</td></tr>
+<tr><td>Variedades</td><td>var. <i>capsulatum</i> (pulmonar y diseminada); var. <i>duboisii</i> (piel y hueso, África); var. <i>farciminosum</i> (caballos y mulas, no humanos).</td></tr>
+<tr><td>Fase saprobia (25 °C)</td><td>Moho hialino: hifas septadas, microconidios, macroconidios tuberculados.</td></tr>
+<tr><td>Fase parasitaria (37 °C)</td><td>Levadura pequeña con gemación, intracelular.</td></tr>
+<tr><td>Trigger words</td><td>Levaduras intracelulares, heces de aves y murciélagos, gallinero, cuevas, guano, granulomas.</td></tr></table></div>
+<div class="key"><b>Patógeno primario:</b> puede infectar a un hospedador inmunocompetente. Pero la enfermedad grave aparece sobre todo en inmunodeprimidos (Murray 58). No es parásito obligado: vive en el suelo.</div>
+
+<h2 id="s2">2. Epidemiología</h2>
+<ul><li><b>Distribución (var. capsulatum):</b> valles de los ríos Ohio y Mississippi, México, Centroamérica y Sudamérica. Hay casos en India, China y Sudáfrica. Las diapositivas citan EE. UU., México y Sudamérica.</li>
+<li><b>var. duboisii:</b> África tropical (Gabón, Uganda, Kenia).</li>
+<li><b>Nicho:</b> suelo con alto contenido de nitrógeno, p. ej. con excrementos de aves o murciélagos.</li>
+<li><b>Brotes:</b> gallineros y refugios de aves, cuevas, edificios en deterioro, demoliciones y excavaciones urbanas.</li>
+<li><b>Riesgo:</b> la tasa de ataque puede llegar a 100 % en ciertas exposiciones, pero la mayoría es asintomática (solo prueba cutánea positiva). Niños e inmunodeprimidos desarrollan más enfermedad sintomática; en SIDA es frecuente la reactivación.</li></ul>
+<div class="key"><b>Cadena:</b> suelo con guano → alteración del suelo → aerosolización de microconidios e hifas → inhalación → infección pulmonar.</div>
+<p class="comp">Perú: las fuentes aportadas no dan datos específicos. Quedan fuera del material; consulta fuentes del MINSA/OPS si tu docente los pide.</p>
+
+<h2 id="s3">3. Fisiología y estructura</h2>
+<h3>Dimorfismo térmico</h3>
+<p>Es la capacidad de crecer como moho a 25 °C (suelo y cultivo) y como levadura a 37 °C (tejido y cultivo). No es un simple dato de laboratorio: la conversión a levadura ocurre en horas tras la inhalación y es crítica para sobrevivir en el hospedador (Murray 58). Las fagocitos matan bien los conidios, pero mucho peor la levadura.</p>
+<div class="tw"><svg viewBox="0 0 700 190" role="img" aria-label="Dimorfismo térmico">
+<rect x="10" y="10" width="300" height="170" rx="10" fill="none" stroke="currentColor"/>
+<text x="30" y="32" font-weight="700">FASE MICELIAL · 25 °C · suelo</text>
+<path d="M30 140 L130 110 L230 130 L290 95" stroke="currentColor" fill="none" stroke-width="2"/>
+<path d="M80 125 l0 -30 M180 120 l-5 -35" stroke="currentColor" stroke-width="2"/>
+<circle cx="80" cy="88" r="14" fill="none" stroke="#b5502b" stroke-width="2"/><text x="52" y="66">macroconidio</text><text x="52" y="78">tuberculado 8–15 µm</text>
+<circle cx="175" cy="80" r="4" fill="#0f6b6e"/><circle cx="210" cy="108" r="4" fill="#0f6b6e"/><text x="150" y="68">microconidios 2–4 µm</text>
+<text x="40" y="165">hifas septadas hialinas</text>
+<path d="M320 90 h60" stroke="currentColor" stroke-width="2"/><path d="M372 84 l10 6 l-10 6" fill="currentColor"/><text x="318" y="78">inhalación</text><text x="320" y="112">37 °C</text>
+<rect x="390" y="10" width="300" height="170" rx="10" fill="none" stroke="currentColor"/>
+<text x="410" y="32" font-weight="700">FASE LEVADURA · 37 °C · tejido</text>
+<ellipse cx="540" cy="105" rx="110" ry="55" fill="none" stroke="currentColor" stroke-dasharray="4"/><text x="475" y="52">macrófago</text>
+<ellipse cx="500" cy="105" rx="11" ry="8" fill="#b5502b"/><ellipse cx="525" cy="108" rx="11" ry="8" fill="#b5502b"/><circle cx="535" cy="102" r="4" fill="#b5502b"/>
+<ellipse cx="570" cy="115" rx="11" ry="8" fill="#b5502b"/><ellipse cx="590" cy="95" rx="11" ry="8" fill="#b5502b"/>
+<text x="430" y="170">levaduras 2–4 µm, gemación única, base estrecha</text></svg></div>
+
+<div class="tw"><table><tr><th>Característica</th><th>Fase micelial</th><th>Fase levaduriforme</th></tr>
+<tr><td>Condiciones</td><td>25 °C; suelo con guano; cultivo</td><td>37 °C; tejido; cultivo a 37 °C</td></tr>
+<tr><td>Morfología</td><td>Moho hialino, colonias blancas o pardas de crecimiento lento (días a una semana). Hifas septadas.</td><td>Células ovales de pared fina, 2–4 µm (var. capsulatum), uninucleadas, con yema única de base estrecha.</td></tr>
+<tr><td>Estructuras</td><td>Macroconidios tuberculados (8–15 µm, pared gruesa, esféricos, espículas, sobre conidióforos cortos); microconidios ovales (2–4 µm, sésiles o con pedicelo corto, pared lisa o algo rugosa).</td><td>Pared externa de α-1,3-glucano que oculta los β-glucanos (en la mayoría de cepas).</td></tr>
+<tr><td>Localización</td><td>Ambiente</td><td>Intracelular, dentro de macrófagos (también en células gigantes)</td></tr>
+<tr><td>Importancia</td><td>Los <b>microconidios</b> son las partículas infecciosas inhaladas.</td><td>Forma parasitaria: sobrevive, se multiplica y disemina.</td></tr></table></div>
+<div class="tw"><svg viewBox="0 0 700 150" role="img" aria-label="Conidios"><path d="M20 110 H680" stroke="currentColor" stroke-width="3"/><path d="M120 110 V70 M400 110 V80 M520 110 V90 M600 110 V85" stroke="currentColor" stroke-width="2"/>
+<circle cx="120" cy="52" r="20" fill="none" stroke="#b5502b" stroke-width="3"/><path d="M120 28v-8M100 34l-6-5M140 34l6-5M98 52h-8M142 52h8M104 66l-5 5M136 66l5 5" stroke="#b5502b" stroke-width="2"/>
+<text x="40" y="20">Macroconidio tuberculado</text><text x="40" y="140">8–15 µm, pared gruesa</text>
+<ellipse cx="400" cy="70" rx="9" ry="7" fill="#0f6b6e"/><ellipse cx="520" cy="84" rx="9" ry="7" fill="#0f6b6e"/><ellipse cx="600" cy="78" rx="9" ry="7" fill="#0f6b6e"/>
+<text x="400" y="40">Microconidios 2–4 µm (inhalados)</text><text x="300" y="140">hifas septadas hialinas, conidióforos cortos</text></svg></div>
+<div class="warn"><b>Confusión frecuente:</b> los macroconidios tuberculados son lo que identifica la fase moho en cultivo, pero la partícula inhalada es el microconidio (con fragmentos de hifa). Var. <i>duboisii</i>: la levadura mide 8–15 µm con pared gruesa «de doble contorno», yema con istmo y cicatriz; el moho es indistinguible del de var. capsulatum.</div>
+<p class="comp">Murray no da más detalle de la pared o del núcleo de la levadura; no se agregó nada.</p>
+
+<h2 id="s4">4. Patogenia</h2>
+<div class="flow">
+<div><b>1 · Inhalación.</b> Los microconidios e hifas aerosolizados del suelo llegan a las vías respiratorias; si el moco y la clearance mucociliar no los eliminan, alcanzan el alvéolo.</div>
+<div><b>2 · Conversión.</b> A 37 °C los conidios pasan a levadura en horas. Se cree que ocurre ya dentro de fagocitos. Esto es lo que permite sobrevivir: la levadura resiste mejor que el conidio.</div>
+<div><b>3 · Fagocitosis.</b> Macrófagos alveolares (y neutrófilos) la ingieren; la levadura usa los receptores β-integrinas para entrar, escapando de proteínas del surfactante.</div>
+<div><b>4 · Supervivencia intracelular.</b> Eleva el pH del fagolisosoma (6,0–6,5), capta hierro y calcio, oculta β-glucano y neutraliza especies reactivas de oxígeno. Puede quedar latente o multiplicarse.</div>
+<div><b>5 · Ruptura y reinfección.</b> Las levaduras que proliferan matan al macrófago y liberan células hijas que infectan nuevos macrófagos.</div>
+<div><b>6 · Respuesta inmunitaria.</b> En la mayoría se contiene (infección asintomática o autolimitada). <span class="comp">Complemento: la contención depende de inmunidad celular Th1 con formación de granulomas. Murray 64 solo menciona granulomas como palabra clave y la persistencia de respuesta en la fibrosis mediastínica.</span></div>
+<div><b>7 · Diseminación.</b> Por vía linfática y hemática, dentro de células fagocíticas (sistema reticuloendotelial): médula ósea, hígado, bazo, suprarrenales, válvulas cardiacas, SNC.</div>
+<div><b>8 · Evolución.</b> Depende de la intensidad de exposición y del estado inmunitario: 90 % asintomáticos tras exposición leve; carga alta da síntomas; inmunodeprimidos desarrollan diseminación.</div></div>
+<div class="tw"><svg viewBox="0 0 700 130" role="img" aria-label="Ciclo intracelular"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="90" cy="60" r="42"/><circle cx="270" cy="60" r="42"/><circle cx="450" cy="60" r="42"/><circle cx="620" cy="60" r="42" stroke-dasharray="5"/></g>
+<ellipse cx="90" cy="60" rx="10" ry="7" fill="#b5502b"/><ellipse cx="270" cy="55" rx="9" ry="6" fill="#b5502b"/><ellipse cx="290" cy="68" rx="9" ry="6" fill="#b5502b"/><ellipse cx="438" cy="52" rx="8" ry="6" fill="#b5502b"/><ellipse cx="460" cy="58" rx="8" ry="6" fill="#b5502b"/><ellipse cx="445" cy="72" rx="8" ry="6" fill="#b5502b"/><ellipse cx="465" cy="72" rx="8" ry="6" fill="#b5502b"/>
+<ellipse cx="595" cy="45" rx="7" ry="5" fill="#b5502b"/><ellipse cx="640" cy="50" rx="7" ry="5" fill="#b5502b"/><ellipse cx="625" cy="95" rx="7" ry="5" fill="#b5502b"/>
+<text x="40" y="122">1 Fagocitosis</text><text x="220" y="122">2 Latencia o gemación</text><text x="395" y="122">3 Proliferación</text><text x="560" y="122">4 Lisis y reinfección</text></svg></div>
+<div class="key">Murray 58: algunas levaduras quedan latentes en el macrófago (<b>«diseminación críptica»</b>). La reactivación años después, al inmunodeprimirse, explica casos en pacientes que ya no viven en zona endémica.</div>
+
+<h2 id="s5">5. Modos de transmisión</h2>
+<ul><li>Vía principal: <b>inhalación</b> de microconidios y fragmentos de hifa desde el suelo alterado (cuevas, gallineros, demoliciones).</li>
+<li>Se trata de infección <b>ambiental</b>. Las fuentes no describen transmisión interpersonal; no la atribuyas.</li></ul>
+<div class="flow"><div>Suelo con guano → excavación o limpieza de cueva/gallinero → aerosol de conidios → inhalación → alvéolo</div></div>
+
+<h2 id="s6">6. Factores de virulencia</h2>
+<div class="tw"><table><tr><th>Factor</th><th>Función</th><th>Mecanismo</th><th>Importancia en la patogenia</th></tr>
+<tr><td>Dimorfismo térmico / crecimiento a 37 °C</td><td>Adaptación al hospedador</td><td>Conidio → levadura intracelular</td><td>Permite persistir en el tejido</td></tr>
+<tr><td>Supervivencia en macrófagos</td><td>Refugio</td><td>Entrada por β-integrinas; evita surfactante; puede ser latente o replicarse</td><td>Base de persistencia y diseminación</td></tr>
+<tr><td>Modulación del pH del fagolisosoma</td><td>Inactivar enzimas lisosómicas</td><td>Sube el pH a 6,0–6,5 solo en el fagosoma con levadura. Mecanismo desconocido; la ureasa no se considera el factor principal.</td><td>Esencial para infectar macrófagos y captar hierro</td></tr>
+<tr><td>Captación de hierro (sideróforos)</td><td>Cofactor de metaloenzimas</td><td>Sideróforos quelan Fe³⁺; reductasas y transportadores usan Fe²⁺. Si pH &gt; 6,5 el hierro no es accesible.</td><td>Mutantes sin sideróforos proliferan menos y infectan peor el pulmón</td></tr>
+<tr><td>Captación de calcio: CBP1</td><td>Obtener Ca²⁺</td><td>Proteína fijadora de calcio, la liberan levaduras, no micelio</td><td>Adaptación fase-específica al fagolisosoma</td></tr>
+<tr><td>α-1,3-glucano de pared</td><td>Evasión inmunitaria</td><td>Cubre los β-glucanos y evita Dectin-1 (menos ROS y citocinas proinflamatorias)</td><td>Mutantes sin α-glucano están atenuados. Ciertas cepas norteamericanas carecen de él y siguen siendo virulentas.</td></tr>
+<tr><td>SOD y catalasa extracelulares</td><td>Resistir estrés oxidativo</td><td>Enzimas contra ROS del fagocito</td><td>Protege a la levadura del estallido oxidativo</td></tr></table></div>
+<div class="key"><b>LO QUE DEBO MEMORIZAR:</b> α-glucano = oculta β-glucano / Dectin-1 · pH 6,0–6,5 · sideróforos = hierro · CBP1 = calcio (solo levadura) · SOD y catalasa = ROS · β-integrinas = entrada · conversión a levadura = supervivencia.</div>
+<p><b>Tarjetas (clic para revelar):</b></p><div class="fc" id="fc"></div>
+
+<h2 id="s7">7. Manifestaciones clínicas</h2>
+<p>Mecanismo → órgano → lesión → signo. Var. capsulatum:</p>
+<div class="tw"><table><tr><th>Forma</th><th>Fisiopatología</th><th>Hallazgos</th><th>Contexto</th></tr>
+<tr><td>Asintomática</td><td>Contención por el hospedador</td><td>Solo prueba cutánea</td><td>Exposición leve (90 %)</td></tr>
+<tr><td>Pulmonar aguda</td><td>Infección alveolar y respuesta inflamatoria</td><td>Cuadro pseudogripal: fiebre, escalofríos, cefalea, tos, mialgias, dolor torácico; adenopatías hiliares o mediastínicas e infiltrados. Raro SDRA.</td><td>Inóculo grande. Autolimitada, apoyo.</td></tr>
+<tr><td>Secuelas (~10 %)</td><td>Respuesta inflamatoria persistente</td><td>Adenopatías con obstrucción bronquial, artritis, artralgias, pericarditis. Fibrosis mediastínica (rara): constricción de corazón y grandes vasos.</td><td>Posterior a la aguda</td></tr>
+<tr><td>Pulmonar crónica</td><td>Persistencia y fibrosis por respuesta inmunitaria</td><td>Cavidades apicales y fibrosis; recuerda a tuberculosis (<span class="comp">complemento</span>)</td><td>Neumopatía previa; ~1/100 000 por año</td></tr>
+<tr><td>Diseminada crónica / subaguda</td><td>Fagocitos parasitados en SRE</td><td>Pérdida de peso, fatiga, úlceras orofaríngeas, hepatoesplenomegalia; médula: anemia, leucopenia, trombocitopenia; suprarrenales, válvulas, SNC. Sin tto: muerte en 2–24 meses (subaguda).</td><td>1/2000 adultos; más en niños e inmunodeprimidos</td></tr>
+<tr><td>Diseminada aguda</td><td>Fracaso inmunitario</td><td>Shock séptico, hipotensión, infiltrados, SDRA, úlceras y sangrado digestivos, insuficiencia suprarrenal, meningitis, endocarditis. Sin tto: días a semanas.</td><td>SIDA, trasplante, esteroides, &lt; 1 año</td></tr>
+<tr><td>var. duboisii</td><td>Predominio cutáneo y óseo</td><td>Pápulas o nódulos que se abscesan y ulceran; osteólisis (~1/3); pulmón poco afectado</td><td>África tropical</td></tr></table></div>
+<div class="tw"><svg viewBox="0 0 700 250" role="img" aria-label="Formas clínicas y órganos"><rect x="270" y="10" width="160" height="40" rx="8" fill="none" stroke="#b5502b" stroke-width="2"/><text x="285" y="35" font-weight="700">Pulmón: aguda / crónica</text>
+<path d="M350 50 V80 M80 80 H620 M80 80 V100 M200 80 V100 M320 80 V100 M440 80 V100 M560 80 V100 M620 80 V100" stroke="currentColor" fill="none"/>
+<text x="12" y="118">Ganglios</text><text x="12" y="134">hiliares y</text><text x="12" y="150">mediastino:</text><text x="12" y="166">fibrosis</text>
+<text x="150" y="118">Médula ósea:</text><text x="150" y="134">anemia,</text><text x="150" y="150">leucopenia,</text><text x="150" y="166">trombocitopenia</text>
+<text x="285" y="118">Hígado y bazo:</text><text x="285" y="134">hepato-</text><text x="285" y="150">esplenomegalia</text>
+<text x="410" y="118">Suprarrenal,</text><text x="410" y="134">válvulas</text><text x="410" y="150">cardiacas, SNC</text>
+<text x="540" y="118">Mucosa oral y</text><text x="540" y="134">tubo digestivo:</text><text x="540" y="150">úlceras</text>
+<text x="40" y="215">Pericarditis, artritis: secuelas inflamatorias. Var. duboisii: piel y hueso.</text></svg></div>
+<div class="warn"><b>Casos:</b> (1) Albañil que demolió un gallinero, con 10 días de fiebre y tos, adenopatías hiliares → pulmonar aguda. (2) Paciente con VIH (CD4 21), úlcera nasal necrótica, pérdida de peso, antígeno urinario positivo → diseminada con compromiso mucocutáneo (caso de Murray 64.3).</div>
+<p class="comp">Murray no presenta mecanismo molecular de cada síntoma; las explicaciones fisiopatológicas aquí son deducidas de la patogenia.</p>
+
+<details><summary>Más casos clínicos (clic para ver cada respuesta)</summary>
+<p>1. Lactante de 8 meses que vive junto a un gallinero: fiebre, hepatoesplenomegalia y pancitopenia.<br><b>→ Diseminada</b> (niños menores de 1 año están en riesgo).</p>
+<p>2. Varón con EPOC: tos de meses, pérdida de peso, cavidades apicales y fibrosis.<br><b>→ Pulmonar crónica</b> (enfermedad pulmonar previa; recuerda a tuberculosis).</p>
+<p>3. Espeleólogo con fiebre, tos y mialgias dos semanas tras visitar una cueva; adenopatías hiliares; mejora solo con apoyo.<br><b>→ Pulmonar aguda autolimitada.</b></p>
+<p>4. Joven de Uganda con nódulos cutáneos ulcerados y lesión osteolítica costal, sin neumonía.<br><b>→ Histoplasmosis duboisii.</b></p></details>
+<h2 id="s8">8. Diagnóstico y tratamiento</h2>
+<ul><li><b>Microscopía:</b> levaduras en esputo, LBA, frotis, médula o tejido con Giemsa, GMS o PAS (2–4 µm, uninucleadas, brote único de base estrecha, intracelulares).</li>
+<li><b>Cultivo:</b> crece lento; se confirma por conversión a levadura, MALDI-TOF o métodos moleculares; usar cabina de bioseguridad. Sensibilidad 85 % en diseminada.</li>
+<li><b>Antígeno (EIA):</b> en orina y suero; sensibilidad 92 % en diseminada y 21 % en pulmonar crónica; sirve para seguimiento.</li>
+<li><b>Serología:</b> fijación de complemento e inmunodifusión; no sirven en agudo y pueden ser negativas en inmunodeprimidos. Sensibilidad 100 % en crónica pulmonar.</li>
+<li>β-D-glucano: sensibilidad 87 %, especificidad 65 %. PCR: sensibilidad 100 %, especificidad 95 %.</li></ul>
+<div class="tw"><table><tr><th>Situación</th><th>Tratamiento (Murray)</th></tr>
+<tr><td>Leve o autolimitada</td><td>Casi siempre apoyo; itraconazol si hay síntomas prolongados</td></tr>
+<tr><td>Aguda grave con hipoxemia/SDRA</td><td>Anfotericina B y luego itraconazol hasta completar 12 semanas</td></tr>
+<tr><td>Pulmonar crónica</td><td>Anfotericina B y luego itraconazol (u otro azol) 12–24 meses</td></tr>
+<tr><td>Diseminada</td><td>Anfotericina B y luego itraconazol 6–18 meses; en SIDA, posiblemente de por vida</td></tr>
+<tr><td>SNC</td><td>Anfotericina B y luego fluconazol 9–12 meses</td></tr></table></div>
+<div class="warn"><b>Discrepancia:</b> la diapositiva resume «12–24 meses; de por vida» para la diseminada. Murray distingue 6–18 meses (diseminada) y 12–24 meses (pulmonar crónica), con tratamiento de por vida solo en SIDA. Fluconazol: resistencia secundaria descrita (Murray 61). No se incluyen dosis.</div>
+
+<h2 id="s8b">Integración</h2>
+<div class="tw"><svg viewBox="0 0 700 230" role="img" aria-label="Mapa conceptual"><g fill="none" stroke="currentColor"><rect x="5" y="10" width="125" height="190" rx="8"/><rect x="145" y="10" width="125" height="190" rx="8"/><rect x="285" y="10" width="125" height="190" rx="8"/><rect x="425" y="10" width="125" height="190" rx="8"/><rect x="565" y="10" width="130" height="190" rx="8"/></g>
+<text x="14" y="30" font-weight="700">ESTRUCTURA</text><text x="14" y="55">Pared: α-glucano</text><text x="14" y="80">Levadura 37 °C</text><text x="14" y="105">Microconidio</text>
+<text x="154" y="30" font-weight="700">VIRULENCIA</text><text x="154" y="55">α-glucano</text><text x="154" y="80">pH, sideróforos</text><text x="154" y="105">CBP1, SOD/cat.</text><text x="154" y="130">β-integrinas</text>
+<text x="294" y="30" font-weight="700">MECANISMO</text><text x="294" y="55">Evita Dectin-1</text><text x="294" y="80">Inactiva lisosoma</text><text x="294" y="105">Capta Fe y Ca</text><text x="294" y="130">Neutraliza ROS</text>
+<text x="434" y="30" font-weight="700">PATOGENIA</text><text x="434" y="55">Persiste en</text><text x="434" y="75">macrófago</text><text x="434" y="100">Latencia o lisis</text><text x="434" y="125">Diseminación</text>
+<text x="574" y="30" font-weight="700">CLÍNICA</text><text x="574" y="55">Asintomática</text><text x="574" y="80">Aguda / crónica</text><text x="574" y="105">Diseminada</text><text x="574" y="130">Reactivación</text>
+<path d="M130 105h15M270 105h15M410 105h15M550 105h15" stroke="currentColor"/></svg></div>
+<div class="tw"><svg viewBox="0 0 700 230" role="img" aria-label="Supervivencia intracelular">
+<ellipse cx="350" cy="115" rx="330" ry="100" fill="none" stroke="currentColor" stroke-dasharray="5"/><text x="300" y="35" font-weight="700">Macrófago alveolar</text>
+<ellipse cx="350" cy="120" rx="110" ry="60" fill="none" stroke="#0f6b6e" stroke-width="2"/><text x="285" y="100" font-weight="700">Fagolisosoma pH 6,0–6,5</text>
+<ellipse cx="350" cy="135" rx="26" ry="18" fill="none" stroke="#b5502b" stroke-width="5"/><text x="328" y="140">levadura</text>
+<text x="40" y="70">β-integrinas: entrada</text><text x="40" y="90">α-glucano: oculta β-glucano (Dectin-1)</text>
+<text x="500" y="70">Sideróforos: Fe³⁺ → Fe²⁺</text><text x="500" y="90">CBP1: calcio</text><text x="500" y="110">SOD/catalasa: ROS</text>
+<text x="40" y="200">Proliferación → lisis → levaduras hijas → nuevos macrófagos</text></svg></div>
+<div class="flow">
+<div><b>Estructura:</b> pared con α-glucano → <b>virulencia:</b> oculta β-glucano → <b>mecanismo:</b> evita Dectin-1 → <b>patogenia:</b> poca respuesta inicial, persistencia → <b>clínica:</b> infección latente o diseminación críptica</div>
+<div><b>Estructura:</b> levadura (37 °C) → pH 6,0–6,5, sideróforos y CBP1 → proliferación en el macrófago → lisis y reinfección → diseminación por SRE → hepatoesplenomegalia, pancitopenia, úlceras, suprarrenales</div>
+<div><b>Inmunosupresión</b> → no se contiene el hongo → forma diseminada aguda o reactivación. <span class="comp">Complemento: la contención normal depende de inmunidad celular con granuloma.</span></div></div>
+<h2 id="s9">Lo imprescindible para el examen</h2>
+<ul><li>Moho a 25 °C con macroconidios tuberculados y microconidios; levadura intracelular de 2–4 µm a 37 °C.</li>
+<li>Suelo con guano de aves y murciélagos; inhalación de microconidios.</li>
+<li>Virulencia: α-glucano, pH del fagolisosoma, sideróforos, CBP1, SOD/catalasa.</li>
+<li>Diseminada: hepatoesplenomegalia, pancitopenia, úlceras orales, suprarrenales; antígeno urinario.</li></ul>
+<details><summary>Preguntas trampa</summary><ul>
+<li>Dimórfico no significa que ambas fases estén en el hospedador: la fase levadura es la parasitaria.</li>
+<li>Los macroconidios identifican el moho; los microconidios son los inhalados.</li>
+<li>Los macrófagos matan conidios más fácilmente que levaduras.</li>
+<li>La ureasa no es el factor principal del pH (Murray). No lo atribuyas.</li>
+<li>No mezclar con <i>Coccidioides</i> (esférulas, ureasa, Th2) ni <i>Blastomyces</i> (BAD1/WI-1).</li></ul></details>
+
+<h2 id="s10">Banco de preguntas</h2>
+<div id="bank"></div>
+<h2 id="s11">Simulacro de examen</h2>
+<div class="card" id="exam"></div>
+</main>
+<button class="btn" id="top" onclick="scrollTo({top:0})" aria-label="Inicio">↑</button>
+<script>
+// Datos: [pregunta, [A..E], índice correcto, explicación]
+const Q=[
+["¿Cuál es el hábitat natural de la fase micelial?",["Suelo árido del desierto","Aguas estancadas","Suelo rico en nitrógeno con heces de aves o murciélagos","Vegetación en descomposición tropical","Piel de animales de granja"],2,"Murray: suelo con alto contenido de nitrógeno (guano). Las demás opciones corresponden a otros hongos o no están respaldadas."],
+["Tras la demolición de un edificio antiguo con palomas surge un brote. ¿Qué mecanismo lo explica?",["Aerosolización de microconidios e hifas del suelo alterado","Contacto de la piel con levaduras","Transmisión persona a persona","Ingestión de agua contaminada","Picadura de vector"],0,"La inhalación de partículas aerosolizadas es la base de los brotes; no hay transmisión interpersonal descrita."],
+["Una colonia a 25 °C muestra esporas esféricas de 8–15 µm con proyecciones. Es:",["Artroconidio","Esférula","Blastoconidio","Macroconidio tuberculado","Clamidospora"],3,"Los macroconidios tuberculados son típicos de la fase moho de H. capsulatum."],
+["En un frotis de médula ósea con Giemsa se ven células de 2–4 µm intracelulares. ¿Qué rasgo es característico?",["Gemación múltiple en rueda de timón","Yema única de base estrecha y uninucleada","Esférulas con endosporas","Pared gruesa de doble contorno","Hifas septadas"],1,"Var. capsulatum: levaduras pequeñas con yema única de base estrecha. Doble contorno es var. duboisii; esférulas son Coccidioides."],
+["¿Cuál rasgo describe a la var. duboisii?",["Levadura de 2–4 µm; afecta pulmón","Se encuentra en Ohio","Infecta caballos","Morfología de moho distinta a capsulatum","Levadura de 8–15 µm de pared gruesa; piel y hueso en África"],4,"Murray: duboisii, levaduras mayores, tropical de África, lesiones cutáneas y óseas. El moho es indistinguible."],
+["¿Cómo contribuye el α-1,3-glucano a la virulencia?",["Hidroliza la membrana del fagosoma","Oculta los β-glucanos y evita su reconocimiento por Dectin-1","Quela el hierro","Neutraliza ROS","Fija calcio"],1,"El α-glucano cubre los β-glucanos. Las otras opciones son funciones de sideróforos, SOD/catalasa o CBP1."],
+["El mantenimiento del pH 6,0–6,5 en el fagolisosoma aporta al hongo:",["Activa las hidrolasas lisosómicas","Aumenta la presentación de antígeno","Aumenta ROS","Evita que el hierro sea accesible","Inhibe enzimas lisosómicas y permite captar hierro"],4,"Ese pH es subóptimo para enzimas lisosómicas y es necesario para la captación de hierro. Si pasa de 6,5, el hierro queda inaccesible."],
+["¿Qué es CBP1?",["Proteína fijadora de calcio, liberada solo por levaduras","Sideróforo","Enzima antioxidante","Adhesina de micelio","Receptor de β-integrina"],0,"CBP1 se expresa en fase levadura, no en micelio, y se relaciona con la captación de calcio."],
+["Un mutante que no produce sideróforos presentará:",["Mayor resistencia a ROS","Pérdida de dimorfismo","Menor proliferación en macrófagos y menor capacidad de infectar el pulmón","Aumento de α-glucano","Mayor producción de CBP1"],2,"Murray lo describe así. Los sideróforos quelan Fe³⁺ intracelular."],
+["Sobre la conversión a levadura, es correcto:",["Ocurre solo tras semanas","Ocurre fuera del hospedador","Es irrelevante para la patogenia","Los fagocitos eliminan igual conidios y levaduras","Ocurre en horas, se cree intracelular, y es crítica para la supervivencia"],4,"Los fagocitos son eficaces contra los conidios y menos contra la levadura."],
+["Mujer de 42 años, VIH con CD4 de 21/µL, lesión necrótica nasal progresiva, fiebre y pérdida de 20 kg. Biopsia con levaduras intracelulares en gemación. ¿Qué prueba aporta más y qué tratamiento inicial?",["Serología, solo fluconazol","Cultivo del esputo, solo supervisión","Prueba cutánea, itraconazol","Antígeno urinario; anfotericina B y luego itraconazol","PCR de LCR, cotrimoxazol"],3,"Diseminada mucocutánea en SIDA. El antígeno urinario tiene alta sensibilidad en diseminada y el tratamiento inicial es anfotericina B y luego itraconazol."],
+["¿Cuál prueba tiene la mayor sensibilidad en histoplasmosis diseminada según Murray?",["Histopatología (43 %)","Antígeno (92 %)","Serología (71 %)","Cultivo (85 %)","Prueba cutánea"],1,"Antígeno 92 %, cultivo 85 %, serología 71 %, histopatología 43 %."],
+["Grupos con mayor riesgo de enfermedad sintomática tras la exposición:",["Atletas jóvenes","Adultos mayores sanos","Gestantes sanas","Niños e inmunodeprimidos","Personal sanitario"],3,"Murray: niños e inmunodeprimidos desarrollan con más frecuencia enfermedad sintomática; en SIDA es común la reactivación."],
+["Un adulto inmunocompetente con exposición de baja intensidad suele presentar:",["Neumonía grave","Meningitis","Fibrosis mediastínica","Pericarditis","Infección asintomática (~90 %)"],4,"La mayoría de las infecciones tras baja exposición son asintomáticas y se detectan por prueba cutánea."],
+["La var. farciminosum:",["Causa enfermedad ósea en África","Es la de Ohio y Mississippi","Infecta caballos y mulas, no humanos","Es la de SIDA","Es un hongo no dimórfico"],2,"Murray: var. farciminosum infecta équidos y no se considera humana."],
+["¿Qué combinación fase–temperatura es correcta?",["Levadura 25 °C; moho 37 °C","Moho 25 °C; levadura 37 °C","Moho en tejido","Levadura en el suelo","Ambos a 37 °C"],1,"Moho hialino a 25 °C (suelo, cultivo); levadura a 37 °C (tejido, cultivo)."],
+["La partícula infecciosa que se inhala es principalmente:",["Macroconidio tuberculado","Levadura","Esférula","Microconidio (y fragmentos de hifa)","Quiste"],3,"Los microconidios (2–4 µm) llegan al alvéolo; los macroconidios identifican la fase moho en cultivo."],
+["El aislamiento de un moho lento de colonias blancas o pardas se confirma mediante:",["Tinción de Gram","Prueba de ureasa","Serología","Prueba cutánea","Conversión a levadura, MALDI-TOF o métodos moleculares"],4,"Murray: la identificación del micelio se confirma por conversión a fase levadura o MALDI-TOF/molecular; cultivar en cabina de bioseguridad."],
+["Dectin-1 es:",["Sideróforo del hongo","Proteína fijadora de calcio","Receptor del macrófago para β-glucanos fúngicos","Enzima antioxidante","Integrina"],2,"Dectin-1 detecta β-glucanos e induce inflamación, ROS y citocinas; el α-glucano evita esa detección."],
+["Algunas cepas norteamericanas sin α-glucano:",["Siguen siendo virulentas; el mecanismo se desconoce","Son avirulentas","Solo infectan caballos","No forman levadura","Carecen de pared"],0,"Murray lo señala: Dectin-1 las reconoce variablemente y aun así son virulentas."],
+["SOD y catalasa extracelulares de la levadura sirven para:",["Captar hierro","Contrarrestar especies reactivas de oxígeno del fagocito","Alcalinizar el fagosoma","Fijar calcio","Ocultar β-glucano"],1,"Son enzimas de defensa contra el estrés oxidativo."],
+["La entrada de la levadura al macrófago mediante receptores β-integrina:",["Activa el estallido oxidativo","Es exclusiva del moho","Induce apoptosis del macrófago","La refugia de proteínas antimicrobianas del surfactante","Bloquea la fagocitosis"],3,"Murray: la unión a β-integrinas facilita la entrada y la protege de obstáculos extracelulares como el surfactante."],
+["¿Por qué la ureasa no se considera el factor principal del pH del fagosoma?",["Porque no existe","Porque no produce amoníaco","Porque es de la fase moho","Porque solo actúa a 25 °C","El pH sube solo en el fagosoma con levadura; el amoníaco difundiría y alcalinizaría toda la célula"],4,"Razonamiento de Murray: la alcalinización sería generalizada si fuera por ureasa."],
+["La «diseminación críptica» significa:",["Diseminación con síntomas de shock","Infección solo pulmonar","Diseminación silenciosa con levaduras latentes que pueden reactivarse al inmunodeprimirse","Infección de SNC","Transmisión entre personas"],2,"Explica reactivaciones tardías, p. ej. en VIH, años después de salir de zona endémica."],
+["Las levaduras que proliferan en el macrófago:",["Lo lisan y liberan células hijas que infectan nuevos macrófagos","Se transforman en moho","Solo pasan a latencia","Salen sin dañarlo","Son digeridas"],0,"Murray: algunas quedan latentes, otras proliferan, matan al macrófago y liberan levaduras hijas."],
+["¿Qué determina principalmente la forma clínica?",["La variedad de levadura únicamente","La intensidad de exposición y el estado inmunitario","La temperatura ambiental","La edad del suelo","El sexo"],1,"Murray: la presentación depende de la intensidad de exposición y del estado inmunitario."],
+["La fibrosis mediastínica es:",["Frecuente en la forma aguda","Propia de var. duboisii","Una infección bacteriana asociada","Complicación rara por respuesta persistente que constriñe corazón y grandes vasos","Consecuencia del tratamiento"],3,"Es una secuela inflamatoria rara (la diapositiva también la menciona)."],
+["Hipoxemia y SDRA por histoplasmosis aguda grave: el tratamiento es:",["Anfotericina B y luego itraconazol (hasta 12 semanas)","Solo observación","Fluconazol 3 días","Trimetoprima-sulfametoxazol","Clindamicina y primaquina"],0,"Esquema de Murray; los otros son de neumocistosis o inapropiados."],
+["En histoplasmosis del SNC, Murray recomienda:",["Itraconazol 1 semana","Solo apoyo","Cotrimoxazol","Corticoide solo","Anfotericina B y luego fluconazol 9–12 meses"],4,"Sin tratamiento es universalmente fatal."],
+["La anemia, leucopenia y trombocitopenia en la forma diseminada se explican por:",["Hemólisis autoinmune","Deficiencia de hierro dietético","Compromiso de la médula ósea por levaduras en el sistema reticuloendotelial","Fibrosis pulmonar","Insuficiencia renal aislada"],2,"Las células fagocíticas parasitadas infiltran la médula."],
+["Lesiones papulares o nodulares que ulceran, y osteólisis en cráneo, costillas y vértebras, con poca afectación pulmonar:",["Histoplasmosis capsulati","Histoplasmosis duboisii","Forma pulmonar crónica","Forma asintomática","Mediastinitis"],1,"Var. duboisii: piel y hueso, ~1/3 con lesiones óseas."],
+["Receptor de trasplante renal con esteroides: fiebre, hipotensión, hepatoesplenomegalia, úlceras digestivas con sangrado e insuficiencia suprarrenal. El mecanismo central es:",["Toxina preformada","Reacción de hipersensibilidad","Infección bacteriana secundaria","Falla de contención inmunitaria: macrófagos con levaduras que diseminan por el sistema reticuloendotelial","Aspiración"],3,"Histoplasmosis diseminada aguda: la inmunosupresión impide contener el hongo intracelular; afecta hígado, bazo, tubo digestivo y suprarrenales."],
+["¿Qué actividad implica mayor riesgo de exposición?",["Nadar en un río","Remover guano en una cueva o gallinero","Regar un invernadero","Consumir lácteos","Viajar en avión"],1,"Alterar suelo con guano aerosoliza microconidios e hifas (cuevas, gallineros, demoliciones)."],
+["Los macroconidios de la fase micelial se originan en:",["Esférulas","Yemas de la levadura","Conidióforos cortos","Artroconidios","Ascas"],2,"Murray: macroconidios esféricos de 8–15 µm, pared gruesa y espículas, sobre conidióforos cortos."],
+["¿Cuál describe correctamente a los microconidios?",["Miden 8–15 µm","Son tuberculados","Se forman solo a 37 °C","Son intracelulares","Ovales de 2–4 µm, de pared lisa o algo rugosa, sésiles o con tallo corto"],4,"Son los de menor tamaño y los que se inhalan."],
+["¿En qué se distinguen var. capsulatum y var. duboisii?",["En el moho a 25 °C","En la temperatura de crecimiento","En el dimorfismo","En el tamaño y pared de la levadura; el moho es indistinguible","En que una no es intracelular"],3,"Moho idéntico; levadura de 2–4 µm frente a 8–15 µm de pared gruesa."],
+["Colonias del moho a 25 °C:",["Crecen en 24 horas, negras","Crecen lentamente (días a una semana), blancas o pardas","Son mucosas encapsuladas","Son cremosas como levadura","No crecen en cultivo"],1,"Crecimiento lento; hifas hialinas septadas."],
+["Si el pH del fagolisosoma superara 6,5:",["Aumentaría el hierro disponible","Aumentaría CBP1","Quedaría inaccesible el hierro para la levadura","Se activaría la catalasa","Se perdería el α-glucano"],2,"Murray: un pH mayor de 6,5 vuelve inaccesible el hierro."],
+["La clearance mucociliar insuficiente permite:",["Que el hongo se convierta en moho","La eliminación total","Fibrosis inmediata","Que los conidios lleguen al alvéolo y se conviertan en levadura","Transmisión entre personas"],3,"Es el paso previo a la fagocitosis y conversión intracelular."],
+["Desde el foco pulmonar el hongo se disemina por vía:",["Solo neural","Hemática y linfática","Solo digestiva","Solo cutánea","Aerógena"],1,"Dentro de fagocitos hacia el sistema reticuloendotelial."]];
+const CAT="eesssvvvvpcceeesssvvvvvpppccccccessssvpp";
+const FC=[["α-glucano","Oculta β-glucano; evita Dectin-1; menos ROS y citocinas"],["pH 6,0–6,5","Inactiva enzimas del fagolisosoma; permite captar hierro"],["Sideróforos","Quelan Fe³⁺; mutantes con menos proliferación"],["CBP1","Fija calcio; solo levadura"],["SOD y catalasa","Defensa contra ROS"],["β-integrinas","Entrada al macrófago; escape del surfactante"],["Dimorfismo","Conidio → levadura a 37 °C"],["Diseminación críptica","Levaduras latentes que reactivan con inmunosupresión"]];
+const L="ABCDE",$=s=>document.querySelector(s);
+const WR=[
+"A: el suelo desértico corresponde a Coccidioides. B, D y E: no son nichos descritos; Murray señala suelo con guano.",
+"B: la piel no es la vía. C: no hay transmisión interpersonal descrita. D y E: no están respaldados.",
+"A y B: son estructuras de Coccidioides. C: la gemación pertenece a la levadura. E: no es el rasgo típico.",
+"A: rueda de timón es de Paracoccidioides. C: esférulas son de Coccidioides. D: doble contorno es de var. duboisii. E: las hifas son del moho.",
+"A y B: describen var. capsulatum. C: farciminosum infecta équidos. D: el moho es indistinguible.",
+"A: no hidroliza membranas. C: eso hacen los sideróforos. D: eso hacen SOD y catalasa. E: eso hace CBP1.",
+"A: lo inactiva, no lo activa. B: el pH elevado altera la presentación antigénica, no la favorece. C: no aumenta ROS. D: lo contrario, favorece captar hierro.",
+"B: los sideróforos quelan hierro. C: SOD es antioxidante. D: es de la levadura, no del micelio. E: las β-integrinas son receptores del macrófago.",
+"A, B, D y E: no son lo descrito; un mutante sin sideróforos pierde acceso al hierro, no cambia ROS, dimorfismo, α-glucano ni CBP1.",
+"A: ocurre en horas. B: ocurre en el hospedador. C: es crítica. D: los fagocitos matan mejor conidios que levaduras.",
+"A: la serología no sirve en agudo y fluconazol es de segunda línea. B: el esputo no da más rendimiento aquí. C: la prueba cutánea no diagnostica. E: cotrimoxazol es de neumocistosis.",
+"A: 43 %. C: 71 %. D: 85 %. E: no es prueba de sensibilidad comparada en la tabla.",
+"A, B, C y E: no son grupos señalados con mayor riesgo de enfermedad sintomática.",
+"A-D: son complicaciones infrecuentes de alta carga o diseminación, no el desenlace habitual.",
+"A: es de var. duboisii. B: es de var. capsulatum. D: no está descrito. E: sí es dimórfica.",
+"A: invierte las fases. C: el moho no está en tejido. D: la levadura no vive en el suelo. E: falso.",
+"A: es macroconidio. B: la levadura no se inhala. C: esférula es de Coccidioides. E: el quiste es de Pneumocystis.",
+"A: no sirve para filiar un moho. B: la ureasa no lo identifica. C: la serología no identifica el cultivo. D: la prueba cutánea no identifica.",
+"A: los sideróforos no son receptores. B: CBP1 es una proteína del hongo. D: SOD es antioxidante. E: la integrina es otro receptor.",
+"B: son virulentas. C: no es así. D: forman levadura. E: tienen pared.",
+"A: eso hacen los sideróforos. C: es el efecto sobre pH. D: es CBP1. E: es el α-glucano.",
+"A: lo desencadena el β-glucano. B: no es exclusiva del moho. C: no induce apoptosis. E: no bloquea fagocitosis.",
+"A: sí existe en el hongo. B: produce amoníaco. C y D: no dependen de la fase moho ni de temperatura.",
+"A: eso es shock. B: no es solo pulmonar. D: no es solo SNC. E: no hay transmisión interpersonal.",
+"B: no se transforma en moho. C: no solo hay latencia. D: no sale sin dañarlo. E: resiste la digestión.",
+"A, C, D y E: no son los determinantes descritos.",
+"A: no es frecuente en la aguda. B: no es propia de duboisii. C: no es bacteriana. E: no es consecuencia del tratamiento.",
+"B: la observación no basta en SDRA. C y E: son de otras infecciones o inadecuados. D: es de neumocistosis.",
+"A, B, C y D: no son los esquemas de Murray para el SNC.",
+"A: no hay hemólisis autoinmune descrita. B: no hay deficiencia dietética. D: la fibrosis pulmonar no causa pancitopenia. E: no explica las tres series.",
+"A: eso es capsulati. C, D y E: no corresponden a lesiones de piel y hueso.",
+"A: no es toxina. B: no es hipersensibilidad. C: no hay infección bacteriana descrita. E: no es aspiración.",
+"A: nadar en un río, C: regar un invernadero, D: lácteos y E: viajar en avión no aerosolizan suelo con guano.",
+"A: las esférulas son de Coccidioides. B: las yemas son de la levadura. D: los artroconidios son de Coccidioides. E: las ascas corresponden a la fase sexual, no a esta estructura.",
+"A: 8–15 µm corresponde a macroconidios. B: tuberculados son los macroconidios. C: se forman en la fase moho a 25 °C. D: son estructuras del moho, no intracelulares.",
+"A: el moho es indistinguible entre variedades. B: ambas crecen igual por temperatura. C: ambas son dimórficas. E: ambas levaduras son intracelulares.",
+"A: es crecimiento lento, no 24 h. C: no son mucosas encapsuladas. D: no son cremosas como la levadura. E: sí crece en cultivo.",
+"A: un pH mayor no aumenta el hierro. B: no se relaciona con CBP1. D: no activa la catalasa. E: no depende del α-glucano.",
+"A: no se elimina el hongo. B: no pasa a moho en el pulmón. C: la fibrosis no es inmediata. E: no hay contagio interpersonal.",
+"A: no es solo neural. C: no es solo digestiva. D: no es solo cutánea. E: la vía aerógena es la entrada, no la diseminación."];
+Q.forEach((q,i)=>q[4]=WR[i]);
+// Tarjetas
+$('#fc').innerHTML=FC.map((c,i)=>`<button onclick="this.classList.toggle('on');this.textContent=this.classList.contains('on')?'${c[1]}':'${c[0]}'">${c[0]}</button>`).join('');
+// Banco con respuestas ocultas
+$('#bank').innerHTML=Q.map((q,i)=>`<div class="card q"><p>${i+1}. ${q[0]}</p>${q[1].map((o,j)=>`<div>${L[j]}) ${o}</div>`).join('')}<button class="btn alt" onclick="tg(${i},this)">Mostrar respuesta</button><div class="ans" id="a${i}"><b>Correcta: ${L[q[2]]}.</b> ${q[3]}<br><i>Alternativas incorrectas: ${q[4]}</i></div></div>`).join('');
+function tg(i,b){const a=$('#a'+i);a.classList.toggle('show');b.textContent=a.classList.contains('show')?'Ocultar respuesta':'Mostrar respuesta'}
+// Simulacro: 20 preguntas del banco (3 epid., 5 estr., 5 vir., 3 pat., 4 clín.)
+const ALL=Q.slice();
+function newSet(){const r=[];[['e',3],['s',5],['v',5],['p',3],['c',4]].forEach(([c,n])=>ALL.map((x,i)=>i).filter(i=>CAT[i]==c).sort(()=>Math.random()-.5).slice(0,n).forEach(i=>r.push(ALL[i])));r.sort(()=>Math.random()-.5);Q.length=0;Q.push(...r)}
+let cur=0,ans=[],done=false;
+function reset(){newSet();cur=0;ans=Array(Q.length).fill(-1);done=false;draw()}
+function pick(j){if(!done){ans[cur]=j;draw()}}
+function go(d){cur=Math.max(0,Math.min(Q.length-1,cur+d));draw()}
+function submit(){done=true;draw()}
+function draw(){const e=$('#exam');
+if(done){const ok=ans.filter((a,i)=>a===Q[i][2]).length,n=Q.length,nota=(ok/n*20).toFixed(1);
+e.innerHTML=`<h3>Resultado</h3><p>Correctas: <b>${ok}</b> · Incorrectas: <b>${n-ok}</b> · Porcentaje: <b>${(ok/n*100).toFixed(0)} %</b> · Nota sobre 20: <b>${nota}</b></p>`+Q.map((q,i)=>`<div class="q"><p>${i+1}. ${q[0]}</p><div>Tu respuesta: ${ans[i]<0?'sin responder':L[ans[i]]+') '+q[1][ans[i]]}</div><div>Correcta: <b>${L[q[2]]}) ${q[1][q[2]]}</b></div><div class="ans show">${q[3]}<br><i>Incorrectas: ${q[4]}</i></div></div>`).join('')+'<button class="btn" onclick="reset()">Reiniciar</button>';return}
+const q=Q[cur],n=ans.filter(a=>a>=0).length;
+e.innerHTML=`<p class="comp">Pregunta ${cur+1} de ${Q.length} · respondidas ${n}</p><progress max="${Q.length}" value="${n}" style="width:100%"></progress><div class="q"><p>${q[0]}</p>${q[1].map((o,j)=>`<button class="opt ${ans[cur]===j?'sel':''}" onclick="pick(${j})">${L[j]}) ${o}</button>`).join('')}</div><button class="btn alt" onclick="go(-1)">← Anterior</button><button class="btn alt" onclick="go(1)">Siguiente →</button><button class="btn" onclick="submit()">Entregar examen</button>`}
+reset();
+// Progreso de lectura
+addEventListener('scroll',()=>{const h=document.documentElement;$('#bar').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'});
+</script></body></html>
