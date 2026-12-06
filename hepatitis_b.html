@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Virus de la hepatitis B (VHB) · Microbiología Médica</title>
+<style>
+:root{--bg:#f4f6f5;--panel:#fff;--ink:#16262d;--mute:#52656c;--line:#d5dedd;--p:#0e5a62;--p2:#dcebea;--acc:#b86e0c;--acc2:#fbefd9;--bad:#a2302b;--bad2:#f8e3e1;--ok:#1d6b3d;--ok2:#ddf0e4;--side:272px}
+@media (prefers-color-scheme:dark){:root{--bg:#10191c;--panel:#17252a;--ink:#e4ecec;--mute:#9db1b5;--line:#2c4046;--p:#6cc3cb;--p2:#1c3a3e;--acc:#e8a94a;--acc2:#3a2c14;--bad:#ef8c86;--bad2:#3d1f1d;--ok:#7fd49c;--ok2:#17331f}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif}
+h1,h2,h3,h4,nav,button,.tag,th,.lab{font-family:"Avenir Next","Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+#prog{position:fixed;top:0;left:0;height:4px;width:0;background:var(--acc);z-index:50}
+#menuBtn{display:none;position:fixed;top:10px;left:10px;z-index:40;background:var(--p);color:#fff;border:0;border-radius:8px;padding:9px 13px;font-size:15px;cursor:pointer}
+nav#side{position:fixed;inset:0 auto 0 0;width:var(--side);background:var(--panel);border-right:1px solid var(--line);overflow-y:auto;padding:18px 14px 30px;z-index:30}
+nav#side .brand{font-weight:700;font-size:18px;color:var(--p);margin:0 6px 2px}
+nav#side .sub{font-size:13px;color:var(--mute);margin:0 6px 14px}
+nav#side a{display:block;padding:7px 10px;border-radius:7px;color:var(--ink);text-decoration:none;font-size:14.5px;line-height:1.3}
+nav#side a:hover{background:var(--p2)}
+nav#side a.on{background:var(--p);color:#fff}
+nav#side .grp{font-size:12.5px;color:var(--mute);margin:14px 10px 4px}
+main{margin-left:var(--side);padding:0 clamp(16px,4vw,56px) 80px;max-width:calc(var(--side) + 1100px)}
+header.hero{padding:46px 0 26px;border-bottom:3px solid var(--p)}
+header.hero h1{font-size:clamp(30px,5vw,50px);line-height:1.1;margin:0 0 10px;letter-spacing:-.5px}
+header.hero p{max-width:62ch;color:var(--mute);margin:6px 0}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;font-size:14px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;vertical-align:middle;white-space:nowrap}
+.s-m{background:var(--p2);color:var(--p)}.s-d{background:var(--acc2);color:var(--acc)}.s-c{background:#e8e1f4;color:#5a3d99}.s-n{background:var(--bad2);color:var(--bad)}
+@media (prefers-color-scheme:dark){.s-c{background:#2f2848;color:#c4b0f0}}
+section.mod{padding-top:34px}
+section.mod>h2{font-size:clamp(24px,3.4vw,34px);line-height:1.2;margin:0 0 6px;color:var(--p)}
+section.mod>.pri{display:inline-block;margin:0 0 10px;font-size:13px;font-weight:700;background:var(--acc);color:#fff;padding:3px 10px;border-radius:6px}
+h3{font-size:21px;margin:28px 0 8px}h4{font-size:17px;margin:18px 0 6px;color:var(--p)}
+p{margin:8px 0 12px;max-width:78ch}
+ul,ol{max-width:78ch;padding-left:22px}li{margin:4px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:14px 0}
+.note{border-left:5px solid var(--acc);background:var(--acc2);padding:10px 16px;border-radius:0 8px 8px 0;margin:14px 0;max-width:82ch}
+.warn{border-left:5px solid var(--bad);background:var(--bad2);padding:10px 16px;border-radius:0 8px 8px 0;margin:14px 0;max-width:82ch}
+.cmp{border-left:5px solid #7a5bc2;background:#efeaf8;padding:10px 16px;border-radius:0 8px 8px 0;margin:14px 0;max-width:82ch}
+@media (prefers-color-scheme:dark){.cmp{background:#251f38}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.tw{overflow-x:auto;margin:14px 0;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px;line-height:1.45}
+th{background:var(--p);color:#fff;text-align:left;padding:9px 12px;font-size:14px}
+td{padding:8px 12px;border-top:1px solid var(--line);vertical-align:top}
+tr:nth-child(even) td{background:rgba(14,90,98,.045)}
+td:first-child{font-weight:600}
+td.y{background:var(--ok2)!important;color:var(--ok);font-weight:700;text-align:center}td.n{text-align:center;color:var(--mute)}
+details{background:var(--panel);border:1px solid var(--line);border-radius:10px;margin:12px 0;max-width:100%}
+summary{cursor:pointer;padding:11px 16px;font:600 16px "Avenir Next","Segoe UI",system-ui,sans-serif;color:var(--p)}
+details[open]>summary{border-bottom:1px solid var(--line)}
+details>div{padding:6px 18px 14px}
+button,.btn{font:600 15px "Avenir Next","Segoe UI",system-ui,sans-serif}
+.btn{background:var(--p);color:#fff;border:0;border-radius:8px;padding:10px 18px;cursor:pointer}
+.btn:hover{filter:brightness(1.12)}.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.alt{background:var(--panel);color:var(--p);border:1.5px solid var(--p)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+svg{max-width:100%;height:auto;display:block}
+.fig{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px;margin:14px 0}
+.fig figcaption,.cap{font:13.5px/1.4 "Avenir Next","Segoe UI",system-ui,sans-serif;color:var(--mute);margin-top:6px}
+svg text{font-family:"Avenir Next","Segoe UI",Roboto,Arial,sans-serif;fill:var(--ink)}
+.flow{display:flex;flex-direction:column;gap:0;max-width:760px;margin:14px 0}
+.st{display:grid;grid-template-columns:44px 1fr;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px;position:relative}
+.st .n{font:700 20px "Avenir Next",system-ui,sans-serif;color:#fff;background:var(--p);border-radius:50%;width:38px;height:38px;display:grid;place-items:center}
+.st.nuc .n{background:var(--acc)}.st.ext .n{background:#5a3d99}
+.st b{display:block}.st .lab{font-size:12.5px;color:var(--mute)}
+.ar{text-align:center;color:var(--mute);line-height:1;font-size:20px;height:22px}
+.chain{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:14px 0}
+.chain>div{background:var(--panel);border:2px solid var(--p);border-radius:10px;padding:8px 12px;font:600 14.5px "Avenir Next",system-ui,sans-serif;text-align:center;flex:1 1 130px}
+.chain>i{align-self:center;font-style:normal;color:var(--acc);font-size:22px}
+.chain>div.e{border-color:var(--acc)}.chain>div.d{border-color:var(--bad)}
+.bar{display:grid;grid-template-columns:150px 1fr 48px;gap:8px;align-items:center;font:14px "Avenir Next",system-ui,sans-serif;margin:5px 0}
+.bar span.b{display:block;height:14px;background:var(--acc);border-radius:7px}
+.phases{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}
+.phases>div{background:var(--panel);border:1px solid var(--line);border-top:5px solid var(--p);border-radius:8px;padding:10px;font-size:14.5px}
+.phases>div:nth-child(2){border-top-color:#8a9a3b}.phases>div:nth-child(3){border-top-color:var(--acc)}.phases>div:nth-child(4){border-top-color:var(--ok)}
+.phases b{font-family:"Avenir Next",system-ui,sans-serif;display:block;margin-bottom:4px}
+@media(max-width:700px){.phases{grid-template-columns:1fr 1fr}}
+.fc{perspective:900px;cursor:pointer;min-height:150px}
+.fcin{position:relative;min-height:150px;transition:transform .5s;transform-style:preserve-3d}
+.fc.fl .fcin{transform:rotateY(180deg)}
+.fcf,.fcb{position:absolute;inset:0;backface-visibility:hidden;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;overflow:auto}
+.fcf{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border-top:5px solid var(--acc);font:600 17px "Avenir Next",system-ui,sans-serif}
+.fcf small{font-weight:400;color:var(--mute);margin-top:6px}
+.fcb{transform:rotateY(180deg);font-size:14px;line-height:1.45;border-top:5px solid var(--p)}
+.fcb p{margin:3px 0}
+.q{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0;max-width:860px}
+.q .cat{font:600 12.5px "Avenir Next",system-ui,sans-serif;color:var(--acc)}
+.q .st2{font-weight:600;margin:4px 0 10px}
+.opt{display:block;width:100%;text-align:left;background:var(--bg);color:var(--ink);border:1.5px solid var(--line);border-radius:8px;padding:9px 12px;margin:6px 0;cursor:pointer;font:400 16px/1.45 Georgia,serif}
+.opt:hover:not(:disabled){border-color:var(--p)}
+.opt.sel{border-color:var(--p);background:var(--p2)}
+.opt.ok{border-color:var(--ok);background:var(--ok2)}.opt.no{border-color:var(--bad);background:var(--bad2)}
+.exp{margin-top:10px;padding:10px 14px;border-radius:8px;background:var(--p2);font-size:15.5px;display:none}
+.exp.show{display:block}
+.score{font:700 44px "Avenir Next",system-ui,sans-serif;color:var(--p)}
+#pgw{height:10px;background:var(--line);border-radius:6px;overflow:hidden;margin:8px 0 14px}#pgb{height:100%;width:0;background:var(--acc);transition:width .3s}
+#top{position:fixed;right:16px;bottom:16px;z-index:40;background:var(--acc);color:#fff;border:0;border-radius:50%;width:44px;height:44px;font-size:20px;cursor:pointer;display:none}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+abbr{text-decoration:underline dotted;cursor:help}
+@media(max-width:900px){#menuBtn{display:block}nav#side{transform:translateX(-105%);transition:transform .25s;box-shadow:0 0 30px rgba(0,0,0,.25)}nav#side.open{transform:none}main{margin-left:0;padding-top:48px}body{font-size:16.5px}.bar{grid-template-columns:100px 1fr 44px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{nav#side,#menuBtn,#top,#prog{display:none}main{margin:0}details{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<button id="menuBtn" aria-label="Abrir índice">☰ Índice</button>
+<nav id="side" aria-label="Índice del documento">
+<p class="brand">Hepatitis B · VHB</p><p class="sub">Microbiología Médica · repaso</p>
+<a href="#inicio">Inicio y cómo leer las fuentes</a>
+<div class="grp">Teoría</div>
+<a href="#m1">1 · Generalidades</a>
+<a href="#m2">2 · Epidemiología</a>
+<a href="#m3">3 · Estructura, genoma y replicación</a>
+<a href="#m4">4 · Patogenia</a>
+<a href="#m5">5 · Transmisión</a>
+<a href="#m6">6 · Virulencia y persistencia</a>
+<a href="#m7">7 · Manifestaciones clínicas</a>
+<a href="#m8">8 · Diagnóstico y serología</a>
+<a href="#m9">9 · Tratamiento y prevención</a>
+<div class="grp">Repaso activo</div>
+<a href="#confusiones">No puedes confundir</a>
+<a href="#banco">Banco de 40 preguntas</a>
+<a href="#simulacro">Simulacro de 20 preguntas</a>
+<a href="#fuentes">Discrepancias y vacíos de fuentes</a>
+</nav>
+
+<main>
+<header class="hero" id="inicio">
+<h1>Virus de la hepatitis B (VHB)</h1>
+<p>Material de estudio para el examen de Microbiología Médica (Medicina Humana). Fuente principal: <b>Murray, Microbiología Médica</b> (cap. 55, hepatitis B). Fuente complementaria: <b>diapositivas 46–53</b> de la exposición de los compañeros.</p>
+<div class="legend">
+<span><span class="tag s-m">Murray</span> fuente principal</span>
+<span><span class="tag s-d">Diapositivas</span> fuente complementaria</span>
+<span><span class="tag s-c">Complemento explicativo</span> aclaración que no proviene de las fuentes</span>
+<span><span class="tag s-n">No consta en fuentes</span> vacío expreso</span>
+</div>
+<div class="toolbar"><button class="btn alt" id="openAll">Desplegar todas las explicaciones</button><button class="btn alt" id="closeAll">Plegar todas</button></div>
+<div class="note"><b>Cómo usarlo.</b> Los módulos 3, 4, 6 y 7 son los de mayor prioridad. Las secciones desplegables contienen explicaciones extensas; abre todas con el botón superior si prefieres leer de corrido. Termina con las tarjetas de «No puedes confundir», el banco y el simulacro.</div>
+</header>
+
+<!-- MÓDULO 1 -->
+<section class="mod" id="m1"><h2>Módulo 1 · Introducción y generalidades</h2>
+<p>El VHB es el miembro principal de los <b>hepadnavirus</b> <span class="tag s-m">Murray</span>. Es un virus <b>pequeño, envuelto, de ADN</b>, con una rareza que define todo el módulo: aunque su genoma es ADN, <b>codifica una transcriptasa inversa</b> y se replica a través de un <b>intermediario de ARN</b>. Su tropismo es estrictamente hepático, y la enfermedad se debe sobre todo a la respuesta inmunitaria y no a que el virus mate la célula. Por eso una persona puede ser portadora durante años sin síntomas y, al mismo tiempo, estar en riesgo de cirrosis y carcinoma hepatocelular primario (CHP).</p>
+<h3>Ficha de identificación rápida</h3>
+<div class="tw"><table><tr><th>Característica</th><th>VHB</th><th>Fuente</th></tr>
+<tr><td>Familia</td><td>Hepadnaviridae (hepadnavirus). Otros miembros: virus de la hepatitis de la marmota, de la ardilla terrestre y del pato.</td><td><span class="tag s-m">Murray</span></td></tr>
+<tr><td>Género</td><td>No se especifica en las fuentes.</td><td><span class="tag s-n">No consta</span></td></tr>
+<tr><td>Genoma</td><td>ADN circular, <b>parcialmente bicatenario</b>, de solo <b>3200 bases</b>.</td><td><span class="tag s-m">Murray</span> <span class="tag s-d">Diap.</span></td></tr>
+<tr><td>Simetría / cápside</td><td>Cápside <b>icosaédrica</b> formada por HBcAg.</td><td><span class="tag s-m">Murray</span></td></tr>
+<tr><td>Envoltura</td><td>Sí. Contiene tres glucoproteínas HBsAg (L, M, S).</td><td><span class="tag s-m">Murray</span></td></tr>
+<tr><td>Tamaño</td><td>Virión (partícula de Dane): <b>42 nm</b>. Partículas subvirales: 22 nm (esféricas) y 22 nm de diámetro × 100–700 nm de largo (filamentosas).</td><td><span class="tag s-m">Murray</span> <span class="tag s-d">Diap.</span></td></tr>
+<tr><td>Tropismo</td><td>Hígado (hepatocitos); en menor medida riñón y páncreas en humanos y chimpancés. Tropismo hepático «claramente definido».</td><td><span class="tag s-m">Murray</span></td></tr>
+<tr><td>Hospedadores</td><td>Rango limitado: humanos y chimpancés.</td><td><span class="tag s-m">Murray</span></td></tr>
+<tr><td>Genotipos</td><td>10 genotipos (A–J) con diferencias de gravedad, respuesta al tratamiento y distribución geográfica.</td><td><span class="tag s-m">Murray</span></td></tr>
+<tr><td>Estabilidad</td><td>Inusualmente estable para un virus envuelto: resiste éter, pH bajo, congelación y calentamiento moderado. No se inactiva fácilmente con detergentes.</td><td><span class="tag s-m">Murray</span></td></tr></table></div>
+<h3>Importancia médica</h3>
+<ul><li>Más de un tercio de la población mundial ha estado infectada; más de 350 millones tienen infección crónica <span class="tag s-m">Murray</span> <span class="tag s-d">Diap.</span>.</li>
+<li>Causa hepatitis aguda y crónica y se asocia causalmente con CHP (70 % de los CHP se atribuyen al VHB) <span class="tag s-m">Murray</span>.</li>
+<li>Es prevenible con vacuna: es una de las pocas «vacunas contra el cáncer» (el CHP es prevenible por vacunación) <span class="tag s-m">Murray</span>.</li></ul>
+<h3>Infección aguda frente a crónica</h3>
+<div class="tw"><table><tr><th></th><th>Aguda</th><th>Crónica</th></tr>
+<tr><td>Definición operativa</td><td>Infección con síntomas o evolución que termina en resolución (en la mayoría, ≈90 %).</td><td>Persistencia de HBsAg más de 6 meses (Fig. 55.12 de Murray).</td></tr>
+<tr><td>Frecuencia</td><td>Enfermedad clínicamente evidente hasta en 25 % de los infectados.</td><td>5–10 % de los infectados; ≈90 % de neonatos infectados (Murray indica 30–90 % en lactantes y niños en el cuadro 55.1).</td></tr>
+<tr><td>Marcadores</td><td>HBsAg, HBeAg; IgM anti-HBc.</td><td>HBsAg y/o HBeAg persistentes sin anticuerpos contra ellos.</td></tr>
+<tr><td>Riesgo</td><td>Fulminante ≈1 % de los ictéricos.</td><td>Cirrosis, insuficiencia hepática, CHP; fuente principal de contagio.</td></tr></table></div>
+</section>
+
+<!-- MÓDULO 2 -->
+<section class="mod" id="m2"><h2>Módulo 2 · Epidemiología</h2>
+<p>La epidemiología del VHB se entiende desde un hecho: <b>muchos portadores son asintomáticos y tienen virus en sangre y secreciones</b>, lo que mantiene la transmisión <span class="tag s-m">Murray</span>.</p>
+<div class="tw"><table><tr><th>Característica</th><th>Descripción</th></tr>
+<tr><td>Distribución</td><td>Un tercio de la población mundial infectada alguna vez; ≈1 millón de muertes al año (Murray; el resumen del capítulo menciona 1–2 millones). En EE. UU., más de 12 millones infectados (1 de 20) y 5000 muertes/año. Seroprevalencia alta en Italia, Grecia, África y Sudeste Asiático; en el sur de África y sudeste de Asia llega hasta 50 %. En naciones en desarrollo hasta 15 % se infecta al nacer o en la niñez.</td></tr>
+<tr><td>Reservorio</td><td>Humanos (y chimpancés como hospedador susceptible). Los portadores crónicos son el reservorio principal; el estado de portador puede ser de por vida. En EE. UU. 0,1–0,5 % de la población general son portadores.</td></tr>
+<tr><td>Fuente de infección</td><td>Principalmente la sangre; también semen, saliva, leche, secreciones vaginales y menstruales y líquido amniótico.</td></tr>
+<tr><td>Grupos de riesgo (Cuadro 55.5)</td><td>Personas de regiones endémicas (China, partes de África, Alaska, islas del Pacífico); recién nacidos de madres con hepatitis B crónica; usuarios de drogas parenterales; múltiples parejas sexuales; personal sanitario en contacto con sangre; residentes y personal de instituciones para discapacitados mentales; hemofílicos y receptores de hemoderivados; pacientes de hemodiálisis y receptores de sangre y órganos.</td></tr>
+<tr><td>Factores epidemiológicos</td><td>Portadores asintomáticos; estabilidad del virión; promiscuidad sexual y drogadicción; transmisión perinatal; contactos domiciliarios y parejas sexuales de portadores. Lo reducen: tamizaje de donantes, sexo seguro y vacunación.</td></tr>
+<tr><td>Complicaciones a largo plazo</td><td>Cirrosis, insuficiencia hepática y CHP (250 000 a 1 millón de muertes anuales por CHP en el mundo; latencia de 9 a 35 años). En Taiwán, ≥15 % son portadores y casi la mitad muere por CHP o cirrosis.</td></tr></table></div>
+<h3>¿Por qué la edad de adquisición cambia la evolución?</h3>
+<div class="cmp"><span class="tag s-m">Murray</span> Los lactantes y niños tienen una <b>respuesta celular inmadura</b>: eliminan peor el virus, pero sufren <b>menos daño tisular y síntomas más leves</b>. Hasta 90 % de los infectados perinatalmente son portadores crónicos, con replicación viral prolongada.
+<br><span class="tag s-c">Complemento explicativo</span> Si el daño y la resolución dependen de la lisis de hepatocitos por linfocitos T, una respuesta débil produce infección silenciosa pero persistente; en el adulto, la respuesta vigorosa causa síntomas y suele curar.</div>
+<details><summary>Transmisión perinatal y consecuencias a largo plazo</summary><div>
+<p>El bebé se infecta por contacto con sangre materna en el parto y por la leche materna <span class="tag s-m">Murray</span>. Los hijos de madres portadoras tienen el mayor riesgo. Se previene con <b>inmunoglobulina anti-VHB más vacuna al nacer</b>, que evita la infección crónica <span class="tag s-d">Diap.</span>, y con tamizaje de gestantes. Como la cronicidad es lo más probable cuando se infecta un recién nacido, esa vía alimenta el reservorio de portadores y, décadas después, la cirrosis y el CHP.</p></div></details>
+</section>
+
+<!-- MÓDULO 3 -->
+<section class="mod" id="m3"><h2>Módulo 3 · Fisiología y estructura viral</h2><span class="pri">Máxima prioridad</span>
+<h3>3.1 Morfología: la partícula de Dane</h3>
+<p>El virión completo e infeccioso es la <b>partícula de Dane</b> (42 nm). De afuera hacia adentro: <b>envoltura</b> con <b>HBsAg</b> (formas L, M y S) → <b>cápside icosaédrica de HBcAg</b> → <b>genoma de ADN</b> unido a la <b>proteína P</b> (polimerasa con actividad de transcriptasa inversa y ribonucleasa H) y una <b>proteína cinasa</b> <span class="tag s-m">Murray</span>.</p>
+<figure class="fig"><svg viewBox="0 0 760 400" role="img" aria-label="Esquema de la partícula de Dane del VHB con envoltura, HBsAg, cápside, HBcAg, ADN y polimerasa">
+<circle cx="230" cy="200" r="165" fill="#dcebea" stroke="#0e5a62" stroke-width="10"/>
+<g stroke="#b86e0c" stroke-width="5" stroke-linecap="round"><path d="M230 30v-22M230 370v22M65 200h-22M395 200h22M113 83l-16-16M347 83l16-16M113 317l-16 16M347 317l16 16M150 48l-9-20M310 48l9-20M150 352l-9 20M310 352l9 20"/></g>
+<circle cx="230" cy="200" r="118" fill="#fff" stroke="#5a3d99" stroke-width="7"/>
+<polygon points="230,92 322,146 322,254 230,308 138,254 138,146" fill="none" stroke="#5a3d99" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M230 150a52 52 0 1 1-50 66" fill="none" stroke="#16262d" stroke-width="5"/>
+<path d="M230 160a42 42 0 1 1-40 52" fill="none" stroke="#c0483f" stroke-width="3" stroke-dasharray="3 3"/>
+<circle cx="180" cy="216" r="13" fill="#b86e0c"/><text x="180" y="221" font-size="13" text-anchor="middle" fill="#fff" style="fill:#fff">P</text>
+<rect x="262" y="236" width="34" height="18" rx="6" fill="#8a9a3b"/>
+<g font-size="15" font-weight="600"><text x="490" y="58">Envoltura lipídica</text><text x="490" y="108">HBsAg (L, M, S)</text><text x="490" y="168">Cápside icosaédrica</text><text x="490" y="208">HBcAg (subunidades)</text><text x="490" y="258">ADN circular parcialmente bicatenario</text><text x="490" y="308">Polimerasa (P) con RT y RNasa H</text><text x="490" y="352">Proteína cinasa</text></g>
+<g stroke="#52656c" stroke-width="1.5" fill="none"><path d="M480 53L390 90"/><path d="M480 103L405 160"/><path d="M480 163L345 170"/><path d="M480 203L342 190"/><path d="M480 253L280 205"/><path d="M480 303L190 220"/><path d="M480 347L296 247"/></g>
+</svg><figcaption>Dane particle (esquema). Los radios son ilustrativos; el diámetro real del virión es 42 nm (Murray, Fig. 55.5). El ADN se dibuja con una hebra completa (negra) y otra incompleta (roja punteada).</figcaption></figure>
+<div class="grid">
+<div class="card"><b>Partícula de Dane</b><p>Virión completo e infeccioso, 42 nm, con nucleocápside y ADN. Sus tres formas de HBsAg están presentes.</p></div>
+<div class="card"><b>Partículas subvirales</b><p>Esféricas (22 nm, sobre todo S, algo de M) y filamentosas (22 nm × 100–700 nm, S con pequeñas cantidades de M y L). <b>No tienen nucleocápside</b>, superan en número a los viriones y fueron la base de la primera vacuna.</p></div></div>
+<h3>3.2 Genoma del VHB</h3>
+<p>El genoma es un <b>círculo de ADN parcialmente bicatenario de 3200 bases</b>: una hebra es completa y la otra es incompleta <span class="tag s-m">Murray</span>. En la figura de Murray aparecen repeticiones directas <b>DR1 y DR2</b>, importantes para la replicación y la integración. La literatura lo denomina «ADN circular relajado» (<b>rcDNA</b>) <span class="tag s-c">Complemento explicativo</span>; el término no aparece en las fuentes.</p>
+<figure class="fig"><svg viewBox="0 0 700 420" role="img" aria-label="Genoma circular del VHB con regiones P, S, C y X">
+<g fill="none" stroke-width="16" stroke-linecap="butt" transform="translate(180 210)">
+<circle r="60" stroke="#16262d" stroke-width="5"/>
+<circle r="52" stroke="#c0483f" stroke-width="4" pathLength="100" stroke-dasharray="72 28" transform="rotate(-70)"/>
+<circle r="92" stroke="#0e5a62" pathLength="100" stroke-dasharray="78 22" transform="rotate(170)"/>
+<circle r="114" stroke="#b86e0c" pathLength="100" stroke-dasharray="37 63" transform="rotate(231)"/>
+<circle r="136" stroke="#5a3d99" pathLength="100" stroke-dasharray="20 80" transform="rotate(115)"/>
+<circle r="158" stroke="#8a9a3b" pathLength="100" stroke-dasharray="15 85" transform="rotate(65)"/></g>
+<g font-size="15" font-weight="600" transform="translate(400 40)">
+<rect y="0" width="16" height="16" fill="#0e5a62"/><text x="26" y="14">P · polimerasa (la región más larga; se solapa con las demás)</text>
+<rect y="40" width="16" height="16" fill="#b86e0c"/><text x="26" y="54">S · preS1 / preS2 / S → HBsAg L, M, S</text>
+<rect y="80" width="16" height="16" fill="#5a3d99"/><text x="26" y="94">C · precore/core → HBeAg y HBcAg</text>
+<rect y="120" width="16" height="16" fill="#8a9a3b"/><text x="26" y="134">X · proteína X (HBx)</text>
+<rect y="160" width="16" height="6" fill="#16262d"/><text x="26" y="168">Hebra (−) completa; hebra (+) incompleta (roja)</text></g>
+<text x="400" y="260" font-size="13.5" style="fill:var(--mute)">Esquema ilustrativo: la longitud relativa de cada arco es aproximada.</text>
+<text x="400" y="282" font-size="13.5" style="fill:var(--mute)">Murray no desarrolla coordenadas nucleotídicas en el texto.</text>
+</svg><figcaption>Genoma compacto: las regiones se solapan y varias proteínas se traducen del mismo ARNm desde distintos AUG.</figcaption></figure>
+<div class="tw"><table><tr><th>Gen o región</th><th>Producto</th><th>Función</th></tr>
+<tr><td>S (preS1, preS2, S)</td><td>HBsAg: glucoproteínas L (gp42), M (gp36) y S (gp27)</td><td>Unión al hepatocito, envoltura del virión y partículas subvirales (señuelo). Mismo marco de lectura, distintos AUG: S está contenida en M y M en L.</td></tr>
+<tr><td>C (precore/core)</td><td>HBcAg (cápside) y HBeAg (secretado)</td><td>HBcAg forma la cápside icosaédrica; HBeAg comparte casi toda la secuencia pero se procesa distinto y se libera al suero.</td></tr>
+<tr><td>P</td><td>Proteína P / polimerasa</td><td>Transcriptasa inversa y ribonucleasa H; cebador proteico unido a la hebra (−). Sin integrasa.</td></tr>
+<tr><td>X</td><td>Proteína X (HBx)</td><td>Transactivador de la transcripción y proteína cinasa; promueve la replicación viral. Participa en la transformación (transactiva genes celulares).</td></tr></table></div>
+<details><summary>ARN mensajeros del VHB y qué codifica cada uno</summary><div>
+<p>Se generan seis ARN a partir de distintos puntos de inicio, todos con el mismo extremo 3′ <span class="tag s-m">Murray</span>:</p>
+<div class="tw"><table><tr><th>ARNm</th><th>Codifica</th></tr><tr><td>3500 bases (mayor que el genoma)</td><td>HBc, HBe, polimerasa y cebador proteico; es la plantilla de replicación del genoma.</td></tr><tr><td>2400 bases</td><td>Glucoproteína grande (L); se solapa con el ARNm de 2100.</td></tr><tr><td>2100 bases</td><td>Glucoproteínas pequeña (S) y mediana (M) desde AUG distintos.</td></tr><tr><td>900 bases</td><td>Proteína X.</td></tr></table></div>
+<p><span class="tag s-d">Diapositivas</span> Reportan «6 ARN totales: 3 de clase mayor y 2 de clase menor». Las cifras 3 + 2 no suman 6; la diapositiva lo dice así. Murray enumera tres clases mayores (2100, 2400, 3500), una menor (900) y además el ARN de 3500 mayor que el genoma.</p></div></details>
+<h3>3.3 Proteínas y antígenos virales</h3>
+<details open><summary>HBsAg (antígeno de superficie, «antígeno Australia»)</summary><div>
+<p><b>Ubicación:</b> envoltura del virión y partículas subvirales; circula en gran exceso en suero. <b>Estructura:</b> tres glucoproteínas L, M, S; S es el componente principal de las partículas de 22 nm. <b>Función:</b> unión al hepatocito (primero a proteoglucanos de heparán sulfato y luego a NTCP) y envoltura del virión. <b>Importancia:</b> las partículas sin ADN actúan como <b>señuelo antigénico</b>: el HBsAg sérico se une a anticuerpos neutralizantes y limita su acción. <b>Clínica:</b> marcador de infección activa y blanco de la vacuna; la acumulación intracelular de formas filamentosas produce hepatocitos en «vidrio esmerilado». Su anticuerpo (anti-HBs) indica resolución o vacunación.</p></div></details>
+<details><summary>HBcAg (antígeno del core)</summary><div>
+<p><b>Ubicación:</b> forma la cápside icosaédrica; está dentro de células y viriones, por eso <b>no es accesible a anticuerpos</b> en sangre y el anti-HBc se detecta durante y después de la infección. <b>Función:</b> encapsida el ARN de 3500 bases junto con la polimerasa. <b>Clínica:</b> anti-HBc indica infección actual o previa; IgM anti-HBc diagnostica la infección aguda reciente. Los anticuerpos anti-HBc y anti-HBe no neutralizan.</p></div></details>
+<details><summary>HBeAg</summary><div>
+<p><b>Procedencia:</b> mismo gen y casi la misma secuencia que HBcAg, traducido desde otro AUG en fase; su procesamiento diferente lo lleva a secretarse. <b>Características:</b> no se autoensambla, tiene determinantes antigénicos distintos. <b>Clínica:</b> es el <b>mejor correlato de presencia de virus infeccioso</b>; HBsAg y HBeAg detectables = persona muy infecciosa. Su anticuerpo (anti-HBe) no es detectable mientras el antígeno se produce.</p><p><span class="tag s-n">No consta</span> Murray y las diapositivas no desarrollan una función inmunomoduladora del HBeAg.</p></div></details>
+<details><summary>Polimerasa viral (proteína P)</summary><div>
+<p><b>Ubicación:</b> dentro de la nucleocápside, unida covalentemente al extremo 5′ de la hebra (−). <b>Actividades:</b> transcriptasa inversa (ADN a partir de ARN) y ribonucleasa H (degrada el ARN plantilla). <b>No tiene actividad de integrasa</b> como los retrovirus. <b>Clínica:</b> es el blanco de lamivudina, entecavir, tenofovir y otros análogos.</p></div></details>
+<details><summary>Proteína X (HBx)</summary><div>
+<p><b>Procedencia:</b> ARNm de 900 bases. <b>Función:</b> transactivador de la transcripción y proteína cinasa; promueve la replicación viral y activa genes celulares, lo que estimula crecimiento y viabilidad celular. <b>Patogenia:</b> puede contribuir a la carcinogénesis al favorecer mutaciones posteriores. <span class="tag s-n">No consta</span> Las fuentes no detallan otras interacciones de HBx.</p></div></details>
+<div class="warn"><b>No confundas</b> la <i>presencia de un antígeno en sangre</i> con su <i>ubicación en el virión</i>: HBeAg y HBsAg en sangre no son lo mismo que la cápside (HBcAg) dentro del virión.</div>
+<h3>3.4 Replicación viral</h3>
+<p>Doce pasos en orden. El color indica dónde ocurre: azul = unión/citoplasma, ámbar = núcleo, violeta = salida.</p>
+<div class="flow">
+<div class="st"><div class="n">1</div><div><b>Unión al hepatocito</b><span class="lab">HBsAg · Murray y diapositivas</span>Mediada por las glucoproteínas de HBsAg. Primero se une a proteoglucanos de heparán sulfato en la porción del hepatocito expuesta a la sangre.</div></div><div class="ar">↓</div>
+<div class="st"><div class="n">2</div><div><b>Reconocimiento del receptor</b><span class="lab">Murray</span>Unión específica y firme al cotransportador sodio/ácido biliar <b>NTCP</b>.</div></div><div class="ar">↓</div>
+<div class="st"><div class="n">3</div><div><b>Entrada y liberación de la nucleocápside</b><span class="lab">Murray (esquemático)</span>Tras la penetración, la nucleocápside libera el genoma. <span class="tag s-n">No consta</span> el mecanismo de internalización en las fuentes.</div></div><div class="ar">↓</div>
+<div class="st nuc"><div class="n">4</div><div><b>Transporte al núcleo</b><span class="lab">Murray</span>La nucleocápside entrega el genoma al núcleo.</div></div><div class="ar">↓</div>
+<div class="st nuc"><div class="n">5</div><div><b>Completado de la hebra: rcDNA → cccDNA</b><span class="lab">Murray + complemento</span>La hebra parcial se completa y forma un círculo bicatenario completo, el «minicromosoma viral» (Murray). <span class="tag s-c">Complemento</span> En la literatura se llama cccDNA.</div></div><div class="ar">↓</div>
+<div class="st nuc"><div class="n">6</div><div><b>Transcripción de ARN virales</b><span class="lab">Murray</span>Usa factores de transcripción del hepatocito. Seis ARN: 2100, 2400, 3500 y 900 bases y un ARN mayor que el genoma.</div></div><div class="ar">↓</div>
+<div class="st nuc"><div class="n">7</div><div><b>ARN de 3500 bases (pgRNA)</b><span class="lab">Murray + complemento</span>Mayor que el genoma; codifica HBc, HBe, polimerasa y cebador y es plantilla de replicación. <span class="tag s-c">Complemento</span> «ARN pregenómico».</div></div><div class="ar">↓</div>
+<div class="st"><div class="n">8</div><div><b>Traducción de proteínas virales</b><span class="lab">Murray</span>En el citoplasma, con varias proteínas traducidas del mismo ARNm desde distintos AUG.</div></div><div class="ar">↓</div>
+<div class="st"><div class="n">9</div><div><b>Encapsidación del ARN</b><span class="lab">Murray</span>El ARN de 3500 bases se empaqueta en la nucleocápside que contiene la polimerasa.</div></div><div class="ar">↓</div>
+<div class="st"><div class="n">10</div><div><b>Retrotranscripción</b><span class="lab">Murray</span>Con cebador proteico de P se sintetiza ADN (−); la RNasa H degrada el ARN mientras se sintetiza ADN (+).</div></div><div class="ar">↓</div>
+<div class="st"><div class="n">11</div><div><b>Formación de nuevas nucleocápsides</b><span class="lab">Murray</span>El proceso se interrumpe por la envoltura, por eso el virión tiene una hebra completa y otra incompleta.</div></div><div class="ar">↓</div>
+<div class="st ext"><div class="n">12</div><div><b>Reciclaje o liberación</b><span class="lab">Murray</span>La nucleocápside llena <b>recicla al núcleo</b> (más transcripción) o brota hacia cuerpos multivesiculares con HBsAg y sale por <b>exocitosis, sin matar la célula</b>. También se liberan HBeAg, partículas HBsAg y cápsides envueltas vacías.</div></div></div>
+<div class="note"><b>¿Por qué un virus ADN usa retrotranscripción?</b> Porque su genoma, aunque es ADN, se copia a través de un ARN intermedio: el ARN de 3500 bases se retrotranscribe a ADN dentro de la cápside. La enzima que lo hace es la polimerasa viral (P). <b>No lo confundas con los retrovirus:</b> el VHB <b>no tiene integrasa</b> y su ciclo transcurre hacia el ADN, no del ARN al ADN integrado como paso obligado; su genoma ya es ADN.</div>
+</section>
+
+<!-- MÓDULO 4 -->
+<section class="mod" id="m4"><h2>Módulo 4 · Patogenia: explicación fisiopatológica</h2><span class="pri">Máxima prioridad</span>
+<div class="chain"><div>Infección del hepatocito</div><i>→</i><div>Replicación viral</div><i>→</i><div class="e">Respuesta inmunitaria</div><i>→</i><div class="d">Inflamación hepática</div><i>→</i><div>Manifestaciones clínicas</div><i>→</i><div class="e">Resolución o cronicidad</div></div>
+<h3>4.1 Entrada y establecimiento</h3>
+<p>La puerta de entrada es la <b>inoculación en el torrente sanguíneo</b> (la forma más eficiente), el contacto sexual o el nacimiento <span class="tag s-m">Murray</span>. El virus llega al hígado, se une a los hepatocitos por HBsAg (heparán sulfato y NTCP), el nucleocápside entrega el genoma al núcleo y se inicia la replicación. Comienza a replicarse en los hepatocitos <b>en los primeros 3 días</b> y se extiende por el hígado con efecto citopático mínimo <span class="tag s-m">Murray</span> <span class="tag s-d">Diap.</span>.</p>
+<h3>4.2 Replicación y persistencia</h3>
+<p>Copias del genoma permanecen en el núcleo durante largo tiempo como <b>minicromosomas circulares</b> o se integran en la cromatina; los minicromosomas generan virus y HBsAg <span class="tag s-m">Murray</span>. Ese reservorio nuclear sostiene la infección crónica.</p>
+<div class="cmp"><span class="tag s-c">Complemento explicativo</span> Eliminar las partículas circulantes (con un antiviral que bloquea la retrotranscripción) no borra el minicromosoma (cccDNA) del núcleo: este seguirá transcribiéndose mientras exista. Por eso los análogos controlan la replicación pero rara vez eliminan el virus.</div>
+<h3>4.3 Daño hepatocelular: lo hace el sistema inmunitario</h3>
+<p>El VHB es <b>no citolítico</b>: sale por exocitosis sin matar la célula. La <b>inmunidad celular y la inflamación</b> causan los síntomas y producen la resolución al eliminar los hepatocitos infectados <span class="tag s-m">Murray</span>. El daño tisular proviene de la acción conjunta de células citolíticas y de las citocinas inflamatorias que producen. En la fase aguda hay tumefacción y necrosis hepatocelular, sobre todo alrededor de la vena central del lobulillo, con infiltrado de linfocitos <span class="tag s-m">Murray</span> <span class="tag s-d">Diap.</span>.</p>
+<ul><li><b>Replicación viral ≠ daño hepático.</b> Durante un tiempo prolongado hay replicación sin daño ni síntomas; los síntomas aparecen cuando se monta la respuesta inmunitaria (puede tardar 45 días o más).</li>
+<li><span class="tag s-c">Complemento</span> El daño de hepatocitos libera enzimas intracelulares: se elevan ALT y AST. Murray las nombra como «enzimas hepáticas».</li>
+<li><span class="tag s-n">No consta</span> El papel de las células NK no se desarrolla en las fuentes; se habla de «células citolíticas» y de linfocitos T CD8 (agotados en la infección crónica).</li></ul>
+<details><summary>Un hígado tolerante: por qué la respuesta puede ser insuficiente</summary><div>
+<p>El hígado es normalmente un entorno <b>inmunotolerante</b>: limita, pero no impide, la actividad antiviral celular. Una respuesta T insuficiente produce síntomas leves, incapacidad para resolver la infección y hepatitis crónica («no pain, no gain»). La infección crónica además <b>agota a los linfocitos T CD8</b>, que ya no matan las células infectadas <span class="tag s-m">Murray</span>.</p></div></details>
+<h3>4.4 Evolución de la infección</h3>
+<div class="chain"><div>VHB en el hígado</div><i>→</i><div class="e">Respuesta celular eficaz → <b>aguda</b> → resolución (≈90 %)</div><i>→</i><div>Fulminante (≈1 %)</div></div>
+<div class="chain"><div>VHB en el hígado</div><i>→</i><div class="e">Respuesta celular limitada → <b>crónica</b> (síntomas leves)</div><i>→</i><div class="d">Cirrosis · CHP · (agente delta → fulminante)</div></div>
+<p>La edad es clave: ≈90 % de los neonatos y 5–10 % de los adultos evolucionan a la cronicidad <span class="tag s-m">Murray</span>. La hepatitis fulminante, la reactivación de infección crónica o la coinfección con VDH pueden causar daño permanente y cirrosis.</p>
+<h3>4.5 Consecuencias inmunopatológicas</h3>
+<p>La misma respuesta que <b>controla la replicación</b> y <b>resuelve</b> la infección causa <b>inflamación hepática</b>. Cuando no alcanza, el virus persiste. Además, el anticuerpo participa en el daño: el exceso de HBsAg en suero forma <b>inmunocomplejos con anti-HBs</b> que activan complemento y causan hipersensibilidad tipo III (vasculitis, artralgia, exantema, daño renal) <span class="tag s-m">Murray</span>. El anticuerpo producido por vacunación protege al impedir que el virus llegue al hígado.</p>
+</section>
+
+<!-- MÓDULO 5 -->
+<section class="mod" id="m5"><h2>Módulo 5 · Modos de transmisión</h2>
+<p>El VHB se transmite por vías <b>parenteral, sexual y perinatal</b> <span class="tag s-m">Murray</span>. La más eficiente es la inyección del virus en el torrente sanguíneo.</p>
+<div class="tw"><table><tr><th>Vía</th><th>Material involucrado</th><th>Situaciones de riesgo</th><th>Prevención</th></tr>
+<tr><td>Parenteral</td><td>Sangre y hemoderivados</td><td>Transfusión, agujas compartidas, acupuntura, perforación de orejas, tatuajes; accidentes con agujas o instrumentos cortantes en personal sanitario; hemodiálisis, trasplantes, plasma agrupado.</td><td>Tamizaje de donantes (HBsAg y anti-HBc), material estéril, no compartir agujas, precauciones universales, vacuna.</td></tr>
+<tr><td>Sexual</td><td>Semen, secreciones vaginales, saliva</td><td>Contacto íntimo, múltiples parejas.</td><td>Sexo protegido, vacunación; parejas de portadores están en riesgo.</td></tr>
+<tr><td>Perinatal / vertical</td><td>Sangre materna al nacimiento y leche materna</td><td>Madre portadora crónica (HBsAg+).</td><td>Tamizaje de gestantes, inmunoglobulina anti-VHB + vacuna al nacer; antivirales en tercer trimestre.</td></tr>
+<tr><td>Procedimientos invasivos</td><td>Sangre en instrumentos</td><td>Material mal desinfectado.</td><td>Lejía al 10 %; el VHB no se inactiva fácilmente con detergentes.</td></tr></table></div>
+<div class="note"><span class="tag s-n">No consta</span> Las fuentes no enumeran de forma explícita las actividades cotidianas sin riesgo. Lo que sí dicen es que la transmisión requiere contacto con sangre o intercambio íntimo de semen, saliva y secreciones vaginales. <span class="tag s-c">Complemento</span> Eso permite razonar que el contacto casual no es una vía habitual.</div>
+</section>
+
+<!-- MÓDULO 6 -->
+<section class="mod" id="m6"><h2>Módulo 6 · Factores de virulencia y persistencia</h2><span class="pri">Máxima prioridad</span>
+<p>En un virus no se buscan toxinas: la virulencia se entiende por sus <b>componentes y estrategias biológicas</b>. <span class="tag s-n">No consta</span> Las fuentes no describen toxinas ni enzimas citotóxicas del VHB; es un virus <b>no citolítico</b>.</p>
+<div class="tw"><table><tr><th>Factor o mecanismo</th><th>Característica</th><th>Función durante la infección</th><th>Importancia en la patogenia</th></tr>
+<tr><td>HBsAg (L, M, S)<br><span class="tag s-m">Estructural</span></td><td>Tres glucoproteínas de envoltura.</td><td>Unión al hepatocito; envoltura.</td><td>Su exceso sérico (partículas sin ADN, señuelo) bloquea anticuerpos neutralizantes; forma inmunocomplejos.</td></tr>
+<tr><td>HBcAg<br><span class="tag s-m">Estructural</span></td><td>Cápside icosaédrica.</td><td>Empaqueta ARN y polimerasa.</td><td>Oculto en células y viriones: anti-HBc no neutraliza.</td></tr>
+<tr><td>HBeAg<br><span class="tag s-m">No estructural, secretado</span></td><td>Mismo gen que HBcAg, otro AUG; no se autoensambla.</td><td>Se libera al suero.</td><td>Mejor correlato de virus infeccioso. Murray no describe modulación inmunitaria.</td></tr>
+<tr><td>Polimerasa P<br><span class="tag s-m">Proteína viral</span></td><td>RT + RNasa H; sin integrasa.</td><td>Sintetiza el ADN a partir del ARN de 3500.</td><td>Permite la replicación y es el blanco farmacológico.</td></tr>
+<tr><td>Minicromosoma (cccDNA)<br><span class="tag s-c">Persistencia</span></td><td>Círculo bicatenario completo en el núcleo.</td><td>Plantilla de transcripción por maquinaria del hepatocito.</td><td>Reservorio nuclear que mantiene la infección crónica.</td></tr>
+<tr><td>HBx<br><span class="tag s-m">No estructural</span></td><td>ARNm de 900 bases.</td><td>Transactivador y proteína cinasa; promueve replicación.</td><td>Activa genes celulares y estimula crecimiento y viabilidad; favorece mutaciones y carcinogénesis.</td></tr>
+<tr><td>Partículas subvirales<br><span class="tag s-m">Evasión</span></td><td>Esféricas y filamentosas sin ADN.</td><td>Liberadas en gran cantidad.</td><td>Señuelo antigénico que atrapa anticuerpos; las filamentosas se acumulan y producen hepatocitos en vidrio esmerilado.</td></tr>
+<tr><td>Integración en el genoma<br><span class="tag s-m">Carcinogénesis</span></td><td>El genoma entero puede integrarse; no sostiene replicación, pero expresa HBsAg.</td><td>Persiste en el hepatocito.</td><td>Presente en CHP; reordenamientos, promotores virales junto a genes de crecimiento, reparación propensa a error.</td></tr>
+<tr><td>Interacción con el sistema inmunitario<br><span class="tag s-m">Evasión</span></td><td>Virus no citolítico; ambiente hepático tolerante; agotamiento de CD8.</td><td>Infección prolongada sin daño.</td><td>Lesión inmunomediada; cronicidad si la respuesta es insuficiente.</td></tr></table></div>
+<div class="cmp"><span class="tag s-m">Murray</span> El CHP puede surgir por reparación y crecimiento celular continuos en respuesta a inflamación y daño, y/o por integración del genoma que estimula crecimiento directamente. HBx puede transactivar genes celulares.</div>
+</section>
+
+<!-- MÓDULO 7 -->
+<section class="mod" id="m7"><h2>Módulo 7 · Manifestaciones clínicas</h2><span class="pri">Máxima prioridad</span>
+<h3>7.1 Incubación</h3>
+<p>Larga y de inicio <b>insidioso</b>: 45–160 días, mediana cercana a 3 meses <span class="tag s-m">Murray</span>. El virus ya se replica desde los primeros días; los síntomas dependen de la inmunopatología, por lo que pueden tardar 45 días o más.</p>
+<h3>7.2 Infección asintomática</h3>
+<p>En niños suele ser asintomática; la enfermedad clínicamente evidente ocurre en hasta 25 % de los infectados. Importante epidemiológicamente: los portadores asintomáticos propagan el virus. El ≈90 % de los neonatos se vuelve crónico.</p>
+<h3>7.3 Hepatitis aguda sintomática</h3>
+<div class="phases"><div><b>Incubación</b>Replicación sin síntomas. HBsAg aparece.</div><div><b>Preictérico</b>Fiebre, malestar, anorexia, náusea, vómitos, molestia abdominal, escalofríos.</div><div><b>Ictérico</b>Ictericia, orina oscura, heces pálidas, dolor en HD.</div><div><b>Convalecencia</b>Cede la fiebre; retorna el apetito.</div></div>
+<figure class="fig"><div class="bar"><span>Malestar</span><span class="b" style="width:95%"></span><span>95 %</span></div><div class="bar"><span>Anorexia</span><span class="b" style="width:90%"></span><span>90 %</span></div><div class="bar"><span>Náuseas</span><span class="b" style="width:80%"></span><span>80 %</span></div><div class="bar"><span>Dolor en HD</span><span class="b" style="width:60%"></span><span>60 %</span></div><div class="bar"><span>Fiebre, exantema, artritis</span><span class="b" style="width:15%"></span><span>≈15 %</span></div><div class="bar"><span>Prurito</span><span class="b" style="width:10%"></span><span>10 %</span></div><figcaption>Frecuencias de síntomas en la hepatitis B aguda (Fig. 55.11 de Murray; mismas cifras en la diapositiva 50). HD = hipocondrio derecho.</figcaption></figure>
+<details><summary>Mecanismo de cada manifestación (alteración → mecanismo → daño → síntoma)</summary><div>
+<ul><li><b>Síntomas generales y prodrómicos:</b> citocinas inflamatorias y activación inmunitaria frente al virus → malestar, fiebre, anorexia. Los síntomas son inmunopatológicos, no citopáticos directos.</li>
+<li><b>Ictericia, orina oscura, heces pálidas:</b> necrosis y tumefacción de hepatocitos e inflamación → <span class="tag s-c">Complemento</span> el hígado conjuga y excreta menos bilirrubina: la conjugada pasa a sangre, se filtra en la orina (coluria, orina oscura) y llega menos bilirrubina al intestino (heces pálidas).</li>
+<li><b>Dolor en HD:</b> inflamación y tumefacción hepática.</li>
+<li><b>Fiebre, exantema, artritis:</b> inmunocomplejos HBsAg–anti-HBs (tipo III).</li>
+<li><b>Aumento de enzimas hepáticas:</b> liberación de contenido de hepatocitos lisados.</li></ul>
+<p><span class="tag s-n">No consta</span> Hepatomegalia no se menciona como signo propio en las fuentes.</p></div></details>
+<h3>7.4 Hepatitis crónica</h3>
+<p>Ocurre en 5–10 % de los adultos (≈90 % de los neonatos), generalmente tras enfermedad leve o inaparente. Se describe por niveles de virus, HBeAg y respuesta inmunitaria. <b>Un tercio</b> tiene hepatitis crónica activa, con destrucción continua del hígado que conduce a cicatrización, cirrosis, insuficiencia hepática o CHP; los otros <b>dos tercios</b> tienen hepatitis crónica pasiva, con menos problemas pero siguen eliminando virus. Puede detectarse por casualidad con enzimas elevadas.</p>
+<h3>7.5 Manifestaciones extrahepáticas</h3>
+<p>Mecanismo: <b>inmunocomplejos HBsAg–anticuerpo</b> que activan complemento (hipersensibilidad tipo III). Producen exantema, poliartritis, fiebre, <b>vasculitis necrosante aguda (poliarteritis nodosa)</b> y <b>glomerulonefritis</b> <span class="tag s-m">Murray</span>.</p>
+<h3>7.6 Complicaciones graves</h3>
+<ul><li><b>Hepatitis fulminante:</b> ≈1 % de los ictéricos; daño hepático grave con ascitis y sangrado; puede ser mortal. El riesgo aumenta con la coinfección por VDH.</li>
+<li><b>Cirrosis:</b> consecuencia de la destrucción continua y reparación con cicatrización.</li>
+<li><b>Carcinoma hepatocelular primario:</b> 5.ª causa de cáncer en el mundo; 70 % por VHB; latencia 9–35 años; suele ser mortal.</li>
+<li><span class="tag s-n">No consta</span> «Cirrosis descompensada» e «insuficiencia hepática aguda» no se desarrollan como entidades propias; solo se menciona insuficiencia hepática como desenlace.</li></ul>
+<h3>7.7 Tabla de manifestaciones clínicas</h3>
+<div class="tw"><table><tr><th>Manifestación</th><th>Características</th><th>Explicación fisiopatológica</th></tr>
+<tr><td>Asintomática</td><td>Frecuente en niños; hasta 75 % de adultos no tienen enfermedad evidente.</td><td>Replicación sin citopatía; respuesta inmunitaria inmadura o escasa.</td></tr>
+<tr><td>Fase prodrómica</td><td>Fiebre, malestar, anorexia, náusea, vómitos, escalofríos.</td><td>Activación inmunitaria y citocinas; inmunocomplejos.</td></tr>
+<tr><td>Fase ictérica</td><td>Ictericia, orina oscura, heces pálidas, dolor en HD.</td><td>Lisis de hepatocitos infectados por inmunidad celular; menor excreción de bilirrubina.</td></tr>
+<tr><td>Hepatitis crónica</td><td>5–10 % adultos; 90 % neonatos; 1/3 activa.</td><td>T insuficiente y agotamiento CD8; persistencia del minicromosoma.</td></tr>
+<tr><td>Cirrosis</td><td>Cicatrización hepática; insuficiencia hepática.</td><td>Destrucción y reparación continuas.</td></tr>
+<tr><td>Hepatitis fulminante</td><td>≈1 %; ascitis y sangrado; mortal.</td><td>Lesión hepática masiva inmunomediada; más frecuente con VDH.</td></tr>
+<tr><td>Carcinoma hepatocelular</td><td>70 % por VHB; latencia 9–35 años.</td><td>Inflamación crónica y reparación; integración; HBx.</td></tr></table></div>
+</section>
+
+<!-- MÓDULO 8 -->
+<section class="mod" id="m8"><h2>Módulo 8 · Diagnóstico y marcadores serológicos</h2>
+<p>El diagnóstico inicial se hace por clínica y enzimas hepáticas; la <b>serología</b> describe mejor el curso y la naturaleza de la enfermedad <span class="tag s-m">Murray</span>.</p>
+<div class="tw"><table><tr><th>Marcador</th><th>Qué representa</th><th>Cuándo aparece / utilidad</th></tr>
+<tr><td>HBsAg</td><td>Antígeno de superficie; infección activa.</td><td>Desde etapa presintomática; persistente &gt; 6 meses = crónica.</td></tr>
+<tr><td>Anti-HBs</td><td>Anticuerpo contra HBsAg; resolución o vacunación.</td><td>Aparece cuando desaparece HBsAg; solo anti-HBs = vacunado.</td></tr>
+<tr><td>IgM anti-HBc</td><td>Respuesta reciente al core.</td><td>Infección aguda; <b>mejor marcador en el periodo ventana</b>.</td></tr>
+<tr><td>Anti-HBc (total/IgG)</td><td>Infección actual o previa.</td><td>Persiste de por vida; no neutralizante. <span class="tag s-n">No consta</span> distinción IgG en las fuentes.</td></tr>
+<tr><td>HBeAg</td><td>Replicación activa; <b>mejor correlato de virus infeccioso</b>.</td><td>Etapa aguda y crónica activa.</td></tr>
+<tr><td>Anti-HBe</td><td>Anticuerpo contra HBeAg.</td><td>Tardía aguda; puede ser negativo tras crónica.</td></tr>
+<tr><td>ADN del VHB</td><td>Carga viral por PCR.</td><td>Sigue la evolución crónica y la eficacia antiviral.</td></tr></table></div>
+<h3>Tabla de interpretación (cuadro 55.2)</h3>
+<div class="tw"><table><tr><th>Marcador</th><th>Precoz</th><th>Inicial aguda</th><th>Aguda</th><th>Crónica</th><th>Tardía aguda</th><th>Curado</th><th>Vacunado</th></tr>
+<tr><td>Anti-HBc</td><td class="n">−</td><td class="n">−</td><td class="y">+ (IgM)</td><td class="y">+</td><td>+/−</td><td class="y">+</td><td class="n">−</td></tr>
+<tr><td>Anti-HBe</td><td class="n">−</td><td class="n">−</td><td class="n">−</td><td class="n">−</td><td>+/−</td><td>+/−</td><td class="n">−</td></tr>
+<tr><td>Anti-HBs</td><td class="n">−</td><td class="n">−</td><td class="n">−</td><td class="n">−</td><td class="n">−</td><td class="y">+</td><td class="y">+</td></tr>
+<tr><td>HBeAg</td><td class="n">−</td><td class="y">+</td><td class="y">+</td><td class="y">+</td><td class="n">−</td><td class="n">−</td><td class="n">−</td></tr>
+<tr><td>HBsAg</td><td class="y">+</td><td class="y">+</td><td class="y">+</td><td class="y">+</td><td class="y">+</td><td class="n">−</td><td class="n">−</td></tr>
+<tr><td>Virus infeccioso</td><td class="y">+</td><td class="y">+</td><td class="y">+</td><td class="y">+</td><td class="y">+</td><td class="n">−</td><td class="n">−</td></tr></table></div>
+<p class="cap">Anti-HBe puede ser negativo tras enfermedad crónica; en la fase aguda debe haber IgM anti-HBc (notas del cuadro).</p>
+<div class="note"><b>Periodo ventana:</b> HBsAg ya no se detecta (cayó) y anti-HBs aún no aparece; la persona sigue infectada. <b>IgM anti-HBc</b> es el único marcador que revela la infección en ese lapso. <span class="tag s-m">Murray</span>.</div>
+<figure class="fig"><div id="gA"></div><div id="gC"></div><figcaption>Esquema cualitativo basado en la Fig. 55.13 de Murray (no son valores exactos). Arriba: hepatitis aguda con periodo ventana. Abajo: infección crónica (HBsAg y HBeAg persisten).</figcaption></figure>
+<div class="warn"><b>No confundas</b> HBsAg con anti-HBs ni HBeAg con anti-HBe: el antígeno y su anticuerpo <b>no coexisten</b> (Murray: «HBsAg/anti-HBs, HBeAg/anti-HBe no pueden verse juntos»). Los inmunocomplejos ocultan el antígeno.</div>
+</section>
+
+<!-- MÓDULO 9 -->
+<section class="mod" id="m9"><h2>Módulo 9 · Tratamiento y prevención</h2>
+<h3>9.1 Hepatitis B aguda</h3>
+<p><span class="tag s-n">No consta</span> Murray y las diapositivas no describen manejo de soporte ni tratamiento de la hepatitis B aguda ni de cuadros fulminantes. Lo que sí describen es la <b>profilaxis posexposición</b>: inmunoglobulina antihepatitis B dentro de la primera semana de la exposición y vacuna en accidentes percutáneos o permucosos.</p>
+<h3>9.2 Hepatitis B crónica</h3>
+<div class="tw"><table><tr><th>Fármaco</th><th>Tipo y mecanismo</th><th>Consideraciones</th></tr>
+<tr><td>Interferón-α pegilado</td><td>Inmunomodulador. Peginterferón alfa-2a: semanal, subcutáneo; tiempo definido (≥ 4 meses según Murray).</td><td>Actúa estimulando la respuesta antiviral del huésped, no inhibe la polimerasa.</td></tr>
+<tr><td>Lamivudina</td><td>Análogo de nucleósido; inhibe la transcriptasa inversa.</td><td>Resistencia frecuente; hoy poco usado.</td></tr>
+<tr><td>Entecavir</td><td>Análogo de nucleósido; vía oral, 1 vez al día.</td><td>Alta barrera a la resistencia.</td></tr>
+<tr><td>Tenofovir</td><td>Análogo de nucleótido.</td><td>Alta barrera a la resistencia; vigilar función renal.</td></tr>
+<tr><td>Telbivudina, adefovir, famciclovir</td><td>Mencionados en Murray como análogos aprobados.</td><td>Murray: tratamiento de 1 año; puede aparecer resistencia.</td></tr></table></div>
+<p>Los antivirales actúan sobre la <b>retrotranscripción</b> (síntesis de ADN dentro de la cápside), no sobre el minicromosoma nuclear: <span class="tag s-c">Complemento</span> por eso controlan la replicación sin eliminar el cccDNA. Pueden usarse en el tercer trimestre del embarazo para prevenir la transmisión fetal <span class="tag s-m">Murray</span>. No son equivalentes entre sí; la elección depende del contexto clínico.</p>
+<h3>9.3 Prevención</h3>
+<div class="tw"><table><tr><th>Medida</th><th>Detalles</th></tr>
+<tr><td>Vacuna</td><td>HBsAg recombinante (levadura <i>Saccharomyces cerevisiae</i>) que se autoensambla en partículas parecidas a virus; con alumbre. Tres dosis: al nacer, 1 y 6 meses. Heplisav-B (adultos ≥ 18 años): HBsAg + adyuvante CpG-ODN (agonista de TLR-9), 2 dosis separadas 1 mes.</td></tr>
+<tr><td>Inmunización neonatal</td><td>Madre HBsAg+: inmunoglobulina anti-VHB + vacuna al nacer; evita la infección crónica.</td></tr>
+<tr><td>Bioseguridad</td><td>Precauciones universales: guantes, ropa y protección ocular; cuidado con agujas; lejía al 10 %.</td></tr>
+<tr><td>Transmisión sexual</td><td>Sexo seguro y vacunación.</td></tr>
+<tr><td>Tamizaje</td><td>Donantes de sangre (HBsAg y anti-HBc) y gestantes.</td></tr></table></div>
+<div class="cmp"><b>Vacuna vs inmunoglobulina.</b> La vacuna produce <b>inmunidad activa</b> (el huésped fabrica anti-HBs, duradera). La inmunoglobulina específica da <b>inmunidad pasiva</b> inmediata pero transitoria: se usa tras exposición y en recién nacidos de madres HBsAg+. <span class="tag s-c">Complemento</span> Por eso, tras una exposición, a menudo se combinan.</div>
+</section>
+
+<!-- CONFUSIONES -->
+<section class="mod" id="confusiones"><h2>Lo que no puedes confundir en el examen</h2>
+<p>Toca cada tarjeta para voltearla: definición, diferencia fundamental, importancia microbiológica y clínica, y el error típico.</p>
+<div class="grid" id="fcGrid"></div>
+</section>
+
+<!-- BANCO -->
+<section class="mod" id="banco"><h2>Banco de 40 preguntas</h2>
+<p>Elige una alternativa para ver la corrección y la explicación; también puedes mostrarla directamente.</p>
+<div class="toolbar"><span id="bkScore" class="tag s-m" style="font-size:14px">Aciertos: 0 / 0</span><button class="btn alt" id="bkReset">Reiniciar banco</button></div>
+<div id="bank"></div>
+</section>
+
+<!-- SIMULACRO -->
+<section class="mod" id="simulacro"><h2>Simulacro de examen: 20 preguntas</h2>
+<div class="card" id="simBox">
+<div id="simStart"><p>Una pregunta a la vez, cinco alternativas, una sola respuesta. No verás la respuesta correcta antes de confirmar y no podrás cambiarla después.</p><button class="btn" id="btnStart">Iniciar examen</button></div>
+<div id="simRun" hidden><div style="display:flex;justify-content:space-between;font:600 14px sans-serif"><span id="simN"></span><span id="simCnt"></span></div><div id="pgw"><div id="pgb"></div></div><div id="simQ"></div>
+<div class="toolbar"><button class="btn" id="btnConf" disabled>Confirmar respuesta</button><button class="btn alt" id="btnNext" hidden>Siguiente pregunta</button></div></div>
+<div id="simEnd" hidden><div class="score" id="sc"></div><p id="scTxt"></p><p id="scFb" class="note"></p><div class="toolbar"><button class="btn" id="btnRev">Revisar respuestas</button><button class="btn alt" id="btnRestart">Reiniciar examen</button></div><div id="simRev" hidden></div></div>
+</div></section>
+
+<section class="mod" id="fuentes"><h2>Discrepancias y vacíos entre las fuentes</h2>
+<ul>
+<li><b>Número de ARN:</b> las diapositivas dicen «6 ARN totales: 3 de clase mayor y 2 de clase menor»; Murray describe tres clases mayores, una menor (900) y un ARN de 3500 mayor que el genoma. Se respeta la versión de Murray.</li>
+<li><b>Serotipos:</b> Murray menciona «10 genotipos y serotipos» en la estructura, pero luego habla de «un solo serotipo» al discutir la vacuna.</li>
+<li><b>Muertes anuales:</b> ≈1 millón en el texto de epidemiología y «1–2 millones» en el resumen del capítulo.</li>
+<li><b>Cronicidad en lactantes:</b> 90 % (texto) frente a 30–90 % en el cuadro comparativo.</li>
+<li><b>Diapositiva 46:</b> los apartados «Genoma» y «Cápside» no tienen descripción; <b>diapositiva 49:</b> cifras sin contexto; las notas ᵃ y ᵇ del cuadro serológico no están desarrolladas en la diapositiva. Se completan con Murray.</li>
+<li><b>No constan en ninguna fuente:</b> género taxonómico, función inmunomoduladora de HBeAg, papel de células NK, manejo de hepatitis aguda, términos rcDNA/cccDNA/pgRNA (aparecen solo como complemento).</li></ul>
+</section>
+</main>
+<button id="top" aria-label="Volver al inicio">↑</button>
+<script>
+const BANK=[
+{c:"Estructura, genoma y replicación",q:"¿Qué característica estructural distingue al VHB de otros virus hepatotropos (VHA, VHC, VHE)?",o:["Genoma de ARN monocatenario positivo","Genoma de ADN circular parcialmente bicatenario que codifica una transcriptasa inversa","Cápside desnuda resistente al pH ácido","Genoma de ARN circular tipo viroide","Genoma de ARN segmentado"],a:1,e:"El VHB es el único hepatotropo de ADN, envuelto y con transcriptasa inversa en el virión. A corresponde a VHA, VHC y VHE (ARN +). C describe al VHA. D describe al VHD. E no corresponde a ningún virus de la hepatitis."},
+{c:"Estructura, genoma y replicación",q:"La partícula de Dane corresponde a:",o:["Esfera de 22 nm sin ADN","Filamento de 22 nm × 100–700 nm","Virión completo e infeccioso de 42 nm","Cápside vacía envuelta","HBeAg secretado"],a:2,e:"La partícula de Dane es el virión completo (42 nm) con nucleocápside y ADN. A y B son partículas subvirales de HBsAg sin nucleocápside. D se libera pero no es infecciosa. E es una proteína soluble, no una partícula."},
+{c:"Estructura, genoma y replicación",q:"¿Qué proteína forma la cápside icosaédrica del VHB?",o:["HBsAg","HBeAg","HBx","Polimerasa (P)","HBcAg"],a:4,e:"La cápside está formada por HBcAg. HBsAg es de la envoltura; HBeAg se secreta y no se autoensambla; HBx es transactivador; P es la polimerasa unida al genoma."},
+{c:"Estructura, genoma y replicación",q:"Sobre las glucoproteínas L, M y S del HBsAg, ¿cuál afirmación es correcta?",o:["Las codifican tres genes distintos","La S es la más grande y contiene a M y L","Solo la S está presente en el virión","Comparten marco de lectura y se traducen desde distintos AUG; S está contenida en M y M en L","La M forma las partículas esféricas de 22 nm"],a:3,e:"Una sola región con el mismo marco y distintos codones AUG. A es falso (un solo gen). B invierte la relación (L es la más grande). C es falso: las tres están en el virión. E es falso: la S es el componente principal de las partículas de 22 nm."},
+{c:"Estructura, genoma y replicación",q:"¿Cuál describe correctamente la relación entre HBeAg y HBcAg?",o:["Comparten casi toda la secuencia, pero HBeAg se procesa distinto, se secreta y no se autoensambla","Son productos de genes distintos","HBeAg forma la cápside y HBcAg se secreta","Ambos se autoensamblan en la cápside","HBeAg es una proteína de envoltura"],a:0,e:"Ambos derivan del mismo ARNm con AUG distintos en fase. B es falso (mismo gen). C invierte los papeles. D es falso: HBeAg no se autoensambla. E es falso: no es de envoltura."},
+{c:"Estructura, genoma y replicación",q:"¿Qué función cumple la polimerasa viral del VHB?",o:["Actúa solo como ADN polimerasa dependiente de ADN","Integra el genoma en el cromosoma del hepatocito","Transcriptasa inversa y ribonucleasa H que sintetizan ADN a partir del ARN de 3500 bases","Ensambla la cápside","Reconoce el receptor NTCP"],a:2,e:"P tiene actividad de transcriptasa inversa y RNasa H; carece de integrasa. A omite el uso del ARN. B es falso (no hay integrasa). D lo hace HBcAg. E lo hace HBsAg."},
+{c:"Estructura, genoma y replicación",q:"¿Qué ARNm es mayor que el genoma y sirve de plantilla para replicarlo?",o:["El de 900 bases (X)","El de 3500 bases","El de 2100 bases","El de 2400 bases","Cualquier ARNm viral"],a:1,e:"El ARNm de 3500 bases codifica HBc, HBe, polimerasa y cebador, y es plantilla de replicación. 900 codifica X; 2100 codifica S y M; 2400 codifica L."},
+{c:"Estructura, genoma y replicación",q:"En la unión del VHB al hepatocito, el receptor de unión específica y firme es:",o:["CD81","Receptor de LDL","Integrina","Receptor de transferrina","NTCP (cotransportador sodio/ácido biliar)"],a:4,e:"HBsAg se une primero a proteoglucanos de heparán sulfato y luego de forma específica a NTCP. CD81 es de HCV. Los otros no se mencionan en las fuentes."},
+{c:"Virulencia y persistencia",q:"¿Qué función se atribuye a las partículas de HBsAg sin ADN que superan en número a los viriones?",o:["Infectan nuevos hepatocitos","Replican el genoma","Actúan como señuelo antigénico que se une a los anticuerpos neutralizantes","Aportan la polimerasa","Forman la cápside"],a:2,e:"Son «señuelos antigénicos» y el HBsAg sérico bloquea anticuerpos neutralizantes. No tienen genoma ni nucleocápside, por eso A, B, D y E no corresponden."},
+{c:"Virulencia y persistencia",q:"¿Qué ocurre con el ADN viral integrado en el hepatocito?",o:["No sostiene replicación, pero puede expresar HBsAg y está presente en carcinomas hepatocelulares","Produce viriones completos","Se elimina tras la infección aguda","Codifica la integrasa viral","Impide la expresión de HBsAg"],a:0,e:"El ADN integrado no soporta replicación pero genera ARNm de HBsAg y se encuentra en el CHP. B es falso. C es falso. D es falso: el VHB carece de integrasa. E es falso."},
+{c:"Virulencia y persistencia",q:"¿Cuál es el papel de la proteína HBx?",o:["Forma la cápside","Transactivador de la transcripción y proteína cinasa que promueve la replicación viral y activa genes celulares","Receptor celular del virus","Retrotranscribe el ARN","Es la glucoproteína grande de la envoltura"],a:1,e:"HBx, codificada por el ARNm de 900 bases, transactiva genes virales y celulares. La cápside es HBcAg; el receptor es NTCP; la RT es P; la glucoproteína grande es L."},
+{c:"Virulencia y persistencia",q:"¿Qué estructura sostiene la persistencia del virus en el núcleo del hepatocito?",o:["La envoltura lipídica","Las partículas HBsAg","El anti-HBc","Los minicromosomas circulares (ADN completado)","La proteína cinasa"],a:3,e:"Murray señala que copias del genoma permanecen en el núcleo como minicromosomas capaces de generar virus y HBsAg. En la literatura son el cccDNA (complemento). Las demás opciones no son reservorio nuclear."},
+{c:"Virulencia y persistencia",q:"En la infección crónica, ¿qué ocurre con los linfocitos T CD8?",o:["Se multiplican y eliminan el virus","Se vuelven más citotóxicos","Neutralizan el virus","Se transforman en células productoras de anticuerpos","Se agotan y no pueden matar las células infectadas"],a:4,e:"Murray indica que la infección crónica agota a los T CD8. Las otras opciones contradicen la cronicidad."},
+{c:"Virulencia y persistencia",q:"¿Por qué la estabilidad del virión es relevante?",o:["Permite que se inactive con detergentes","Resiste éter, pH bajo, congelación y calor moderado, facilitando la transmisión y dificultando la desinfección","Impide su unión al hepatocito","Lo vuelve incapaz de pasar por la sangre","Es característica de todos los virus envueltos"],a:1,e:"El VHB es inusualmente estable para un virus envuelto y poco sensible a detergentes; se desinfecta con lejía al 10 %. E es falso: la mayoría de los envueltos son frágiles."},
+{c:"Virulencia y persistencia",q:"¿Cuál afirmación sobre la «virulencia» del VHB es correcta?",o:["Produce toxinas hepáticas","Lisa directamente los hepatocitos al salir","Se explica por sus componentes y estrategias biológicas; es no citolítico y las fuentes no describen toxinas","Depende de la integrasa","Se debe a exotoxinas del core"],a:2,e:"Murray define al VHB como no citolítico; sale por exocitosis. No se describen toxinas ni integrasa."},
+{c:"Virulencia y persistencia",q:"¿Qué origina los hepatocitos «en vidrio esmerilado»?",o:["Acumulación intracelular de formas filamentosas de HBsAg","Depósito de HBcAg en el núcleo","Acúmulo de lípidos","Integración del genoma","Cápsides vacías envueltas"],a:0,e:"Murray atribuye el aspecto en vidrio esmerilado a la acumulación intracelular de HBsAg filamentoso."},
+{c:"Patogenia y fisiopatología",q:"¿Cuál es la causa principal del daño hepático en la hepatitis B?",o:["Citólisis directa por el virus","Una toxina viral","La replicación masiva por sí sola","La inmunidad celular y las citocinas inflamatorias que lisan hepatocitos infectados","La integración del genoma"],a:3,e:"El VHB es no citolítico; los síntomas se deben a inmunopatología. Las demás opciones atribuyen el daño al virus."},
+{c:"Patogenia y fisiopatología",q:"El virus replica en los primeros 3 días, pero los síntomas pueden tardar 45 días o más. ¿Por qué?",o:["Porque la replicación es lenta","Porque los síntomas son causados sobre todo por la respuesta inmunitaria, que se monta más tarde","Porque el virus está latente","Porque no infecta hepatocitos al inicio","Porque la bilirrubina se acumula lentamente"],a:1,e:"Murray: los síntomas son principalmente de inmunopatología. A y D son falsas; C y E no son lo descrito."},
+{c:"Patogenia y fisiopatología",q:"¿Cómo se liberan los viriones del hepatocito?",o:["Por lisis celular","Por apoptosis","Por gemación en la membrana plasmática","Por fusión con linfocitos","Por exocitosis, sin matar la célula"],a:4,e:"Los viriones y las partículas HBsAg se liberan por exocitosis desde cuerpos multivesiculares, sin matar la célula."},
+{c:"Patogenia y fisiopatología",q:"¿Qué mecanismo explica la poliartritis, el exantema y la glomerulonefritis en la hepatitis B?",o:["Invasión viral de las articulaciones","Toxina viral circulante","Inmunocomplejos HBsAg–anti-HBs con hipersensibilidad tipo III","Hipersensibilidad tipo I","Autoanticuerpos antinucleares"],a:2,e:"El exceso de HBsAg y anticuerpo forma inmunocomplejos que activan complemento. No se describen invasión directa ni hipersensibilidad tipo I."},
+{c:"Patogenia y fisiopatología",q:"¿Por qué ≈90 % de los neonatos infectados se vuelven portadores crónicos?",o:["Su respuesta celular inmadura no elimina el virus, aunque causa poco daño","Su respuesta inmunitaria es excesiva","Reciben una dosis mayor de virus","No poseen hígado funcional","Porque el virus integra mejor"],a:0,e:"Infantes con respuesta celular inmadura resuelven peor pero tienen síntomas leves. B contradice el texto; C, D y E no se describen."},
+{c:"Patogenia y fisiopatología",q:"Una respuesta T insuficiente generalmente conduce a:",o:["Síntomas intensos y resolución","Hepatitis fulminante","Inmunidad vacunal","Síntomas leves, incapacidad de resolver y hepatitis crónica","Eliminación de HBsAg"],a:3,e:"«No pain, no gain»: la respuesta insuficiente genera síntomas leves y cronicidad. A y E ocurren con respuesta eficaz."},
+{c:"Patogenia y fisiopatología",q:"En la fase aguda, ¿dónde predomina el daño en el lobulillo hepático?",o:["En los hepatocitos periportales","En los hepatocitos que rodean la vena central, con infiltrado linfocitario","Únicamente en las vías biliares","En las células de Kupffer","En el endotelio de la vena porta"],a:1,e:"Murray describe tumefacción y necrosis sobre todo alrededor de la vena central, con infiltrado linfocitario."},
+{c:"Patogenia y fisiopatología",q:"¿Cómo protege el anticuerpo obtenido por vacunación contra la infección?",o:["Lisa hepatocitos infectados","Elimina el minicromosoma","Estimula las células NK","Se une a HBcAg intracelular","Impide que el virus llegue al hígado"],a:4,e:"Murray: el anticuerpo (como el de la vacuna) previene la entrega del virus al hígado. Más tarde, el HBsAg sérico bloquea el anticuerpo neutralizante."},
+{c:"Manifestaciones clínicas y complicaciones",q:"El periodo de incubación del VHB es de aproximadamente:",o:["1–3 días","15–50 días","45–160 días, con inicio insidioso","6 meses a 1 año","Menos de 1 semana"],a:2,e:"Cuadro 55.1: 45–160 días e inicio insidioso. 15–50 días corresponde al VHA."},
+{c:"Manifestaciones clínicas y complicaciones",q:"¿Qué manifestaciones corresponden a la fase ictérica?",o:["Ictericia, orina oscura y heces pálidas","Solo fiebre y escalofríos","Hepatoesplenomegalia masiva","Ascitis y sangrado","Exantema y artritis aislados"],a:0,e:"Los síntomas clásicos de daño hepático: ictericia, orina oscura, heces pálidas. D describe la fulminante; E, los inmunocomplejos."},
+{c:"Manifestaciones clínicas y complicaciones",q:"¿Qué proporción de pacientes ictéricos presenta hepatitis fulminante y cuáles son sus signos?",o:["≈50 %; fiebre aislada","≈10 %; prurito","≈25 %; artritis","≈1 %; ascitis y sangrado por daño hepático grave","≈70 %; cirrosis"],a:3,e:"Aproximadamente 1 % de los ictéricos; puede ser mortal. El riesgo aumenta en infección crónica con coinfección por VHD."},
+{c:"Manifestaciones clínicas y complicaciones",q:"¿Cuál es la descripción correcta de la hepatitis crónica?",o:["Ocurre en 50 % de los adultos","5–10 % de los infectados (≈90 % de neonatos); 1/3 con hepatitis crónica activa","Siempre produce síntomas graves","Es exclusiva del adulto","No produce cirrosis"],a:1,e:"Murray: 5–10 %, 90 % de neonatos, un tercio activa y dos tercios pasiva (menos problemas). La activa lleva a cirrosis o CHP."},
+{c:"Manifestaciones clínicas y complicaciones",q:"¿Cuáles son manifestaciones extrahepáticas del VHB?",o:["Neuritis óptica","Úlceras orales","Hemólisis","Pancreatitis aguda","Vasculitis necrosante (poliarteritis nodosa), glomerulonefritis y poliartritis"],a:4,e:"Son debidas a inmunocomplejos. Las otras no se describen en las fuentes."},
+{c:"Manifestaciones clínicas y complicaciones",q:"Respecto al carcinoma hepatocelular primario (CHP):",o:["Solo ocurre en hepatitis fulminante","El 10 % se debe al VHB","≈70 % se atribuye al VHB; latencia 9 a 35 años; el genoma viral está integrado en las células tumorales","Es poco frecuente en el mundo","No es prevenible"],a:2,e:"El CHP es la 5.ª causa de cáncer y es prevenible con vacuna. Murray describe integración y reparación continua como mecanismos."},
+{c:"Manifestaciones clínicas y complicaciones",q:"Mujer de 43 años con fatiga, náuseas, fiebre leve y orina oscura; IgM anti-HBc, HBsAg y HBeAg positivos. ¿Cuál es el diagnóstico?",o:["Hepatitis A","Hepatitis C","Hepatitis B resuelta","Hepatitis B aguda con alta infectividad","Vacunación reciente"],a:3,e:"IgM anti-HBc con HBsAg y HBeAg indica infección aguda reciente; HBsAg+HBeAg = muy infecciosa. Resuelta o vacunada tendría anti-HBs y no HBsAg."},
+{c:"Manifestaciones clínicas y complicaciones",q:"Según la Fig. 55.11 de Murray, ¿cuál síntoma es más frecuente en la hepatitis B aguda?",o:["Prurito (10 %)","Malestar (95 %)","Dolor en hipocondrio derecho (60 %)","Exantema (≈15 %)","Náuseas (80 %)"],a:1,e:"El orden es malestar 95 %, anorexia 90 %, náuseas 80 %, dolor en hipocondrio derecho 60 %, exantema/artritis ≈15 %, prurito 10 %."},
+{c:"Epidemiología y transmisión",q:"¿Cuál es la vía más eficiente de adquirir el VHB?",o:["Contacto casual","Leche materna","Contacto sexual","Aerosoles","Inyección del virus en el torrente sanguíneo"],a:4,e:"Murray: la forma más eficiente es la inoculación en sangre; las vías sexual y perinatal son frecuentes pero menos eficientes."},
+{c:"Epidemiología y transmisión",q:"Un recién nacido de madre HBsAg positiva debe recibir:",o:["Solo antibióticos","Solo vacuna a los 6 meses","Inmunoglobulina anti-VHB más vacuna al nacer","Interferón","Nada si es asintomático"],a:2,e:"Previene la infección crónica. Los hijos de madres portadoras tienen el mayor riesgo."},
+{c:"Epidemiología y transmisión",q:"¿Cuál NO figura entre los grupos de alto riesgo del cuadro 55.5?",o:["Personal sanitario en contacto con sangre","Personas que consumen agua no clorada","Pacientes de hemodiálisis","Usuarios de drogas parenterales","Hijos de madres con hepatitis B crónica"],a:1,e:"El agua contaminada corresponde a virus de transmisión fecal-oral (VHA, VHE), no al VHB."},
+{c:"Epidemiología y transmisión",q:"¿Cuál enunciado epidemiológico es correcto?",o:["Más de 350 millones son portadores crónicos; en EE. UU. 0,1–0,5 % son portadores","Solo 1 millón de personas están infectadas","La infección es exclusiva de EE. UU.","El VHB solo se transmite por vía fecal-oral","La prevalencia es la misma en todo el mundo"],a:0,e:"Hay más de 350 millones con infección crónica. La prevalencia es alta en regiones endémicas (África, Sudeste Asiático)."},
+{c:"Diagnóstico, serología y tratamiento",q:"¿Qué patrón corresponde al periodo ventana y qué marcador lo identifica?",o:["HBsAg −, anti-HBs −; IgM anti-HBc +","HBsAg +, anti-HBs +","Solo anti-HBs +","HBeAg + y anti-HBe +","Todos los marcadores negativos"],a:0,e:"En la ventana HBsAg ya no se detecta y anti-HBs aún no aparece; IgM anti-HBc revela la infección."},
+{c:"Diagnóstico, serología y tratamiento",q:"¿Qué marcador es el mejor correlato de la presencia de virus infeccioso?",o:["Anti-HBc IgG","Anti-HBs","HBeAg","Anti-HBe","ALT elevada"],a:2,e:"Murray: la detección de HBeAg es el mejor correlato. Los anticuerpos indican respuesta, no infectividad."},
+{c:"Diagnóstico, serología y tratamiento",q:"Paciente con anti-HBs positivo, anti-HBc negativo y HBsAg negativo:",o:["Infección resuelta","Vacunado","Infección crónica","Periodo ventana","Infección aguda"],a:1,e:"La vacuna solo contiene HBsAg: induce anti-HBs sin anti-HBc. La infección resuelta tendría anti-HBc positivo."},
+{c:"Diagnóstico, serología y tratamiento",q:"¿Cuál es la diferencia entre vacuna e inmunoglobulina específica contra hepatitis B?",o:["Ambas dan inmunidad activa","La vacuna da inmunidad pasiva","La inmunoglobulina es de por vida","La vacuna induce inmunidad activa (anti-HBs propio); la inmunoglobulina da protección pasiva inmediata y transitoria","No hay diferencia"],a:3,e:"La inmunoglobulina se da tras exposición (dentro de una semana) y a recién nacidos de madres HBsAg+; la vacuna se aplica en serie de 3 dosis."}
+];
+const SIM=[
+{c:"Estructura, genoma y proteínas",q:"¿Qué proteína codifica el ARNm de 900 bases?",o:["HBcAg","HBsAg grande (L)","Proteína X","Polimerasa","HBeAg"],a:2,e:"El ARNm de 900 bases codifica HBx. HBc, HBe y la polimerasa vienen del ARNm de 3500; L, del de 2400."},
+{c:"Estructura, genoma y proteínas",q:"¿Qué diferencia al VHB de los retrovirus?",o:["El VHB carece de integrasa y su genoma es ADN","El VHB tiene genoma ARN","El VHB usa integrasa","El VHB no tiene polimerasa","El VHB no se replica"],a:0,e:"El VHB tiene transcriptasa inversa y RNasa H pero no integrasa; el genoma del virión es ADN."},
+{c:"Estructura, genoma y proteínas",q:"Las partículas esféricas de 22 nm de HBsAg:",o:["Son viriones infecciosos","Contienen ADN","Contienen polimerasa","Están formadas sobre todo por S, sin nucleocápside","Están formadas por HBcAg"],a:3,e:"Son partículas subvirales sin nucleocápside, base de la primera vacuna (plasma)."},
+{c:"Estructura, genoma y proteínas",q:"¿Por qué el virión contiene un ADN con una hebra completa y otra incompleta?",o:["Por un error de la polimerasa","Porque la envoltura de la nucleocápside interrumpe la síntesis de la hebra (+)","Porque la RNasa H corta el ADN","Porque se integra","Porque se degrada en el suero"],a:1,e:"Murray: la envoltura ocurre antes de completarse la hebra positiva."},
+{c:"Estructura, genoma y proteínas",q:"El genoma del VHB es:",o:["ARN (+) de 9100 nt","ARN circular","ADN lineal bicatenario","ARN segmentado","ADN circular parcialmente bicatenario de 3200 bases"],a:4,e:"A es VHC; B, VHD; C y D no corresponden."},
+{c:"Virulencia y persistencia",q:"El exceso de HBsAg en suero ¿qué efecto tiene?",o:["Mejora la neutralización","Se une a anticuerpos neutralizantes y limita su acción","Elimina el virus","Activa la integrasa","Reduce la inflamación"],a:1,e:"Murray: el HBsAg sérico bloquea la acción del anticuerpo neutralizante."},
+{c:"Virulencia y persistencia",q:"¿Qué mecanismos puede explicar el CHP asociado a VHB?",o:["Toxina viral","Solo mutaciones del huésped","Infección bacteriana","Inflamación y reparación continuas y/o integración del genoma, con HBx","Solo la fiebre"],a:3,e:"Murray describe ambos, e indica que HBx transactiva genes celulares."},
+{c:"Virulencia y persistencia",q:"¿Cuándo una persona es altamente infecciosa?",o:["Cuando se detectan HBsAg y HBeAg en sangre","Cuando hay anti-HBs","Cuando solo hay anti-HBc","Cuando hay anti-HBe","Cuando la ALT es normal"],a:0,e:"Murray: alta infectividad con HBsAg y HBeAg presentes."},
+{c:"Virulencia y persistencia",q:"Los minicromosomas del núcleo del hepatocito:",o:["Solo se degradan","Generan virus y HBsAg y permanecen mucho tiempo","Son ARN","Carecen de función","Impiden la integración"],a:1,e:"Copias del genoma permanecen como minicromosomas capaces de generar virus y HBsAg."},
+{c:"Virulencia y persistencia",q:"¿Qué se usa para desinfectar material contaminado con VHB?",o:["Solo detergentes","Agua","Alcohol al 10 %","Luz visible","Lejía al 10 %; no se inactiva fácilmente con detergentes"],a:4,e:"A diferencia de la mayoría de los virus envueltos, el VHB es poco sensible a detergentes."},
+{c:"Patogenia",q:"Frente al VHB no citolítico, ¿qué provoca los síntomas?",o:["Toxina","Lisis viral","Mutación","Inmunidad celular e inflamación","Hipoxia"],a:3,e:"Los síntomas y la resolución se deben a la inmunidad celular y la inflamación."},
+{c:"Patogenia",q:"¿Por qué anti-HBc se detecta en la infección y no anti-HBs ni anti-HBe?",o:["No existen esos anticuerpos","HBcAg está dentro de células o viriones; HBsAg y HBeAg circulan y forman complejos con su anticuerpo","El core es más antigénico","Se degradan","Solo hay IgM"],a:1,e:"Anti-HBs y anti-HBe no son detectables mientras el antígeno se produce; anti-HBc queda libre."},
+{c:"Patogenia",q:"¿Qué mecanismo produce la vasculitis y la glomerulonefritis del VHB?",o:["Inmunocomplejos HBsAg–anticuerpo","Invasión directa","Toxina","Hipersensibilidad tipo IV exclusiva","Autoinmunidad pura"],a:0,e:"Complejos que activan complemento (hipersensibilidad tipo III)."},
+{c:"Patogenia",q:"Los niños infectados, comparados con los adultos, tienen:",o:["Más síntomas y menos cronicidad","Más fulminante","Menos tejido dañado y síntomas leves, pero mayor cronicidad","La misma evolución","Mayor ictericia"],a:2,e:"Respuesta celular inmadura: menor daño, peor resolución."},
+{c:"Manifestaciones clínicas",q:"La hepatitis crónica puede detectarse por casualidad por:",o:["Fiebre","Ictericia","Ascitis","Anemia","Enzimas hepáticas elevadas en una química de rutina"],a:4,e:"Suele seguir a enfermedad leve o inaparente."},
+{c:"Manifestaciones clínicas",q:"El riesgo de hepatitis fulminante aumenta con:",o:["Coinfección por VHD en un paciente crónico","Vacunación","Uso de interferón","Infección neonatal","Edad temprana"],a:0,e:"Murray: los crónicos con VHD tienen riesgo de enfermedad fulminante."},
+{c:"Manifestaciones clínicas",q:"El periodo de latencia entre la infección por VHB y el CHP es:",o:["De 1 a 2 semanas","De 3 meses","De 1 a 2 años","De 9 a 35 años","Siempre menor a 5 años"],a:3,e:"Murray: tan corto como 9 años o tan largo como 35."},
+{c:"Manifestaciones clínicas",q:"En la infección crónica, ¿qué proporción tiene hepatitis crónica pasiva?",o:["Un tercio","Dos tercios; menos problemas pero siguen eliminando virus","Todos","Ninguno","Un décimo"],a:1,e:"Un tercio activa y dos tercios pasiva."},
+{c:"Diagnóstico, transmisión o tratamiento",q:"Un paciente con solo anti-HBs positivo debe interpretarse como:",o:["Infección aguda","Infección crónica","Vacunado","Periodo ventana","Reactivación"],a:2,e:"Sin anti-HBc ni HBsAg: inmunidad por vacunación."},
+{c:"Diagnóstico, transmisión o tratamiento",q:"La inmunoglobulina anti-VHB se administra:",o:["Solo a adultos sanos","Después de la cirrosis","En lugar de la vacuna en niños sanos","Como tratamiento de la hepatitis crónica","Dentro de la primera semana tras la exposición y en recién nacidos de madres HBsAg+"],a:4,e:"Murray. Se acompaña de vacuna en accidentes y recién nacidos."}
+];
+const FC=[
+["HBsAg vs anti-HBs","HBsAg es el antígeno de superficie (envoltura); anti-HBs es el anticuerpo contra él.","HBsAg indica infección activa; anti-HBs indica resolución o vacunación.","El anti-HBs neutraliza; el HBsAg en exceso lo bloquea.","HBsAg persistente >6 meses = crónica; anti-HBs solo = vacunado.","Leer anti-HBs positivo como infección activa."],
+["HBcAg vs HBeAg","HBcAg forma la cápside; HBeAg es secretado y no se autoensambla.","Mismo gen, distinto AUG; procesamiento diferente.","HBcAg dentro del virión y células; HBeAg en suero.","HBeAg es el mejor correlato de virus infeccioso.","Creer que HBeAg forma parte de la cápside."],
+["HBeAg vs anti-HBe","Antígeno secretado vs su anticuerpo.","No coexisten por formar complejos.","Anti-HBe no neutraliza.","Anti-HBe aparece en la fase tardía aguda; puede faltar tras crónica.","Confundir anti-HBe con inmunidad protectora."],
+["Aguda vs crónica","Aguda: infección que resuelve (≈90 % en adultos); crónica: HBsAg >6 meses.","Respuesta T eficaz vs insuficiente.","Crónica mantiene el minicromosoma y agota CD8.","Crónica: 5–10 % adultos, 90 % neonatos; cirrosis y CHP.","Pensar que más síntomas = peor pronóstico crónico."],
+["rcDNA vs cccDNA","rcDNA: genoma parcialmente bicatenario del virión; cccDNA: círculo completo en el núcleo (complemento).","El rcDNA se completa en el núcleo.","El minicromosoma sostiene la transcripción.","Explica la persistencia y por qué los antivirales no curan.","Creer que el virión contiene cccDNA."],
+["ADN viral vs ARN pregenómico","El ADN es el genoma; el ARN de 3500 es la plantilla mayor que el genoma.","El ARN se retrotranscribe a ADN dentro de la cápside.","P usa el ARN como molde.","Explica el uso de análogos nucleósidos.","Pensar que el ARN es el genoma del virión."],
+["Replicación vs daño inmunomediado","Replicar no mata la célula; el daño es inmune.","Virus no citolítico.","Exocitosis sin lisis.","Replicación sin síntomas durante semanas.","Atribuir la hepatitis a toxinas virales."],
+["Dane vs subvirales","Dane: virión de 42 nm con ADN; subvirales: 22 nm sin ADN.","Subvirales superan a los viriones.","Señuelo antigénico; base de vacuna plasmática.","HBsAg alto no significa más virus infeccioso.","Creer que todo HBsAg es virión."],
+["Resolución vs persistencia","Resolución: eliminación de infectados y aparición de anti-HBs.","Persistencia: minicromosoma e integración.","Genoma puede permanecer en el núcleo.","Curado: anti-HBs + anti-HBc; crónico: HBsAg +.","Creer que desaparecer los síntomas implica eliminar el virus."],
+["Inmunidad natural vs vacunal","Natural: anti-HBs + anti-HBc; vacunal: solo anti-HBs.","Vacuna contiene solo HBsAg recombinante.","La vacuna protege impidiendo llegar al hígado.","Anti-HBc distingue ambas.","Interpretar anti-HBc + como vacunado."]
+];(function(){
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const L="ABCDE";
+function esc(t){return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+/* navegación */
+const side=$("#side");
+$("#menuBtn").onclick=()=>side.classList.toggle("open");
+$$("#side a").forEach(a=>a.addEventListener("click",()=>side.classList.remove("open")));
+$("#openAll").onclick=()=>$$("details").forEach(d=>d.open=true);
+$("#closeAll").onclick=()=>$$("details").forEach(d=>d.open=false);
+$("#top").onclick=()=>window.scrollTo({top:0});
+const links=$$("#side a"),secs=links.map(a=>document.getElementById(a.getAttribute("href").slice(1)));
+function onScroll(){
+ const h=document.documentElement,sc=h.scrollTop||document.body.scrollTop,tot=h.scrollHeight-h.clientHeight;
+ $("#prog").style.width=(tot>0?sc/tot*100:0)+"%";
+ $("#top").style.display=sc>600?"block":"none";
+ let cur=0;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<120)cur=i;});
+ links.forEach((a,i)=>a.classList.toggle("on",i===cur));
+}
+addEventListener("scroll",onScroll,{passive:true});onScroll();
+/* gráficos de serología */
+function gantt(el,rows,note){
+ const W=700,x0=130,x1=680,m=12,h=26,H=rows.length*h+50;
+ const X=v=>x0+(x1-x0)*v/m;
+ let s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+note+'">';
+ s+='<text x="0" y="16" font-size="14" font-weight="700">'+note+'</text>';
+ for(let i=0;i<=m;i+=2){s+='<line x1="'+X(i)+'" x2="'+X(i)+'" y1="26" y2="'+(H-22)+'" stroke="var(--line)"/><text x="'+X(i)+'" y="'+(H-6)+'" font-size="11" text-anchor="middle">'+i+'</text>';}
+ rows.forEach((r,i)=>{const y=32+i*h;
+  s+='<text x="0" y="'+(y+14)+'" font-size="13">'+r.n+'</text>';
+  r.b.forEach(b=>{s+='<rect x="'+X(b[0])+'" y="'+y+'" width="'+(X(b[1])-X(b[0]))+'" height="16" rx="4" fill="'+r.c+'"/>';});});
+ if(rows.win)s+='<rect x="'+X(rows.win[0])+'" y="26" width="'+(X(rows.win[1])-X(rows.win[0]))+'" height="'+(H-50)+'" fill="#b86e0c" opacity=".18"/><text x="'+X((rows.win[0]+rows.win[1])/2)+'" y="'+(H-26)+'" font-size="11" text-anchor="middle">ventana</text>';
+ s+='</svg>';el.innerHTML=s;}
+const a=[{n:"HBsAg",c:"#0e5a62",b:[[1,5]]},{n:"HBeAg",c:"#b86e0c",b:[[1,4]]},{n:"IgM anti-HBc",c:"#c0483f",b:[[2.5,7]]},{n:"Anti-HBc total",c:"#5a3d99",b:[[3,12]]},{n:"Anti-HBe",c:"#8a9a3b",b:[[4.5,12]]},{n:"Anti-HBs",c:"#1d6b3d",b:[[6,12]]}];a.win=[5,6];
+gantt($("#gA"),a,"Hepatitis B aguda (meses tras la exposición)");
+const c=[{n:"HBsAg",c:"#0e5a62",b:[[1,12]]},{n:"HBeAg",c:"#b86e0c",b:[[1,10]]},{n:"Anti-HBc",c:"#5a3d99",b:[[3,12]]},{n:"Anti-HBs",c:"#1d6b3d",b:[]}];
+gantt($("#gC"),c,"Infección crónica (la ausencia de anti-HBs es lo característico)");
+/* tarjetas */
+const g=$("#fcGrid");
+FC.forEach((f,i)=>{const d=document.createElement("div");d.className="fc";d.tabIndex=0;d.setAttribute("role","button");d.setAttribute("aria-label","Tarjeta "+f[0]+", voltear");
+ d.style.minHeight="260px";
+ d.innerHTML='<div class="fcin" style="min-height:260px"><div class="fcf">'+esc(f[0])+'<small>Toca para ver la comparación</small></div><div class="fcb"><p><b>Definición:</b> '+esc(f[1])+'</p><p><b>Diferencia:</b> '+esc(f[2])+'</p><p><b>Micro:</b> '+esc(f[3])+'</p><p><b>Clínica:</b> '+esc(f[4])+'</p><p><b>Error frecuente:</b> '+esc(f[5])+'</p></div></div>';
+ const t=()=>d.classList.toggle("fl");d.onclick=t;d.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();t();}};g.appendChild(d);});
+/* banco */
+let bkOk=0,bkN=0;const done={};
+function upd(){$("#bkScore").textContent="Aciertos: "+bkOk+" / "+bkN;}
+function buildBank(){const b=$("#bank");b.innerHTML="";bkOk=0;bkN=0;upd();
+ BANK.forEach((q,i)=>{const d=document.createElement("div");d.className="q";
+  d.innerHTML='<div class="cat">Pregunta '+(i+1)+' · '+esc(q.c)+'</div><div class="st2">'+esc(q.q)+'</div>'+q.o.map((o,j)=>'<button class="opt" data-j="'+j+'"><b>'+L[j]+'.</b> '+esc(o)+'</button>').join("")+'<div class="toolbar"><button class="btn alt show">Mostrar respuesta</button></div><div class="exp"><b>Correcta: '+L[q.a]+'.</b> '+esc(q.e)+'</div>';
+  let answered=false;
+  const reveal=(sel)=>{ if(answered&&sel!=null)return; const first=!answered;
+   d.querySelectorAll(".opt").forEach((o,j)=>{o.disabled=true;if(j===q.a)o.classList.add("ok");else if(j===sel)o.classList.add("no");});
+   d.querySelector(".exp").classList.add("show");
+   if(sel!=null&&first){bkN++;if(sel===q.a)bkOk++;upd();}
+   answered=true;d.querySelector(".show").hidden=true;};
+  d.querySelectorAll(".opt").forEach((o,j)=>o.onclick=()=>reveal(j));
+  d.querySelector(".show").onclick=()=>reveal(null);
+  b.appendChild(d);});}
+buildBank();$("#bkReset").onclick=buildBank;
+/* simulacro */
+let idx=0,sel=null,locked=false,ans=[];
+const show=(id,v)=>{$(id).hidden=!v;};
+function render(){const q=SIM[idx];sel=null;locked=false;
+ $("#simN").textContent="Pregunta "+(idx+1)+" de "+SIM.length;
+ $("#simCnt").textContent=ans.filter(x=>x.ok).length+" correctas";
+ $("#pgb").style.width=(idx/SIM.length*100)+"%";
+ $("#simQ").innerHTML='<div class="cat" style="font:600 12.5px sans-serif;color:var(--acc)">'+esc(q.c)+'</div><div class="st2" style="font-weight:600;margin:4px 0 10px">'+esc(q.q)+'</div>'+q.o.map((o,j)=>'<button class="opt" data-j="'+j+'"><b>'+L[j]+'.</b> '+esc(o)+'</button>').join("")+'<div class="exp" id="simExp"></div>';
+ $$("#simQ .opt").forEach(b=>b.onclick=()=>{if(locked)return;sel=+b.dataset.j;$$("#simQ .opt").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");$("#btnConf").disabled=false;});
+ $("#btnConf").disabled=true;$("#btnConf").hidden=false;$("#btnNext").hidden=true;
+ $("#btnNext").textContent=idx===SIM.length-1?"Ver resultado":"Siguiente pregunta";}
+$("#btnStart").onclick=()=>{idx=0;ans=[];show("#simStart",false);show("#simEnd",false);show("#simRun",true);render();};
+$("#btnConf").onclick=()=>{if(locked||sel===null)return;locked=true;const q=SIM[idx],ok=sel===q.a;ans[idx]={sel:sel,ok:ok};
+ $$("#simQ .opt").forEach((o,j)=>{o.disabled=true;o.classList.remove("sel");if(j===q.a)o.classList.add("ok");else if(j===sel)o.classList.add("no");});
+ const e=$("#simExp");e.innerHTML='<b>'+(ok?"Correcto.":"Incorrecto.")+'</b> Respuesta: '+L[q.a]+'. '+esc(q.e);e.classList.add("show");
+ $("#btnConf").hidden=true;$("#btnNext").hidden=false;$("#simCnt").textContent=ans.filter(x=>x.ok).length+" correctas";$("#pgb").style.width=((idx+1)/SIM.length*100)+"%";};
+$("#btnNext").onclick=()=>{if(!locked)return;if(idx<SIM.length-1){idx++;render();}else finish();};
+function finish(){show("#simRun",false);show("#simEnd",true);show("#simRev",false);
+ const ok=ans.filter(x=>x.ok).length,bad=SIM.length-ok;
+ $("#sc").textContent=ok+" / 20";
+ $("#scTxt").textContent="Calificación: "+ok+" sobre 20 · Correctas: "+ok+" · Incorrectas: "+bad;
+ $("#scFb").textContent=ok>=18?"Excelente dominio.":ok>=15?"Buen dominio.":ok>=11?"Conocimientos en desarrollo; repasa los errores.":"Requiere reforzar los conceptos fundamentales.";}
+$("#btnRev").onclick=()=>{const r=$("#simRev");r.hidden=!r.hidden;if(r.hidden)return;
+ r.innerHTML=SIM.map((q,i)=>{const x=ans[i];return '<div class="q"><div class="cat">Pregunta '+(i+1)+' · '+(x&&x.ok?"Correcta":"Incorrecta")+'</div><div class="st2">'+esc(q.q)+'</div>'+q.o.map((o,j)=>'<div class="opt '+(j===q.a?"ok":(x&&j===x.sel?"no":""))+'" style="cursor:default"><b>'+L[j]+'.</b> '+esc(o)+(x&&j===x.sel?" (tu respuesta)":"")+'</div>').join("")+'<div class="exp show"><b>Correcta: '+L[q.a]+'.</b> '+esc(q.e)+'</div></div>';}).join("");};
+$("#btnRestart").onclick=()=>{ans=[];idx=0;show("#simEnd",false);show("#simStart",false);show("#simRun",true);render();};
+})();
+</script></body></html>

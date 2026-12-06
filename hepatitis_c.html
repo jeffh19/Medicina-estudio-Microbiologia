@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Virus de la hepatitis C (VHC) – Estudio</title>
+<style>
+:root{--bg:#f6f9fb;--card:#fff;--ink:#1d2b36;--mut:#5b6b78;--pri:#0b6e8a;--acc:#c0392b;--ok:#1e8449;--line:#d8e3ea;--soft:#e8f3f7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+#bar{position:fixed;top:0;left:0;height:4px;background:var(--acc);width:0;z-index:20}
+nav{position:fixed;top:0;left:0;bottom:0;width:230px;background:#0b3c4d;color:#fff;overflow:auto;padding:16px 10px;z-index:10;transition:transform .2s}
+nav h2{font-size:15px;margin:0 6px 10px}nav a{display:block;color:#cfe8f0;text-decoration:none;padding:6px 10px;border-radius:6px;font-size:14px}nav a:hover{background:#14566c;color:#fff}
+#menu{display:none;position:fixed;top:8px;right:8px;z-index:30;background:var(--pri);color:#fff;border:0;border-radius:8px;padding:8px 12px;font-size:16px}
+main{margin-left:230px;padding:24px 28px 80px;max-width:1000px}
+header.hero{background:linear-gradient(120deg,#0b6e8a,#0b3c4d);color:#fff;border-radius:14px;padding:26px;margin-bottom:20px}
+header.hero h1{margin:0 0 6px;font-size:28px}header.hero p{margin:4px 0;opacity:.92}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:18px 0}
+h2{color:var(--pri);margin-top:0;border-bottom:2px solid var(--soft);padding-bottom:6px}h3{color:#0b3c4d;margin-bottom:4px}
+code,.p{background:var(--soft);border-radius:4px;padding:0 5px;font-weight:600;color:#0b3c4d}
+.tag{display:inline-block;font-size:12px;font-weight:700;border-radius:10px;padding:1px 8px;margin-right:4px}
+.src{background:#e3f4e8;color:#1e6b3a}.comp{background:#fff1d6;color:#8a5a00}.gap{background:#fde4e1;color:#a02a1e}.max{background:#0b3c4d;color:#fff}.web{background:#dbe7ff;color:#1c3f94}
+.box{border-left:4px solid var(--pri);background:var(--soft);padding:8px 14px;border-radius:0 8px 8px 0;margin:10px 0}
+.warn{border-left-color:var(--acc);background:#fdecea}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0}
+th{background:var(--pri);color:#fff;text-align:left}th,td{border:1px solid var(--line);padding:6px 9px;vertical-align:top}tr:nth-child(even) td{background:#f4f9fb}
+details{border:1px solid var(--line);border-radius:8px;margin:8px 0;padding:6px 12px;background:#fbfdfe}summary{cursor:pointer;font-weight:600;color:var(--pri)}
+.gen{display:flex;flex-wrap:wrap;gap:3px;margin:10px 0}.gen div{padding:10px 6px;border-radius:6px;font-weight:700;font-size:13px;text-align:center;color:#fff;flex:1 1 40px}
+.st{background:#0b6e8a}.ns{background:#7b4fa3}.ut{background:#7f8c8d}
+.flow{display:flex;flex-direction:column;gap:0;margin:10px 0}.flow div{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:7px 12px;font-size:14px}
+.flow div:not(:last-child)::after{content:"▼";display:block;text-align:center;color:var(--acc);font-size:12px;margin:4px 0 -4px}
+.flow div{position:relative}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.fc{min-height:120px;border:2px solid var(--pri);border-radius:10px;padding:12px;cursor:pointer;background:#fff;user-select:none}
+.fc .a{display:none;color:#0b3c4d}.fc.on{background:var(--soft)}.fc.on .a{display:block}.fc.on .q{display:none}.fc .q{font-weight:700;color:var(--pri)}
+button.b{background:var(--pri);color:#fff;border:0;border-radius:8px;padding:9px 16px;font-size:15px;cursor:pointer;margin:6px 6px 0 0}
+button.b:disabled{background:#9db4bd;cursor:not-allowed}button.b.sec{background:#5b6b78}
+.opt{display:block;border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin:6px 0;cursor:pointer;background:#fff}
+.opt.sel{border-color:var(--pri);background:var(--soft)}.opt.good{border-color:var(--ok);background:#e3f4e8}.opt.bad{border-color:var(--acc);background:#fdecea}
+.prog{height:10px;background:var(--line);border-radius:6px;overflow:hidden}.prog div{height:100%;background:var(--pri);width:0;transition:width .3s}
+#top{position:fixed;right:14px;bottom:14px;background:var(--acc);color:#fff;border:0;border-radius:50%;width:44px;height:44px;font-size:20px;cursor:pointer;z-index:15}
+svg text{font:12px system-ui,sans-serif}
+@media(max-width:820px){nav{transform:translateX(-100%)}nav.open{transform:none}#menu{display:block}main{margin-left:0;padding:56px 12px 80px}}
+</style></head><body>
+<div id="bar"></div><button id="menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+<nav><h2>🧬 VHC – Índice</h2>
+<a href="#m1">1. Generalidades</a><a href="#m2">2. Epidemiología</a><a href="#m3">3. Estructura y replicación</a><a href="#m4">4. Patogenia</a><a href="#m5">5. Transmisión</a><a href="#m6">6. Virulencia y evasión</a><a href="#m7">7. Clínica</a><a href="#m8">8. Diagnóstico</a><a href="#m9">9. Tratamiento y prevención</a><a href="#amp">Ampliación</a><a href="#web">Complemento web</a><a href="#banco">Banco (40)</a><a href="#conf">No confundir (flashcards)</a><a href="#sim">Simulacro (20)</a><a href="#fuentes">Notas sobre las fuentes</a></nav>
+<main>
+<header class="hero"><h1>Virus de la hepatitis C (VHC)</h1><p>Microbiología Médica · Medicina Humana</p>
+<p><span class="tag src">FUENTE</span> Murray (cap. 55 y 52) y diapositivas 39–45 · <span class="tag comp">COMPLEMENTO</span> aclaración fuera de las fuentes · <span class="tag gap">NO DESCRITO</span> ausente en ambas fuentes · <span class="tag web">WEB</span> vacío cubierto con literatura externa (ver sección «Complemento web»)</p></header>
+
+<section id="m1"><h2>1. Introducción y generalidades</h2>
+<div class="tw"><table><tr><th>Ficha rápida</th><th>VHC</th></tr>
+<tr><td>Familia / género</td><td><i>Flaviviridae</i> / <i>Hepacivirus</i>; Murray: único miembro del género. Diapositivas: especie <i>Hepacivirus hominis</i></td></tr>
+<tr><td>Genoma</td><td>ARN monocatenario de sentido positivo (+), ≈9100 nucleótidos, codifica 10 proteínas (Murray)</td></tr>
+<tr><td>Envoltura</td><td>Sí (lipídica)</td></tr>
+<tr><td>Tamaño</td><td>Murray: 30–60 nm. Diapositivas: ≈50–80 nm ⚠ discrepancia (ver Notas)</td></tr>
+<tr><td>Simetría de la nucleocápside</td><td><span class="tag gap">NO DESCRITO</span> para el VHC (Murray describe cápside icosaédrica solo para otros flavivirus)</td></tr>
+<tr><td>Hospedero / tropismo</td><td>Solo humanos y chimpancés; hepatocitos (y linfocitos B, Murray). Órgano diana: hígado</td></tr>
+<tr><td>Replicación</td><td>Citoplasma; sin intermediario de ADN ni integración <span class="tag comp">COMPLEMENTO</span></td></tr>
+<tr><td>Evolución</td><td>Infección aguda (mayoría asintomática) → crónica (≈70%) → cirrosis → carcinoma hepatocelular (CHC)</td></tr></table></div>
+<div class="box"><b>Frente a otros virus hepatotropos (Murray, Tabla 55.1):</b> VHA (picornavirus, ARN+, sin envoltura, fecal-oral, no cronifica); VHB (hepadnavirus, ADN, envuelto, sangre/sexual, cronicidad 3–10 % en adultos); <b>VHC: ARN+ envuelto, sangre/sexual, inicio insidioso, usualmente subclínico, 70 % de cronicidad</b>; VHD (viroide-like, necesita VHB); VHE (fecal-oral, ARN+).</div></section>
+
+<section id="m2"><h2>2. Epidemiología</h2>
+<div class="tw"><table><tr><th>Característica</th><th>Descripción (fuente)</th></tr>
+<tr><td>Distribución</td><td>Murray: 0,7 % de la población mundial; 1,4 millones de nuevas infecciones y &gt;250 000 muertes por complicaciones en 2020. Alta prevalencia: sur de Italia, España, Europa central, Japón, Oriente Medio (Egipto ≈20 % de donantes). Diapositivas: ≈47 millones de infectados crónicos y ≈900 mil nuevas infecciones/año; barras por regiones OMS sin valores.</td></tr>
+<tr><td>Reservorio</td><td>Humano (el virus solo infecta humanos y chimpancés).</td></tr>
+<tr><td>Fuente de infección</td><td>Sangre infectada (transmisión «primaria y eficiente»); semen y secreciones vaginales (menos eficiente).</td></tr>
+<tr><td>Poblaciones de riesgo</td><td>Usuarios de drogas intravenosas, receptores de tatuajes, hombres que tienen sexo con hombres, hijos de madres VHC+; &gt;90 % de personas con VIH que usan/usaron drogas IV tienen VHC. Cohorte 1945–1965: prevalencia ≈6 veces mayor.</td></tr>
+<tr><td>Factores de transmisión</td><td>Transfusión (casi eliminada por tamizaje), pinchazos, material de inyección compartido, sexo.</td></tr>
+<tr><td>Riesgo de cronicidad</td><td>≈70 % (Murray, Box 55.6 y Fig. 55.15).</td></tr>
+<tr><td>Complicaciones</td><td>Cirrosis y CHC.</td></tr></table></div>
+<div class="box"><b>¿Por qué pasa años sin diagnóstico?</b> La infección inicial suele ser asintomática (&gt;70 %), el síntoma predominante es fatiga inespecífica y el virus se disemina «sin saberlo»; esta alta incidencia de infecciones crónicas asintomáticas promueve su propagación (Murray).</div>
+<p><span class="tag gap">NO DESCRITO</span> Riesgo en trabajadores de salud (cifras), distribución de genotipos por región. Murray solo indica 7 genotipos principales y hasta ≈100 subtipos. No se inventan cifras.</p></section>
+
+<section id="m3"><h2>3. Fisiología y estructura viral <span class="tag max">MÁXIMA PRIORIDAD</span></h2>
+<h3>3.1 Virión</h3>
+<svg viewBox="0 0 420 220" width="100%" style="max-width:520px"><circle cx="110" cy="110" r="95" fill="#e8f3f7" stroke="#0b6e8a" stroke-width="6"/><circle cx="110" cy="110" r="62" fill="#fff" stroke="#7b4fa3" stroke-width="4"/><path d="M80 110c15-30 30 30 45-5s15 20 20 0" fill="none" stroke="#c0392b" stroke-width="3"/>
+<g stroke="#0b6e8a" stroke-width="3"><path d="M110 15v-12M205 110h12M15 110H3M110 205v12M43 43l-8-8M177 43l8-8"/></g>
+<text x="235" y="35">Envoltura lipídica (bicapa)</text><text x="235" y="75">Glucoproteínas E1 y E2</text><text x="235" y="115">Nucleocápside (proteína Core)</text><text x="235" y="155">ARN (+) genómico</text>
+<path d="M232 31l-35 15M232 71l-45 -12M232 111l-80 0M232 151l-85 -30" stroke="#5b6b78"/></svg>
+<p>Componentes (diapositivas y Murray): <span class="p">Core</span> forma la nucleocápside que rodea el ARN; <span class="p">E1/E2</span> glucoproteínas de envoltura (a diferencia de otros flavivirus, tiene dos). Puede recubrirse de LDL/VLDL y usar el receptor de lipoproteínas para entrar (Murray).</p>
+<h3>3.2 Genoma</h3>
+<div class="gen"><div class="ut">5′ UTR<br>IRES</div><div class="st">Core</div><div class="st">E1</div><div class="st">E2</div><div class="st">p7</div><div class="ns">NS2</div><div class="ns">NS3</div><div class="ns">NS4A</div><div class="ns">NS4B</div><div class="ns">NS5A</div><div class="ns">NS5B</div><div class="ut">3′ UTR<br>X-tail</div></div>
+<p>Azul = estructurales · morado = no estructurales · gris = regiones no traducidas. Un único marco de lectura → <b>una poliproteína</b> que se procesa en proteínas individuales. 5′ UTR conservada con <b>IRES</b> (sin VPg, a diferencia del VHA); 3′: tramo rico en U/C y <b>3′ X-tail</b> (diapositivas). Un microARN hepático, <b>miR-122</b>, se une al extremo 5′ y facilita traducción y replicación: una razón del tropismo por el hepatocito (Murray).</p>
+<div class="tw"><table><tr><th>Proteína</th><th>Tipo</th><th>Función (fuente)</th></tr>
+<tr><td>Core</td><td>Estructural</td><td>Cápside/nucleocápside; ensamblaje; puede alterar funciones celulares (diap.)</td></tr>
+<tr><td>E1, E2</td><td>Estructural</td><td>Glucoproteínas de envoltura; interacción con factores celulares y entrada (diap.). Murray: sus genes acumulan mutaciones → variabilidad antigénica</td></tr>
+<tr><td>p7</td><td>Estructural en diap. (junto a Core, E1, E2); canal iónico (figura Murray)</td><td>Murray y diapositivas la clasifican distinto; su función detallada <span class="tag gap">NO DESCRITA</span></td></tr>
+<tr><td>NS2</td><td>No estr.</td><td>Autoproteasa (figura Murray)</td></tr>
+<tr><td>NS3</td><td>No estr.</td><td>Serina proteasa (con NS4A, «NS3/4A»). Interfiere con señalización de interferón (MAVS, TRIF). Diana de fármacos</td></tr>
+<tr><td>NS4A</td><td>No estr.</td><td>Componente/cofactor de la proteasa NS3/4A (figura Murray)</td></tr>
+<tr><td>NS4B</td><td>No estr.</td><td>Figura Murray sin función rotulada; <span class="tag gap">NO DESCRITA</span> en el texto</td></tr>
+<tr><td>NS5A</td><td>No estr.</td><td>Regulador de polimerasa, ensamblaje y modulador celular; actúa sobre interferón y defensas; diana de fármacos</td></tr>
+<tr><td>NS5B</td><td>No estr.</td><td>ARN polimerasa dependiente de ARN, propensa a error; diana de fármacos</td></tr></table></div>
+<p><span class="tag gap">NO DESCRITO</span> Regiones hipervariables de E2 y función exacta de E1 en la entrada: Murray y diapositivas solo dicen que E1/E2 median interacción celular/entrada y que sus genes son muy variables.</p>
+<h3>3.3 Replicación (secuencial)</h3>
+<div class="flow"><div>1. Unión a receptores del hepatocito: CD81, SR-BI; correceptores claudina-1 y ocludina (también receptor de lipoproteínas)</div><div>2. Endocitosis y liberación del ARN (+) al citoplasma (diap.)</div><div>3. Traducción vía IRES (facilitada por miR-122) → poliproteína única; se asocia al retículo endoplásmico (RE)</div><div>4. Procesamiento proteolítico: proteasas virales (NS2, NS3/4A) y celulares <span class="tag comp">COMPLEMENTO</span></div><div>5. Complejo de replicación en membranas del RE (diap.)</div><div>6. NS5B sintetiza cadena de ARN (−) intermediaria <span class="tag comp">COMPLEMENTO</span></div><div>7. A partir de la (−) se producen nuevas cadenas ARN (+): genomas y ARNm</div><div>8. Core encapsida el ARN; ensamblaje en el RE y brote hacia el RE con adquisición de E1/E2</div><div>9. Liberación; el virión queda en parte asociado a la célula (Murray)</div></div>
+<div class="box"><b>Por qué el ARN(+) es ARNm:</b> su secuencia ya es «sentido mensajero»; el ribosoma lo traduce directamente (IRES). La cadena (−) es solo plantilla para copiar nuevos genomas (+). <b>VHC vs VHB:</b> el VHC replica en citoplasma con ARN polimerasa viral, sin ADN ni integración; el VHB es un virus ADN con transcripción inversa (Murray Tabla 55.1) <span class="tag comp">COMPLEMENTO</span>.</div></section>
+
+<section id="m4"><h2>4. Patogenia <span class="tag max">MÁXIMA PRIORIDAD</span></h2>
+<div class="flow"><div>Exposición (sangre) → diseminación hasta el hígado</div><div>Unión CD81/SR-BI/claudina-1/ocludina → entrada del hepatocito</div><div>Replicación en RE (hasta 10¹² partículas/día en crónicos)</div><div>ARN polimerasa propensa a error → variantes (cuasiespecies) → escape de anticuerpos y linfocitos T</div><div>NS3/4A y NS5A frenan el interferón; proteínas virales inhiben la apoptosis; virus asociado a la célula</div><div>Persistencia → respuesta T citotóxica + citocinas (TNF-α, IL-6, IFN-γ) → inflamación crónica y lesión</div><div>Reparación continua → activación de células estrelladas → colágeno/matriz → fibrosis → cirrosis</div><div>Inflamación y proliferación constante → riesgo de CHC</div></div>
+<p><b>Variabilidad:</b> NS5B propensa a error genera mutaciones en glucoproteínas y otros genes → variabilidad antigénica y resistencia a fármacos; por eso no hay vacuna (Murray). Las diapositivas aplican el término <i>cuasiespecies</i>; Murray no lo usa.</p>
+<p><b>Evasión:</b> variación antigénica; NS3/4A inhibe señalización MAVS/TRIF (diap.); proteínas virales inhiben apoptosis y acción del IFN-α; evade NK; anticuerpo con protección limitada; en infección establecida se <b>agotan</b> los linfocitos T CD8 (Murray).</p>
+<div class="box warn"><b>Daño hepático ≠ efecto citopático directo.</b> Murray: el virus impide la muerte celular y permanece asociado a la célula; la enfermedad aparece tardíamente. La respuesta celular necesaria para resolver la infección es la que daña el tejido. Replicación, respuesta inmune y daño son tres procesos distintos.</div>
+<p><b>Evolución (Murray):</b> ≈15 % recuperación con aclaramiento; ≈70 % infección persistente; ≈15 % cirrosis rápida. Crónicos: hepatitis activa a 10–15 años, cirrosis en ≈20 %, falla hepática en ≈20 % de cirróticos tras 20 años, CHC en hasta 5 % tras 30 años. Alcohol, fármacos y otros virus hepatotropos aceleran el daño.</p>
+<p><span class="tag gap">NO DESCRITO</span> Factores del huésped/virus que favorecen la eliminación espontánea; estrés oxidativo.</p></section>
+
+<section id="m5"><h2>5. Modos de transmisión</h2>
+<div class="tw"><table><tr><th>Vía</th><th>Mecanismo / situaciones de riesgo</th><th>Prevención</th></tr>
+<tr><td>Parenteral (agujas/jeringas compartidas)</td><td>Material de inyección contaminado con sangre; usuarios de drogas IV</td><td>Material estéril, no compartir</td></tr>
+<tr><td>Transfusión / órganos</td><td>Sangre sin tamizaje; hoy casi eliminada</td><td>Tamizaje de sangre y donantes</td></tr>
+<tr><td>Procedimientos médicos y tatuajes</td><td>Instrumentos mal esterilizados (diap.); tatuajes: Murray los lista como alto riesgo</td><td>Esterilización, bioseguridad</td></tr>
+<tr><td>Ocupacional</td><td>Pinchazos con agujas contaminadas</td><td>Precauciones universales: guantes, no reencapsular agujas</td></tr>
+<tr><td>Perinatal</td><td>Hijos de madres VHC+ con mayor riesgo</td><td>Prevención específica <span class="tag gap">NO DESCRITA</span></td></tr>
+<tr><td>Sexual</td><td>Virus en semen y secreciones; menos eficiente que sangre; mayor riesgo en HSH</td><td>Barrera y prácticas seguras</td></tr></table></div>
+<p><span class="tag gap">NO DESCRITO</span> Lista de situaciones cotidianas sin riesgo. Murray recomienda no compartir artículos de cuidado personal que puedan contaminarse con sangre.</p></section>
+
+<section id="m6"><h2>6. Factores de virulencia y evasión <span class="tag max">MÁXIMA PRIORIDAD</span></h2>
+<p>Un virus no tiene toxinas: sus «factores de virulencia» son sus proteínas, su estrategia replicativa y sus mecanismos de persistencia.</p>
+<div class="tw"><table><tr><th>Factor</th><th>Tipo</th><th>Mecanismo</th><th>Persistencia / patogenia</th></tr>
+<tr><td>E1/E2</td><td>Estructural</td><td>Interacción con factores celulares, entrada</td><td>Genes variables → escape de anticuerpos</td></tr>
+<tr><td>Core</td><td>Estructural</td><td>Ensamblaje; puede alterar funciones celulares</td><td>Asociación con CHC <span class="tag gap">NO DESCRITA</span></td></tr>
+<tr><td>NS3/4A</td><td>Enzima (serina proteasa)</td><td>Procesa poliproteína; inhibe MAVS/TRIF</td><td>Atenúa respuesta de IFN</td></tr>
+<tr><td>NS5A</td><td>No estr.</td><td>Replicación, ensamblaje; actúa sobre IFN</td><td>Escape de defensas</td></tr>
+<tr><td>NS5B</td><td>Enzima (ARN polimerasa)</td><td>Replica ARN; propensa a error</td><td>Variantes y resistencia</td></tr>
+<tr><td>Variabilidad / cuasiespecies</td><td>Mecanismo genético</td><td>Mutaciones continuas</td><td>Escape de anticuerpos y linfocitos T</td></tr>
+<tr><td>Asociación con lipoproteínas</td><td>Mecanismo</td><td>Entrada por receptor lipoproteico</td><td>Puede dificultar neutralización (diap.)</td></tr>
+<tr><td>Inhibición de apoptosis</td><td>Mecanismo</td><td>La célula no muere</td><td>Mantiene la «fábrica» viral</td></tr></table></div></section>
+
+<section id="m7"><h2>7. Manifestaciones clínicas <span class="tag max">MÁXIMA PRIORIDAD</span></h2>
+<p><b>Incubación:</b> Murray Tabla 55.1: 14–180+ días. Viremia detectable 1–3 semanas tras transfusión; seroconversión a las 7–31 semanas.</p>
+<div class="tw"><table><tr><th>Fase</th><th>Clínica</th><th>Fisiopatología</th></tr>
+<tr><td>Aguda asintomática (&gt;70 %)</td><td>Sin síntomas; fatiga</td><td>Respuesta inflamatoria menos intensa que VHA/VHB</td></tr>
+<tr><td>Aguda sintomática</td><td>Fatiga, fiebre, anorexia, náuseas/vómitos, dolor en hipocondrio derecho, mialgias/artralgias (diap.); ictericia y coluria: el caso clínico Murray muestra ictericia con bilirrubina y ALT elevadas</td><td>Lesión hepatocelular → ALT/AST ↑</td></tr>
+<tr><td>Crónica</td><td>Fatiga crónica, malestar; viremia &gt;10 años</td><td>Persistencia, linfocitos T agotados</td></tr>
+<tr><td>Fibrosis → cirrosis</td><td>Fibrosis portal/periportal; cirrosis; falla hepática</td><td>Células estrelladas depositan colágeno</td></tr>
+<tr><td>CHC</td><td>Hasta 5 % tras 30 años</td><td>Inflamación y regeneración continuas favorecen mutaciones</td></tr></table></div>
+<p><span class="tag gap">NO DESCRITO</span> Manifestaciones extrahepáticas (crioglobulinemia, etc.), hipertensión portal, ascitis, encefalopatía, várices: no aparecen. Solo en laboratorio (diap.): albúmina ↓ y TP/INR ↑ por menor síntesis; plaquetas ↓ en hipertensión portal y cirrosis.</p></section>
+
+<section id="m8"><h2>8. Diagnóstico</h2>
+<div class="tw"><table><tr><th>Prueba</th><th>Interpretación</th></tr>
+<tr><td>Anti-VHC (ELISA)</td><td>Tamizaje; positivo indica contacto; puede ser negativo en viremia inicial, inmunodeprimidos o hemodiálisis</td></tr>
+<tr><td>ARN del VHC</td><td>Estándar de oro: confirma infección activa y vigila respuesta al tratamiento; detecta ARN incluso si hay seronegatividad</td></tr>
+<tr><td>ALT/AST</td><td>Lesión hepatocelular (AST también de otros tejidos)</td></tr>
+<tr><td>Bilirrubina, FA, GGT</td><td>Excreción biliar y daño hepatobiliar</td></tr>
+<tr><td>Albúmina, TP/INR, plaquetas</td><td>Función sintética y cirrosis/hipertensión portal</td></tr></table></div>
+<p><b>Anti-VHC+ con ARN negativo</b> sugiere infección resuelta o curada; <b>ARN detectable</b> = infección activa <span class="tag comp">COMPLEMENTO</span>. Genotipos: Murray menciona 7 principales y que los esquemas se recomiendan por genotipo. El término «respuesta virológica sostenida» no aparece en las fuentes.</p></section>
+
+<section id="m9"><h2>9. Tratamiento y prevención</h2>
+<p><b>Históricos (Murray):</b> IFN-α o IFN pegilado ± ribavirina hasta 2011 (luego con inhibidores de proteasa); menos eficaz y con más efectos adversos. IFN estimula la respuesta antiviral; ribavirina promueve hipermutación e inhibe síntesis de nucleósidos. <b>Reemplazados por DAA</b> que curan ≈90 %.</p>
+<div class="tw"><table><tr><th>Grupo</th><th>Diana</th><th>Ejemplos</th><th>Efecto</th></tr>
+<tr><td>Inhibidores de proteasa</td><td>NS3/4A</td><td>Simeprevir, grazoprevir, glecaprevir, voxilaprevir</td><td>Bloquean el procesamiento de la poliproteína</td></tr>
+<tr><td>Inhibidores NS5A</td><td>NS5A</td><td>Daclatasvir, ledipasvir, velpatasvir, pibrentasvir</td><td>Alteran replicación/ensamblaje <span class="tag comp">COMPLEMENTO</span></td></tr>
+<tr><td>Inhibidores NS5B</td><td>Polimerasa</td><td>Sofosbuvir (análogo nucleótido); dasabuvir (diap.; la clase nucleósido/no nucleósido de Murray no se detalla por fármaco salvo sofosbuvir)</td><td>Impiden la síntesis de ARN</td></tr></table></div>
+<p>Combinaciones (Murray Tabla 55.3): sofosbuvir-velpatasvir, glecaprevir-pibrentasvir, ledipasvir-sofosbuvir, elbasvir-grazoprevir, sofosbuvir-velpatasvir-voxilaprevir. Diapositivas: esquemas principales sofosbuvir + velpatasvir y glecaprevir + pibrentasvir. <span class="tag gap">NO DESCRITO</span> Dosis y duraciones: no se indican.</p>
+<p><b>Prevención:</b> tamizaje de sangre/órganos, material estéril, precauciones universales, no compartir agujas ni objetos con sangre, barrera en sexo, limitar alcohol. <b>No existe vacuna</b>: la variabilidad antigénica la dificulta (Murray). Programas de pruebas y tratamiento (Egipto, Georgia) permiten eliminar el VHC.</p></section>
+
+<section id="amp"><h2>Ampliación: proteínas, cuasiespecies y evasión</h2>
+<details><summary>Core, E1 y E2 (estructurales)</summary>
+<p><b>Core</b> · estructural · interior del virión · forma la nucleocápside y encapsida el ARN · participa en el ensamblaje y puede alterar funciones celulares (diap.). Respuesta inmune: no descrita.</p>
+<p><b>E1/E2</b> · glucoproteínas de la envoltura · permiten la interacción con factores celulares y la entrada (diap.); Murray: el virus se une a CD81, SR-BI y usa claudina-1/ocludina. Sus genes acumulan mutaciones, así que son el blanco de la variación antigénica y el escape de anticuerpos. <span class="tag gap">NO DESCRITO</span> reparto exacto de funciones entre E1 y E2 y regiones hipervariables.</p></details>
+<details><summary>Proteínas no estructurales (orden: tipo, función, importancia)</summary>
+<p><b>NS3/4A</b>: serina proteasa con cofactor NS4A; procesa la poliproteína e inhibe MAVS/TRIF; diana de simeprevir, grazoprevir, glecaprevir. <b>NS5A</b>: regula polimerasa, ensamblaje y defensas celulares; diana de los «-asvir». <b>NS5B</b>: ARN polimerasa dependiente de ARN, propensa a error; diana de sofosbuvir. <b>NS2</b>: autoproteasa. <b>p7</b>: canal iónico (figura Murray). <b>NS4B</b>: función no descrita en las fuentes.</p></details>
+<h3>Cuasiespecies</h3>
+<div class="flow"><div>NS5B sin corrección de errores + hasta 10¹² partículas/día</div><div>Población de variantes distintas en un mismo paciente (cuasiespecies, término de las diapositivas)</div><div>Cambios en glucoproteínas → los anticuerpos y linfocitos T dejan de reconocer algunas variantes</div><div>Selección de variantes que escapan → persistencia; también resistencia a fármacos</div></div>
+<h3>Evasión inmunitaria (mecanismo → ventaja para el virus)</h3>
+<div class="tw"><table><tr><th>Mecanismo</th><th>Ventaja</th></tr><tr><td>Variación antigénica</td><td>Escape de anticuerpos y linfocitos T</td></tr><tr><td>NS3/4A bloquea MAVS/TRIF; NS5A actúa sobre IFN</td><td>Menos respuesta antiviral innata</td></tr><tr><td>Inhibición de apoptosis y virus asociado a la célula</td><td>La célula-fábrica sobrevive</td></tr><tr><td>Evasión de células NK; lipoproteínas</td><td>Menor reconocimiento y neutralización</td></tr><tr><td>Agotamiento de CD8</td><td>La infección no se resuelve</td></tr></table></div></section>
+<section id="web"><h2>Complemento web <span class="tag web">WEB</span></h2>
+<div class="box warn">Esta sección llena vacíos que Murray y las diapositivas no cubren, con revisiones y guías externas (listadas al final). <b>No proviene de tus fuentes</b>: confirma con tu docente qué se evalúa. Las pautas de tratamiento cambian; verifica la guía vigente.</div>
+<details><summary>E2: regiones hipervariables (HVR) y variabilidad</summary>
+<p>E1 y E2 forman un heterodímero que media la entrada. El extremo N-terminal de E2 contiene regiones de gran variabilidad genética: <b>HVR1</b> (≈26–28 aminoácidos), <b>HVR2</b> y la región variable intergenotípica. HVR1 contiene epítopos neutralizantes, interactúa con SR-BI (probablemente participa en la entrada) y cambia rápido por deriva antigénica bajo presión de anticuerpos; los anticuerpos contra HVR1 neutralizan mal otras variantes. HVR1 y la envoltura de glucanos ayudan además a ocultar epítopos conservados. La <b>cuasiespecie</b> es el conjunto de secuencias relacionadas pero distintas dentro de un paciente, resultado de la alta tasa de replicación y de una polimerasa sin corrección de errores.</p></details>
+<details><summary>p7, NS2, NS4B, NS5A y NS3 (funciones no detalladas en tus fuentes)</summary>
+<p><b>p7</b>: proteína integral de membrana, <i>viroporina</i> (canal iónico). Es prescindible para replicar el ARN pero esencial para producir y liberar viriones infecciosos. Junto con NS2 participa en el ensamblaje y <b>no se incorpora al virión</b>, lo que aclara la discrepancia: el módulo de ensamblaje (Core, E1, E2, p7, NS2) vs. el módulo de replicación (NS3-NS5B). <b>NS2</b>: autoproteasa en la unión NS2/NS3. <b>NS4B</b>: proteína muy hidrofóbica que induce alteraciones de membrana y actúa de andamio de la «red membranosa» donde se forma el complejo de replicación. <b>NS5A</b>: fosfoproteína necesaria para replicación y ensamblaje; la única capaz de inducir vesículas de doble membrana. <b>NS3</b>: dominio proteasa N-terminal y dominio NTPasa/helicasa C-terminal; el papel de la helicasa en la replicación está poco definido. NS3, NS4A, NS4B, NS5A y NS5B bastan para replicar el ARN.</p></details>
+<details><summary>Manifestaciones extrahepáticas</summary>
+<div class="tw"><table><tr><th>Manifestación</th><th>Mecanismo y relación con el VHC</th></tr>
+<tr><td>Crioglobulinemia mixta (tipo II) y vasculitis crioglobulinémica</td><td>La más documentada. Complejos inmunes se depositan en vasos pequeños, activan complemento y causan vasculitis leucocitoclástica: púrpura, artralgias, neuropatía y nefropatía. El VHC infecta también linfocitos.</td></tr>
+<tr><td>Glomerulonefritis</td><td>Predomina la membranoproliferativa, asociada a crioglobulinemia.</td></tr>
+<tr><td>Linfoma B no Hodgkin</td><td>Asociación fuerte junto a la crioglobulinemia mixta (proliferación linfoide crónica).</td></tr>
+<tr><td>Porfiria cutánea tarda</td><td>Déficit de uroporfirinógeno descarboxilasa hepática; asociación epidemiológica clara, mecanismo desconocido.</td></tr>
+<tr><td>Liquen plano, síndrome sicca, diabetes tipo 2/resistencia a la insulina</td><td>Asociación probable; mecanismo incompleto.</td></tr></table></div></details>
+<details><summary>Cirrosis: complicaciones y su fisiopatología</summary>
+<p>La fibrosis distorsiona la vasculatura hepática: aumenta la resistencia intrahepática y hay vasodilatación esplácnica con más flujo, lo que genera <b>hipertensión portal</b> (HVPG &gt;5 mmHg; clínicamente significativa &gt;10). Consecuencias: <b>colaterales y várices esofágicas</b> (aparecen con HVPG &gt;10) que pueden sangrar; <b>ascitis</b>; <b>esplenomegalia con hipersplenismo</b>; <b>trombocitopenia</b> (secuestro esplénico y menor trombopoyetina); <b>coagulopatía</b> por déficit de factores II, VII, IX y X; <b>encefalopatía hepática</b> y síndrome hepatorrenal, en los que la hipertensión portal participa junto con la disfunción hepática. La descompensación ocurre en ≈5 % anual y baja la supervivencia mediana de ≈12 a ≈2 años. El carcinoma hepatocelular es otra complicación.</p></details>
+<details><summary>Eliminación espontánea y evolución</summary>
+<p>Estudios reportan eliminación espontánea de ≈20–40 % (la cifra de Murray sobre cronicidad ≈70 % es coherente con ello; las cohortes varían). Favorecen la eliminación: sexo femenino, genotipo <b>IFNL3/IL28B rs12979860 CC</b> (en un estudio, 53 % de eliminación con CC frente a 23 % con TT), genotipo viral 1, enfermedad aguda sintomática (ictericia, ALT alta), respuesta T vigorosa y poco diversa, y menor diversidad de cuasiespecies. La coinfección por VIH la reduce.</p></details>
+<details><summary>Transmisión: datos adicionales</summary>
+<p>CDC: la exposición percutánea es la más eficiente y el consumo de drogas inyectables es el principal factor. Otras exposiciones: compartir objetos con sangre (rasuradoras, cepillos de dientes), tatuajes no regulados, pinchazos en personal de salud y nacimiento de madre con hepatitis C. Entre personas con VIH también pesan prácticas sexuales de riesgo. Transmisión perinatal estimada en ≈5,8 % si la madre no tiene VIH (CDC 2020; la cifra con VIH figura como mayor). No se recuperó una cifra fiable de riesgo por pinchazo, así que no se incluye.</p></details>
+<details><summary>Tratamiento (OMS) y respuesta virológica sostenida</summary>
+<p><b>RVS12</b> = ARN no detectable 12 semanas después de terminar el tratamiento; se usa como prueba de curación (≠ una caída pasajera de la carga viral). Esquemas pangenotípicos recomendados por la OMS para adultos y niños ≥3 años <b>sin cirrosis</b>: sofosbuvir/velpatasvir 12 semanas, sofosbuvir/daclatasvir 12 semanas o glecaprevir/pibrentasvir 8 semanas. Con <b>cirrosis compensada</b>: sofosbuvir/velpatasvir 12 sem., glecaprevir/pibrentasvir 8 sem. o sofosbuvir/daclatasvir 24 sem.; si hubo tratamiento previo, las duraciones se alargan (p. ej., genotipo 3: 16 semanas). Antes de tratar se evalúan comorbilidades, embarazo e interacciones. Ensayos usan sofosbuvir/velpatasvir como tableta de 400/100 mg una vez al día (dato de un ensayo, no recomendación). Por ser pangenotípicos, estos esquemas no dependen de conocer el genotipo.</p></details>
+<p><b>Fuentes web:</b> Viruses 2012 (anticuerpos neutralizantes); Front. Immunol. 2014 y 2018 (E2/HVR1); Front. Microbiol. 2014 (Drummer); Infect. Drug Resist. 2015; revisiones PMC sobre p7, NS4B y NS5A (2010–2022); manifestaciones extrahepáticas (Clin. Dev. Immunol. 2012; Infect. Agents Cancer 2016; Ther. Adv. Infect. Dis. 2016); revisiones de cirrosis (PMC 2012–2025); UW Hepatitis C Online y CDC MMWR 2020; OMS 2018/2022 (guías de tratamiento).</p></section>
+<section id="banco"><h2>Banco de 40 preguntas</h2><p>Elige una alternativa para ver al instante la respuesta y la explicación. <button class="b sec" onclick="resetB()">Reiniciar banco</button> <span id="bsc"></span></p><div id="bank"></div></section>
+<section id="conf"><h2>Lo que no puedes confundir sobre el VHC</h2><p>Toca una tarjeta para ver la respuesta.</p><div class="cards" id="fcs"></div></section>
+
+<section id="sim"><h2>Simulacro de examen (20 preguntas)</h2>
+<div id="sbox"><p>Una pregunta a la vez; la respuesta se bloquea al confirmar. Calificación sobre 20.</p><button class="b" onclick="startQ()">Iniciar examen</button></div></section>
+
+<section id="fuentes"><h2>Notas sobre las fuentes y alcance</h2>
+<ul><li>Discrepancia de tamaño: Murray 30–60 nm vs diapositivas 50–80 nm. Prevalece Murray; ambas se muestran.</li>
+<li>Epidemiología: Murray (2020: 0,7 %, 1,4 M nuevos casos) y diapositivas (47 M crónicos, 900 mil nuevos/año) usan indicadores y fechas distintos; no se convierten entre sí.</li>
+<li>p7: las diapositivas la agrupan con las estructurales; la figura de Murray la rotula como canal iónico.</li>
+<li>Genotipos: Murray dice 7 principales; la OMS habla de 6 principales. Se mantienen ambas versiones.</li>
+<li>La sección «Complemento web» no proviene de tus fuentes.</li>
+<li>El banco de 40 preguntas y el simulacro de 20 no repiten preguntas.</li></ul></section>
+</main>
+<button id="top" onclick="scrollTo({top:0})">↑</button>
+<script>
+const FC=[["Estructurales vs no estructurales","Estructurales: Core, E1, E2 (y p7 según diapositivas) forman el virión. No estructurales: NS2–NS5B actúan en procesamiento, replicación y ensamblaje. Error: pensar que NS5B forma parte del virión."],
+["Core vs E1 vs E2","Core: cápside que une el ARN. E1/E2: glucoproteínas de envoltura para entrada y escape antigénico."],
+["NS3/4A vs NS5A vs NS5B","NS3/4A: proteasa e inhibe MAVS/TRIF. NS5A: regulador de replicación/ensamblaje y de la respuesta al IFN. NS5B: polimerasa. Los tres son dianas de los DAA."],
+["ARN(+) vs cadena (−)","(+) es genoma y ARNm; (−) es plantilla intermedia. Error: decir que el virus necesita ADN."],
+["Traducción vs procesamiento","Traducción: ribosoma hace una poliproteína (vía IRES). Procesamiento: proteasas la cortan en proteínas."],
+["Replicación vs ensamblaje","Replicación: copiar ARN con NS5B en membranas del RE. Ensamblaje: Core + ARN + E1/E2 y brote hacia el RE."],
+["Aguda vs crónica","Aguda: mayoría asintomática, ≈15 % se resuelve. Crónica: ≈70 %, viremia &gt;10 años."],
+["Anti-VHC vs ARN","Anticuerpo: contacto previo o actual. ARN: infección activa (estándar de oro)."],
+["Variabilidad vs cuasiespecies","Variabilidad: mutaciones por NS5B propensa a error. Cuasiespecies: población de variantes que de ahí resulta (término de las diapositivas)."],
+["Inflamación vs fibrosis","Inflamación: infiltrado linfocitario y citocinas por la respuesta inmune. Fibrosis: colágeno depositado por células estrelladas activadas tras inflamación y reparación continuas."],
+["Fibrosis vs cirrosis","Fibrosis: depósito de colágeno por células estrelladas. Cirrosis: etapa avanzada con falla hepática potencial."],
+["Tratamiento histórico vs DAA","Histórico: IFN pegilado ± ribavirina (inespecífico, más efectos adversos). DAA: bloquean NS3/4A, NS5A, NS5B, curan ≈90 %."]];
+document.getElementById('fcs').innerHTML=FC.map(f=>`<div class="fc" onclick="this.classList.toggle('on')"><div class="q">${f[0]}</div><div class="a">${f[1]}</div></div>`).join('');
+const Q=[
+["¿Qué característica del genoma permite que el ARN del VHC funcione como ARNm?",["Es ARN de sentido positivo","Es ARN de sentido negativo","Es ADN bicatenario","Es ARN segmentado","Se integra al ADN del hepatocito"],0,"El ARN(+) tiene secuencia de mensajero y se traduce directamente vía IRES."],
+["¿Cuál es el producto inicial de la traducción del genoma del VHC?",["Una poliproteína única","Diez ARNm independientes","Solo proteínas estructurales","Una ADN polimerasa","Proteínas de la cápside únicamente"],0,"Un solo marco de lectura da una poliproteína que luego se procesa."],
+["¿Qué enzima sintetiza el ARN viral?",["NS5B, ARN polimerasa dependiente de ARN","NS3, helicasa únicamente","Core","E2","Transcriptasa inversa"],0,"NS5B replica el ARN y, al ser propensa a error, genera variantes."],
+["¿Cuál de estas son proteínas estructurales del VHC?",["Core, E1 y E2","NS3, NS4A y NS5B","NS5A y NS5B","NS2 y NS3","Solo p7"],0,"Core, E1 y E2 forman el virión; NS2–NS5B son no estructurales."],
+["Receptores y correceptores del hepatocito según Murray:",["CD81, SR-BI, claudina-1 y ocludina","CD4 y CCR5","ICAM-1","Receptor de acetilcolina","Integrinas únicamente"],0,"Los dos primeros son receptores; claudina-1 y ocludina son correceptores."],
+["¿Cómo contribuye NS3/4A a la persistencia?",["Inhibe señalización de interferón (MAVS/TRIF)","Forma la cápside","Se une a CD81","Integra el genoma","Replica el ARN"],0,"Además de procesar la poliproteína, atenúa la respuesta innata."],
+["¿Por qué la variabilidad genética favorece la persistencia?",["Genera variantes que escapan de anticuerpos y linfocitos T","Impide la entrada del virus","Elimina el ARN(−)","Aumenta la apoptosis","Evita la replicación"],0,"La polimerasa propensa a error cambia antígenos de envoltura."],
+["¿Por qué es difícil desarrollar una vacuna contra el VHC?",["Gran variabilidad antigénica","Porque es un virus ADN","No tiene antígenos","Solo infecta ratones","Porque es muy estable"],0,"Murray lo atribuye a la variabilidad."],
+["¿Cuál es el efecto de las proteínas del VHC sobre la apoptosis?",["La inhiben","La inducen siempre","No la afectan","La activan vía NS5B","Provocan lisis inmediata"],0,"Mantienen viva la célula y favorecen persistencia."],
+["En infección crónica, ¿qué ocurre con los linfocitos T CD8?",["Se agotan","Se multiplican sin límite","Se transforman en B","Eliminan el virus siempre","Desaparecen en la aguda"],0,"Su agotamiento impide resolver la infección."],
+["El daño hepático en el VHC se debe principalmente a:",["Respuesta inmune e inflamación persistente","Una toxina viral","Lisis viral masiva inmediata","Integración al ADN","Anticuerpos neutralizantes"],0,"El virus es poco citopático; la respuesta celular daña el tejido."],
+["¿Qué célula produce la fibrosis?",["Célula estrellada hepática","Hepatocito","Célula de Kupffer","Linfocito B","Neutrófilo"],0,"Activada, deposita colágeno y matriz extracelular."],
+["Evolución más frecuente tras infección aguda por VHC:",["Infección crónica (≈70 %)","Recuperación en todos","Muerte en semanas","Cirrosis rápida en la mayoría","Vacunación natural"],0,"≈15 % se resuelve, ≈70 % persiste, ≈15 % cirrosis rápida."],
+["¿Qué síntoma predomina en la hepatitis C crónica?",["Fatiga crónica","Ictericia intensa","Fiebre alta","Coluria siempre","Hemorragia masiva"],0,"Es inespecífica, por lo que puede pasar inadvertida."],
+["Un hallazgo de laboratorio de enfermedad hepática avanzada:",["Albúmina baja y INR prolongado","ALT normal","Hemoglobina alta","Leucocitosis","Hipercalcemia"],0,"Indica menor síntesis hepática; las plaquetas bajas sugieren hipertensión portal."],
+["Complicación a largo plazo de la hepatitis C crónica:",["Carcinoma hepatocelular","Enfermedad de Wilson","Hepatitis A","Cólera","Quiste hidatídico"],0,"La inflamación crónica y la regeneración favorecen el CHC."],
+["Anti-VHC positivo y ARN negativo sugiere:",["Infección resuelta","Infección activa","Periodo de ventana","Vacunación","VHB activo"],0,"El ARN detectable indica infección activa."],
+["Prueba de referencia para confirmar infección activa y vigilar tratamiento:",["ARN del VHC","ELISA anti-VHC","Hemograma","AST","Biopsia obligatoria"],0,"Murray la llama estándar de oro."],
+["Sofosbuvir inhibe:",["NS5B polimerasa","NS3/4A proteasa","NS5A","E2","Core"],0,"Es un análogo nucleótido."],
+["Paciente con ictericia y ALT elevada que usó drogas IV: ¿qué vía explica el contagio?",["Sangre por material de inyección compartido","Fecal-oral","Aerosoles","Mosquito","Contacto casual"],0,"Murray: la sangre es la vía primaria y eficiente."]];
+let i=0,sc=0,ans=[],sel=-1,done=false;
+const $=id=>document.getElementById(id);
+function startQ(){i=0;sc=0;ans=[];Q.forEach(q=>{const c=q[1][q[2]];for(let a=q[1].length-1;a>0;a--){const b=Math.floor(Math.random()*(a+1));[q[1][a],q[1][b]]=[q[1][b],q[1][a]]}q[2]=q[1].indexOf(c)});render()}
+function render(){
+if(i>=Q.length){return fin()}
+const q=Q[i];sel=-1;done=false;
+$('sbox').innerHTML=`<div class="prog"><div style="width:${i/Q.length*100}%"></div></div><p><b>Pregunta ${i+1} de ${Q.length}</b></p><p>${q[0]}</p>`+q[1].map((o,k)=>`<label class="opt" id="o${k}" onclick="pick(${k})"><b>${'ABCDE'[k]}.</b> ${o}</label>`).join('')+`<div id="fb"></div><button class="b" id="cf" disabled onclick="conf()">Confirmar</button><button class="b sec" id="nx" disabled onclick="i++;render()">Siguiente</button>`}
+function pick(k){if(done)return;sel=k;document.querySelectorAll('.opt').forEach(e=>e.classList.remove('sel'));$('o'+k).classList.add('sel');$('cf').disabled=false}
+function conf(){if(done||sel<0)return;done=true;const q=Q[i],ok=sel===q[2];if(ok)sc++;ans.push(sel);
+$('o'+q[2]).classList.add('good');if(!ok)$('o'+sel).classList.add('bad');
+$('fb').innerHTML=`<div class="box ${ok?'':'warn'}"><b>${ok?'Correcto':'Incorrecto'}.</b> ${q[3]}</div>`;$('cf').disabled=true;$('nx').disabled=false;$('nx').textContent=i===Q.length-1?'Ver resultado':'Siguiente'}
+function fin(){const m=sc>=18?'Excelente dominio.':sc>=15?'Buen dominio.':sc>=11?'Conocimientos en desarrollo; repasa los errores.':'Requiere reforzar los conceptos fundamentales.';
+$('sbox').innerHTML=`<div class="prog"><div style="width:100%"></div></div><h3>Calificación: ${sc}/20</h3><p>Correctas: ${sc} · Incorrectas: ${Q.length-sc}</p><p>${m}</p><button class="b" onclick="startQ()">Reiniciar examen</button><button class="b sec" onclick="review()">Revisar respuestas</button><div id="rv"></div>`}
+function review(){$('rv').innerHTML=Q.map((q,k)=>`<div class="box ${ans[k]===q[2]?'':'warn'}"><b>${k+1}. ${q[0]}</b><br>Tu respuesta: ${'ABCDE'[ans[k]]} · Correcta: ${'ABCDE'[q[2]]} (${q[1][q[2]]})<br>${q[3]}</div>`).join('')}
+const B=[
+["Estructura","¿Qué función cumple la proteína Core?",["Forma la nucleocápside que encapsida el ARN","Une CD81","Sintetiza ARN","Corta la poliproteína","Forma el canal iónico"],"Core encapsida el ARN y participa en el ensamblaje. La unión a receptores es de E1/E2, la síntesis de ARN de NS5B y el corte de NS3/4A."],
+["Estructura","¿Qué papel cumplen E1 y E2 al inicio de la infección?",["Interactúan con factores celulares y facilitan la entrada","Replican el ARN","Forman la cápside","Inhiben el interferón","Integran el genoma"],"Son glucoproteínas de envoltura. Replicar, formar cápside e inhibir IFN corresponden a NS5B, Core y NS3/4A."],
+["Estructura","¿Dónde ocurre la replicación del VHC?",["En el citoplasma, en membranas del retículo endoplásmico","En el núcleo","En el nucléolo","En el espacio extracelular","En el ADN mitocondrial"],"Es un virus ARN(+) citoplasmático; no usa el núcleo ni intermediario de ADN."],
+["Estructura","El IRES del extremo 5′ sirve para:",["Iniciar la traducción sin cap ni proteína VPg","Replicar el ARN","Ensamblar viriones","Unirse a CD81","Inactivar NS3"],"Permite al ribosoma unirse al ARN viral; el VHC no tiene VPg a diferencia del VHA."],
+["Estructura","¿Qué molécula sirve de plantilla para nuevos genomas?",["La cadena de ARN de sentido negativo","El ADN proviral","El ARNm celular","El ARN ribosómico","La proteína Core"],"La cadena (−) intermediaria se copia para producir ARN(+). No hay ADN en el ciclo."],
+["Estructura","¿Qué actividad enzimática se atribuye a NS3 en las fuentes?",["Serina proteasa (con cofactor NS4A)","ARN polimerasa","Transcriptasa inversa","Integrasa","Neuraminidasa"],"La polimerasa es NS5B. Las otras enzimas no pertenecen al VHC."],
+["Estructura","¿Qué papel tiene el microARN miR-122?",["Facilita la traducción y replicación; explica el tropismo hepático","Bloquea la entrada","Degrada el ARN viral","Activa el interferón","Forma la envoltura"],"Se une al extremo 5′ del genoma; es específico del hígado (Murray)."],
+["Estructura","¿Dónde se ensambla y cómo adquiere su envoltura el virión?",["Brota hacia el retículo endoplásmico","En la membrana plasmática","En el núcleo","En el lisosoma","En el aparato de Golgi únicamente"],"En los flavivirus la envoltura se adquiere en el RE, por eso el virus puede quedar asociado a la célula."],
+["Virulencia","¿Por qué se forman cuasiespecies?",["La polimerasa NS5B comete muchos errores","Porque el genoma es de ADN","Por recombinación con VHB","Por integración","Por la vacuna"],"Las mutaciones constantes generan poblaciones de variantes."],
+["Virulencia","¿Qué consecuencia inmunológica tiene la variación de las glucoproteínas?",["Escape de anticuerpos y linfocitos T","Neutralización completa","Mayor apoptosis","Inmunidad esterilizante","Menor replicación"],"Las variantes no son reconocidas, y los anticuerpos protegen solo parcialmente."],
+["Virulencia","¿Cómo ayuda NS5A a la persistencia?",["Actúa sobre el interferón y otras defensas","Forma la cápside","Une SR-BI","Aumenta la apoptosis","Es transcriptasa inversa"],"NS5A modula replicación, ensamblaje y respuesta celular."],
+["Virulencia","La inhibición de la apoptosis por proteínas del VHC:",["Mantiene viva la célula productora de virus","Produce lisis rápida","Elimina el virus","Activa NK","Impide la fibrosis"],"Evitar la muerte celular favorece la persistencia."],
+["Virulencia","¿Qué ventaja da la asociación del virus con lipoproteínas?",["Facilita la entrada y puede dificultar la neutralización","Reduce la carga viral","Aumenta la fagocitosis","Bloquea CD81","Produce toxina"],"Murray: usa el receptor de lipoproteínas; las diapositivas añaden la dificultad de neutralización."],
+["Virulencia","En infección crónica, los linfocitos T CD8:",["Se agotan y no resuelven la infección","Se multiplican","Se vuelven B","Eliminan el virus","No participan"],"Igual que en VHB (Murray)."],
+["Virulencia","¿Cuál NO es mecanismo de virulencia del VHC?",["Una exotoxina preformada","Variación antigénica","Inhibición de interferón","Inhibición de apoptosis","Asociación con lipoproteínas"],"Los virus no tienen toxinas bacterianas; su virulencia depende de proteínas y estrategias replicativas."],
+["Virulencia","¿Qué efecto tiene que el virión permanezca asociado a la célula?",["Favorece la persistencia de la infección","Aumenta la lisis","Reduce la replicación","Genera vacuna","Evita las mutaciones"],"Murray: la capacidad de permanecer asociado a la célula e impedir su muerte promueve la infección persistente."],
+["Patogenia","¿Qué combinación explica la infección crónica?",["Variación antigénica, inhibición de IFN y agotamiento de T","Alta inmunidad humoral","Replicación nuclear","Integración","Eliminación de NK"],"Son mecanismos de evasión respaldados; la inmunidad humoral protege poco."],
+["Patogenia","¿Qué célula produce la fibrosis en la hepatitis C?",["La célula estrellada activada","Hepatocito","Linfocito B","Neutrófilo","Eritrocito"],"La inflamación activa estas células, que depositan colágeno y matriz."],
+["Patogenia","¿Por qué el daño no se atribuye a efecto citopático directo?",["Porque la lesión depende en gran parte de la respuesta celular inmune","Porque el virus es DNA","Porque no replica","Por las toxinas","Por lisis masiva"],"El virus inhibe la muerte celular; los linfocitos T necesarios para resolver también lesionan."],
+["Patogenia","Citocinas de la patogenia según las diapositivas:",["TNF-α, IL-6 e IFN-γ","IL-4 y IL-5","IL-2 solamente","TGF-β solamente","Ninguna"],"Los linfocitos T liberan citocinas que lesionan hepatocitos."],
+["Patogenia","¿Cuántas partículas puede producir al día una persona crónica?",["Hasta 10¹²","Unas decenas","Solo 10³","Ninguna","10⁶ al año"],"Dato de Murray; alimenta la variabilidad."],
+["Patogenia","¿Qué se sugiere como predisponente al carcinoma hepatocelular?",["Inflamación, reparación continua y proliferación celular","Una oncoproteína de integración","Una toxina","El tabaco","Infección aguda"],"Murray sugiere que la inflamación, la reparación continua y el estímulo de crecimiento celular predisponen al CHC; la integración al genoma no forma parte del ciclo del VHC (complemento)."],
+["Patogenia","La respuesta celular durante la infección:",["Es necesaria para resolver pero daña el tejido","Solo daña","No existe","Previene toda fibrosis","Es innecesaria"],"Es una espada de doble filo."],
+["Patogenia","¿Qué protección ofrece el anticuerpo contra el VHC?",["Limitada","Esterilizante","Total","Permanente","Dañina siempre"],"La variabilidad antigénica limita su eficacia."],
+["Clínica","¿Por qué la mayoría de las infecciones agudas pasan inadvertidas?",["La inflamación es menos intensa y los síntomas leves o ausentes","Porque no hay viremia","Por inmunidad previa","Por la vacuna","Porque no afecta al hígado"],"Murray: en más del 70 % la enfermedad inicial es asintomática."],
+["Clínica","Síntoma predominante de la infección crónica:",["Fatiga crónica","Ictericia masiva","Hemoptisis","Diarrea","Convulsiones"],"Es inespecífica; retrasa el diagnóstico."],
+["Clínica","¿Qué proporción de crónicos evoluciona a cirrosis, según Murray?",["≈20 % tras 20 años","100 %","0 %","5 % en 1 año","70 % en 6 meses"],"Cirrosis en ≈20 % de crónicos y falla hepática en ≈20 % de cirróticos."],
+["Clínica","¿Qué indica albúmina baja?",["Menor capacidad de síntesis hepática","Hemólisis","Infección aguda leve","Colestasis aislada","Anemia"],"Aparece en enfermedad hepática avanzada (diap.)."],
+["Clínica","¿Qué indica un INR/TP prolongado?",["Menor síntesis de factores de coagulación","Exceso de plaquetas","Hemólisis","Hiperbilirrubinemia aislada","Deficiencia de vit. C"],"El hígado dañado sintetiza menos factores."],
+["Clínica","Plaquetopenia en la hepatitis C crónica sugiere:",["Hipertensión portal y cirrosis","Infección aguda","Hepatitis A","Deshidratación","Intoxicación"],"Según las diapositivas."],
+["Clínica","¿Qué factor agrava el daño hepático por VHC?",["Alcohol, ciertos fármacos u otros virus hepatotropos","Ejercicio","Dieta rica en fibra","Vacunación","Hidratación"],"Murray los menciona como exacerbantes."],
+["Clínica","¿Cuál es el riesgo de CHC según Murray?",["Hasta 5 % de crónicos tras 30 años","50 % en un año","0 %","100 %","Solo en agudos"],"Es complicación tardía."],
+["Epidemiología","¿Cuál es la vía principal de transmisión?",["Sangre infectada","Fecal-oral","Aerosoles","Vectores","Agua"],"VHA y VHE son fecal-orales; el VHC es sanguíneo."],
+["Epidemiología","La transmisión sexual del VHC es:",["Menos eficiente que la sanguínea","Más eficiente que la sanguínea","Inexistente","Fecal-oral","Vectorial"],"Murray: transmisión eficiente en sangre y menos en sexo."],
+["Epidemiología","¿Qué porcentaje de personas con VIH usuarias de drogas IV tienen VHC?",[">90 %","<5 %","10 %","30 %","0 %"],"Murray, epidemiología."],
+["Epidemiología","¿Qué medida casi eliminó la transmisión por transfusión?",["Tamizaje de sangre y donantes","Vacuna","Antibióticos","Radiación","Fiebre"],"Murray: control efectivo del banco de sangre."],
+["Dx/Tratamiento","¿Cuándo ocurre la seroconversión?",["7 a 31 semanas","Al día siguiente","A los 5 años","Nunca","24 horas"],"Por eso el ELISA puede ser negativo al inicio."],
+["Dx/Tratamiento","¿Por qué se prefiere la detección del ARN para confirmar infección?",["Detecta infección activa incluso en seronegativos","Mide inmunidad","Detecta vacunación","Solo sirve en donantes","Es menos sensible"],"Es el estándar de oro (Murray)."],
+["Dx/Tratamiento","¿Cómo actúa la ribavirina según Murray?",["Promueve hipermutación e inhibe síntesis de nucleósidos","Inhibe la proteasa","Bloquea CD81","Es una vacuna","Inhibe la integrasa"],"Es un fármaco histórico, usado con IFN."],
+["Dx/Tratamiento","Elbasvir-grazoprevir actúa sobre:",["NS5A y NS3/4A","Solo NS5B","E2","Core","p7"],"Tabla 55.3 de Murray."]];
+let bsel=[];
+function renderB(){B.forEach(q=>{if(!q.sh){const c=q[2][0];const a=q[2].slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}q.o=a;q.c=a.indexOf(c);q.sh=1}});
+$('bank').innerHTML=B.map((q,n)=>`<div class="box" id="bq${n}"><b>${n+1}. [${q[0]}]</b> ${q[1]}`+q.o.map((o,k)=>`<label class="opt" id="b${n}_${k}" onclick="bpick(${n},${k})"><b>${'ABCDE'[k]}.</b> ${o}</label>`).join('')+`<div id="bf${n}"></div></div>`).join('');bsel=[];$('bsc').textContent=''}
+function bpick(n,k){if(bsel[n]!==undefined)return;bsel[n]=k;const q=B[n];$('b'+n+'_'+q.c).classList.add('good');if(k!==q.c)$('b'+n+'_'+k).classList.add('bad');$('bf'+n).innerHTML=`<p><b>${k===q.c?'Correcto':'Incorrecto'}.</b> ${q[3]}</p>`;const d=bsel.filter(x=>x!==undefined).length,ok=bsel.filter((x,i)=>x!==undefined&&x===B[i].c).length;$('bsc').textContent=` ${ok}/${d} correctas de ${B.length}`}
+function resetB(){B.forEach(q=>q.sh=0);renderB()}
+renderB();
+addEventListener('scroll',()=>{const h=document.documentElement;$('bar').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'});
+document.querySelectorAll('nav a').forEach(a=>a.onclick=()=>document.querySelector('nav').classList.remove('open'));
+</script></body></html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Candida albicans — Guía de repaso</title>
+<style>
+:root{--bg:#f7f8fb;--tx:#1d2433;--mu:#5b6578;--c:#fff;--bd:#dde2ec}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,Segoe UI,sans-serif;background:var(--bg);color:var(--tx)}
+#pb{position:fixed;top:0;left:0;height:4px;background:#d9480f;width:0;z-index:9}
+nav{position:fixed;top:0;left:0;bottom:0;width:230px;background:#1d2433;color:#fff;padding:20px 12px;overflow:auto}
+nav b{display:block;margin:0 8px 12px}nav a{display:block;color:#cfd6e6;text-decoration:none;padding:6px 10px;border-radius:6px;font-size:14px}nav a:hover{background:#2e3950;color:#fff}
+main{margin-left:230px;padding:28px;max-width:1000px}
+section{background:var(--c);border:1px solid var(--bd);border-left:6px solid var(--k,#999);border-radius:10px;padding:18px 22px;margin:0 0 22px}
+h1{margin:0 0 4px}h2{margin:0 0 10px;color:var(--k)}h3{margin:16px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}th,td{border:1px solid var(--bd);padding:6px 9px;text-align:left;vertical-align:top}th{background:#eef1f7}
+details{border:1px solid var(--bd);border-radius:8px;margin:8px 0;padding:6px 12px;background:#fbfcfe}summary{cursor:pointer;font-weight:600}
+.src{font-size:12px;color:var(--mu)}.n{background:#fff4e6;border-left:4px solid #f08c00;padding:6px 10px;margin:8px 0;font-size:14px}
+button{cursor:pointer;border:0;border-radius:8px;padding:8px 14px;background:#1d2433;color:#fff;font-size:14px;margin:3px}button.o{background:#e9ecf3;color:#1d2433}
+.fc{display:inline-block;width:230px;min-height:110px;margin:5px;padding:12px;border-radius:10px;background:#e7f5ff;border:1px solid #a5d8ff;cursor:pointer;vertical-align:top;font-size:14px}
+.op{display:block;width:100%;text-align:left;background:#fff;color:var(--tx);border:1px solid var(--bd)}.op.s{border:2px solid #d9480f;background:#fff4e6}
+.ok{color:#2b8a3e}.ko{color:#c92a2a}
+#top{position:fixed;right:16px;bottom:16px;border-radius:50%;width:42px;height:42px;padding:0}
+@media(max-width:800px){nav{position:static;width:auto}main{margin:0;padding:12px}}
+@media print{nav,#pb,#top,.noprint{display:none}main{margin:0}details{open:true}section{break-inside:avoid}}
+</style></head><body>
+<div id="pb"></div>
+<nav><b>Candida albicans</b><a href="#s1">I–II Generalidades y epidemiología</a><a href="#s3">III Estructura y morfología</a><a href="#s4">IV Patogenia</a><a href="#s5">V Factores de virulencia</a><a href="#s6">VI Transmisión</a><a href="#s7">VII Clínica</a><a href="#s8">VIII Tratamiento</a><a href="#s9">¿Cómo se relaciona todo?</a><a href="#s10">Confusiones frecuentes</a><a href="#s13">Comparativas</a><a href="#s14">Banco (40)</a><a href="#s15">Ilustraciones</a><a href="#s16">Complemento web</a><a href="#s11">Flashcards</a><a href="#s12">Simulacro (20)</a></nav>
+<main>
+<h1>Candida albicans</h1>
+<p class="src">Fuentes: Murray, Microbiología Médica (cap. 57, 58, 61, 65) · «Murray» = libro; «Diap.» = diapositivas 54–57 de tus compañeros. Lo marcado «Complemento» NO proviene de las fuentes.</p>
+<div class="noprint"><button onclick="tg(true)">Expandir todo</button><button class="o" onclick="tg(false)">Contraer todo</button><button class="o" onclick="print()">Imprimir / PDF</button></div>
+
+<section id="s1" style="--k:#1971c2"><h2>I–II. Generalidades y epidemiología</h2>
+<p><b>Clasificación (Diap. 54):</b> Reino Fungi, clase Saccharomycetes, género <i>Candida</i>. Murray: levaduras ascomicetas que proliferan por gemación; el género tiene ~200 especies anamórficas. Los hongos son eucariotas con pared de quitina y glucano y membrana con ergosterol en lugar de colesterol.</p>
+<p><b>Oportunista:</b> Murray la describe como comensal que causa infección solo si hay disrupción de barreras mucosas/cutáneas o defectos inmunitarios. <b>Colonización</b> = presencia sin daño; <b>sobrecrecimiento</b> = aumento numérico en su hábitat; <b>infección</b> = invasión tisular con respuesta del hospedador.</p>
+<details open><summary>Epidemiología (Murray cap. 65)</summary><ul>
+<li>Cosmopolita; coloniza humanos y animales de sangre caliente; también aire, agua y suelo. Sitio principal: tubo digestivo de boca a recto; también vagina, uretra, piel y debajo de las uñas.</li>
+<li>25–50 % de personas sanas la portan en boca (<i>C. albicans</i> 70–80 % de aislados). Más portación en hospitalizados, VIH, prótesis dentales, diabetes, quimioterapia, antibióticos y niños.</li>
+<li><i>C. albicans</i>: 90–100 % de aislados mucosos y 40–70 % de las candidemias. Candida es la 1.ª causa de infección del torrente sanguíneo asociada a catéter central (27,8 % en UCI adultos, 2020).</li>
+<li>Riesgo hospitalario: ~2× por cada clase de antibiótico, 7× con catéter venoso central, 10× si hay colonización en otros sitios, 18× tras hemodiálisis aguda.</li>
+<li>Candidemia: ~49 % mueren por la infección; riesgo de muerte hospitalaria 2× frente a bacteriemias no candidiásicas.</li></ul></details>
+<details><summary>Factores predisponentes y por qué (el porqué es Complemento fisiopatológico)</summary><table>
+<tr><th>Factor</th><th>Mecanismo</th></tr>
+<tr><td>Antibióticos de amplio espectro</td><td>Eliminan bacterias que compiten por nicho/nutrientes → sobrecrecimiento.</td></tr>
+<tr><td>Diabetes</td><td>Hiperglucemia favorece crecimiento y adhesión; función de neutrófilos alterada.</td></tr>
+<tr><td>Neutropenia / quimioterapia</td><td>Falta la fagocitosis, defensa clave contra hifas y levaduras; además daña la mucosa.</td></tr>
+<tr><td>VIH / déficit de linfocitos T</td><td>Falla la inmunidad mucosa; candidiasis orofaríngea y esofágica. Murray: la mucocutánea crónica = defecto T.</td></tr>
+<tr><td>Catéteres</td><td>Superficie para adhesión y biopelícula; acceso directo a sangre.</td></tr>
+<tr><td>Cirugía GI / perforación</td><td>Rompe la mucosa y permite translocación de levaduras sobrecrecidas.</td></tr>
+<tr><td>Humedad y oclusión</td><td>Maceración de la piel (ingle, axilas, pliegues); piel y uñas.</td></tr></table></details></section>
+
+<section id="s3" style="--k:#2f9e44"><h2>III. Estructura y morfología</h2>
+<p><b>Generales (Murray/Diap. 54):</b> levadura eucariota, células ovaladas de 3–5 µm, gemación (blastoconidios), ADN en cromosomas, núcleo y orgánulos. Pared: glucanos, mananos y quitina. Membrana: ergosterol. Cultivo en agar Sabouraud: colonias blancas o crema, lisas, cremosas y abovedadas.</p>
+<svg viewBox="0 0 560 250" width="100%" role="img" aria-label="Esquema de la célula de Candida"><rect width="560" height="250" fill="#f8f9fa"/>
+<ellipse cx="130" cy="125" rx="95" ry="80" fill="#ffe8cc" stroke="#e8590c" stroke-width="10"/><ellipse cx="130" cy="125" rx="86" ry="71" fill="#fff9db" stroke="#7048e8" stroke-width="4"/><circle cx="110" cy="115" r="26" fill="#d0bfff" stroke="#5f3dc4"/><circle cx="110" cy="115" r="7" fill="#5f3dc4"/><circle cx="165" cy="150" r="9" fill="#ffa8a8"/><circle cx="85" cy="160" r="7" fill="#99e9f2"/><circle cx="235" cy="70" r="26" fill="#fff9db" stroke="#e8590c" stroke-width="5"/>
+<g font-size="13" fill="#1d2433"><text x="250" y="50">Yema (blastoconidio)</text><text x="250" y="105">Pared: β-glucanos + quitina (capa interna), manoproteínas (externa)</text><text x="250" y="130">Membrana plasmática: ergosterol</text><text x="250" y="155">Núcleo (ADN en cromosomas)</text><text x="250" y="180">Mitocondria / otros orgánulos</text></g>
+<text x="10" y="240" font-size="11" fill="#5b6578">Esquema original, no a escala. Leyenda de pared/membrana según Murray cap. 57 y Diap. 54.</text></svg>
+<table><tr><th>Forma</th><th>Cómo se forma / reconocerla</th><th>Importancia</th></tr>
+<tr><td>Blastoconidio / levadura gemante</td><td>Célula ovalada que brota de la célula madre por gemación.</td><td>Forma de colonización; hidrofílica (Murray).</td></tr>
+<tr><td>Pseudohifa</td><td>Yemas alargadas que no se separan, con constricciones.</td><td>Visible en GMS/Gram; compatible con candidiasis.</td></tr>
+<tr><td>Hifa verdadera</td><td>Filamento tubular con paredes paralelas (<i>Complemento</i>: sin constricciones).</td><td>Invasión tisular.</td></tr>
+<tr><td>Tubo germinal</td><td>Prolongación filiforme de una levadura.</td><td>Prueba presuntiva de <i>C. albicans</i> (también <i>C. dubliniensis</i>); hidrofóbico.</td></tr>
+<tr><td>Clamidospora</td><td>Estructura terminal de pared gruesa; en agar harina de maíz.</td><td>Identificación; Diap. 54 y Murray Fig. 65.2.</td></tr></table>
+<div class="n"><b>Diferencia entre fuentes:</b> las diapositivas escriben «clamidosporas»; Murray usa «chlamydospores/chlamydoconidia». Es el mismo concepto. <i>C. glabrata</i> no forma pseudohifas ni tubos germinales (Murray).</div>
+<p><b>Transición levadura → pseudohifa → hifa:</b> Murray indica que está regulada por pH y temperatura y es una forma de responder al microambiente. Los estímulos exactos <b>no están especificados en Murray ni en las diapositivas</b>. <b>Complemento web:</b> la hifa se induce con 37 °C (más suero, que es el inductor clásico), pH neutro o alcalino, CO₂ elevado (~5 %), carencia de nutrientes, N-acetilglucosamina y quorum sensing; a temperaturas y pH intermedios predominan pseudohifas (revisiones en <i>J Fungi</i> 2019, <i>Pathogens</i> 2021 y Berman 2006).</p></section>
+
+<section id="s4" style="--k:#e8590c"><h2>IV. Patogenia</h2>
+<svg viewBox="0 0 700 90" width="100%"><g font-size="12" text-anchor="middle"><g fill="#ffe8cc" stroke="#e8590c"><rect x="5" y="20" width="120" height="50" rx="8"/><rect x="145" y="20" width="120" height="50" rx="8"/><rect x="285" y="20" width="120" height="50" rx="8"/><rect x="425" y="20" width="120" height="50" rx="8"/><rect x="565" y="20" width="130" height="50" rx="8"/></g><g fill="#1d2433"><text x="65" y="40">Colonización</text><text x="65" y="56">oral/GI/vaginal</text><text x="205" y="40">Sobrecrecimiento</text><text x="205" y="56">+ adhesión</text><text x="345" y="40">Invasión local</text><text x="345" y="56">hifas, enzimas</text><text x="485" y="40">Daño epitelial</text><text x="485" y="56">inflamación</text><text x="630" y="40">Candidemia →</text><text x="630" y="56">órganos profundos</text></g></g><text x="350" y="86" font-size="11" text-anchor="middle" fill="#5b6578">Flujo basado en Diap. 55 y Murray cap. 58 y 65</text></svg>
+<ol><li><b>Colonización:</b> comensal en mucosas.</li><li><b>Sobrecrecimiento:</b> tras antibióticos o caída de defensas; en la sangre requiere sobrecrecimiento previo + ruptura de la mucosa GI (Murray).</li><li><b>Adhesión e invasión:</b> ligando-receptor y fuerzas inespecíficas; hifas, tigmotropismo, proteinasas, fosfolipasas.</li><li><b>Daño tisular:</b> destrucción epitelial e inflamación.</li><li><b>Diseminación:</b> translocación GI o catéter contaminado → candidemia → hígado, bazo, riñones, corazón, cerebro (Murray) y ojos.</li></ol>
+<p>Mecanismos de evasión de la inmunidad: las glucoproteínas suprimen la respuesta inmunitaria «por mecanismos poco comprendidos» (Murray).</p></section>
+
+<section id="s5" style="--k:#c2255c"><h2>V. Factores de virulencia (prioridad del docente)</h2>
+<p class="src">Cada ficha: naturaleza · mecanismo · efecto · clínica · pregunta de examen.</p>
+<div id="vf"></div>
+<details open><summary>Tabla resumen</summary><table id="vt"><tr><th>Factor</th><th>Función</th><th>Efecto patológico</th></tr></table></details></section>
+
+<section id="s6" style="--k:#0c8599"><h2>VI. Transmisión y adquisición</h2>
+<table><tr><th>Vía</th><th>Explicación</th></tr>
+<tr><td>Endógena (la mayoría)</td><td>El propio comensal aprovecha la «oportunidad» cuando baja la barrera anti-Candida (Murray).</td></tr>
+<tr><td>Translocación GI</td><td>Sobrecrecimiento + ruptura de mucosa → sangre.</td></tr>
+<tr><td>Exógena</td><td>Soluciones de irrigación o nutrición parenteral contaminadas, transductores, válvulas cardíacas, córneas.</td></tr>
+<tr><td>Nosocomial / manos</td><td>Manos del personal como reservorio (especialmente <i>C. parapsilosis</i>) y entre pacientes en UCI; también dispositivos (Diap. 56).</td></tr>
+<tr><td>Catéter</td><td>Contaminación del conector o luz → biopelícula → sangre; retirar el catéter elimina el nido infeccioso.</td></tr></table>
+<p><b>No requiere contagio interpersonal:</b> colonización ≠ transmisión ≠ enfermedad.</p></section>
+
+<section id="s7" style="--k:#e67700"><h2>VII. Manifestaciones clínicas</h2>
+<table><tr><th>Forma</th><th>Aspecto y síntomas</th><th>Fisiopatología y factores</th></tr>
+<tr><td>Oral (muguet)</td><td>Placas blancas «tipo requesón»; <b>pseudomembranosa</b>: al raspar deja superficie cruenta sangrante; <b>eritematosa</b>: zonas rojas planas, a veces dolorosas; <b>leucoplasia candidiásica</b>: engrosamiento blanco no removible; <b>queilitis angular</b>: fisuras dolorosas en comisuras.</td><td>Hifas penetran el epitelio; al desprender la placa queda mucosa inflamada. Extremos de edad, prótesis, diabetes, antibióticos, esteroides, VIH.</td></tr>
+<tr><td>Esofágica</td><td>Odinofagia, disfagia, placas blanquecinas.</td><td>Corticoides sistémicos, SIDA, cáncer, trasplante.</td></tr>
+<tr><td>Vulvovaginal</td><td>Inflamación mucosa y sobrecrecimiento local (Diap. 56). El flujo y el prurito no están detallados en las fuentes.</td><td>Anticonceptivos orales, embarazo, diabetes, corticoides, VIH, antibióticos.</td></tr>
+<tr><td>Cutánea</td><td>Exantema pruriginoso eritematoso con lesiones vesiculopustulosas en ingle, axilas, espacios interdigitales, pliegues mamarios.</td><td>Humedad y oclusión; maceración.</td></tr>
+<tr><td>Uñas / paroniquia</td><td>Onicomicosis y paroniquia en flora mixta (<i>C. albicans</i>, <i>C. parapsilosis</i>, <i>C. guilliermondii</i>).</td><td>Manos en agua; enfermedad vascular periférica.</td></tr>
+<tr><td>Invasora</td><td>Candidemia; endocarditis (como bacteriana, vegetaciones grandes y friables, más embolias); endoftalmitis/coriorretinitis; absceso renal; hepatoesplénica crónica (fiebre, fosfatasa alcalina elevada, lesiones múltiples); SNC; óseo; lesiones cutáneas por diseminación (biopsiables).</td><td>Translocación o catéter; mortalidad atribuible ~50 %. Fondo de ojo en todo paciente con riesgo de candidemia.</td></tr></table></section>
+
+<section id="s8" style="--k:#5f3dc4"><h2>VIII. Tratamiento (educativo, sin dosis)</h2>
+<table><tr><th>Antifúngico</th><th>Familia</th><th>Mecanismo</th><th>Aplicación (fuentes)</th></tr>
+<tr><td>Clotrimazol, miconazol</td><td>Azoles</td><td>Inhiben lanosterol 14-α-desmetilasa → menos ergosterol</td><td>Cutánea y vulvovaginal, tópicos (Diap. 57)</td></tr>
+<tr><td>Fluconazol, itraconazol</td><td>Azoles</td><td>Igual; fungistáticos frente a levaduras</td><td>Vía oral sistémica; fluconazol IV en candidemia no neutropénica</td></tr>
+<tr><td>Caspofungina, micafungina, anidulafungina</td><td>Equinocandinas</td><td>Inhiben β-1,3-glucano sintasa → pared defectuosa; fungicidas frente a Candida</td><td>Candidemia seleccionada; <i>C. krusei</i> / <i>C. glabrata</i> resistente a fluconazol; <i>C. auris</i></td></tr>
+<tr><td>Nistatina</td><td>Polienos</td><td>Se une al ergosterol</td><td>Candidiasis mucosa local</td></tr>
+<tr><td>Anfotericina B</td><td>Polienos</td><td>Se une al ergosterol: canales iónicos y fuga; también daño oxidativo. Toxicidad por unión al colesterol</td><td>Invasora con resistencia a azoles</td></tr></table>
+<p>La elección depende de localización, gravedad, especie, sensibilidad y estado clínico. Siempre retirar catéteres y drenar abscesos (Murray). Esto es material de estudio, no una prescripción.</p></section>
+
+<section id="s9" style="--k:#099268"><h2>¿Cómo se relaciona todo?</h2>
+<p><b>Pared (glucano/manano/quitina) + membrana (ergosterol)</b> → <b>adhesinas y manoproteínas</b> permiten adhesión → <b>hifas + enzimas</b> invaden → <b>biopelícula</b> protege en catéteres → <b>daño epitelial e inflamación</b> producen placas, eritema y prurito → <b>translocación/catéter</b> causa candidemia → <b>tratamiento</b> ataca justo la pared (equinocandinas) y la membrana (azoles, polienos).</p></section>
+
+<section id="s10" style="--k:#c92a2a"><h2>Lo que no debo confundir</h2><ul>
+<li>Tubo germinal (prueba presuntiva de <i>C. albicans</i>) ≠ hifa verdadera ≠ pseudohifa.</li>
+<li>Blastoconidios hidrofílicos; tubos germinales hidrofóbicos.</li>
+<li>Clamidospora = terminal y de pared gruesa; no es forma de transmisión.</li>
+<li>Azoles inhiben <i>síntesis</i> de ergosterol; polienos se <i>unen</i> al ergosterol; equinocandinas actúan en la <i>pared</i>.</li>
+<li><i>C. glabrata</i> no forma hifas ni tubos germinales; es la especie emergente con resistencia a azoles.</li>
+<li>Leucoplasia candidiásica no se desprende; la pseudomembranosa sí y sangra.</li>
+<li>CHROMagar: <i>C. albicans</i> verde, <i>C. tropicalis</i> azul.</li></ul></section>
+
+<section id="s15" style="--k:#0b7285"><h2>Ilustraciones originales</h2>
+<svg viewBox="0 0 700 170" width="100%" role="img" aria-label="Morfologías de Candida"><rect width="700" height="170" fill="#f8f9fa"/>
+<g stroke="#e8590c" fill="#fff4e6" stroke-width="2"><ellipse cx="50" cy="60" rx="22" ry="17"/><ellipse cx="82" cy="45" rx="11" ry="9"/>
+<ellipse cx="170" cy="60" rx="20" ry="15"/><ellipse cx="205" cy="55" rx="18" ry="12"/><ellipse cx="238" cy="50" rx="16" ry="11"/>
+<ellipse cx="330" cy="62" rx="16" ry="12"/></g>
+<g stroke="#2b8a3e" stroke-width="9" fill="none" stroke-linecap="round"><path d="M345 58 L420 40"/><path d="M470 40 L580 40"/></g>
+<g stroke="#e8590c" fill="#fff4e6" stroke-width="2"><ellipse cx="450" cy="40" rx="18" ry="14"/><circle cx="640" cy="60" r="20"/></g><circle cx="640" cy="60" r="14" fill="none" stroke="#e8590c" stroke-width="4"/>
+<g font-size="12" fill="#1d2433" text-anchor="middle"><text x="65" y="105">Levadura + yema</text><text x="65" y="120">(blastoconidio)</text><text x="205" y="105">Pseudohifa</text><text x="205" y="120">(constricciones)</text><text x="380" y="105">Tubo germinal</text><text x="380" y="120">→ hifa verdadera</text><text x="520" y="105">Hifa (paredes</text><text x="520" y="120">paralelas)</text><text x="640" y="105">Clamidospora</text><text x="640" y="120">(terminal, pared gruesa)</text></g>
+<text x="8" y="160" font-size="11" fill="#5b6578">Esquema original, no a escala. Formas según Murray cap. 57 y 65 y Diap. 54.</text></svg>
+<svg viewBox="0 0 700 220" width="100%" role="img" aria-label="Formación de biopelícula"><rect width="700" height="220" fill="#f8f9fa"/><rect x="20" y="170" width="660" height="22" fill="#868e96"/><text x="30" y="186" font-size="12" fill="#fff">Superficie: catéter / dispositivo / mucosa</text>
+<g fill="#fff4e6" stroke="#e8590c" stroke-width="2"><ellipse cx="80" cy="158" rx="12" ry="9"/><ellipse cx="270" cy="150" rx="12" ry="9"/><ellipse cx="300" cy="150" rx="12" ry="9"/><ellipse cx="330" cy="150" rx="12" ry="9"/><ellipse cx="480" cy="145" rx="12" ry="9"/><ellipse cx="520" cy="145" rx="12" ry="9"/><ellipse cx="560" cy="145" rx="12" ry="9"/></g>
+<rect x="450" y="95" width="150" height="42" rx="18" fill="#d0ebff" opacity=".7" stroke="#1971c2"/><g stroke="#2b8a3e" stroke-width="5"><path d="M490 140 L470 105"/><path d="M520 140 L530 100"/><path d="M555 140 L585 108"/></g>
+<g font-size="12" fill="#1d2433" text-anchor="middle"><text x="80" y="130">1. Adhesión inicial</text><text x="300" y="120">2. Microcolonia</text><text x="300" y="134">(adhesinas)</text><text x="525" y="75">3. Maduración: hifas + matriz</text><text x="525" y="90">extracelular (barrera, bombas de eflujo)</text></g>
+<path d="M130 158 L240 150" stroke="#5b6578" marker-end="url(#a)"/><path d="M370 148 L440 140" stroke="#5b6578"/><text x="8" y="212" font-size="11" fill="#5b6578">Esquema original; genes sobreexpresados en biopelícula según Murray cap. 58. Dispersión no detallada en las fuentes.</text></svg>
+<svg viewBox="0 0 700 150" width="100%" role="img" aria-label="Lesiones clínicas"><rect width="700" height="150" fill="#f8f9fa"/>
+<ellipse cx="90" cy="65" rx="60" ry="35" fill="#ffc9c9"/><g fill="#fff"><ellipse cx="60" cy="60" rx="14" ry="8"/><ellipse cx="95" cy="52" rx="18" ry="9"/><ellipse cx="115" cy="75" rx="12" ry="7"/></g>
+<rect x="240" y="30" width="140" height="70" rx="10" fill="#ffd8a8"/><path d="M240 65 H380" stroke="#c92a2a" stroke-width="12" opacity=".6"/><g fill="#c92a2a"><circle cx="270" cy="70" r="3"/><circle cx="300" cy="62" r="3"/><circle cx="330" cy="72" r="3"/></g>
+<rect x="470" y="25" width="30" height="95" rx="12" fill="#ffc9c9"/><g fill="#fff"><rect x="474" y="42" width="22" height="10"/><rect x="474" y="68" width="22" height="10"/></g><rect x="540" y="25" width="30" height="95" rx="12" fill="#ffc9c9"/><circle cx="555" cy="90" r="8" fill="#e03131"/>
+<g font-size="11" fill="#1d2433" text-anchor="middle"><text x="90" y="125">Oral: placas blancas removibles</text><text x="310" y="125">Pliegue: eritema, pústulas satélite</text><text x="485" y="140">Esófago: placas</text><text x="555" y="140">Úlcera/odinofagia</text></g></svg></section>
+<section id="s16" style="--k:#495057"><h2>Complemento web (no proviene de Murray ni de las diapositivas)</h2>
+<table><tr><th>Tema</th><th>Dato</th></tr>
+<tr><td>Inductores de hifa</td><td>37 °C, suero, pH neutro/alcalino, CO₂ ~5 %, carencia de nutrientes, N-acetilglucosamina, quorum sensing. En condiciones intermedias hay pseudohifas.</td></tr>
+<tr><td>Diferencia pseudohifa / hifa</td><td>La pseudohifa tiene constricciones en los sitios de división; la hifa verdadera no (coincide con la tabla de morfología de esta guía).</td></tr>
+<tr><td>Adhesinas</td><td>Familia ALS (Als1–7 y Als9) y Hwp1; Als3 destaca para la adhesión y actúa como invasina junto con Ssa1 (endocitosis inducida).</td></tr>
+<tr><td>Enzimas de la hifa</td><td>Sap4, Sap5 y Sap6 se expresan con la hifa; también lipasas y fosfolipasas.</td></tr>
+<tr><td>Candidalisina</td><td>Toxina peptídica de la hifa (gen ECE1) que permeabiliza membranas.</td></tr>
+<tr><td>Biopelícula</td><td>Adhesión de levaduras → iniciación (capa basal) → maduración (hifas y matriz) → dispersión de levaduras. Madura en ~24 h in vitro. La matriz tiene α-mananos, β-1,6 y β-1,3 glucano.</td></tr>
+<tr><td>Resistencia en biopelícula</td><td>Densidad celular, bombas de eflujo, menor ergosterol y más β-1,3 glucano en pared y matriz.</td></tr></table>
+<p class="src">Fuentes web consultadas: Kornitzer, <i>J Fungi</i> 2019; Chow et al., <i>Pathogens</i> 2021; Berman, 2006; Mayer et al., <i>Virulence</i> 2013; Lopes y Lionakis, <i>Virulence</i> 2021; Tsui et al., <i>Pathog Dis</i> 2016, además de revisiones sobre candidalisina y sobre biopelículas en PubMed Central. Si tu docente evalúa solo Murray y las diapositivas, prioriza esas fuentes.</p></section>
+<section id="s11" style="--k:#1098ad"><h2>Flashcards (clic para voltear)</h2><div id="fcs"></div></section>
+
+<section id="s12" style="--k:#d9480f"><h2>Simulacro de examen (20 preguntas)</h2><div id="ex"></div></section>
+<section id="s13" style="--k:#364fc7"><h2>Cuadros comparativos de repaso</h2>
+<table><tr><th>Comparación</th><th>Claves</th></tr>
+<tr><td>Levadura / pseudohifa / hifa</td><td>Levadura: célula ovalada que brota. Pseudohifa: yemas alargadas que no se separan. Hifa: filamento tubular. Las dos últimas invaden.</td></tr>
+<tr><td>Blastoconidio / clamidospora / tubo germinal</td><td>Yema hidrofílica / estructura terminal de pared gruesa / prolongación hidrofóbica, prueba presuntiva.</td></tr>
+<tr><td>Pared / membrana</td><td>Pared: β-glucanos, mananos, quitina (equinocandinas). Membrana: ergosterol (azoles y polienos).</td></tr>
+<tr><td>Oral / esofágica / vulvovaginal / cutánea / invasora</td><td>Placas removibles / odinofagia y disfagia / inflamación mucosa / pliegues húmedos con vesiculopústulas / candidemia con focos profundos.</td></tr>
+<tr><td>Endógena / exógena</td><td>Comensal propio con barrera rota (mayoría) / soluciones, dispositivos y manos del personal.</td></tr>
+<tr><td>Azoles / equinocandinas / polienos</td><td>Inhiben síntesis de ergosterol / inhiben β-1,3-glucano sintasa / se unen al ergosterol.</td></tr></table></section>
+<section id="s14" style="--k:#7048e8"><h2>Banco de 40 preguntas (clic para ver la respuesta)</h2><div id="bk"></div></section>
+<section style="--k:#868e96"><h2>Limitaciones</h2><p>Las ilustraciones son esquemas originales, no fotografías clínicas. Para fotos reales, usa las diapositivas 54–57 y las figuras 65.1–65.6 de Murray. Los datos marcados como «Complemento» no provienen de las fuentes.</p></section>
+</main>
+<button id="top" onclick="scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script>
+const V=[
+["Adhesión","Interacción específica (ligando-receptor) e inespecífica (electrostática, van der Waals) con tejidos y superficies inanimadas.","Fija la levadura al epitelio y a catéteres; su capacidad se relaciona con el rango de virulencia entre especies (Murray).","Colonización inicial, base de biopelículas.","¿Qué tipos de fuerzas median la adhesión?"],
+["Dimorfismo levadura-hifa","Transformación regulada por pH y temperatura.","Hifas infiltran el epitelio.","Invasión de mucosas.","¿Qué regula la transición?"],
+["Tubo germinal","Prolongación inicial de la hifa; hidrofóbico.","Favorece adhesión e invasión.","Prueba presuntiva de identificación.","¿Hidrofobicidad del tubo germinal vs. blastoconidio?"],
+["Biopelícula","Comunidad adherida a tejido o dispositivos; sobreexpresa adhesinas, bombas de eflujo y genes de síntesis de pared (Murray cap. 58).","Barrera mecánica frente a defensas y antifúngicos.","Candidemia por catéter; resistencia al tratamiento.","¿Por qué fracasa el antifúngico en catéter colonizado?"],
+["Proteinasas aspárticas","Enzimas secretadas.","Hidrolizan proteínas de defensa del hospedador y atraviesan barreras de tejido conectivo.","Invasión tisular.","¿Qué hidrolizan?"],
+["Fosfolipasas","Enzimas que degradan fosfolípidos.","Dañan células del hospedador (membranas).","Invasión tisular.","¿Qué estructura dañan?"],
+["Hidrofobicidad","Depende del tipo y grado de glicosilación de manoproteínas.","Influye en adhesión al epitelio.","Adhesión mucosa.","¿De qué depende?"],
+["Cambio fenotípico","Cambio reversible entre morfotipos; frecuencia mayor que mutación y menor que conversión masiva.","Varía glucoproteínas, enzimas, susceptibilidad al daño oxidativo de neutrófilos y a antifúngicos.","Adaptación a microambientes y escape inmune.","¿Es mutación?"],
+["Tigmotropismo","Sentido del tacto de la hifa.","Crece por surcos y poros.","Infiltración epitelial.","¿Qué es tigmotropismo?"]];
+const X=['Murray: la adhesión se logra por mecanismos específicos y no específicos. En la clínica, la biopelícula en catéteres parte de una adhesión previa. <i>Complemento web:</i> las adhesinas mejor estudiadas son la familia ALS (Als3 es especialmente importante y además actúa como invasina) y Hwp1, una proteína de la pared de la hifa que se une de forma covalente a células epiteliales mediante transglutaminasas.', 'La transición es una respuesta al microambiente. Las hifas son la forma de infiltración epitelial (Diap. 55) y las blastosporas la forma de colonización. <i>Complemento web:</i> 37 °C, suero, pH neutro, CO₂ ~5 % y carencia de nutrientes favorecen la hifa; el suero con 37 °C es un inductor potente y base de la prueba de tubo germinal.', 'El tubo germinal es el primer paso de la hifa; su hidrofobicidad mejora la adhesión y su presencia permite la prueba presuntiva de identificación. Otras especies que lo forman: <i>C. dubliniensis</i> y <i>C. stellatoidea</i> (Murray cap. 60).', 'Murray: protege con una barrera mecánica y sobreexpresa adhesinas, bombas de eflujo, reguladores y genes de síntesis de pared. Por eso un antifúngico eficaz in vitro puede fallar en catéter; la medida es retirar el dispositivo. <i>Complemento web:</i> cuatro etapas (adhesión, iniciación, maduración, dispersión); la matriz contiene α-mananos, β-1,6 y β-1,3 glucano, y este último limita la difusión del fármaco.', 'Murray: hidrolizan proteínas del hospedador implicadas en la defensa y permiten atravesar barreras de tejido conectivo. Es un factor de invasión, no de adhesión.', 'Murray: la mayoría de las especies causantes de infección humana las producen; dañan células del hospedador. <i>Complemento web:</i> junto con lipasas y proteinasas Sap (Sap4–6 se asocian a la hifa) forman el arsenal secretado en mucosas.', 'Murray: el tipo y grado de glicosilación de manoproteínas afecta hidrofobicidad y por tanto la adhesión; también influye sobre la respuesta inmunitaria.', 'Murray: no es mutación (frecuencia demasiado alta) ni conversión masiva (demasiado baja); funciona como sistema maestro de respuesta individual al microambiente. Explicaría la supervivencia en distintos nichos.', 'Murray: es el «sentido del tacto» de la hifa. En la clínica puede explicar la penetración a través de poros e intersticios epiteliales.'];
+V.push(["Candidalisina (Ece1)","Péptido citolítico de 31 aminoácidos, derivado de la proteína Ece1, secretado por la hifa. Complemento web, no está en Murray ni en las diapositivas.","Se inserta en la membrana de la célula del hospedador y la permeabiliza, causando daño; activa respuestas inmunitarias y recluta neutrófilos.","Daño de mucosas y diseminación; se considera el primer factor de virulencia clásico (toxina peptídica) descrito en un hongo patógeno.","¿Qué forma de C. albicans secreta candidalisina?"]);X.push("Complemento web: el gen ECE1 es de los más expresados al formarse hifas. La toxina activa EGFR en epitelio y el inflamasoma NLRP3 en macrófagos, de modo que daña pero también desencadena defensa.");
+const vf=document.getElementById("vf"),vt=document.getElementById("vt");
+V.forEach((v,i)=>{vf.insertAdjacentHTML("beforeend",`<details><summary>${i+1}. ${v[0]}</summary><table><tr><th>Naturaleza / mecanismo</th><td>${v[1]}</td></tr><tr><th>Acción sobre el hospedador</th><td>${v[2]}</td></tr><tr><th>Importancia clínica</th><td>${v[3]}</td></tr><tr><th>Mecanismo ampliado</th><td>${X[i]}</td></tr><tr><th>Pregunta de examen</th><td>${v[4]}</td></tr></table></details>`);vt.insertAdjacentHTML("beforeend",`<tr><td>${v[0]}</td><td>${v[1].split(".")[0]}</td><td>${v[2].split(".")[0]}</td></tr>`)});
+const F=[["Tamaño y forma de la levadura","Ovalada, 3–5 µm; gemación"],["Clamidospora","Terminal, pared gruesa"],["Pared","β-glucanos, mananos, quitina"],["Membrana","Ergosterol"],["Diana de equinocandinas","β-1,3-glucano sintasa"],["Diana de azoles","Lanosterol 14-α-desmetilasa"],["Diana de polienos","Se unen al ergosterol"],["CHROMagar","Verde = C. albicans"],["Origen de la mayoría de infecciones","Endógeno"],["Muguet pseudomembranoso","Placas removibles, base cruenta"]];
+const fc=document.getElementById("fcs");F.forEach(f=>{const d=document.createElement("div");d.className="fc";d.textContent=f[0];let s=0;d.onclick=()=>{s^=1;d.textContent=f[s];d.style.background=s?"#d3f9d8":"#e7f5ff"};fc.appendChild(d)});
+const Q=[
+["Virulencia","¿Qué propiedad distingue al tubo germinal del blastoconidio según Murray?",["Es hidrofílico","Es hidrofóbico","No tiene manoproteínas","Carece de quitina","Es clamidospora"],1,"El tubo germinal es hidrofóbico y el blastoconidio hidrofílico; las diferencias en glicosilación de manoproteínas modifican la adhesión."],
+["Virulencia","El cambio fenotípico se explica mejor como:",["Mutación génica","Conversión masiva ante una señal","Cambio reversible de morfotipo de alta frecuencia","Transferencia de plásmidos","Esporulación"],2,"Murray: frecuencia demasiado alta para mutación y demasiado baja para conversión masiva."],
+["Virulencia","Las proteinasas aspárticas facilitan la invasión porque:",["Sintetizan β-glucano","Hidrolizan proteínas de defensa y barreras de tejido conectivo","Se unen al ergosterol","Producen hifas","Inhiben la quitina"],1,"Hidrolizan proteínas del hospedador implicadas en la defensa."],
+["Virulencia","Las fosfolipasas actúan principalmente sobre:",["La pared de Candida","Las membranas de las células del hospedador","El ADN","Los ribosomas","La cápsula"],1,"Dañan células del hospedador y favorecen la invasión."],
+["Virulencia","¿Qué factor explica la persistencia en catéteres a pesar del antifúngico?",["Clamidospora","Biopelícula","Tigmotropismo","Pseudohifa aislada","Proteinasa"],1,"La matriz de la biopelícula es barrera mecánica y se sobreexpresan bombas de eflujo."],
+["Virulencia","Tigmotropismo es:",["Atracción por glucosa","Respuesta táctil que guía el crecimiento de la hifa por surcos y poros","Cambio de color de colonia","Secreción de enzimas","Resistencia a azoles"],1,"Es el «sentido del tacto» de las hifas, que ayuda a infiltrar epitelio."],
+["Estructura","¿Qué estructura es terminal y de pared gruesa?",["Blastoconidio","Pseudohifa","Clamidospora","Tubo germinal","Hifa septada"],2,"Se observa en agar harina de maíz."],
+["Estructura","El componente de la membrana de Candida que es diana de polienos es:",["Colesterol","Ergosterol","Quitina","Manano","β-glucano"],1,"Los polienos se unen al ergosterol."],
+["Estructura","¿Cuál especie NO forma pseudohifas ni tubos germinales?",["C. albicans","C. tropicalis","C. glabrata","C. dubliniensis","C. parapsilosis"],2,"C. glabrata es incapaz de formarlos en la mayoría de condiciones."],
+["Estructura","Colonias de C. albicans en Sabouraud:",["Negras filamentosas","Blancas o crema, cremosas","Verdes pulverulentas","Rojas","Mucoides con cápsula"],1,"Diap. 54 y Murray: blancas/crema."],
+["Estructura","El tamaño típico de la célula es:",["0,5 µm","3–5 µm","50 µm","100 µm","200 µm"],1,"Células ovaladas de 3–5 µm."],
+["Clínica","Al raspar la placa blanca oral queda una superficie cruenta; corresponde a:",["Leucoplasia candidiásica","Pseudomembranosa","Queilitis angular","Eritematosa","Paroniquia"],1,"La pseudomembranosa revela superficie sangrante al raspar."],
+["Clínica","Paciente con SIDA con odinofagia y placas en el esófago:",["Esofagitis candidiásica","Reflujo","Acalasia","Estenosis péptica","Esofagitis eosinofílica"],0,"La inmunosupresión predispone a esofagitis por Candida; odinofagia y disfagia."],
+["Clínica","Soplo nuevo con vegetaciones grandes y friables y embolias en portador de catéter central prolongado:",["Candida endocarditis","Fiebre reumática","Pericarditis viral","Mixoma","Aortitis sifilítica"],0,"Murray: la endocarditis candidiásica simula la bacteriana, con vegetaciones grandes y más embolias."],
+["Clínica","Obrero con exantema pruriginoso y pústulas en pliegues inguinales húmedos:",["Candidiasis cutánea","Psoriasis","Escabiosis","Herpes","Sífilis"],0,"Humedad y oclusión favorecen Candida."],
+["Clínica","¿Qué examen es obligatorio ante un paciente con candidemia?",["Radiografía de tórax","Examen oftalmológico","Audiometría","Espirometría","Endoscopia"],1,"Coriorretinitis/endoftalmitis son frecuentes."],
+["Patogenia","Para que Candida llegue a la sangre desde el intestino se requiere:",["Solo contacto con el personal sanitario","Sobrecrecimiento más ruptura de la mucosa GI","Solo hifas","Solo fiebre","Ninguna condición"],1,"Murray: sobrecrecimiento en el hábitat + brecha de la mucosa."],
+["Patogenia","¿Qué evento sigue lógicamente a la colonización en el modelo de las diapositivas?",["Sobrecrecimiento con adhesión","Candidemia directa","Curación","Esporulación","Latencia"],0,"Colonización → sobrecrecimiento y adhesión → invasión local → diseminación."],
+["Epidemiología","La mayoría de las candidiasis son:",["Exógenas por contacto sexual","Endógenas","Zoonóticas","Por inhalación de esporas","Por alimentos"],1,"El comensal aprovecha la oportunidad."],
+["Tratamiento","Las equinocandinas actúan inhibiendo:",["Lanosterol desmetilasa","β-1,3-glucano sintasa","Síntesis de ADN","Unión al ergosterol","Topoisomerasa"],1,"Altera la pared; fungicidas frente a Candida."]
+];
+const DD=['A y D son atributos opuestos o inexistentes; la hidrofilia es del blastoconidio. C y E no corresponden al tubo germinal.', 'A es falsa por la frecuencia observada; B es lo que se descarta en Murray; D y E no aplican a hongos.', 'A es función del glucano sintasa/azoles, no de la enzima; C la describe un polieno; D y E no son funciones de la proteinasa.', 'A es de la pared fúngica; C, D y E no son sustratos de la fosfolipasa.', 'A, C y D son otros factores; E es una enzima. La biopelícula explica persistencia en dispositivos.', 'A, C y E no definen tigmotropismo; D es enzimas; B es la respuesta táctil de la hifa.', 'A y B son estructuras de levadura; D es un tubo germinal; E es una hifa. Solo la clamidospora es terminal y de pared gruesa.', 'A es de las células humanas; C, D y E son componentes de pared.', 'A, B, D y E sí forman pseudohifas o tubos germinales.', 'B, C y D no son colonias típicas; E describe Cryptococcus.', 'A, C, D y E son tamaños inconsistentes con una levadura.', 'A no se desprende; C afecta comisuras; D es eritema plano; E es de la uña.', 'B, C, D y E no cursan con placas esofágicas en inmunodeprimido.', 'B, C, D y E no explican embolias ni vegetaciones grandes en este contexto.', 'B, C, D y E no se presentan con pústulas satélite en pliegues húmedos.', 'A, C, D y E no son exámenes dirigidos a la complicación ocular de la candidemia.', 'A y D son falsas; C y E ignoran la barrera mucosa.', 'B, C, D y E saltan pasos o no son parte del modelo.', 'A, C, D y E son vías menos frecuentes (Murray).', 'A, C, D y E son dianas de otros fármacos o procesos.'];
+let ans=[],cur=0;const ex=document.getElementById("ex");
+function start(){ans=Array(Q.length).fill(-1);cur=0;draw()}
+function draw(){const q=Q[cur];ex.innerHTML=`<p><b>${cur+1}/${Q.length}</b> · ${q[0]}</p><p>${q[1]}</p>`+q[2].map((o,i)=>`<button class="op ${ans[cur]==i?"s":""}" onclick="sel(${i})">${"ABCDE"[i]}. ${o}</button>`).join("")+`<button class="o" onclick="mv(-1)">Anterior</button><button class="o" onclick="mv(1)">Siguiente</button><button onclick="fin()">Terminar</button>`}
+function sel(i){ans[cur]=i;draw()}
+function mv(d){cur=Math.max(0,Math.min(Q.length-1,cur+d));draw()}
+function fin(){let ok=0,cat={};Q.forEach((q,i)=>{cat[q[0]]=cat[q[0]]||[0,0];cat[q[0]][1]++;if(ans[i]==q[3]){ok++;cat[q[0]][0]++}});
+ex.innerHTML=`<h3>Nota: ${(ok/Q.length*20).toFixed(1)} / 20 (${ok}/${Q.length})</h3><p>`+Object.entries(cat).map(([k,v])=>`${k}: ${v[0]}/${v[1]}${v[0]/v[1]<.6?" <b class=ko>← mejorar</b>":""}`).join(" · ")+"</p>"+Q.map((q,i)=>`<details><summary class="${ans[i]==q[3]?"ok":"ko"}">${i+1}. ${q[1]}</summary><p>Tu respuesta: ${ans[i]<0?"—":"ABCDE"[ans[i]]} · Correcta: <b>${"ABCDE"[q[3]]}. ${q[2][q[3]]}</b></p><p>${q[4]}</p><p><i>Distractores:</i> ${DD[i]}</p></details>`).join("")+`<button onclick="start()">Repetir examen</button>`}
+function tg(o){document.querySelectorAll("details").forEach(d=>d.open=o)}
+addEventListener("scroll",()=>{const h=document.documentElement;document.getElementById("pb").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"});
+const B=[
+["Virulencia","V/F: la adhesión depende solo de interacciones ligando-receptor.","Falso. También intervienen fuerzas inespecíficas (electrostáticas, van der Waals)."],
+["Virulencia","Relaciona: proteinasas, fosfolipasas, hifas, biopelícula con: barrera y eflujo / daño de membranas / infiltración epitelial / hidrólisis de proteínas defensivas.","Proteinasas: hidrólisis de proteínas defensivas. Fosfolipasas: daño de membranas. Hifas: infiltración epitelial. Biopelícula: barrera y eflujo."],
+["Virulencia","Respuesta corta: ¿qué dos variables regulan la transformación levadura-hifa?","pH y temperatura (Murray)."],
+["Virulencia","Caso: fungemia persistente con catéter central colonizado. ¿Qué factor lo explica y qué medida se recomienda?","Biopelícula en la luz del catéter. Retirar o cambiar el catéter para eliminar el nido infeccioso."],
+["Virulencia","V/F: el cambio fenotípico solo modifica el aspecto de la colonia.","Falso. También cambia la formación de yemas e hifas, glucoproteínas de pared, proteinasas, susceptibilidad al daño oxidativo de neutrófilos y a antifúngicos."],
+["Virulencia","¿Por qué el tubo germinal y el blastoconidio se adhieren de forma distinta?","El tubo germinal es hidrofóbico y el blastoconidio hidrofílico, por diferencias de glicosilación de manoproteínas."],
+["Virulencia","Respuesta corta: ¿qué se sabe de cómo las glucoproteínas suprimen la respuesta inmunitaria?","Murray indica que ocurre por mecanismos que no se comprenden bien."],
+["Virulencia","MC: la capacidad de adhesión de las especies de Candida se relaciona con:","Su ranking de virulencia en modelos experimentales (directamente)."],
+["Virulencia","V/F: las hifas de C. albicans pueden crecer por surcos y poros gracias al tigmotropismo.","Verdadero; ello puede ayudar a infiltrar superficies epiteliales."],
+["Virulencia","Respuesta corta: ¿qué genes se sobreexpresan en biopelículas según Murray?","Reguladores transcripcionales, maquinaria de síntesis de aminoácidos, proteínas y pared, bombas de eflujo y adhesinas."],
+["Virulencia","Caso: biopsia con levaduras y pseudohifas penetrando el epitelio. ¿Qué factores facilitaron el proceso?","Formas filamentosas con tigmotropismo más proteinasas y fosfolipasas."],
+["Virulencia","MC: ¿qué ventaja da el cambio fenotípico frente a los neutrófilos?","Los morfotipos difieren en su susceptibilidad al daño oxidativo, lo que permite escape de las defensas."],
+["Estructura","Identificación: microfotografía en agar harina de maíz con estructuras redondas grandes terminales de pared gruesa.","Clamidosporas (Fig. 65.2 de Murray, flecha negra)."],
+["Estructura","V/F: C. albicans es un procariota.","Falso: es eucariota, con núcleo definido y orgánulos."],
+["Estructura","MC: componentes de la pared celular.","Glucanos, mananos (manoproteínas) y quitina."],
+["Estructura","¿Por qué el ergosterol es buen blanco terapéutico?","Las células humanas tienen colesterol; los hongos, ergosterol. Azoles y polienos lo aprovechan."],
+["Estructura","Relaciona: blastoconidio, pseudohifa, hifa, tubo germinal.","Yema ovalada; yemas alargadas con constricciones; filamento tubular; prolongación inicial hidrofóbica."],
+["Estructura","V/F: los hongos son típicamente Gram positivos pero pueden verse moteados o Gram negativos.","Verdadero (Murray, cap. 60)."],
+["Estructura","Respuesta corta: ¿qué tinciones en tejido resaltan Candida y cuál la tiñe mal?","GMS, PAS y Gridley la tiñen bien; la H&E mal."],
+["Estructura","Caso: colonia crema con tubo germinal positivo. ¿Conclusión?","Identificación presuntiva de C. albicans (también C. dubliniensis lo forma); se confirma con otros métodos."],
+["Estructura","MC: color de C. albicans y C. tropicalis en CHROMagar Candida.","Verde y azul, respectivamente."],
+["Estructura","Respuesta corta: ¿qué indica el cambio entre colonias lisas blancas y «peludas»?","Fenotipo de cambio: de levaduras predominantes a pseudohifas e hifas."],
+["Clínica","¿Cómo distinguir clínicamente candidiasis pseudomembranosa de leucoplasia candidiásica?","La pseudomembranosa se raspa y deja base cruenta; la leucoplasia es un engrosamiento blanco que no se remueve."],
+["Clínica","Caso: portador de prótesis dental con fisuras dolorosas en las comisuras.","Queilitis angular candidiásica."],
+["Clínica","V/F: la candidiasis cutánea se asocia con piel seca.","Falso: se asocia a humedad y oclusión (ingle, axilas, pliegues)."],
+["Clínica","Caso: paciente con neutropenia prolongada, fiebre, fosfatasa alcalina alta y lesiones múltiples en hígado y bazo.","Candidiasis hepatoesplénica crónica."],
+["Clínica","Respuesta corta: ¿por qué son importantes las lesiones cutáneas de la diseminación?","Pueden biopsiarse y dan diagnóstico etiológico de una enfermedad sistémica."],
+["Clínica","Caso: diabético con sonda vesical y levaduras en orina.","Colonización vesical, posiblemente cistitis; difícil de resolver si no se retira la sonda."],
+["Clínica","¿Qué defecto causa la candidiasis mucocutánea crónica?","Deficiencia en la respuesta de linfocitos T a Candida."],
+["Clínica","Caso: gestante con diabetes y flujo; ¿qué factores predisponen a vulvovaginitis?","Embarazo, diabetes, anticonceptivos, esteroides, VIH y antibióticos (Murray, Tabla 65.6)."],
+["Clínica","V/F: las embolias son menos frecuentes en la endocarditis por Candida que en la bacteriana.","Falso: son más frecuentes, por vegetaciones grandes y friables."],
+["Clínica","Caso: candidemia con visión borrosa. ¿Qué buscar?","Coriorretinitis o endoftalmitis; examen oftalmológico a todo paciente en riesgo."],
+["Patogenia","Ordena: invasión, colonización, candidemia, sobrecrecimiento.","Colonización → sobrecrecimiento → invasión → candidemia."],
+["Patogenia","Respuesta corta: órganos diana de la diseminación hematógena.","Hígado, bazo, riñones, corazón, cerebro (Murray) y ojos."],
+["Patogenia","V/F: el sobrecrecimiento basta para pasar a la sangre.","Falso: también se requiere ruptura de la integridad de la mucosa GI."],
+["Patogenia","Caso: candidemia por catéter, ¿qué mecanismo?","Contaminación del conector o luz, biopelícula y paso a la circulación."],
+["Epidemiología","¿Qué porcentaje de personas sanas porta Candida en la boca?","25 a 50 % (C. albicans en 70–80 % de aislados)."],
+["Epidemiología","¿Qué especie predomina en manos del personal y en fungemias de catéter?","C. parapsilosis."],
+["Tratamiento","Caso: candidemia en paciente bajo profilaxis con fluconazol.","Equinocandina o anfotericina B; después puede cambiarse según especie y sensibilidad."],
+["Tratamiento","Compara el mecanismo de azoles y polienos.","Azoles inhiben lanosterol 14-α-desmetilasa (menos ergosterol); polienos se unen al ergosterol y forman canales."]];
+const bk=document.getElementById("bk");B.forEach((b,i)=>bk.insertAdjacentHTML("beforeend",`<details><summary>${i+1}. [${b[0]}] ${b[1]}</summary><p>${b[2]}</p></details>`));
+start();
+</script></body></html>
