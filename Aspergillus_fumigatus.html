@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aspergillus fumigatus — Material de estudio de Microbiología Médica</title>
+<style>
+/* ===== VARIABLES DE DISEÑO ===== */
+:root{--navy:#0b2a4a;--navy2:#143d66;--teal:#0f8b8d;--teal-l:#e3f4f4;--orange:#e8710a;--orange-l:#fff1e3;--bg:#f6f9fb;--card:#fff;--ink:#1c2a39;--mut:#5b6b7b;--line:#d5e0e8;--ok:#1b8a4b;--bad:#c0392b;--r:12px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.62;font-size:16px}
+#prog{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--teal),var(--orange));z-index:100}
+header.hero{background:linear-gradient(135deg,var(--navy),var(--navy2) 60%,var(--teal));color:#fff;padding:34px 22px 28px}
+.hero h1{margin:0 0 6px;font-size:clamp(1.6rem,4vw,2.5rem)}
+.hero h1 i{font-style:italic}
+.hero p{margin:4px 0;opacity:.92;max-width:900px}
+.hero .chips{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:4px 12px;font-size:.85rem}
+.chip.o{background:var(--orange);border-color:var(--orange)}
+.layout{display:flex;align-items:flex-start;max-width:1400px;margin:0 auto}
+nav#toc{position:sticky;top:0;width:260px;flex:0 0 260px;height:100vh;overflow:auto;padding:16px 12px;background:#fff;border-right:1px solid var(--line);font-size:.88rem}
+nav#toc h3{margin:0 0 8px;color:var(--navy);font-size:.95rem}
+nav#toc a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;margin-bottom:2px}
+nav#toc a:hover,nav#toc a.act{background:var(--teal-l);color:var(--navy);font-weight:600}
+nav#toc a.pri::after{content:" ★";color:var(--orange)}
+main{flex:1;min-width:0;padding:18px 26px 80px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button,.btn{font:inherit;cursor:pointer;border:0;border-radius:10px;padding:9px 16px;background:var(--navy);color:#fff}
+button:hover{filter:brightness(1.15)}
+button.sec{background:var(--teal)} button.or{background:var(--orange)} button.ghost{background:#fff;color:var(--navy);border:1px solid var(--line)}
+button:disabled{opacity:.45;cursor:not-allowed}
+section.sec{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 26px;margin:0 0 22px;box-shadow:0 2px 8px rgba(11,42,74,.05);scroll-margin-top:12px}
+section.sec>h2{margin:0 0 12px;color:var(--navy);font-size:1.5rem;border-bottom:3px solid var(--teal);padding-bottom:8px}
+section.sec>h2 .n{display:inline-block;background:var(--navy);color:#fff;border-radius:8px;padding:0 10px;margin-right:8px;font-size:1.1rem}
+section.sec>h2 .star{color:var(--orange);font-size:.8rem;border:1px solid var(--orange);border-radius:12px;padding:1px 9px;margin-left:8px;vertical-align:middle}
+h3{color:var(--navy2);margin:22px 0 8px;font-size:1.15rem}
+h4{color:var(--teal);margin:14px 0 4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.card{background:#fbfdfe;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:10px;padding:12px 16px}
+.card.o{border-left-color:var(--orange)} .card h4{margin-top:0}
+.box{border-radius:10px;padding:12px 16px;margin:12px 0}
+.imp{background:var(--orange-l);border-left:5px solid var(--orange)}
+.info{background:var(--teal-l);border-left:5px solid var(--teal)}
+.disc{background:#fdecea;border-left:5px solid var(--bad)}
+.box b.t{display:block;margin-bottom:2px}
+.src{display:inline-block;font-size:.7rem;font-weight:700;border-radius:6px;padding:0 6px;vertical-align:middle;margin-left:4px;color:#fff;white-space:nowrap}
+.src.m{background:var(--navy)} .src.d{background:var(--teal)} .src.c{background:var(--orange)}
+.legend{font-size:.85rem;color:var(--mut)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:10px 0}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+th{background:var(--navy);color:#fff;text-align:left;padding:8px 10px;position:sticky;top:0}
+td{padding:8px 10px;border-top:1px solid var(--line);vertical-align:top}
+tr:nth-child(even) td{background:#f4f9fb}
+td:first-child{font-weight:600;color:var(--navy)}
+details{background:#fbfdfe;border:1px solid var(--line);border-radius:10px;margin:10px 0;padding:0}
+details>summary{cursor:pointer;padding:10px 14px;font-weight:600;color:var(--navy);list-style:none}
+details>summary::before{content:"▸ ";color:var(--orange)} details[open]>summary::before{content:"▾ "}
+details>div{padding:4px 16px 14px}
+.svgbox{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px;margin:12px 0;overflow-x:auto;text-align:center}
+.svgbox svg{max-width:100%;height:auto}
+.cap{font-size:.82rem;color:var(--mut);margin:2px 0 6px;text-align:center}
+ul,ol{padding-left:22px;margin:6px 0} li{margin:3px 0}
+.phase{display:flex;gap:14px;margin:12px 0;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#fbfdfe}
+.phase>div:last-child{min-width:0;flex:1}
+.phase .num{flex:0 0 38px;height:38px;border-radius:50%;background:var(--teal);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.phase .num.o{background:var(--orange)}
+.phase h4{margin:0 0 4px;color:var(--navy)}
+/* flashcards */
+.fc-wrap{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.fc{perspective:900px;height:150px;cursor:pointer}
+.fc div{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.fc.flip div{transform:rotateY(180deg)}
+.fc span{position:absolute;inset:0;backface-visibility:hidden;border-radius:10px;padding:12px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:.9rem;overflow:auto}
+.fc .f{background:var(--navy);color:#fff;font-weight:600}
+.fc .b{background:var(--teal-l);color:var(--ink);border:2px solid var(--teal);transform:rotateY(180deg)}
+/* preguntas */
+.q{border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:12px 0;background:#fff}
+.q .qt{font-weight:600} .q .tema{font-size:.72rem;color:#fff;background:var(--teal);border-radius:6px;padding:1px 8px;margin-right:6px}
+.q ol{list-style:upper-alpha;margin-top:6px}
+.q details{margin-top:8px;background:var(--teal-l)}
+.sim-q{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#fff}
+.opt{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;margin:7px 0;cursor:pointer;background:#fbfdfe}
+.opt:hover{border-color:var(--teal)} .opt.sel{background:var(--teal-l);border-color:var(--teal)}
+.opt.ok{background:#e4f6ea;border-color:var(--ok)} .opt.bad{background:#fdecea;border-color:var(--bad)}
+.opt input{margin-right:8px}
+.qnav{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.qnav button{width:36px;padding:6px 0;background:#fff;color:var(--navy);border:1px solid var(--line)}
+.qnav button.done{background:var(--teal);color:#fff} .qnav button.cur{outline:3px solid var(--orange)}
+.qnav button.ok{background:var(--ok);color:#fff} .qnav button.bad{background:var(--bad);color:#fff}
+.score{font-size:2.2rem;font-weight:800;color:var(--navy)}
+#top{position:fixed;right:18px;bottom:18px;display:none;z-index:90;border-radius:50%;width:46px;height:46px;padding:0;font-size:1.2rem;background:var(--orange)}
+#menuBtn{display:none}
+/* modo repaso rápido: oculta explicaciones largas */
+body.quick .deep{display:none}
+@media(max-width:900px){nav#toc{position:fixed;left:-280px;z-index:95;transition:left .25s;box-shadow:2px 0 12px rgba(0,0,0,.2)}nav#toc.open{left:0}main{padding:14px 12px 80px}section.sec{padding:16px 14px}#menuBtn{display:inline-block}}
+@media print{nav#toc,.tools,#top,#prog{display:none}}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<header class="hero">
+  <h1>🦠 <i>Aspergillus fumigatus</i></h1>
+  <p>Material de estudio de Microbiología Médica · Medicina Humana · Preparación de examen universitario</p>
+  <p>Prioridad del docente: <b>① Estructura y morfología · ② Factores de virulencia · ③ Manifestaciones clínicas</b> (marcadas con ★ en el índice).</p>
+  <div class="chips"><span class="chip">Fuente principal: Murray, <i>Microbiología Médica</i></span><span class="chip">Complemento: diapositivas “Hongos que afectan al tracto respiratorio”</span><span class="chip o">Banco de 40 + Simulacro de 20</span></div>
+</header>
+<div class="layout">
+<nav id="toc" aria-label="Índice">
+  <h3>📚 Índice</h3>
+  <a href="#s1">1. Introducción</a>
+  <a href="#s2">2. Epidemiología</a>
+  <a href="#s3" class="pri">3. Fisiología y estructura</a>
+  <a href="#s4">4. Patogenia paso a paso</a>
+  <a href="#s5" class="pri">5. Factores de virulencia</a>
+  <a href="#s6">6. Modos de transmisión</a>
+  <a href="#s7" class="pri">7. Manifestaciones clínicas</a>
+  <a href="#s8">8. Tratamiento</a>
+  <a href="#s8b">Diagnóstico de laboratorio</a>
+  <a href="#s9">9. Resumen de alto rendimiento</a>
+  <a href="#fc">Flashcards</a>
+  <a href="#banco">Banco de 40 preguntas</a>
+  <a href="#simulacro">Simulacro de 20 preguntas</a>
+  <a href="#biblio">Bibliografía y procedencia</a>
+</nav>
+<main>
+<div class="tools">
+  <button id="menuBtn" class="ghost">☰ Índice</button>
+  <button id="quickBtn" class="sec">⚡ Modo repaso rápido: OFF</button>
+  <button id="expandBtn" class="ghost">Abrir/cerrar todos los desplegables</button>
+</div>
+<p class="legend">Etiquetas de procedencia: <span class="src m">Murray</span> fuente principal · <span class="src d">Diapositivas</span> fuente complementaria · <span class="src c">Complementario</span> conocimiento académico estándar que <u>no</u> está desarrollado en los documentos (se señala para que lo distingas).</p>
+<!-- ===================== SECCIÓN 1 ===================== -->
+<section class="sec" id="s1">
+<h2><span class="n">1</span>Introducción y generalidades</h2>
+<h3>1.1 ¿Qué es <i>Aspergillus fumigatus</i>?</h3>
+<p><i>Aspergillus fumigatus</i> es un <b>hongo filamentoso (moho) hialino, saprobio y ubicuo</b> que vive en suelo, vegetación en descomposición y aire. Libera al ambiente enormes cantidades de <b>conidios</b> (esporas asexuales) de <b>2,5–3 µm</b> que se inhalan de forma continua. En personas sanas son eliminados sin consecuencias; en personas con defensas alteradas o con daño pulmonar estructural pueden causar <b>alergia, colonización o infección invasiva</b>. <span class="src m">Murray</span></p>
+<p>La aspergilosis es la <b>infección invasiva por moho más frecuente a nivel mundial</b> <span class="src m">Murray</span>, y <i>A. fumigatus</i> es la especie que causa la mayor proporción de los casos (60–85 % entre las especies patógenas) <span class="src d">Diapositivas</span>.</p>
+
+<div class="box info"><b class="t">🔎 Cuadro de identificación rápida</b>
+<div class="tw"><table>
+<tr><td>Reino / clase / orden</td><td>Fungi · Eurotiomycetes · Eurotiales (orden que contiene los teleomorfos de <i>Aspergillus</i> y <i>Penicillium</i>) <span class="src m">Murray</span>. El teleomorfo (fase sexual) de <i>A. fumigatus</i> se denomina <i>Neosartorya fumigata</i> <span class="src c">Complementario</span></td></tr>
+<tr><td>Tipo de hongo</td><td>Eucariota, filamentoso, multicelular, <b>moho hialino</b> con <b>hifas septadas</b></td></tr>
+<tr><td>Forma infectante</td><td><b>Conidio</b> aéreo de 2,5–3 µm (verde, rugoso/espinoso, en cadenas) <span class="src m">Murray</span><span class="src d">Diapositivas</span></td></tr>
+<tr><td>Morfología en cultivo</td><td>Colonias verde–azul oscuro; conidióforos cortos y lisos; vesícula abultada de 20–30 µm; <b>uniseriado</b> (solo fiálides) <span class="src d">Diapositivas</span></td></tr>
+<tr><td>Morfología en tejido</td><td>Hifas hialinas, septadas, de ramificación <b>dicotómica en ángulo agudo (~45°)</b></td></tr>
+<tr><td>Temperatura</td><td>Crece a <b>37 °C</b> (requisito para ser patógeno oportunista) <span class="src m">Murray</span></td></tr>
+<tr><td>Vía de adquisición</td><td><b>Inhalación de conidios</b> (también heridas por vendajes/cintas contaminadas) <span class="src m">Murray</span></td></tr>
+<tr><td>Factores clave</td><td>Unión a fibrinógeno y laminina · elastasa y proteasas · <b>catalasa</b> · gliotoxina (?) <span class="src m">Murray</span></td></tr>
+<tr><td>Marcadores diagnósticos</td><td>Galactomanano, 1,3-β-D-glucano, PCR, GMS/PAS en tejido</td></tr>
+<tr><td>1.ª elección en aspergilosis invasiva</td><td><b>Voriconazol</b> <span class="src m">Murray</span></td></tr>
+</table></div></div>
+
+<h3>1.2 Taxonomía y género/especie</h3>
+<p>Género <i>Aspergillus</i> (≈ 900 especies descritas, de las cuales ~12 se asocian con enfermedad humana y 4 son las más frecuentes) <span class="src d">Diapositivas</span>. Su nombre alude a la cabeza conidial, que recuerda a un <i>aspergillum</i> (instrumento para esparcir agua bendita) <span class="src c">Complementario</span>.</p>
+<div class="tw"><table><tr><th>Especie</th><th>Frecuencia entre aspergilosis</th><th>Dato distintivo</th></tr>
+<tr><td><i>A. fumigatus</i></td><td>60–85 %</td><td>Más frecuente; colonias verde–azul oscuro; uniseriado <span class="src d">Diapositivas</span></td></tr>
+<tr><td><i>A. flavus</i></td><td>5–15 %</td><td>Verde–amarillo; uniseriado y biseriado; produce aflatoxinas (hepatotoxicidad por consumo de cereales/maní) <span class="src m">Murray</span></td></tr>
+<tr><td><i>A. niger</i></td><td>3–15 %</td><td>Blanco→amarillo→negro; biseriado; otomicosis <span class="src d">Diapositivas</span></td></tr>
+<tr><td><i>A. terreus</i></td><td>2–5 %</td><td><b>Puede ser resistente a anfotericina B</b> <span class="src m">Murray</span></td></tr></table></div>
+
+<h3>1.3 ¿Por qué es un hongo oportunista?</h3>
+<p>Los oportunistas muestran <b>virulencia intrínseca baja</b> y solo producen enfermedad grave cuando se rompen las barreras (piel, mucosas) o fallan las defensas inmunitarias; el estado del hospedero es lo que más pesa en su patogenicidad <span class="src m">Murray</span>. En <i>Aspergillus</i>, el mismo conidio inhalado por una persona sana es eliminado por macrófagos y neutrófilos, mientras que en un neutropénico germina y destruye tejido. Los factores del hongo (crecimiento a 37 °C, enzimas, catalasa) “contribuyen” pero no explican por sí solos la enfermedad.</p>
+
+<h3>1.4 Colonización vs. alergia vs. infección invasiva</h3>
+<div class="tw"><table><tr><th>Concepto</th><th>Qué ocurre</th><th>¿Invasión tisular?</th><th>Ejemplo</th></tr>
+<tr><td>Colonización</td><td>El hongo crece sobre mucosa o dentro de una cavidad preexistente sin invadir el tejido</td><td>No</td><td>Aspergiloma, tapones mucosos</td></tr>
+<tr><td>Alergia</td><td>Respuesta de hipersensibilidad frente a antígenos fúngicos en un hospedero con vías aéreas anormales (asma, FQ) o senos paranasales</td><td>No (el hongo permanece en la luz/moco)</td><td>ABPA, sinusitis alérgica</td></tr>
+<tr><td>Infección invasiva</td><td>Las hifas penetran epitelio y vasos: trombosis, infarto, necrosis, diseminación hematógena</td><td><b>Sí</b></td><td>Aspergilosis pulmonar invasiva y diseminada</td></tr></table></div>
+<p class="deep"><i>Murray</i> resume el espectro: <i>Aspergillus</i> puede causar enfermedad “por colonización de las vías aéreas con reacciones alérgicas posteriores, colonización de cavidades preexistentes (aspergiloma) o invasión tisular”. <span class="src m">Murray</span></p>
+
+<h3>1.5 Importancia clínica frente a otros <i>Aspergillus</i></h3>
+<p><i>A. fumigatus</i> predomina en infecciones pulmonares invasivas y en ABPA; <i>A. niger</i> destaca en otomicosis; <i>A. flavus</i> en sinusitis y como productor de aflatoxinas; <i>A. terreus</i> por su resistencia a anfotericina B <span class="src m">Murray</span><span class="src d">Diapositivas</span>. Los conidios pequeños (2,5–3 µm) de <i>A. fumigatus</i> llegan con facilidad al alvéolo, lo que favorece su predominio como causa pulmonar <span class="src c">Complementario</span>.</p>
+</section>
+
+<!-- ===================== SECCIÓN 2 ===================== -->
+<section class="sec" id="s2">
+<h2><span class="n">2</span>Epidemiología</h2>
+<div class="grid">
+<div class="card"><h4>🌍 Distribución y hábitat</h4>Ubicuo (distribución mundial). <b>Saprobio</b>: suelo, plantas en maceta, vegetación en descomposición, pimienta, agua, aire y <b>obras de construcción</b> <span class="src m">Murray</span>.</div>
+<div class="card"><h4>🏥 Ambiente hospitalario</h4>Las obras y la remoción de tierra liberan conidios al aire; los pacientes de alto riesgo se protegen con aire filtrado (HEPA) <span class="src c">Complementario</span>. También se describen heridas contaminadas por cintas/vendajes <span class="src m">Murray</span>.</div>
+<div class="card"><h4>🫁 Exposición y adquisición</h4>Los humanos inhalamos conidios de forma <b>constante</b>; los inmunocompetentes tienen alta resistencia innata <span class="src m">Murray</span>. Vía principal: <b>inhalación de conidios aerosolizados</b> que se depositan en pulmones, nasofaringe o senos.</div>
+<div class="card o"><h4>⚠️ Poblaciones de riesgo</h4>Neutropénicos, trasplantados (médula ósea/órgano sólido), quimioterapia, corticoides en dosis altas, enfermedad granulomatosa crónica, VIH avanzado, y con enfermedad pulmonar estructural (cavidades, asma, fibrosis quística).</div>
+</div>
+<h3>Factores predisponentes y mecanismo</h3>
+<div class="tw"><table><tr><th>Factor predisponente</th><th>Mecanismo por el que aumenta el riesgo</th><th>Fuente</th></tr>
+<tr><td>Neutropenia / disfunción de neutrófilos</td><td>Los neutrófilos se adhieren y matan las <b>hifas</b> que surgen de la germinación; sin ellos las hifas crecen, invaden vasos y se diseminan. Es la asociación más fuerte con aspergilosis invasiva.</td><td><span class="src m">Murray</span></td></tr>
+<tr><td>Enfermedad granulomatosa crónica (EGC)</td><td>Defecto del <b>estallido respiratorio</b> (NADPH oxidasa): el neutrófilo no genera ROS y no mata microorganismos productores de <b>catalasa</b>. Apoya indirectamente a la catalasa como factor de virulencia.</td><td><span class="src m">Murray</span></td></tr>
+<tr><td>Corticosteroides en dosis altas / uso prolongado</td><td>Alteran la función del <b>macrófago</b> (y quizá de linfocitos T), principal célula que mata conidios; además favorecen el crecimiento del hongo <i>in vitro</i>.</td><td><span class="src m">Murray</span></td></tr>
+<tr><td>Quimioterapia</td><td>Produce neutropenia prolongada y lesión de mucosas (barrera epitelial); disminuye el aclaramiento de conidios.</td><td><span class="src c">Compl.</span></td></tr>
+<tr><td>Trasplante de médula ósea / órgano sólido</td><td>Neutropenia antes del injerto, inmunosupresión farmacológica (corticoides, inhibidores de linfocitos T) y, en el trasplante de médula, EICH. El cultivo positivo tiene VPP de 82 % en trasplantados de médula vs. 14 % en VIH.</td><td><span class="src d">Diap.</span><span class="src c">Compl.</span></td></tr>
+<tr><td>Inmunosupresión celular (p. ej. VIH avanzado)</td><td>Respuesta de linfocitos T/macrófagos deficiente; el aislamiento en VIH suele indicar colonización (bajo VPP).</td><td><span class="src d">Diap.</span></td></tr>
+<tr><td>Enfermedad pulmonar estructural (TB previa, cavidades, abscesos, bronquiectasias, asma, FQ)</td><td>Cavidades sin drenaje y moco espeso permiten <b>colonización</b> (aspergiloma) y estimulación alérgica sostenida (ABPA).</td><td><span class="src d">Diap.</span></td></tr>
+<tr><td>Dispositivos/heridas</td><td>Contaminación directa (cintas, vendajes, catéteres): inoculación.</td><td><span class="src m">Murray</span></td></tr></table></div>
+<div class="box imp"><b class="t">⭐ Idea central</b>Neutrófilo ↓ o disfuncional → falla contra <b>hifas</b> (invasión). Macrófago/corticoide → falla contra <b>conidios</b>. Daño estructural pulmonar → <b>colonización</b>/alergia.</div>
+</section>
+
+<!-- ===================== SECCIÓN 3 ===================== -->
+<section class="sec" id="s3">
+<h2><span class="n">3</span>Fisiología y estructura<span class="star">★ Prioridad del docente</span></h2>
+<h3>3.1 Características generales</h3>
+<div class="grid">
+<div class="card"><h4>Eucariota filamentoso</h4>Hongo eucariota, <b>multicelular</b>, formado por <b>hifas septadas</b> que constituyen el micelio. Moho <b>hialino</b> (hifas no pigmentadas). Pared de quitina y glucanos (no peptidoglucano; por eso no se tiñe como bacteria) <span class="src d">Diapositivas</span>.</div>
+<div class="card"><h4>Metabolismo</h4>Saprobio que secreta enzimas para degradar materia orgánica; aerobio <span class="src c">Compl.</span>; <b>termotolerante</b> (crece a 37 °C) <span class="src m">Murray</span>. La catalasa es positiva <span class="src d">Diapositivas</span>.</div>
+<div class="card"><h4>Reproducción</h4><b>Asexual</b>: conidios desnudos sobre estructuras especializadas (conidióforos) <span class="src m">Murray</span>. El estado sexual (ascos con ascosporas) rara vez se ve en el laboratorio <span class="src m">Murray</span><span class="src c">Compl.</span>.</div>
+<div class="card"><h4>Crecimiento</h4>Conidio → hinchamiento → tubo germinativo → hifa que se elonga por el ápice y se ramifica → micelio (vegetativo, en profundidad, y aéreo) → conidióforos esporulantes <span class="src d">Diapositivas</span>.</div></div>
+<div class="box info"><b class="t">Pared celular</b>α-1,3-glucano, galactofurano y manano (dinámica) <span class="src d">Diapositivas</span>; incluye β-1,3-glucano (reconocido por Dectin-1) y quitina. Es la base de pruebas diagnósticas: <b>galactomanano</b> y <b>1,3-β-D-glucano</b> <span class="src m">Murray</span>.</div>
+
+<h3>3.2 Estructura microscópica y cabeza conidial</h3>
+<div class="svgbox">
+<svg viewBox="0 0 760 470" width="760" role="img" aria-label="Cabeza conidial de Aspergillus fumigatus">
+<defs><g id="ph"><rect x="301" y="86" width="8" height="30" rx="4" fill="#0f8b8d"/>
+<circle cx="305" cy="78" r="5.2" fill="#3a8f5f"/><circle cx="305" cy="67" r="5.2" fill="#3a8f5f"/><circle cx="305" cy="56" r="5.2" fill="#3a8f5f"/><circle cx="305" cy="45" r="5.2" fill="#3a8f5f"/><circle cx="305" cy="34" r="5.2" fill="#3a8f5f"/></g></defs>
+<!-- hifa septada -->
+<rect x="280" y="330" width="50" height="120" fill="#cfe9ea" stroke="#0f8b8d" stroke-width="2"/>
+<line x1="280" y1="372" x2="330" y2="372" stroke="#0f8b8d" stroke-width="2.5"/><line x1="280" y1="414" x2="330" y2="414" stroke="#0f8b8d" stroke-width="2.5"/>
+<!-- conidióforo -->
+<rect x="295" y="170" width="20" height="162" fill="#9ad0d1" stroke="#0b2a4a" stroke-width="2"/>
+<!-- vesícula -->
+<ellipse cx="305" cy="150" rx="40" ry="38" fill="#f7c58f" stroke="#e8710a" stroke-width="3"/>
+<use href="#ph" transform="rotate(-62 305 150)"/><use href="#ph" transform="rotate(-42 305 150)"/><use href="#ph" transform="rotate(-21 305 150)"/><use href="#ph" transform="rotate(0 305 150)"/><use href="#ph" transform="rotate(21 305 150)"/><use href="#ph" transform="rotate(42 305 150)"/><use href="#ph" transform="rotate(62 305 150)"/>
+<!-- cabeza conidial: contorno -->
+<path d="M182 160 Q305 -40 428 160" fill="none" stroke="#0b2a4a" stroke-width="1.5" stroke-dasharray="6 5"/>
+<!-- etiquetas -->
+<g font-size="14" fill="#0b2a4a" font-family="Segoe UI,Arial">
+<line x1="360" y1="40" x2="420" y2="28" stroke="#0b2a4a"/><text x="425" y="32" font-weight="700">Conidios</text><text x="425" y="49" font-size="12" fill="#5b6b7b">2,5–3 µm · verdes · en cadenas</text>
+<line x1="372" y1="100" x2="470" y2="96" stroke="#0b2a4a"/><text x="475" y="95" font-weight="700">Fiálides</text><text x="475" y="112" font-size="12" fill="#5b6b7b">en columna, sobre la vesícula (uniseriado)</text>
+<line x1="345" y1="150" x2="470" y2="165" stroke="#0b2a4a"/><text x="475" y="168" font-weight="700">Vesícula terminal</text><text x="475" y="185" font-size="12" fill="#5b6b7b">dilatación apical, 20–30 µm</text>
+<line x1="315" y1="250" x2="470" y2="250" stroke="#0b2a4a"/><text x="475" y="247" font-weight="700">Conidióforo</text><text x="475" y="264" font-size="12" fill="#5b6b7b">tallo corto y liso</text>
+<line x1="330" y1="372" x2="470" y2="372" stroke="#0b2a4a"/><text x="475" y="370" font-weight="700">Hifa septada (micelio)</text><text x="475" y="387" font-size="12" fill="#5b6b7b">septos transversales, hialina</text>
+<text x="10" y="40" font-weight="700" fill="#0b2a4a">Cabeza conidial</text><text x="10" y="57" font-size="12" fill="#5b6b7b">= vesícula + fiálides + conidios</text>
+<line x1="120" y1="60" x2="195" y2="110" stroke="#0b2a4a"/>
+<text x="10" y="215" font-weight="700" fill="#e8710a">Métulas</text><text x="10" y="232" font-size="12" fill="#5b6b7b">AUSENTES en <tspan font-style="italic">A. fumigatus</tspan>;</text><text x="10" y="248" font-size="12" fill="#5b6b7b">presentes en especies biseriadas</text><text x="10" y="264" font-size="12" fill="#5b6b7b">(vesícula → métula → fiálide)</text>
+<text x="10" y="425" font-size="12" fill="#5b6b7b">Esquema didáctico (no a escala)</text>
+</g></svg></div>
+<p class="cap">Fig. 1. Cabeza conidial de <i>A. fumigatus</i> con todos sus componentes. Basado en Murray Fig. 57.3B y diapositivas 29–31; las medidas de vesícula y la ausencia de métulas provienen de las diapositivas.</p>
+<div class="tw"><table><tr><th>Estructura</th><th>Descripción y función</th></tr>
+<tr><td>Hifa septada / micelio</td><td>Filamento tabicado, hialino; el conjunto forma el micelio. Parte vegetativa que absorbe nutrientes y, en tejido, es la forma invasiva. El conidióforo suele nacer de una célula especializada de la hifa (célula pie) <span class="src c">Compl.</span></td></tr>
+<tr><td>Conidióforo</td><td>Hifa erecta especializada que se origina del micelio; sostiene la cabeza conidial. En <i>A. fumigatus</i> es corto y liso <span class="src d">Diap.</span></td></tr>
+<tr><td>Vesícula terminal</td><td>Dilatación del extremo del conidióforo (20–30 µm; abultada) donde se insertan las fiálides <span class="src d">Diap.</span></td></tr>
+<tr><td>Métulas</td><td>Células intermedias entre vesícula y fiálides solo en especies <b>biseriadas</b> (p. ej. <i>A. niger</i>); <i>A. fumigatus</i> es uniseriado <span class="src d">Diap.</span><span class="src c">Compl.</span></td></tr>
+<tr><td>Fiálides</td><td>Células en forma de matraz (6–8 × 2–3 µm) que producen los conidios por gemación basípeta, formando cadenas <span class="src d">Diap.</span></td></tr>
+<tr><td>Conidios</td><td>Esporas asexuales de 2,5–3 µm, verdes, superficie con espinas, en cadenas columnares. Son la forma de <b>dispersión e infección</b> <span class="src m">Murray</span><span class="src d">Diap.</span></td></tr>
+<tr><td>Cabeza conidial</td><td>Conjunto vesícula + fiálides + cadenas de conidios; en <i>A. fumigatus</i> es columnar</td></tr></table></div>
+<p class="deep">Relación funcional: el micelio genera el conidióforo → la vesícula ofrece superficie para múltiples fiálides → cada fiálide produce una cadena de conidios → al secarse, las cadenas se desprenden y se aerosolizan. Esa arquitectura explica por qué un solo conidióforo libera miles de partículas respirables.</p>
+
+<h3>3.3 Morfología microscópica en tejidos</h3>
+<div class="svgbox"><svg viewBox="0 0 760 340" width="760" role="img" aria-label="Hifas de Aspergillus frente a Mucorales">
+<text x="190" y="24" text-anchor="middle" font-weight="700" fill="#0b2a4a" font-size="16">Aspergillus</text>
+<text x="570" y="24" text-anchor="middle" font-weight="700" fill="#0b2a4a" font-size="16">Mucorales</text>
+<g stroke="#0f8b8d" stroke-width="9" stroke-linecap="round" fill="none">
+<line x1="190" y1="320" x2="190" y2="170"/><line x1="190" y1="170" x2="150" y2="70"/><line x1="190" y1="170" x2="230" y2="70"/>
+<line x1="165" y1="108" x2="105" y2="70"/><line x1="215" y1="108" x2="275" y2="70"/></g>
+<g stroke="#fff" stroke-width="2.5"><line x1="184" y1="295" x2="196" y2="295"/><line x1="184" y1="262" x2="196" y2="262"/><line x1="184" y1="229" x2="196" y2="229"/><line x1="184" y1="196" x2="196" y2="196"/><line x1="159" y1="128" x2="170" y2="123"/><line x1="213" y1="128" x2="222" y2="123"/><line x1="173" y1="90" x2="182" y2="84"/></g>
+<path d="M172 135 A40 40 0 0 1 208 135" fill="none" stroke="#e8710a" stroke-width="2.5"/>
+<text x="214" y="176" fill="#e8710a" font-weight="700" font-size="14">~45° entre ramas</text>
+<text x="190" y="338" text-anchor="middle" font-size="12" fill="#5b6b7b">delgadas · septadas · dicotómicas · ángulo agudo</text>
+<g stroke="#8a9aa8" stroke-width="30" stroke-linecap="butt" fill="none" opacity=".55">
+<line x1="570" y1="320" x2="570" y2="90"/><line x1="570" y1="200" x2="690" y2="200"/><line x1="570" y1="130" x2="450" y2="130"/></g>
+<path d="M584 215 A14 14 0 0 0 570 201" fill="none" stroke="#e8710a" stroke-width="2.5"/>
+<text x="612" y="190" fill="#e8710a" font-weight="700" font-size="14">~90°</text>
+<text x="570" y="338" text-anchor="middle" font-size="12" fill="#5b6b7b">anchas (6–25 µm) · pocos septos · ángulo amplio</text>
+</svg></div>
+<p class="cap">Fig. 2. Hifas septadas con ramificación dicotómica en ángulo agudo (<i>Aspergillus</i>) frente a hifas anchas casi sin septos de Mucorales.</p>
+<ul>
+<li><b>Hifas hialinas</b> (sin pigmento) de <b>~3–6 µm</b> de diámetro <span class="src c">Compl.</span>.</li>
+<li><b>Septos regulares</b> a lo largo de la hifa; <b>ramificación dicotómica</b> (una hifa se divide en dos ramas) con <b>ángulo agudo ≈ 45°</b> <span class="src d">Diap.</span>.</li>
+<li><b>Invasión vascular</b>: las hifas atraviesan la pared de los vasos y los ocluyen (angioinvasión).</li></ul>
+<div class="box disc"><b class="t">⚠️ Discrepancia entre fuentes</b>Las diapositivas indican un diámetro de hifa de “~2 µm”, mientras que los textos de morfología suelen describir ~3–6 µm. Murray (en el archivo entregado) no da un valor numérico para <i>Aspergillus</i>, pero sí fija el contraste con Mucorales: hifas de <b>6–25 µm</b>, anchas y de lados no paralelos. Para el examen: hifas <b>delgadas y septadas</b> (≈2–6 µm) frente a <b>anchas</b> (6–25 µm) en Mucorales.</div>
+<p class="deep"><b>Importancia diagnóstica:</b> con GMS (hifas negras) o PAS (magenta) estas características permiten sospechar aspergilosis en biopsia o muestras respiratorias; <b>sin embargo no son específicas de especie</b> (otros hialohifomicetos como <i>Fusarium</i> y <i>Scedosporium</i> se ven igual), por lo que se exige <b>cultivo</b> para confirmar <span class="src d">Diap.</span>. La H&E es poco útil en áreas de necrosis <span class="src d">Diap.</span>. La invasión de la pared vascular es el hallazgo histológico que explica trombosis e infarto.</p>
+
+<h3>3.4 Características macroscópicas</h3>
+<ul><li>Moho de <b>crecimiento rápido</b>, cultivable a 37 °C (lectura a las ~48 h) <span class="src d">Diap.</span>.</li>
+<li>Colonias <b>verde–azul oscuro</b>, planas, aterciopeladas o pulverulentas por la gran esporulación; cepas blancas por ausencia de pigmento <span class="src d">Diap.</span>.</li>
+<li>Medios: agar Sabouraud <b>sin cicloheximida</b> (el hongo es inhibido por ella), papa-dextrosa (estimula esporulación), Czapek-Dox (tipificación), extracto de malta <span class="src d">Diap.</span><span class="src m">Murray</span>.</li>
+<li>Tinciones: azul de lactofenol (cultivo), blanco de calcoflúor + KOH (muestra directa), GMS y PAS (histología) <span class="src d">Diap.</span>.</li></ul>
+<div class="tw"><table><tr><th>Rasgo</th><th><i>A. fumigatus</i></th><th><i>A. flavus</i></th><th><i>A. niger</i></th></tr>
+<tr><td>Colonias</td><td>Verde–azul oscuro</td><td>Verde–amarillo</td><td>Blanco → amarillo → negro</td></tr>
+<tr><td>Conidióforos</td><td>Cortos y lisos</td><td>Longitud variable, rugosos</td><td>Largos y lisos</td></tr>
+<tr><td>Vesícula</td><td>Abultada, 20–30 µm</td><td>Esférica, 35–45 µm</td><td>Esférica muy voluminosa, 50–75 µm</td></tr>
+<tr><td>Fiálides</td><td>Uniseriadas</td><td>Uni y biseriadas</td><td>Biseriadas</td></tr></table></div><p class="cap">Fuente: diapositiva 44.</p>
+
+<h3>3.5 Identificación diferencial: <i>Aspergillus</i> vs. Mucorales</h3>
+<div class="tw"><table><tr><th>Característica</th><th><i>Aspergillus</i></th><th>Mucorales (<i>Rhizopus, Mucor, Lichtheimia</i>)</th></tr>
+<tr><td>Grosor de las hifas</td><td>Delgadas (≈2–6 µm), de lados paralelos</td><td>Anchas, <b>6–25 µm</b>, lados no paralelos, pared delgada <span class="src m">Murray</span></td></tr>
+<tr><td>Septos</td><td><b>Presentes</b>, regulares (septadas)</td><td><b>Cenocíticas</b> / pauciseptadas (pocos septos) <span class="src m">Murray</span></td></tr>
+<tr><td>Ramificación</td><td>Dicotómica, repetida</td><td>Irregular, no dicotómica <span class="src c">Compl.</span></td></tr>
+<tr><td>Ángulo de ramificación</td><td><b>Agudo (~45°)</b></td><td>Amplio, ~90° <span class="src c">Compl.</span></td></tr>
+<tr><td>Morfología general</td><td>Cabeza conidial con vesícula, fiálides y conidios desnudos</td><td>Esporangio con esporangiosporas, columela, esporangióforo y <b>rizoides</b> <span class="src m">Murray</span></td></tr>
+<tr><td>Importancia diagnóstica / terapéutica</td><td>Galactomanano positivo; voriconazol es 1.ª elección</td><td>Voriconazol <b>no tiene actividad</b> frente a Mucorales <span class="src m">Murray</span>; requiere anfotericina B (o isavuconazol/posaconazol)</td></tr></table></div>
+<div class="box imp"><b class="t">⭐ Regla mnemotécnica</b><b>A</b>spergillus = <b>A</b>gudo (45°) + <b>A</b>utonomía de septos (septado). Mucorales = <b>M</b>ás anchos, <b>M</b>uy pocos septos, ángulo amplio.</div>
+</section>
+<!-- ===================== SECCIÓN 4 ===================== -->
+<section class="sec" id="s4">
+<h2><span class="n">4</span>Patogenia — explicación paso a paso</h2>
+<p>La patogenia se entiende como una <b>carrera</b> entre el hongo (germinar, adherirse, invadir) y las defensas del hospedero (eliminar conidios, matar hifas). <span class="src m">Murray</span></p>
+<div class="svgbox"><div id="flow1"></div></div>
+<p class="cap">Fig. 3. Diagrama de flujo de la patogenia: de la inhalación del conidio a la diseminación sistémica.</p>
+
+<div class="phase"><div class="num">1</div><div><h4>Fase 1. Exposición e inhalación</h4>
+El micelio saprobio esporula y las cadenas de conidios se liberan al aire (<b>aerosolización</b>) por corrientes, obras o remoción de materia vegetal. Los conidios de <b>2,5–3 µm</b> son lo bastante pequeños para ser inhalados y depositarse en <b>pulmón (alvéolo), nasofaringe o senos paranasales</b> <span class="src m">Murray</span>. La exposición es continua y casi siempre inocua.</div></div>
+
+<div class="phase"><div class="num">2</div><div><h4>Fase 2. Reconocimiento y defensa inmunitaria</h4>
+<ul><li><b>Barrera mucociliar:</b> atrapa conidios y los expulsa; si está dañada (asma, FQ, tabaquismo) aumenta la retención <span class="src c">Compl.</span></li>
+<li><b>Macrófagos alveolares:</b> <b>ingieren y matan los conidios</b> <span class="src m">Murray</span>; reconocen el β-1,3-glucano mediante el receptor <b>Dectin-1</b> <span class="src d">Diap.</span></li>
+<li><b>Neutrófilos:</b> los conidios son resistentes a su acción, pero <b>se adhieren y matan las hifas</b> que surgen tras la germinación <span class="src m">Murray</span>.</li></ul>
+<div class="tw"><table><tr><th>Forma del hongo</th><th>Célula que lo controla</th><th>Si falla…</th></tr>
+<tr><td>Conidio</td><td><b>Macrófago alveolar</b></td><td>Germinan (corticoides, defecto de macrófagos)</td></tr>
+<tr><td>Hifa</td><td><b>Neutrófilo</b></td><td>Invasión (neutropenia, EGC)</td></tr></table></div></div></div>
+
+<div class="phase"><div class="num">3</div><div><h4>Fase 3. Germinación</h4>
+El conidio que escapa a la fagocitosis se activa (temperatura de 37 °C, nutrientes), se hincha y emite un <b>tubo germinativo</b> que se elonga en <b>hifa</b>. Mientras está en reposo, el conidio se protege con <b>melanina</b> (frente a ROS y a la acidificación del lisosoma) y con <b>SOD/catalasa</b> <span class="src d">Diap.</span>. Las hifas son demasiado grandes para fagocitarse y dependen del neutrófilo; los metabolitos secretados (gliotoxina?) pueden alterar la respuesta fagocítica <span class="src m">Murray</span>.</div></div>
+
+<div class="phase"><div class="num">4</div><div><h4>Fase 4. Invasión tisular</h4>
+Los conidios se unen a <b>fibrinógeno</b> y a <b>laminina</b> de la membrana basal alveolar: primer paso para establecerse <span class="src m">Murray</span>. El ácido siálico facilita la fijación a epitelio dañado <span class="src d">Diap.</span>. Las hifas secretan <b>elastasa, proteasas ácidas, fosfolipasas</b> y otras hidrolasas que degradan proteínas estructurales y membranas, lesionando el epitelio respiratorio y abriendo camino hacia el intersticio <span class="src m">Murray</span><span class="src d">Diap.</span>.</div></div>
+
+<div class="phase"><div class="num o">5</div><div><h4>Fase 5. Angioinvasión</h4>
+Las hifas atraviesan la pared de las arteriolas/vénulas: <b>lesionan el endotelio</b> (proteasas/elastasa) → se activa la coagulación y se forma <b>trombo</b> → <b>obstrucción vascular</b> → <b>isquemia</b> → <b>infarto y necrosis</b> del parénquima; la fragilidad de los vasos lesionados produce <b>hemorragia</b> <span class="src m">Murray</span><span class="src d">Diap.</span>. El resultado radiológico típico son nódulos con halo y cavitación (signo del “halo” y de la “semiluna”) <span class="src c">Compl.</span>.
+<div class="svgbox" style="margin-top:8px"><svg viewBox="0 0 760 300" width="760" role="img" aria-label="Angioinvasión y diseminación">
+<rect x="0" y="0" width="760" height="70" fill="#e9f6f6"/><text x="12" y="22" font-size="13" fill="#0f8b8d" font-weight="700">Alvéolo / parénquima pulmonar</text>
+<g stroke="#0f8b8d" stroke-width="8" stroke-linecap="round" fill="none"><path d="M180 40 L230 100 L260 150"/><path d="M230 100 L200 150"/><path d="M300 30 L330 100 L340 160"/></g>
+<rect x="0" y="110" width="760" height="14" fill="#f2c9b0"/><text x="12" y="106" font-size="11" fill="#b2541b">pared vascular / endotelio lesionado por elastasa y proteasas</text>
+<rect x="0" y="124" width="760" height="100" fill="#fbe3e3"/><text x="12" y="240" font-size="13" fill="#c0392b" font-weight="700">Luz vascular</text>
+<ellipse cx="270" cy="175" rx="58" ry="26" fill="#a93226" opacity=".85"/><text x="270" y="179" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">TROMBO</text>
+<path d="M270 150 L270 175" stroke="#0f8b8d" stroke-width="8" stroke-linecap="round"/>
+<g font-size="12" fill="#0b2a4a"><text x="345" y="200" font-weight="700">↓ Obstrucción → isquemia → infarto → necrosis / hemorragia</text></g>
+<path d="M440 165 L690 165" stroke="#e8710a" stroke-width="5" marker-end="url(#ar)"/>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8z" fill="#e8710a"/></marker></defs>
+<text x="445" y="152" font-size="12" fill="#e8710a" font-weight="700">Diseminación hematógena →</text>
+<g font-size="12" font-weight="700" fill="#fff"><rect x="450" y="250" width="70" height="26" rx="6" fill="#0b2a4a"/><text x="485" y="268" text-anchor="middle">Cerebro</text><rect x="528" y="250" width="70" height="26" rx="6" fill="#0b2a4a"/><text x="563" y="268" text-anchor="middle">Corazón</text><rect x="606" y="250" width="70" height="26" rx="6" fill="#0b2a4a"/><text x="641" y="268" text-anchor="middle">Riñón</text><rect x="684" y="250" width="70" height="26" rx="6" fill="#0b2a4a"/><text x="719" y="268" text-anchor="middle">Piel/TGI</text><rect x="450" y="218" width="70" height="26" rx="6" fill="#143d66"/><text x="485" y="236" text-anchor="middle">Hígado</text><rect x="528" y="218" width="70" height="26" rx="6" fill="#143d66"/><text x="563" y="236" text-anchor="middle">Bazo</text></g>
+</svg></div><p class="cap">Fig. 4. Angioinvasión: hifa → pared vascular → trombo → infarto; y diseminación hematógena a órganos distantes.</p></div></div>
+
+<div class="phase"><div class="num o">6</div><div><h4>Fase 6. Diseminación hematógena</h4>
+Los fragmentos de hifa/émbolos sépticos pasan al torrente y se siembran en órganos muy irrigados: <b>cerebro</b> (el más característico), <b>corazón</b> (endocarditis), <b>riñones, hígado, bazo, tracto gastrointestinal, piel</b> <span class="src m">Murray</span><span class="src d">Diap.</span>. Como en cada sitio el hongo repite la angioinvasión, el patrón es de <b>infartos hemorrágicos, abscesos y necrosis</b> <i>en cualquier órgano</i>. Las diapositivas señalan que una proporción apreciable de aspergilosis invasivas (hasta ~30 %) es diseminada (el texto está cortado en el original).</div></div>
+
+<div class="phase"><div class="num">7</div><div><h4>Fase 7. Resultado clínico según el hospedero</h4>
+<div class="tw"><table><tr><th>Estado del hospedero</th><th>Resultado</th><th>Por qué</th></tr>
+<tr><td>Inmunocompetente, pulmón sano</td><td><b>Sin enfermedad</b></td><td>Barrera mucociliar + macrófagos eliminan conidios</td></tr>
+<tr><td>Vías aéreas alteradas (asma, FQ)</td><td><b>Colonización</b> → ABPA</td><td>Moco espeso retiene conidios; respuesta de hipersensibilidad</td></tr>
+<tr><td>Cavidad preexistente (TB, abscesos)</td><td><b>Aspergiloma</b></td><td>Cavidad avascular sin drenaje; crece sin invadir</td></tr>
+<tr><td>Enfermedad pulmonar crónica + inmunidad algo alterada</td><td>Aspergilosis necrotizante crónica</td><td>Invasión localizada y lenta</td></tr>
+<tr><td>Neutropenia / corticoides / EGC</td><td><b>Aspergilosis pulmonar invasiva</b></td><td>Hifas sin control → angioinvasión</td></tr>
+<tr><td>Falla persistente de defensas</td><td><b>Aspergilosis diseminada</b></td><td>Hematógena desde el pulmón</td></tr></table></div>
+<p class="deep">Las diapositivas distinguen dos “fenotipos”: con <b>corticoides</b> predomina reclutamiento de PMN y <i>daño tisular inflamatorio</i>; con <b>neutropenia</b> hay <i>crecimiento excesivo de hifas y diseminación</i> con poca inflamación.</p></div></div>
+</section>
+
+<!-- ===================== SECCIÓN 5 ===================== -->
+<section class="sec" id="s5">
+<h2><span class="n">5</span>Factores de virulencia<span class="star">★ Prioridad del docente</span></h2>
+<div class="box info"><b class="t">¿Qué es un factor de virulencia?</b>Molécula o capacidad del microorganismo que contribuye a que cause enfermedad (adherirse, invadir, resistir defensas o dañar tejido). <b>No equivale a un antígeno o un componente estructural</b>: el galactomanano, por ejemplo, es sobre todo un marcador diagnóstico. Murray advierte que muchos de estos factores “pueden desempeñar un papel” y que algunos tienen solo evidencia indirecta. Niveles de respaldo:
+<br>✅ <b>Establecido/respaldado por Murray</b> · 🟡 <b>Indirecto</b> · ❔ <b>Incierto o solo mencionado en diapositivas</b></div>
+<div class="svgbox"><div id="scheme1"></div></div>
+<p class="cap">Fig. 5. Esquema de factores de virulencia agrupados por mecanismo.</p>
+
+<h3>5.1 Adhesión y reconocimiento del hospedero</h3>
+<div class="grid">
+<div class="card"><h4>RodA e hidrofobinas ❔</h4>Proteínas de la <b>capa externa hidrofóbica (rodlet)</b> del conidio <span class="src d">Diap.</span>. Dan hidrofobicidad (dispersión aérea), favorecen la unión a laminina/colágeno y, complementariamente, <b>enmascaran</b> componentes inmunógenos como el β-glucano, reduciendo el reconocimiento <span class="src c">Compl.</span>.</div>
+<div class="card"><h4>Unión a fibrinógeno y laminina ✅</h4>Los conidios se unen a fibrinógeno y a laminina de la membrana basal alveolar; “primer paso” para establecerse en el tejido <span class="src m">Murray</span>.</div>
+<div class="card"><h4>Ácido siálico ❔</h4>Descrito como ácido <i>P-siálico</i> que permite fijar las esporas a <b>epitelio previamente dañado</b> <span class="src d">Diap.</span>. Murray no lo desarrolla.</div>
+<div class="card"><h4>β-1,3-glucano ✅/❔</h4>Carbohidrato de superficie del conidio reconocido por <b>Dectin-1</b> de macrófagos alveolares: desencadena fagocitosis y respuesta inflamatoria <span class="src d">Diap.</span>. Es un patrón de reconocimiento más que un “arma”; su detección en suero (1,3-β-D-glucano) indica hongo pero no el género <span class="src m">Murray</span>.</div></div>
+
+<h3>5.2 Pigmento protector: DHN-melanina ❔</h3>
+<p>Pigmento de los conidios (les da el color verde-gris). Según las diapositivas: <b>neutraliza ROS</b> (protege del estrés oxidativo del fagocito), <b>bloquea la acidificación del fagolisosoma</b> (el conidio fagocitado sobrevive más tiempo) y confiere <b>resistencia</b> frente a agentes antifúngicos <span class="src d">Diap.</span>. Su efecto es sobre la <b>supervivencia del conidio</b> y su interacción con el sistema inmunitario; no interviene en la invasión tisular. Murray no desarrolla este factor.</p>
+
+<h3>5.3 Enzimas hidrolíticas</h3>
+<div class="tw"><table><tr><th>Enzima</th><th>Qué degrada</th><th>Dónde actúa</th><th>Contribución al daño</th><th>Nivel</th></tr>
+<tr><td>Elastasa</td><td>Proteínas estructurales (elastina) <span class="src c">Compl.</span></td><td>Parénquima pulmonar y pared vascular</td><td>Facilita invasión del tejido y del endotelio (angioinvasión)</td><td>✅ <span class="src m">Murray</span></td></tr>
+<tr><td>Proteasas (incl. ácidas)</td><td>Proteínas de matriz y membrana basal</td><td>Epitelio y endotelio</td><td>Ayudan a la penetración de las hifas</td><td>✅ <span class="src m">Murray</span></td></tr>
+<tr><td>Fosfolipasas</td><td>Fosfolípidos de membrana</td><td>Células del hospedero</td><td>Lisis celular y necrosis</td><td>✅ <span class="src m">Murray</span></td></tr>
+<tr><td>Lipasas</td><td>Lípidos</td><td>Membranas</td><td>Lisis, necrosis</td><td>❔ <span class="src d">Diap.</span></td></tr>
+<tr><td>Ribonucleasas</td><td>ARN</td><td>Células hospederas</td><td>“Muerte celular”</td><td>❔ <span class="src d">Diap.</span></td></tr>
+<tr><td>α-amilasa, pectinasas, hemolisinas</td><td>Carbohidratos / matriz / eritrocitos</td><td>Tejido</td><td>Degradación de matriz, hemólisis y citotoxicidad</td><td>❔ <span class="src d">Diap.</span></td></tr></table></div>
+<div class="box imp"><b class="t">Cómo contribuyen proteasas y elastasa a la invasión</b>Al digerir proteínas estructurales, las hifas “abren paso” a través del epitelio y la pared vascular. Murray indica que la unión a fibrinógeno/laminina facilita la <i>adhesión</i> del conidio, y que la <i>secreción de elastasa y proteasas ácidas</i> ayuda a la <i>invasión</i> por las hifas. Murray las considera factores que “pueden” contribuir; su rol exacto en humanos no está plenamente definido.</div>
+
+<h3>5.4 Defensa frente al estrés oxidativo</h3>
+<div class="grid"><div class="card"><h4>Catalasa 🟡</h4>Descompone el <b>peróxido de hidrógeno</b> (H₂O₂) en agua y O₂, impidiendo que el fagocito lo use para matar el hongo. Evidencia: la <b>EGC</b> (neutrófilo sin estallido respiratorio) se asocia fuertemente con aspergilosis → <i>evidencia indirecta</i> de que la catalasa es factor de virulencia <span class="src m">Murray</span>. Prueba catalasa positiva <span class="src d">Diap.</span>.</div>
+<div class="card"><h4>Superóxido dismutasa (SOD) ❔</h4>Convierte el anión superóxido (O₂⁻) en H₂O₂ (que luego la catalasa degrada). Presente en conidios en reposo; destruye ROS de macrófagos y neutrófilos <span class="src d">Diap.</span>. <b>Pareja funcional:</b> SOD + catalasa.</div></div>
+
+<h3>5.5 Toxinas y metabolitos secundarios</h3>
+<div class="box"><h4>Gliotoxina</h4>
+<ul><li><b>Naturaleza:</b> micotoxina (metabolito secundario) de <i>Aspergillus</i> <span class="src m">Murray</span>.</li>
+<li><b>Efecto inmunosupresor:</b> <b>inhibe la fagocitosis por macrófagos</b> y la <b>activación y proliferación de linfocitos T</b> <span class="src m">Murray</span>.</li>
+<li><b>Contribución potencial a la invasión:</b> inhibir la respuesta inmune favorecería el crecimiento y la invasión <span class="src d">Diap.</span>.</li></ul>
+<div class="box disc"><b class="t">⚠️ Demostrado vs. incierto</b>Murray subraya que <b>no se sabe</b> si se producen cantidades clínicamente significativas de gliotoxina en la enfermedad humana: la biosíntesis óptima de la mayoría de micotoxinas ocurre a 20–30 °C, mientras que el hongo debe crecer a 37 °C para infectar, y hay muy poca evidencia de que las micotoxinas aumenten la capacidad de causar enfermedad en vertebrados. Las diapositivas la presentan como “clave” y “producida en tejidos infectados”: <b>para el examen, responde con la versión de Murray</b> (efecto demostrado experimentalmente; importancia clínica incierta, “gliotoxina (?)”).</div></div>
+<div class="grid"><div class="card"><h4>Fumagilina / ácido hialurónico ❔</h4>Las diapositivas los vinculan con la <b>evasión del aclaramiento mucociliar</b>. Murray no los menciona.</div>
+<div class="card"><h4>Ácido ciclopiazónico ❔</h4>En Murray figura como micotoxina de <i>Penicillium/Aspergillus</i> relacionada con intoxicación alimentaria (<i>Kodua</i>: somnolencia, temblor) <span class="src m">Murray</span>. <b>No</b> se documenta allí como factor de virulencia de la infección por <i>A. fumigatus</i>; aparece en la lista de la diapositiva 32.</div>
+<div class="card"><h4>Proteína de choque térmico ❔</h4>Listada en la diapositiva 32 sin función explicada; se relaciona con la tolerancia a la temperatura del hospedero <span class="src c">Compl.</span>. Junto con el <b>crecimiento a 37 °C</b> (✅ Murray) es requisito para ser patógeno.</div></div>
+
+<h3>5.6 Galactomanano y componentes de pared</h3>
+<p>El <b>galactomanano</b> es un polisacárido de la pared celular que se libera durante el crecimiento de las hifas; las diapositivas lo incluyen entre los “factores de virulencia”, pero su valor principal es <b>diagnóstico</b>: se detecta en suero o lavado broncoalveolar por inmunoanálisis comercial <span class="src m">Murray</span>, con alta especificidad; debe monitorizarse <b>de forma seriada</b> por su rápido aclaramiento <span class="src d">Diap.</span>. En cambio el <b>1,3-β-D-glucano</b> indica “hongo” pero no el género <span class="src m">Murray</span>.</p>
+<div class="box imp"><b class="t">Distinción clave</b><b>Antígeno/estructura</b> (galactomanano, glucanos, quitina): sirven para reconocimiento inmune y diagnóstico. <b>Factor de virulencia</b>: contribuye activamente a adherirse, invadir, evadir o dañar (catalasa, elastasa, melanina…).</div>
+
+<h3>5.7 Biopelícula (biofilm) ❔</h3>
+<p>Las hifas se agrupan dentro de una <b>matriz extracelular protectora</b> que <b>impide la fagocitosis</b> y favorece el crecimiento continuo <span class="src d">Diap.</span>. Complementariamente, la matriz reduce la penetración de antifúngicos y favorece la persistencia en cavidades (aspergiloma) y dispositivos <span class="src c">Compl.</span>.</p>
+
+<h3>5.8 Cuadro maestro de factores de virulencia</h3>
+<div class="tw"><table><tr><th>Factor</th><th>Localización o naturaleza</th><th>Mecanismo de acción</th><th>Efecto sobre el hospedero</th><th>Importancia clínica</th></tr>
+<tr><td>Crecimiento a 37 °C ✅</td><td>Fisiología del hongo</td><td>Termotolerancia (HSP)</td><td>Permite proliferar en el cuerpo</td><td>Requisito de todo oportunista</td></tr>
+<tr><td>RodA / hidrofobinas ❔</td><td>Capa externa del conidio</td><td>Hidrofobicidad, unión a laminina/colágeno, enmascara antígenos</td><td>Adhesión, menor reconocimiento</td><td>Dispersión e inicio de infección</td></tr>
+<tr><td>Unión a fibrinógeno/laminina ✅</td><td>Superficie del conidio</td><td>Adhesión a membrana basal</td><td>Establece residencia en el alvéolo</td><td>Primer paso de la invasión</td></tr>
+<tr><td>Ácido siálico ❔</td><td>Superficie del conidio</td><td>Fijación a epitelio dañado</td><td>Adhesión</td><td>Facilita colonización en vías dañadas</td></tr>
+<tr><td>β-1,3-glucano ✅/❔</td><td>Pared del conidio</td><td>Ligando de Dectin-1</td><td>Fagocitosis e inflamación</td><td>Reconocimiento; marcador (BDG)</td></tr>
+<tr><td>DHN-melanina ❔</td><td>Pigmento del conidio</td><td>Neutraliza ROS, bloquea acidificación</td><td>Supervivencia del conidio</td><td>Evasión de macrófago</td></tr>
+<tr><td>SOD ❔</td><td>Enzima (conidios)</td><td>O₂⁻ → H₂O₂</td><td>Resiste estallido respiratorio</td><td>Supervivencia frente a fagocitos</td></tr>
+<tr><td>Catalasa 🟡</td><td>Enzima</td><td>H₂O₂ → H₂O + O₂</td><td>Resiste a neutrófilos/macrófagos</td><td>Explica la asociación con EGC</td></tr>
+<tr><td>Elastasa ✅</td><td>Enzima secretada</td><td>Degrada proteínas estructurales</td><td>Daño de pulmón y endotelio</td><td>Invasión y angioinvasión</td></tr>
+<tr><td>Proteasas ácidas ✅</td><td>Enzimas secretadas</td><td>Proteólisis</td><td>Penetración hifal</td><td>Invasión epitelial</td></tr>
+<tr><td>Fosfolipasas / lipasas ✅/❔</td><td>Enzimas</td><td>Hidrólisis de lípidos de membrana</td><td>Lisis celular y necrosis</td><td>Daño tisular</td></tr>
+<tr><td>Ribonucleasas, α-amilasa, pectinasas, hemolisinas ❔</td><td>Enzimas</td><td>Degradan ARN, carbohidratos, matriz, eritrocitos</td><td>Muerte celular, citotoxicidad</td><td>Contribución no bien definida</td></tr>
+<tr><td>Gliotoxina (?) ✅/❔</td><td>Micotoxina</td><td>Inhibe fagocitosis y activación de linfocitos T</td><td>Inmunosupresión</td><td>Importancia clínica incierta</td></tr>
+<tr><td>Fumagilina / ác. hialurónico ❔</td><td>Metabolitos</td><td>Evaden aclaramiento mucociliar (diapositivas)</td><td>Persistencia en vía aérea</td><td>No respaldado por Murray</td></tr>
+<tr><td>Biofilm ❔</td><td>Matriz extracelular</td><td>Barrera física</td><td>Evita fagocitosis; persistencia</td><td>Colonización crónica</td></tr>
+<tr><td>Galactomanano (antígeno)</td><td>Pared celular</td><td>Antigenicidad</td><td>Se libera al crecer las hifas</td><td><b>Marcador diagnóstico</b></td></tr></table></div>
+
+<details open><summary>PREGUNTAS CLAVE PARA EL EXAMEN (respuestas)</summary><div><ol>
+<li><b>¿Qué factor permite resistir el estrés oxidativo?</b> Catalasa y SOD (junto con melanina en el conidio).</li>
+<li><b>¿Qué función cumple la gliotoxina?</b> Inhibe la fagocitosis del macrófago y la activación/proliferación de linfocitos T (inmunosupresión); importancia clínica real incierta.</li>
+<li><b>¿Cómo contribuyen las proteasas y elastasas a la invasión?</b> Degradan proteínas estructurales de epitelio, matriz y endotelio: permiten penetrar tejido y vasos.</li>
+<li><b>¿Qué función tienen las hidrofobinas?</b> Forman la capa hidrofóbica externa del conidio: adhesión, dispersión aérea y menor reconocimiento inmunitario.</li>
+<li><b>¿Qué papel tiene la melanina?</b> Neutraliza ROS, bloquea la acidificación del fagolisosoma y protege la supervivencia del conidio.</li>
+<li><b>¿Cómo se produce la angioinvasión?</b> Hifas + enzimas lesionan el endotelio → trombosis → isquemia → infarto/necrosis y paso a sangre (diseminación).</li>
+<li><b>¿Por qué la catalasa favorece la supervivencia?</b> Elimina el H₂O₂ del fagocito; en EGC el neutrófilo no genera ROS y el hongo catalasa-positivo prolifera.</li></ol></div></details>
+</section>
+
+<!-- ===================== SECCIÓN 6 ===================== -->
+<section class="sec" id="s6">
+<h2><span class="n">6</span>Modos de transmisión</h2>
+<div class="svgbox"><div id="trans1"></div></div>
+<p class="cap">Fig. 6. Vías de adquisición de <i>A. fumigatus</i>.</p>
+<div class="tw"><table><tr><th>Mecanismo</th><th>Descripción</th><th>Ejemplo</th></tr>
+<tr><td>Transmisión ambiental</td><td>El hongo vive en el ambiente (suelo, plantas, polvo de obras, pimienta) y libera conidios al aire. Es la <b>fuente</b>, no una infección.</td><td>Obras en un hospital</td></tr>
+<tr><td>Infección por inhalación (principal)</td><td>Conidios aerosolizados de 2,5–3 µm que se depositan en pulmón, nasofaringe o senos <span class="src m">Murray</span>.</td><td>Aspergilosis pulmonar, sinusitis</td></tr>
+<tr><td>Inoculación directa</td><td>Transferencia a heridas por cintas/vendajes contaminados <span class="src m">Murray</span>; catéteres y dispositivos contaminados <span class="src c">Compl.</span>.</td><td>Aspergilosis cutánea primaria</td></tr></table></div>
+<div class="box imp"><b class="t">⭐ No hay contagio interpersonal habitual</b>La adquisición es <b>ambiental</b> (inhalación o inoculación). No se transmite de persona a persona; en el hospital se habla de <i>exposición ambiental común</i> (brotes por obras), no de contagio entre pacientes <span class="src c">Compl.</span>. En su fase parasitaria el hongo rara vez esporula en tejido: solo en cavidades se ven cabezas conidiales <span class="src m">Murray</span>.</div>
+</section>
+<!-- ===================== SECCIÓN 7 ===================== -->
+<section class="sec" id="s7">
+<h2><span class="n">7</span>Manifestaciones clínicas<span class="star">★ Prioridad del docente</span></h2>
+<p>Una misma especie produce un <b>espectro</b> de enfermedad que depende del estado inmunitario y de la anatomía pulmonar. Murray lo resume: alergia, aspergiloma e invasión de tejido; la tabla de Murray añade sinusitis y compromiso de pulmón, cerebro, piel, tubo digestivo y corazón <span class="src m">Murray</span>.</p>
+<div class="svgbox"><div id="spec1"></div></div>
+<p class="cap">Fig. 7. Espectro clínico de la aspergilosis según el estado del hospedero.</p>
+
+<h3>7.1 Aspergilosis broncopulmonar alérgica (ABPA)</h3>
+<p><b>Hipersensibilidad</b> frente a antígenos de <i>Aspergillus</i> que colonizan las vías aéreas de pacientes con <b>asma o fibrosis quística</b> <span class="src d">Diap.</span>. No hay invasión tisular: la lesión es inmunológica (reacción de hipersensibilidad tipo I y III) <span class="src c">Compl.</span>. Cursa con <b>IgE total y específica elevada, eosinofilia periférica</b>, infiltrados pulmonares transitorios y <b>tapones mucosos</b> bronquiales <span class="src c">Compl.</span><span class="src d">Diap.</span>; clínicamente: sibilancias, tos con expectoración (a veces tapones), disnea; con el tiempo puede dejar bronquiectasias centrales.</p>
+<h3>7.2 Aspergilosis alérgica de los senos paranasales</h3>
+<p>Hipersensibilidad en senos paranasales de <b>hospederos inmunocompetentes</b>: moco espeso rico en <b>eosinófilos</b> con <b>cristales de Charcot-Leyden y hifas</b> <span class="src d">Diap.</span>. Cuadro: <b>obstrucción nasal, secreción nasal espesa, cefalea y dolor facial</b> <span class="src c">Compl.</span>.</p>
+<h3>7.3 Aspergilosis bronquial</h3>
+<p>Colonización de las vías aéreas con formación de <b>tapones mucosos con elementos hifales</b> (“aspergilosis bronquial obstructiva”; la forma invasora es la traqueobronquitis invasiva) <span class="src d">Diap.</span>. Aparece sobre bronquiectasias u otra enfermedad pulmonar; produce <b>sibilancias, disnea</b> y, por irritación de la mucosa, <b>hemoptisis</b> <span class="src c">Compl.</span>.</p>
+<h3>7.4 Aspergiloma (bola fúngica)</h3>
+<p><b>Masa de micelio, moco y restos celulares</b> que coloniza una <b>cavidad pulmonar preexistente</b> (tuberculosis previa, absceso, otras enfermedades cavitarias) <span class="src d">Diap.</span><span class="src m">Murray</span>. En la radiografía: masa móvil dentro de la cavidad rodeada por una <b>media luna aérea</b> (“semiluna”) <span class="src d">Diap.</span>. Síntoma principal: <b>hemoptisis</b>, que puede ser grave. En la fase parasitaria, solo en estas cavidades se ven cabezas conidiales <span class="src m">Murray</span>. Los anticuerpos séricos son positivos en ~90 % <span class="src d">Diap.</span>.</p>
+<div class="box info"><b class="t">¿Por qué colonización sin invasión?</b>La cavidad cicatricial es avascular y comunica con el bronquio: el hongo vive ahí (saprobio), pero el tejido que la rodea conserva defensas y el paciente <b>no está inmunodeprimido</b>; por eso no hay angioinvasión.</div>
+<h3>7.5 Aspergilosis pulmonar crónica o necrosante</h3>
+<p>Aparece en pacientes con <b>enfermedad pulmonar crónica o inmunosupresión leve</b> (EPOC, corticoides, DM, alcoholismo) <span class="src c">Compl.</span>. Evolución <b>subaguda/progresiva</b> (semanas–meses): infiltrados, cavitación y destrucción pulmonar <b>localizada</b> <span class="src d">Diap.</span>. Diferencia con la invasiva aguda: curso lento, invasión limitada y <b>sin angioinvasión masiva</b> ni diseminación típica.</p>
+<h3>7.6 Aspergilosis pulmonar invasiva (API)</h3>
+<p>Afecta a <b>neutropénicos</b> (leucemia, quimioterapia), trasplantados, EGC, corticoides altos. <b>Fiebre persistente</b> a pesar de antibióticos (presente en ~80 % <span class="src d">Diap.</span>), tos, <b>dolor torácico pleurítico</b>, <b>disnea</b> y <b>hemoptisis</b>; imagen con <b>nódulos con signo del halo</b>, cavitación y media luna aérea <span class="src c">Compl.</span>. Mecanismos: angioinvasión → trombosis → infarto → necrosis/hemorragia <span class="src m">Murray</span>.</p>
+<h3>7.7 Aspergilosis diseminada</h3>
+<ul><li><b>SNC:</b> infartos cerebrales, abscesos, meningitis → cefalea, déficits focales, convulsiones, alteración del estado mental <span class="src d">Diap.</span>.</li>
+<li><b>Corazón:</b> endocarditis, infección de prótesis vasculares y aneurismas micóticos <span class="src d">Diap.</span>.</li>
+<li><b>Riñón, hígado, bazo, estómago/TGI:</b> infartos y abscesos <span class="src d">Diap.</span><span class="src m">Murray</span>.</li>
+<li><b>Piel:</b> lesiones ulceradas/celulitis; <b>ojo y hueso:</b> endoftalmitis, osteomielitis <span class="src d">Diap.</span>.</li></ul>
+<p>Llegan por sangre porque las hifas ya invadieron vasos pulmonares; en cada órgano repiten la angioinvasión y producen infartos y necrosis. Otras formas superficiales: otomicosis, onicomicosis, queratitis micótica <span class="src d">Diap.</span><span class="src m">Murray</span>.</p>
+
+<h3>7.8 Cuadro comparativo de las formas clínicas</h3>
+<div class="tw"><table><tr><th>Forma clínica</th><th>Paciente típico</th><th>Mecanismo</th><th>Manifestaciones</th><th>Característica distintiva</th></tr>
+<tr><td>ABPA</td><td>Asma / FQ</td><td>Hipersensibilidad</td><td>Sibilancias, tapones, infiltrados; IgE y eosinófilos ↑</td><td>Sin invasión; respuesta a corticoides</td></tr>
+<tr><td>Sinusitis alérgica</td><td>Inmunocompetente, atópico</td><td>Hipersensibilidad</td><td>Obstrucción nasal, secreción, cefalea, dolor facial</td><td>Moco con eosinófilos y cristales de Charcot-Leyden</td></tr>
+<tr><td>Aspergilosis bronquial</td><td>Bronquiectasias, enfermedad pulmonar crónica</td><td>Colonización con tapones hifales</td><td>Sibilancias, disnea, hemoptisis</td><td>Hifas en tapones mucosos, sin invasión</td></tr>
+<tr><td>Aspergiloma</td><td>Cavidad previa (TB)</td><td>Colonización (bola fúngica)</td><td>Hemoptisis</td><td>Masa móvil con semiluna aérea</td></tr>
+<tr><td>Crónica necrosante</td><td>EPOC, inmunosupresión leve</td><td>Invasión local lenta</td><td>Infiltrados, cavitación, pérdida de peso</td><td>Evolución de semanas a meses</td></tr>
+<tr><td>Pulmonar invasiva</td><td>Neutropénico, trasplantado, EGC</td><td>Angioinvasión</td><td>Fiebre, dolor pleurítico, hemoptisis, disnea</td><td>Nódulos con halo; rápido y grave</td></tr>
+<tr><td>Diseminada</td><td>Inmunodeprimido grave</td><td>Hematógena</td><td>SNC, corazón, riñón, hígado, bazo, piel, TGI</td><td>Infartos en múltiples órganos</td></tr></table></div>
+
+<h3>7.9 Relación entre fisiopatología y síntomas</h3>
+<details><summary>¿Por qué hay hemoptisis?</summary><div>En la invasiva, las hifas lesionan arterias/vasos del pulmón y causan necrosis hemorrágica; en el aspergiloma, los vasos bronquiales de la pared de la cavidad se erosionan por fricción de la bola fúngica y por las enzimas del hongo.</div></details>
+<details><summary>¿Por qué aparece fiebre?</summary><div>La infección y la necrosis liberan citocinas pirógenas (IL-1, IL-6, TNF). En el neutropénico la fiebre persiste a pesar de antibióticos porque el agente es un hongo.</div></details>
+<details><summary>¿Por qué dolor torácico pleurítico?</summary><div>Los infartos pulmonares periféricos subpleurales por oclusión vascular irritan la pleura visceral y parietal, produciendo dolor que empeora con la respiración.</div></details>
+<details><summary>¿Por qué hay infiltrados/nódulos pulmonares?</summary><div>Corresponden a focos de infarto y hemorragia alrededor de los vasos invadidos (halo = hemorragia perilesional); luego el tejido necrótico se retrae y forma cavidad con media luna aérea. En ABPA los infiltrados son alérgicos y transitorios.</div></details>
+<details><summary>¿Por qué infartos cerebrales?</summary><div>Las hifas llegan por sangre, invaden las arterias cerebrales y ocluyen la luz (trombosis); se produce isquemia y necrosis, con transformación hemorrágica o abscesos.</div></details>
+<details><summary>¿Por qué un aspergiloma puede causar hemorragia?</summary><div>La masa de hifas y las toxinas/enzimas irritan la pared de la cavidad, que está muy vascularizada por arterias bronquiales (de alta presión); la erosión de esos vasos causa hemoptisis, a veces masiva.</div></details>
+</section>
+
+<!-- ===================== SECCIÓN 8 ===================== -->
+<section class="sec" id="s8">
+<h2><span class="n">8</span>Tratamiento</h2>
+<div class="box disc"><b class="t">Nota sobre fuentes</b>El tratamiento de la aspergilosis invasiva con azoles y anfotericina proviene de Murray (cap. de antifúngicos). El manejo de las formas alérgicas, aspergiloma y crónica <b>no está desarrollado en los documentos</b>; se ofrece como <span class="src c">Complementario</span> y debe contrastarse con tu libro/guía.</div>
+<h3>8.1 Aspergilosis alérgica <span class="src c">Compl.</span></h3>
+<p><b>Corticosteroides</b> sistémicos para controlar la inflamación (ABPA), con manejo del asma/FQ. Los antifúngicos azólicos (p. ej. itraconazol) se usan en casos seleccionados para reducir la carga fúngica y ahorrar corticoides. En sinusitis alérgica: drenaje/limpieza quirúrgica + corticoides.</p>
+<h3>8.2 Aspergiloma <span class="src c">Compl.</span></h3>
+<p>Asintomático: observación sin tratamiento. <b>Hemoptisis grave o recurrente</b>: embolización de arterias bronquiales y <b>resección quirúrgica</b> de la cavidad. Los antifúngicos penetran mal la cavidad avascular y tienen eficacia limitada.</p>
+<h3>8.3 Aspergilosis pulmonar crónica <span class="src c">Compl.</span></h3>
+<p>Antifúngico <b>prolongado</b> (meses), habitualmente azol oral (itraconazol o voriconazol), más manejo de la enfermedad pulmonar de base.</p>
+<h3>8.4 Aspergilosis invasiva</h3>
+<div class="tw"><table><tr><th>Fármaco</th><th>Mecanismo / diana</th><th>Indicación</th><th>Consideraciones, limitaciones y toxicidad</th></tr>
+<tr><td>Voriconazol ⭐ <b>1.ª elección</b></td><td>Azol: inhibe la <b>14-α-desmetilasa</b> (CYP51A) → ↓ ergosterol; <b>fungicida</b> frente a <i>Aspergillus</i></td><td>Tratamiento principal de la aspergilosis invasiva; buena penetración en SNC (abscesos cerebrales)</td><td>Alteraciones visuales transitorias (~1/3), hepatotoxicidad, rash, alucinaciones; <b>muchas interacciones</b> (CYP450); sin actividad contra Mucorales <span class="src m">Murray</span></td></tr>
+<tr><td>Isavuconazol</td><td>Azol (misma diana)</td><td>No inferior a voriconazol; aprobado para aspergilosis invasiva y mucormicosis</td><td>Mejor tolerado, menos eventos adversos que voriconazol <span class="src m">Murray</span></td></tr>
+<tr><td>Anfotericina B (formulación lipídica)</td><td>Poliénico: se une al <b>ergosterol</b> de la membrana y forma poros <span class="src c">Compl.</span></td><td>Alternativa si fracasa el tratamiento o con insuficiencia renal; las formulaciones lipídicas mejoran la relación eficacia/toxicidad</td><td>Nefrotoxicidad (menor con lipídicas); <i>A. terreus</i> puede ser resistente <span class="src m">Murray</span></td></tr>
+<tr><td>Posaconazol</td><td>Azol (misma diana); fungicida contra <i>Aspergillus</i></td><td>Alternativa/tratamiento de rescate y profilaxis en alto riesgo <span class="src c">Compl.</span></td><td>Absorción oral mejora con comida grasa; variabilidad entre pacientes → monitorización de niveles <span class="src m">Murray</span></td></tr>
+<tr><td>Itraconazol</td><td>Azol; fungicida contra <i>Aspergillus</i></td><td>Formas crónicas/alérgicas o enfermedad refractaria (SUBA-itraconazol aprobado para aspergilosis refractaria a anfotericina B)</td><td>Absorción oral errática, requiere pH gástrico ácido <span class="src m">Murray</span></td></tr>
+<tr><td>Equinocandinas (caspofungina)</td><td>Inhiben la β-1,3-D-glucano sintasa de la pared <span class="src c">Compl.</span></td><td>Alternativa/rescate, solas o combinadas <span class="src m">Murray</span></td><td>No se consideran de primera línea en monoterapia</td></tr></table></div>
+<ul><li><b>Reducir la inmunosupresión</b> (bajar corticoides) y <b>recuperar neutrófilos</b> (p. ej. factores estimulantes de colonias) son parte esencial del tratamiento <span class="src c">Compl.</span>.</li>
+<li><b>Resección quirúrgica</b> de lesiones seleccionadas (hemoptisis, lesión cercana a grandes vasos, SNC) <span class="src c">Compl.</span>.</li>
+<li><b>Resistencia a azoles:</b> raramente descrita pero en aumento; mutaciones del gen <b>CYP51A</b> (p. ej. TR34/L98H) y aumento del eflujo; se relaciona con el uso de fungicidas agrícolas <span class="src m">Murray</span>.</li>
+<li>Las diapositivas citan anfotericina B e itraconazol con “éxito del 70–95 %” (cifra tomada de otras micosis; no específica de aspergilosis invasiva).</li></ul>
+<div class="box imp"><b class="t">⭐ No son intercambiables</b>Primera elección en invasiva: <b>voriconazol</b> (isavuconazol como alternativa equivalente). Anfotericina B lipídica: fracaso/intolerancia/renal. Posaconazol e itraconazol: rescate, profilaxis o formas crónicas. Equinocandinas: rescate.</div>
+</section>
+
+<section class="sec" id="s8b">
+<h2><span class="n">+</span>Diagnóstico de laboratorio (resumen)</h2>
+<div class="grid">
+<div class="card"><h4>Muestra directa</h4>KOH + blanco de calcoflúor: hifas hialinas septadas, dicotómicas a 45°. Gram: no aplica (puede verse gramnegativo o moteado, Murray Fig. 60.3).</div>
+<div class="card"><h4>Cultivo</h4>Sabouraud sin cicloheximida, 37 °C, ~48 h. Confirmación obligatoria. Azul de lactofenol para ver la cabeza conidial.</div>
+<div class="card"><h4>Histología</h4>GMS (hifas negras), PAS (magenta); H&E poco útil en necrosis.</div>
+<div class="card"><h4>Antígenos y moleculares</h4>Galactomanano (suero/BAL, seriado), 1,3-β-D-glucano (no específico de género), PCR (AsperGenius, que además detecta resistencia a azoles) <span class="src m">Murray</span>.</div></div>
+</section>
+
+<!-- ===================== SECCIÓN 9 ===================== -->
+<section class="sec" id="s9">
+<h2><span class="n">9</span>Resumen de alto rendimiento para el examen</h2>
+<div class="box imp" id="fifteen"><b class="t">⏱️ SI SOLO TUVIERAS 15 MINUTOS PARA REPASAR <i>ASPERGILLUS FUMIGATUS</i></b>
+<ol>
+<li><b>Moho hialino septado</b>; hifas delgadas, <b>dicotómicas a ~45°</b>; Mucorales: anchas (6–25 µm), cenocíticas.</li>
+<li><b>Cabeza conidial</b>: conidióforo → vesícula (20–30 µm) → fiálides (uniseriado) → conidios (2,5–3 µm).</li>
+<li>Se adquiere por <b>inhalación de conidios</b>; <u>no</u> hay contagio persona a persona.</li>
+<li><b>Macrófago mata conidios; neutrófilo mata hifas</b>.</li>
+<li>Factores de riesgo: <b>neutropenia, EGC, corticoides altos</b>, trasplante, cavidades/asma.</li>
+<li>Virulencia (Murray): <b>37 °C, fibrinógeno/laminina, elastasa/proteasas, catalasa, gliotoxina (?)</b>.</li>
+<li>Catalasa ↔ EGC (evidencia indirecta). Gliotoxina: inhibe fagocitosis y linfocitos T; relevancia clínica incierta.</li>
+<li>Angioinvasión → <b>trombosis → infarto → necrosis/hemorragia → diseminación</b> (cerebro).</li>
+<li>Formas: ABPA (asma, IgE↑, eosinofilia) · sinusitis alérgica · aspergiloma (cavidad, hemoptisis) · crónica necrosante · invasiva · diseminada.</li>
+<li><b>Voriconazol</b> = 1.ª elección en invasiva; isavuconazol alternativa; AmB lipídica si fracaso/renal; Mucorales no responden a voriconazol.</li>
+<li>Diagnóstico: cultivo + galactomanano + GMS/PAS; β-glucano no es específico.</li></ol></div>
+<div class="grid">
+<div class="card"><h4>20 conceptos imprescindibles</h4><ol id="r1"></ol></div>
+<div class="card"><h4>15 palabras clave</h4><ol id="r2"></ol></div></div>
+<div class="grid">
+<div class="card"><h4>10 relaciones fisiopatológicas</h4><ol id="r3"></ol></div>
+<div class="card"><h4>10 datos morfológicos</h4><ol id="r4"></ol></div></div>
+<div class="grid">
+<div class="card"><h4>10 factores de virulencia ↔ mecanismo</h4><ol id="r5"></ol></div>
+<div class="card"><h4>10 manifestaciones ↔ fisiopatología</h4><ol id="r6"></ol></div></div>
+</section>
+
+<section class="sec" id="fc"><h2><span class="n">🃏</span>Flashcards de memorización</h2><p>Haz clic en una tarjeta para voltearla.</p><div class="fc-wrap" id="fcw"></div></section>
+
+<section class="sec" id="banco"><h2><span class="n">📝</span>Banco de 40 preguntas de práctica</h2>
+<p>8 epidemiología y transmisión · 10 fisiología y estructura · 12 factores de virulencia · 6 patogenia · 4 clínica y tratamiento. Despliega “Ver respuesta” después de intentar responder.</p><div id="bank"></div></section>
+
+<section class="sec" id="simulacro"><h2><span class="n">🎯</span>Simulacro de examen — 20 preguntas</h2>
+<p>Elige una alternativa por pregunta, navega con los números y pulsa <b>Finalizar</b>. Las respuestas solo se muestran al terminar.</p>
+<div id="simBox"></div></section>
+
+<section class="sec" id="biblio"><h2><span class="n">📖</span>Bibliografía y procedencia de los contenidos</h2>
+<ul>
+<li><b>Fuente 1 (principal):</b> Murray PR et al. <i>Microbiología Médica</i> (archivo <i>Murray_Micologia.md</i>): estructura de hongos (cap. 57), patogenia de infecciones fúngicas (cap. 58), diagnóstico (cap. 60), antifúngicos (cap. 61). Se usó el apartado “<i>Aspergillus</i> species” del cap. 58, la tabla de micosis oportunistas y las secciones de azoles y anfotericina B.</li>
+<li><b>Fuente 2 (complementaria):</b> diapositivas “Hongos que afectan al tracto respiratorio” (exposición de G. R. Lope Ticona), diapositivas 28–46 sobre aspergilosis.</li>
+<li><b>Aportes complementarios</b> (marcados con <span class="src c">Compl.</span>): detalles de ABPA, sinusitis alérgica, aspergiloma, aspergilosis crónica y su tratamiento, hifas de 3–6 µm, signo del halo, mecanismos de factores como RodA y biofilm. <b>Nota:</b> el archivo de Murray entregado <u>no incluye</u> el apartado clínico “Aspergilosis” del cap. 65 (solo la mención en el cap. 58 y las tablas); por eso la clínica se apoya en las diapositivas y en conocimiento estándar, y conviene verificarla en tu texto.</li>
+<li><b>Discrepancias identificadas:</b> (1) diámetro de la hifa (2 µm en diapositivas); (2) gliotoxina “clave” en diapositivas vs. incierta en Murray; (3) fumagilina/ác. hialurónico/ác. siálico/melanina/biofilm solo en diapositivas; (4) ácido ciclopiazónico en lista de virulencia vs. micotoxina alimentaria en Murray; (5) “éxito 70–95 %” del tratamiento no es específico de aspergilosis.</li></ul>
+</section>
+</main></div>
+<button id="top" title="Volver al inicio">↑</button>
+<script>
+/* ============ UTILIDADES ============ */
+const $=(s,r=document)=>r.querySelector(s);
+const esc=s=>s;
+/* ---- Constructor de diagramas de flujo SVG ---- */
+function flowSVG(boxes,cols,opt={}){
+  const w=opt.w||200,h=opt.h||78,gx=40,gy=44,rows=Math.ceil(boxes.length/cols);
+  const W=cols*w+(cols-1)*gx+20,H=rows*h+(rows-1)*gy+20;let s=`<svg viewBox="0 0 ${W} ${H}" width="${W}" role="img" aria-label="Diagrama de flujo"><defs><marker id="fa" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5 0 9z" fill="#e8710a"/></marker></defs>`;
+  const pos=boxes.map((b,i)=>{const r=Math.floor(i/cols),c=i%cols;const cc=r%2?cols-1-c:c;return{x:10+cc*(w+gx),y:10+r*(h+gy)}});
+  pos.forEach((p,i)=>{if(i<pos.length-1){const q=pos[i+1];let x1,y1,x2,y2;
+    if(p.y===q.y){const dir=q.x>p.x?1:-1;x1=p.x+(dir>0?w:0);x2=q.x+(dir>0?0:w);y1=y2=p.y+h/2}else{x1=x2=p.x+w/2;y1=p.y+h;y2=q.y}
+    s+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#e8710a" stroke-width="3" marker-end="url(#fa)"/>`}});
+  boxes.forEach((b,i)=>{const p=pos[i];const col=b.c||'#0b2a4a';
+    s+=`<rect x="${p.x}" y="${p.y}" width="${w}" height="${h}" rx="12" fill="${col}"/><text x="${p.x+w/2}" y="${p.y+22}" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">${b.t}</text>`;
+    b.l.forEach((ln,k)=>{s+=`<text x="${p.x+w/2}" y="${p.y+40+k*15}" text-anchor="middle" font-size="11.5" fill="#e9f6f6">${ln}</text>`})});
+  return s+'</svg>'}
+$('#flow1').innerHTML=flowSVG([
+ {t:'1. Inhalación',l:['Conidios 2,5–3 µm','llegan al alvéolo'],c:'#0b2a4a'},
+ {t:'2. Defensa',l:['Macrófago: conidios','Neutrófilo: hifas'],c:'#143d66'},
+ {t:'3. Germinación',l:['Tubo germinativo','→ hifa (37 °C)'],c:'#0f8b8d'},
+ {t:'4. Invasión tisular',l:['Adhesión + elastasa,','proteasas, fosfolipasas'],c:'#0f8b8d'},
+ {t:'5. Angioinvasión',l:['Endotelio lesionado','trombo → infarto'],c:'#e8710a'},
+ {t:'6. Diseminación',l:['Hematógena: cerebro,','corazón, riñón, hígado…'],c:'#c0392b'},
+ {t:'7. Resultado clínico',l:['Según inmunidad:','alergia/aspergiloma/invasiva'],c:'#0b2a4a'}],4,{w:196,h:78});
+
+/* ---- Esquema de factores de virulencia (radial) ---- */
+(function(){
+ const G=[['Adhesión / reconocimiento',['RodA, hidrofobinas','Fibrinógeno / laminina','Ácido siálico · β-glucano'],'#0f8b8d'],
+ ['Pigmento protector',['DHN-melanina: ROS ↓,','bloquea acidificación'],'#e8710a'],
+ ['Enzimas hidrolíticas',['Elastasa, proteasas','fosfolipasas, lipasas, RNasas'],'#0b2a4a'],
+ ['Estrés oxidativo',['Catalasa (H₂O₂)','SOD (O₂⁻)'],'#143d66'],
+ ['Toxinas / metabolitos',['Gliotoxina (?)','fumagilina*, ác. ciclopiazónico*'],'#c0392b'],
+ ['Biofilm / pared',['Matriz protectora','Galactomanano (marcador)'],'#6c7a89']];
+ const pos=[[20,20],[20,150],[20,280],[470,20],[470,150],[470,280]];
+ let s='<svg viewBox="0 0 760 400" width="760" role="img" aria-label="Factores de virulencia"><circle cx="380" cy="190" r="62" fill="#0b2a4a"/><text x="380" y="182" text-anchor="middle" fill="#fff" font-style="italic" font-weight="700" font-size="15">A. fumigatus</text><text x="380" y="202" text-anchor="middle" fill="#cfe9ea" font-size="12">conidio / hifa</text>';
+ G.forEach((g,i)=>{const [x,y]=pos[i];const cx=i<3?x+270:x;
+  s+=`<line x1="${i<3?x+270:x}" y1="${y+45}" x2="${i<3?322:438}" y2="190" stroke="${g[2]}" stroke-width="2.5"/><rect x="${x}" y="${y}" width="270" height="92" rx="10" fill="#fff" stroke="${g[2]}" stroke-width="3"/><text x="${x+10}" y="${y+22}" font-weight="700" font-size="14" fill="${g[2]}">${g[0]}</text>`;
+  g[1].forEach((t,k)=>s+=`<text x="${x+10}" y="${y+44+k*17}" font-size="12.5" fill="#1c2a39">${t}</text>`)});
+ $('#scheme1').innerHTML=s+'<text x="10" y="394" font-size="11" fill="#5b6b7b">* solo en diapositivas; no respaldado por Murray</text></svg>'})();
+
+/* ---- Esquema de transmisión ---- */
+$('#trans1').innerHTML=`<svg viewBox="0 0 760 300" width="760" role="img" aria-label="Vías de adquisición"><defs><marker id="ta" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5 0 9z" fill="#e8710a"/></marker></defs>
+<rect x="10" y="100" width="190" height="100" rx="12" fill="#0f8b8d"/><text x="105" y="128" text-anchor="middle" fill="#fff" font-weight="700">FUENTE AMBIENTAL</text><text x="105" y="150" text-anchor="middle" fill="#e3f4f4" font-size="12">Suelo · vegetación en</text><text x="105" y="166" text-anchor="middle" fill="#e3f4f4" font-size="12">descomposición · obras ·</text><text x="105" y="182" text-anchor="middle" fill="#e3f4f4" font-size="12">aire hospitalario</text>
+<line x1="200" y1="130" x2="320" y2="60" stroke="#e8710a" stroke-width="4" marker-end="url(#ta)"/><line x1="200" y1="165" x2="320" y2="235" stroke="#e8710a" stroke-width="4" marker-end="url(#ta)"/>
+<rect x="320" y="20" width="250" height="80" rx="12" fill="#0b2a4a"/><text x="445" y="46" text-anchor="middle" fill="#fff" font-weight="700">INHALACIÓN (principal)</text><text x="445" y="66" text-anchor="middle" fill="#cfe9ea" font-size="12">Conidios aerosolizados 2,5–3 µm</text><text x="445" y="83" text-anchor="middle" fill="#cfe9ea" font-size="12">→ pulmón, nasofaringe, senos</text>
+<rect x="320" y="195" width="250" height="80" rx="12" fill="#143d66"/><text x="445" y="221" text-anchor="middle" fill="#fff" font-weight="700">INOCULACIÓN DIRECTA</text><text x="445" y="241" text-anchor="middle" fill="#cfe9ea" font-size="12">Heridas, cintas/vendajes,</text><text x="445" y="258" text-anchor="middle" fill="#cfe9ea" font-size="12">catéteres contaminados</text>
+<rect x="590" y="105" width="160" height="90" rx="12" fill="#fdecea" stroke="#c0392b" stroke-width="3"/><text x="670" y="135" text-anchor="middle" fill="#c0392b" font-weight="700">✖ Persona →</text><text x="670" y="153" text-anchor="middle" fill="#c0392b" font-weight="700">persona</text><text x="670" y="175" text-anchor="middle" fill="#5b6b7b" font-size="12">no habitual</text></svg>`;
+
+/* ---- Espectro clínico ---- */
+$('#spec1').innerHTML=(()=>{const f=[['Sin enfermedad','Inmuno-|competente','#2e9e6b'],['ABPA / sinusitis alérgica','Asma, FQ,|atopia','#0f8b8d'],['Aspergiloma','Cavidad|previa','#3b7fb0'],['Crónica / necrosante','Pulmón crónico|+ inmunidad ↓','#e8a10a'],['Invasiva / pulmonar','Neutropenia,|corticoides, EGC','#e8710a'],['Diseminada','Inmunodepresión|grave','#c0392b']];
+ let s='<svg viewBox="0 0 760 170" width="760" role="img" aria-label="Espectro clínico"><text x="8" y="16" font-size="12" fill="#5b6b7b">Inmunidad conservada ──────────────────────────────────────────► Inmunidad gravemente alterada</text>';
+ f.forEach((x,i)=>{const px=8+i*125;s+=`<rect x="${px}" y="28" width="118" height="110" rx="10" fill="${x[2]}"/><text x="${px+59}" y="56" text-anchor="middle" fill="#fff" font-weight="700" font-size="12">${x[0].split(' / ').map((t,k)=>`<tspan x="${px+59}" dy="${k?14:0}">${t}</tspan>`).join('')}</text><text x="${px+59}" y="104" text-anchor="middle" fill="#fff" font-size="11">${x[1].split('|').map((t,k)=>`<tspan x="${px+59}" dy="${k?14:0}">${t}</tspan>`).join('')}</text>`});
+ return s+'</svg>'})();
+
+/* ============ REPASO ============ */
+const R={
+r1:['Moho hialino filamentoso septado','Eucariota con pared de quitina y glucanos','Eurotiomycetes/Eurotiales','Conidios 2,5–3 µm = forma infectante','Saprobio ubicuo (suelo, vegetación, obras)','Oportunista de virulencia intrínseca baja','Crece a 37 °C','Infección más frecuente por moho a nivel mundial','Inhalación = vía principal','Sin contagio persona a persona','Macrófago mata conidios','Neutrófilo mata hifas','Neutropenia = mayor riesgo','EGC: no hay estallido respiratorio','Corticoides alteran macrófagos','Adhesión a fibrinógeno y laminina','Elastasa/proteasas facilitan invasión','Angioinvasión → trombosis e infarto','Diseminación hematógena (cerebro)','Voriconazol 1.ª elección en invasiva'],
+r2:['Conidio','Cabeza conidial','Vesícula','Fiálide','Conidióforo','Hifa septada','Dicotómica 45°','Catalasa','Gliotoxina','Elastasa','Melanina','Galactomanano','Angioinvasión','Aspergiloma','ABPA'],
+r3:['Neutropenia → hifas sin control → invasión','EGC → sin ROS → hongo catalasa+ prolifera','Corticoides → macrófago ineficaz → germinan conidios','Cavidad previa → colonización → aspergiloma','Asma/FQ → moco retenido → ABPA','Elastasa → daña vasos → invasión vascular','Invasión vascular → trombo → infarto','Infarto subpleural → dolor pleurítico','Pared de la cavidad erosionada → hemoptisis','Hifas en sangre → siembra en cerebro → infartos/abscesos'],
+r4:['Hifas hialinas septadas','Diámetro delgado (≈2–6 µm)','Ramificación dicotómica','Ángulo agudo ≈ 45°','Vesícula terminal (20–30 µm)','Uniseriado: fiálides directas','Conidios 2,5–3 µm en cadenas','Colonias verde–azul oscuro','Mucorales: 6–25 µm, cenocíticas','Cultivo en Sabouraud sin cicloheximida'],
+r5:['Fibrinógeno/laminina ↔ adhesión','β-glucano ↔ reconocimiento Dectin-1','Hidrofobinas/RodA ↔ capa hidrofóbica y evasión','Melanina ↔ resiste ROS','Catalasa ↔ degrada H₂O₂','SOD ↔ O₂⁻ → H₂O₂','Elastasa/proteasas ↔ degradan tejido y endotelio','Fosfolipasas ↔ lisis celular','Gliotoxina ↔ inhibe fagocitosis y linfocitos T','Biofilm ↔ evita fagocitosis'],
+r6:['ABPA ↔ hipersensibilidad (IgE↑, eosinófilos)','Sinusitis alérgica ↔ moco con eosinófilos y Charcot-Leyden','Aspergiloma ↔ bola fúngica + hemoptisis','Invasiva ↔ angioinvasión, nódulos con halo','Fiebre ↔ citocinas por infección/necrosis','Dolor pleurítico ↔ infarto subpleural','Hemoptisis ↔ necrosis hemorrágica o erosión vascular','Cerebral ↔ infarto/absceso por vía hematógena','Endocarditis ↔ siembra valvular','Crónica necrosante ↔ invasión local lenta']};
+Object.keys(R).forEach(k=>{$('#'+k).innerHTML=R[k].map(t=>`<li>${t}</li>`).join('')});
+
+/* ============ FLASHCARDS ============ */
+const FC=[['¿Quién mata el conidio?','Macrófago alveolar'],['¿Quién mata la hifa?','Neutrófilo'],['Tamaño del conidio','2,5–3 µm'],['Ángulo de ramificación','Agudo, ≈45°, dicotómica'],['Vesícula de A. fumigatus','20–30 µm, abultada, uniseriado'],['¿Dónde nacen los conidios?','En las fiálides (sobre la vesícula)'],['Hifas Mucorales','6–25 µm, anchas, cenocíticas'],['Factor que explica la relación con EGC','Catalasa (degrada H₂O₂)'],['Ligandos de adhesión (Murray)','Fibrinógeno y laminina'],['Efecto de la gliotoxina','Inhibe fagocitosis y activación de linfocitos T; relevancia incierta'],['Función de la melanina','Neutraliza ROS; bloquea acidificación del fagolisosoma'],['Marcador antigénico','Galactomanano (seriado)'],['¿Qué es el aspergiloma?','Bola fúngica en cavidad previa; hemoptisis'],['ABPA: hallazgos','Asma/FQ, IgE↑, eosinofilia, tapones mucosos'],['Forma más grave en neutropénico','Invasiva con angioinvasión'],['Primera elección en invasiva','Voriconazol'],['Mecanismo de azoles','Inhiben 14-α-desmetilasa (CYP51A) → ↓ ergosterol'],['Resistencia a azoles','Mutaciones CYP51A (TR34/L98H); fungicidas agrícolas'],['A. terreus','Puede ser resistente a anfotericina B'],['Transmisión persona–persona','No habitual; ambiental']];
+$('#fcw').innerHTML=FC.map(c=>`<div class="fc"><div><span class="f">${c[0]}</span><span class="b">${c[1]}</span></div></div>`).join('');
+document.querySelectorAll('.fc').forEach(e=>e.addEventListener('click',()=>e.classList.toggle('flip')));
+
+/* ============ BANCO DE 40 PREGUNTAS ============ */
+const Q=(t,q,o,a,j,w)=>({t,q,o,a,j,w});
+const BANK=[
+/* --- Epidemiología y transmisión (8) --- */
+Q('Epidemiología','Un paciente con leucemia aguda, en neutropenia por quimioterapia, está internado junto a una zona en remodelación del hospital. A los 12 días presenta fiebre persistente y nódulos pulmonares. ¿Cuál es el mecanismo de adquisición más probable de <i>A. fumigatus</i>?',['Contacto con otro paciente con aspergilosis','Ingestión de alimentos contaminados','Inhalación de conidios aerosolizados desde el polvo de la obra','Picadura de un artrópodo vector','Transmisión por gotas respiratorias de personal sanitario'],2,'La vía principal es la inhalación de conidios (2,5–3 µm) liberados al aire desde fuentes ambientales como obras de construcción.','No hay transmisión interpersonal habitual (A, E); no es alimentaria ni vectorial (B, D).'),
+Q('Epidemiología','Respecto a la exposición humana a <i>Aspergillus</i>, ¿qué enunciado es correcto?',['Solo ocurre en pacientes hospitalizados','Las personas sanas inhalan conidios de forma constante y los eliminan sin enfermar','Toda exposición produce colonización permanente','Requiere contacto directo con una persona enferma','Solo afecta a personas con asma'],1,'El hongo es ubicuo; los inmunocompetentes tienen alta resistencia innata (barrera mucociliar y macrófagos).','A, C, D y E contradicen la naturaleza ambiental y oportunista del hongo.'),
+Q('Epidemiología','En un paciente neutropénico, ¿qué forma del hongo queda principalmente sin control, favoreciendo la invasión?',['Conidios en reposo','Esporangiosporas','Hifas germinadas','Ascosporas','Levaduras en gemación'],2,'Los neutrófilos se adhieren y matan las hifas; sin ellos las hifas prosperan, invaden vasos y se diseminan.','Los conidios son controlados por macrófagos; <i>Aspergillus</i> no forma esporangiosporas ni levaduras en tejido.'),
+Q('Epidemiología','¿Qué defecto de la enfermedad granulomatosa crónica explica su fuerte asociación con aspergilosis?',['Incapacidad del neutrófilo para generar el estallido respiratorio','Deficiencia de IgE','Ausencia de linfocitos B','Déficit del complemento C3','Defecto en la producción de IgA secretora'],0,'Sin estallido respiratorio (NADPH oxidasa) el neutrófilo no genera ROS y no mata microorganismos productores de catalasa como <i>Aspergillus</i>.','Los defectos de B, complemento o IgA no explican la susceptibilidad específica a mohos catalasa-positivos.'),
+Q('Epidemiología','Un paciente con artritis recibe prednisona en dosis altas por varios meses. ¿Qué mecanismo explica el mayor riesgo de aspergilosis invasiva?',['Aumento de la producción de anticuerpos','Hiperactivación de macrófagos','Mayor secreción de moco ciliar','Aumento de neutrófilos circulantes','Alteración de macrófagos y quizá de linfocitos T, además de favorecer el crecimiento del hongo'],4,'Murray indica que los corticoides afectan macrófagos (y posiblemente linfocitos T) y estimulan el crecimiento de <i>Aspergillus</i> en cultivo.','A, B y C describen efectos opuestos; D: los corticoides no reducen el riesgo aumentando neutrófilos (la neutrofilia por corticoides no repara su función microbicida).'),
+Q('Epidemiología','Un paciente con quemaduras desarrolla lesión cutánea necrótica bajo un apósito. Se aísla <i>A. fumigatus</i>. ¿Qué mecanismo de adquisición es más probable?',['Inhalación y diseminación hematógena','Inoculación directa por material contaminado','Transmisión sexual','Ingestión de esporas','Colonización endógena intestinal'],1,'Murray describe transferencia a heridas por cintas o vendajes contaminados (inoculación directa).','La inhalación sería la ruta de la forma pulmonar; las demás vías no son características.'),
+Q('Epidemiología','Un neutropénico con aspergilosis presenta aislamiento resistente a anfotericina B. ¿Qué especie es la más probable?',['<i>A. fumigatus</i>','<i>A. niger</i>','<i>A. terreus</i>','<i>A. flavus</i>','<i>A. nidulans</i>'],2,'Murray señala que <i>A. terreus</i> puede ser resistente a anfotericina B.','Las otras especies no se caracterizan por esa resistencia intrínseca.'),
+Q('Epidemiología','La resistencia a azoles en <i>A. fumigatus</i> se relaciona con:',['Pérdida de la pared celular','Mutaciones del gen CYP51A, eflujo y exposición ambiental a fungicidas','Producción de β-lactamasas','Mutación de la ADN girasa','Aumento de la fagocitosis'],1,'Murray describe mutaciones del gen CYP51A (diana de los azoles), aumento del eflujo y posible origen en fungicidas agrícolas.','β-lactamasas y ADN girasa son mecanismos bacterianos.'),
+/* --- Fisiología y estructura (10) --- */
+Q('Estructura','En la cabeza conidial de <i>A. fumigatus</i>, ¿qué estructura produce directamente las cadenas de conidios?',['Conidióforo','Fiálide','Rizoide','Columela','Septo'],1,'Las fiálides (en forma de matraz) nacen de la vesícula y producen conidios por gemación formando cadenas.','El conidióforo solo sostiene la vesícula; la columela y los rizoides pertenecen a Mucorales.'),
+Q('Estructura','<i>A. fumigatus</i> se describe como uniseriado. Esto significa que:',['Tiene una sola hifa','Las fiálides se insertan directamente en la vesícula, sin métulas','Posee métulas y fiálides','Solo forma un conidio por cabeza','No tiene vesícula'],1,'Uniseriado = una sola serie de células (fiálides) sobre la vesícula; las especies biseriadas añaden métulas.','En especies biseriadas hay métulas (C); la vesícula sí existe (E).'),
+Q('Estructura','Una biopsia pulmonar con GMS muestra hifas delgadas, tabicadas, con ramificación dicotómica de ~45°. ¿Cuál es la interpretación más adecuada?',['Compatible con Mucorales','Compatible con <i>Aspergillus</i>, aunque requiere cultivo para confirmar especie','Compatible con <i>Candida</i> en forma de levadura','Hallazgo normal','Compatible con <i>Pneumocystis</i>'],1,'Hifas hialinas septadas con ángulo agudo orientan a <i>Aspergillus</i>; otros hialohifomicetos (p. ej. <i>Fusarium</i>) se ven igual, por eso se confirma con cultivo.','Mucorales: hifas anchas casi sin septos y ángulo amplio.'),
+Q('Estructura','¿Por qué el tamaño del conidio (2,5–3 µm) es importante?',['Impide que sea fagocitado','Permite llegar a las vías aéreas inferiores y alvéolos al inhalarse','Hace que se transmita por vía sexual','Evita la germinación','Determina que sea gramnegativo'],1,'El pequeño tamaño favorece su inhalación profunda hasta el alvéolo.','El tamaño no impide la fagocitosis ni determina tinción Gram.'),
+Q('Estructura','¿Por qué debe pedirse el cultivo en agar sin cicloheximida?',['Porque la cicloheximida estimula su crecimiento','Porque inhibe el crecimiento de muchos oportunistas, incluido <i>Aspergillus</i>','Porque no se puede esterilizar','Porque cambia el color de las colonias','Porque inhibe a las bacterias'],1,'Murray indica que la cicloheximida inhibe oportunistas como <i>Candida</i> y <i>Aspergillus</i>; por eso se pareja con un medio sin ella.','Las demás opciones no son correctas.'),
+Q('Estructura','Un cultivo muestra colonias negras y cabezas con vesícula de 50–75 µm biseriada. ¿Qué especie es más probable?',['<i>A. fumigatus</i>','<i>A. niger</i>','<i>A. flavus</i>','<i>A. terreus</i>','<i>Rhizopus</i>'],1,'<i>A. niger</i>: colonias blanco→amarillo→negro, vesícula muy voluminosa y biseriado.','<i>A. fumigatus</i> es verde-azul oscuro y uniseriado; <i>Rhizopus</i> forma esporangios.'),
+Q('Estructura','¿Cuál es la diferencia reproductiva básica entre <i>Aspergillus</i> y Mucorales?',['<i>Aspergillus</i> produce conidios desnudos; Mucorales produce esporangiosporas dentro de esporangios','Ambos producen ascosporas','<i>Aspergillus</i> se reproduce por gemación de levaduras','Mucorales produce conidios','No existe diferencia'],0,'Murray: los conidios son esporas asexuales desnudas sobre estructuras especializadas; las esporangiosporas se forman dentro de un esporangio (Mucorales).','C y D son incorrectas.'),
+Q('Estructura','¿Por qué no se aplica la tinción de Gram para clasificar a <i>Aspergillus</i> como bacteria grampositiva/gramnegativa?',['Porque es un virus','Porque es un eucariota con pared de quitina, no de peptidoglucano','Porque no tiene pared','Porque es anaerobio','Porque es una levadura'],1,'Es un hongo eucariota; su pared difiere de la bacteriana (en Murray puede verse moteado o gramnegativo).','Tiene pared y no es levadura.'),
+Q('Estructura','Ordene la secuencia estructural correcta de la cabeza conidial desde la base:',['Fiálide → vesícula → conidióforo → conidio','Conidióforo → vesícula → fiálide → conidios','Vesícula → conidióforo → conidio → fiálide','Conidio → fiálide → conidióforo → vesícula','Hifa → conidio → vesícula → fiálide'],1,'El conidióforo sostiene la vesícula, sobre la cual nacen las fiálides que producen los conidios.','Las otras secuencias invierten el orden.'),
+Q('Estructura','¿Cuál es el hallazgo más específico para distinguir histológicamente <i>Aspergillus</i> de Mucorales?',['Presencia de hifas','Septos regulares y ramificación dicotómica en ángulo agudo con hifas delgadas','Color de la colonia','Invasión vascular','Necrosis tisular'],1,'Las hifas delgadas, septadas, dicotómicas a ~45° contrastan con las hifas anchas (6–25 µm) y casi sin septos de Mucorales.','La invasión vascular y la necrosis se ven en ambos.'),
+/* --- Factores de virulencia (12) --- */
+Q('Virulencia','La catalasa favorece la supervivencia de <i>A. fumigatus</i> porque:',['Degrada el peróxido de hidrógeno producido por el fagocito','Produce toxinas','Facilita la adhesión','Ayuda a atravesar la pared vascular','Aumenta el pH extracelular'],0,'Descompone H₂O₂ en agua y oxígeno, neutralizando el estallido respiratorio.','B–E no describen su función.'),
+Q('Virulencia','Según Murray, ¿cuál es la afirmación correcta sobre la gliotoxina?',['Su producción en humanos está plenamente demostrada','Inhibe la fagocitosis y la activación/proliferación de linfocitos T, pero se desconoce si se produce en cantidades clínicamente significativas','Es el principal factor de adhesión','Degrada elastina','Es una enzima antioxidante'],1,'Murray enfatiza su efecto inmunosupresor y la incertidumbre sobre su relevancia clínica.','A exagera; C–E atribuyen funciones de otros factores.'),
+Q('Virulencia','¿Qué ocurre en el primer paso de adhesión de los conidios en el alvéolo (Murray)?',['Se unen a fibrinógeno y laminina de la membrana basal','Se unen a la IgA','Producen biofilm instantáneamente','Atraviesan el endotelio','Se unen a la hemoglobina'],0,'La unión a fibrinógeno y laminina facilita la adherencia y el establecimiento del hongo.','Las demás no se describen como primer paso.'),
+Q('Virulencia','¿Qué función protectora se atribuye a la DHN-melanina del conidio?',['Digerir elastina','Neutralizar ROS y bloquear la acidificación del fagolisosoma','Formar la matriz del biofilm','Degradar fosfolípidos','Inhibir linfocitos T'],1,'Protege al conidio fagocitado del estrés oxidativo y de la maduración del fagolisosoma.','Las demás corresponden a enzimas, biofilm o gliotoxina.'),
+Q('Virulencia','¿Cuál es la contribución más directa de la elastasa a la angioinvasión?',['Detoxifica ROS','Degrada proteínas estructurales del pulmón y del endotelio vascular','Inhibe la fagocitosis','Aumenta la hidrofobicidad','Neutraliza el pH lisosomal'],1,'Degrada la matriz y las paredes vasculares, permitiendo que las hifas atraviesen tejidos y vasos.','Las demás son funciones de otros factores.'),
+Q('Virulencia','¿Cómo cooperan la SOD y la catalasa?',['La SOD convierte O₂⁻ en H₂O₂ y la catalasa degrada ese H₂O₂','Ambas degradan elastina','Ambas son toxinas','La catalasa genera superóxido','Ambas se unen a laminina'],0,'La SOD y la catalasa forman una cadena antioxidante que neutraliza ROS de macrófagos y neutrófilos.','La catalasa no produce superóxido.'),
+Q('Virulencia','El β-1,3-glucano de la pared del conidio es:',['Una toxina inmunosupresora','Un ligando reconocido por Dectin-1 en macrófagos alveolares','Una enzima proteolítica','Un pigmento','Un antibiótico'],1,'Es un patrón superficial reconocido por Dectin-1, que desencadena la fagocitosis.','Es un componente estructural/antigénico, no una toxina ni enzima.'),
+Q('Virulencia','¿Por qué el galactomanano no se considera un factor de virulencia clásico?',['Porque es un componente estructural/antigénico cuya utilidad principal es diagnóstica','Porque es una enzima','Porque no existe','Porque solo aparece en Mucorales','Porque es una toxina'],0,'Es un polisacárido de pared que se libera al crecer las hifas; sirve de marcador en suero o lavado broncoalveolar.','No es una enzima ni toxina.'),
+Q('Virulencia','¿Cómo contribuye el biofilm a la persistencia?',['Aumenta la fagocitosis','Forma una matriz protectora que impide la fagocitosis','Degrada la pared de los vasos','Neutraliza el pH','Produce IgE'],1,'La matriz extracelular protege las hifas del sistema inmunitario y favorece su permanencia.','Las demás opciones no son su función.'),
+Q('Virulencia','Murray señala que la biosíntesis óptima de la mayoría de micotoxinas ocurre a 20–30 °C. ¿Qué implica esto para la gliotoxina?',['Que su importancia durante la infección a 37 °C es incierta','Que se produce más en el cuerpo humano','Que es el principal factor de virulencia','Que solo existe en bacterias','Que es una enzima'],0,'El hongo debe crecer a 37 °C para infectar, temperatura distinta a la de biosíntesis óptima: la relevancia in vivo es incierta.','B y C afirman lo contrario.'),
+Q('Virulencia','¿Cuál de las siguientes enzimas actúa sobre lípidos de membrana causando lisis celular?',['Fosfolipasa','Elastasa','Catalasa','Amilasa','Ribonucleasa'],0,'Las fosfolipasas hidrolizan fosfolípidos de membrana, favoreciendo lisis y necrosis.','La elastasa digiere proteínas; la catalasa es antioxidante; la ribonucleasa actúa sobre ARN.'),
+Q('Virulencia','¿Cuál de estas afirmaciones sobre las hidrofobinas/RodA es la más adecuada?',['Degradan elastina','Forman la capa hidrofóbica externa del conidio, ayudando a adhesión y evasión','Son pigmentos oscuros','Son antibióticos','Inhiben a los neutrófilos'],1,'Constituyen la capa rodlet hidrofóbica del conidio.','La melanina es el pigmento; la elastasa degrada elastina.'),
+/* --- Patogenia (6) --- */
+Q('Patogenia','Ordene los eventos de la patogenia:',['Angioinvasión → inhalación → germinación → diseminación','Inhalación → germinación → invasión tisular → angioinvasión → diseminación','Germinación → inhalación → diseminación → invasión','Diseminación → angioinvasión → inhalación → germinación','Inhalación → diseminación → germinación → angioinvasión'],1,'Secuencia cronológica: exposición, defensa, germinación, invasión, angioinvasión y diseminación.','Las demás alteran el orden.'),
+Q('Patogenia','Un paciente neutropénico y otro tratado con corticoides desarrollan aspergilosis. ¿Qué diferencia fisiopatológica sugieren las diapositivas?',['Ninguna','En la neutropenia hay excesivo crecimiento de hifas y diseminación; con corticoides predominan el reclutamiento de PMN y el daño tisular inflamatorio','Los corticoides aumentan los neutrófilos y curan','La neutropenia causa alergia','Los corticoides evitan la angioinvasión'],1,'Son dos fenotipos: crecimiento fúngico poco controlado vs. lesión inflamatoria.','Las otras opciones son falsas.'),
+Q('Patogenia','¿Qué secuencia describe correctamente la angioinvasión?',['Lesión endotelial → trombosis → obstrucción → isquemia → infarto/necrosis','Fiebre → alergia → bronquiectasia','Obstrucción → hifas → fagocitosis','Aumento de flujo → hipertensión','Sepsis → trombosis → fiebre'],0,'Murray: la invasión vascular provoca trombosis e infarto tisular.','Las otras no representan la secuencia.'),
+Q('Patogenia','Según Murray, ¿por qué los neutrófilos no previenen la germinación del conidio, pero sí la enfermedad invasiva?',['Los conidios resisten la muerte por neutrófilos, pero las hifas son eliminadas por ellos','Los neutrófilos matan solo conidios','Los neutrófilos producen elastasa fúngica','Los macrófagos matan solo hifas','Los neutrófilos no participan'],0,'Los conidios son resistentes; las hifas germinadas son eliminadas por neutrófilos, que las atacan por adherencia.','Los macrófagos atacan conidios, no hifas.'),
+Q('Patogenia','¿Por qué el cerebro es un órgano frecuente de diseminación?',['Por la gran irrigación que facilita la siembra hematógena de hifas que invaden vasos','Por inhalación directa','Por contacto con el LCR','Porque carece de vasos','Por aspiración'],0,'Las hifas viajan por sangre y se implantan en vasos cerebrales, causando infartos y abscesos.','Las demás no son mecanismos.'),
+Q('Patogenia','¿Por qué un aspergiloma puede existir sin invasión tisular?',['Porque el hongo vive en una cavidad avascular preexistente y el hospedero suele estar inmunocompetente','Porque no produce enzimas','Porque es una alergia','Porque es una toxina','Porque no es un hongo'],0,'La colonización saprobia de una cavidad permite crecer sin invadir el tejido circundante.','Las demás son falsas.'),
+/* --- Clínica y tratamiento (4) --- */
+Q('Clínica y tratamiento','Un paciente asmático con sibilancias recurrentes, IgE total elevada y eosinofilia periférica presenta infiltrados pulmonares fugaces y tapones mucosos. ¿Cuál es el diagnóstico más probable?',['Aspergilosis pulmonar invasiva','ABPA','Aspergiloma','Aspergilosis diseminada','Sinusitis fúngica invasiva'],1,'La ABPA es una reacción de hipersensibilidad en asmáticos/FQ, sin invasión tisular.','Las demás implican colonización de cavidad o invasión.'),
+Q('Clínica y tratamiento','Un paciente con antecedente de tuberculosis presenta hemoptisis masiva. La TC muestra una masa móvil dentro de una cavidad con semiluna aérea. ¿Cuál es la conducta más adecuada?',['Antibióticos antibacterianos únicamente','Resección quirúrgica o embolización de arterias bronquiales, por hemoptisis grave','Observación sin tratamiento','Corticoides en monoterapia','Solo antifúngicos por vía oral'],1,'Aspergiloma con hemoptisis grave: control del sangrado y resección; los antifúngicos penetran poco en cavidades avasculares.','Observar solo sirve en asintomáticos.'),
+Q('Clínica y tratamiento','En aspergilosis pulmonar invasiva, ¿cuál es el tratamiento de primera elección?',['Fluconazol','Voriconazol','Ketoconazol','Equinocandina en monoterapia','Nistatina'],1,'Murray lo señala como agente de primera elección en aspergilosis invasiva (fungicida frente a <i>Aspergillus</i>).','Fluconazol y ketoconazol no son útiles frente a <i>Aspergillus</i>.'),
+Q('Clínica y tratamiento','¿Por qué no se usa voriconazol de forma empírica para sospecha de mucormicosis?',['Porque no tiene actividad frente a los Mucorales','Porque es tóxico en el cerebro','Porque es fungistático','Porque solo se usa en alergia','Porque no existe'],0,'Murray indica que el voriconazol no tiene actividad frente a Mucorales; deben usarse anfotericina B u otro agente activo.','Las demás son falsas.')
+];
+
+/* ============ SIMULACRO: 20 PREGUNTAS (independiente del banco) ============ */
+const SIM=[
+/* Estructura y morfología (5) */
+Q('Estructura y morfología','Mujer de 45 años con leucemia aguda y neutropenia. En el lavado broncoalveolar, con blanco de calcoflúor y KOH, se observan hifas hialinas tabicadas con ramificación dicotómica en ángulo agudo. El cultivo desarrolla colonias verde–azul oscuro. Al teñir con azul de lactofenol, ¿qué espera observar?',['Esporangio con columela y rizoides','Vesícula con métulas y fiálides, colonias negras','Cadenas de artroconidios y levaduras en gemación','Conidióforo corto con vesícula abultada, fiálides directas y cadenas de conidios','Células levaduriformes con cápsula'],3,'Es el patrón de <i>A. fumigatus</i>: conidióforo corto y liso, vesícula de 20–30 µm, uniseriado, con cadenas de conidios.','A es Mucorales; B corresponde a una especie biseriada como <i>A. niger</i>; C y E son levaduras.'),
+Q('Estructura y morfología','Varón con cetoacidosis diabética y necrosis del paladar. La biopsia muestra hifas de 10–15 µm, en forma de cinta, casi sin septos y con ramificación en ángulo recto. ¿Qué hallazgo argumenta <u>contra</u> aspergilosis?',['Hifas anchas, cenocíticas y ramificación en ángulo amplio','Presencia de hifas hialinas','Invasión de vasos sanguíneos','Zonas de necrosis','Tinción positiva con GMS'],0,'<i>Aspergillus</i> tiene hifas delgadas, septadas y dicotómicas a ~45°; las hifas anchas casi sin septos son de Mucorales.','B–E se observan también en aspergilosis (hialinas, angioinvasión, necrosis, GMS positivo).'),
+Q('Estructura y morfología','En una paciente con sospecha de aspergilosis invasiva se detecta en suero un polisacárido liberado por las hifas en crecimiento. Se recomienda repetir la prueba cada pocos días. ¿Cuál es la razón de esta recomendación?',['Porque es un factor de adhesión','Porque es una enzima inestable','Porque es un componente de la pared con rápido aclaramiento, por lo que conviene un seguimiento seriado','Porque solo se produce en alérgicos','Porque se destruye a 37 °C'],2,'El galactomanano es un antígeno de pared; las diapositivas indican su rápido aclaramiento y la necesidad de determinación seriada.','No es enzima ni factor de adhesión (A, B); no es exclusivo de alérgicos (D).'),
+Q('Estructura y morfología','Un paciente trasplantado tiene un nódulo pulmonar. En la biopsia, la H&E muestra necrosis extensa sin hifas visibles, pero hay sospecha de hongo. ¿Qué técnica es la más útil para detectar las hifas?',['Gram','Ziehl-Neelsen','GMS o PAS','Tinta china','Giemsa de sangre periférica'],2,'GMS tiñe las hifas de negro y PAS de magenta; la H&E es poco útil en áreas de necrosis.','Gram y Ziehl-Neelsen no se emplean para hifas en tejido; tinta china es para <i>Cryptococcus</i>.'),
+Q('Estructura y morfología','Un cultivo muestra colonias verde-amarillas, conidióforos rugosos de longitud variable y vesículas esféricas de 35–45 µm, uni y biseriadas. ¿Cuál es la especie más probable?',['<i>A. fumigatus</i>','<i>A. niger</i>','<i>A. terreus</i>','<i>Rhizopus oryzae</i>','<i>A. flavus</i>'],4,'Corresponde a <i>A. flavus</i> según la tabla comparativa de especies.','<i>A. fumigatus</i> es verde-azul oscuro con conidióforos lisos; <i>A. niger</i> es negra y biseriada.'),
+/* Factores de virulencia (7) */
+Q('Factores de virulencia','Se estudian conidios de una cepa blanca de <i>A. fumigatus</i> que carece de DHN-melanina. En comparación con una cepa silvestre, ¿qué comportamiento esperaría frente al macrófago alveolar?',['Mayor vulnerabilidad al estrés oxidativo y a la maduración del fagolisosoma','Mayor producción de gliotoxina','Mayor adhesión a laminina','Mayor secreción de elastasa','Ningún cambio'],0,'La melanina neutraliza ROS y bloquea la acidificación del lisosoma; sin ella el conidio sobrevive menos.','B–D no dependen de la melanina.'),
+Q('Factores de virulencia','En un paciente trasplantado, la autopsia muestra hifas atravesando la pared de arteriolas pulmonares. ¿Qué pareja de factores explica mejor la degradación de la pared vascular?',['Catalasa y SOD','RodA y melanina','Galactomanano y β-glucano','Elastasa y proteasas','Biofilm y gliotoxina'],3,'Elastasa y proteasas degradan las proteínas estructurales de tejido y endotelio permitiendo la penetración.','Catalasa/SOD protegen del estrés oxidativo; RodA y melanina actúan en el conidio; galactomanano/β-glucano son estructuras; biofilm y gliotoxina no degradan matriz.'),
+Q('Factores de virulencia','Un experimento expone macrófagos alveolares y linfocitos T a un metabolito de <i>Aspergillus</i>. Se observa menor fagocitosis y menor activación/proliferación de linfocitos T. ¿Cuál es el metabolito más probable y cómo se interpreta clínicamente?',['Fumagilina; hallazgo plenamente demostrado en humanos','Catalasa; efecto anticoagulante','Aflatoxina; efecto alérgico','Elastasa; efecto lítico','Gliotoxina; efecto demostrado experimentalmente, pero de relevancia clínica incierta en humanos'],4,'Murray: la gliotoxina inhibe la fagocitosis y la activación y proliferación de linfocitos T; se desconoce si se alcanza en cantidades significativas en la enfermedad humana.','Las demás opciones atribuyen funciones erróneas.'),
+Q('Factores de virulencia','Paciente con epitelio respiratorio dañado por quimioterapia presenta mayor colonización por <i>A. fumigatus</i>. Según las diapositivas, ¿qué componente superficial del conidio favorece la fijación al epitelio lesionado?',['DHN-melanina','Catalasa','Ácido siálico','Elastasa','Galactomanano'],2,'El ácido (P-)siálico permite la fijación de esporas a epitelio previamente dañado.','La melanina protege de ROS; la catalasa degrada H₂O₂; la elastasa degrada tejido; el galactomanano es marcador.'),
+Q('Factores de virulencia','Un 1,3-β-D-glucano positivo en suero de un paciente neutropénico con fiebre indica:',['Infección específica por <i>A. fumigatus</i>','Presencia de un hongo, sin identificar el género','Aspergilosis alérgica','Infección bacteriana','Colonización de una cavidad'],1,'Murray: el β-glucano indica hongo (<i>Candida</i>, <i>Aspergillus</i>, <i>P. jirovecii</i>) pero no el género.','El galactomanano es el marcador más específico de <i>Aspergillus</i>.'),
+Q('Factores de virulencia','Un paciente con cavidad fúngica crónica recibe antifúngicos sin mejoría clara. Se propone que el hongo forma una matriz protectora que dificulta su eliminación. ¿Qué factor de virulencia se está invocando?',['Superóxido dismutasa','Biofilm','Fosfolipasa','Hidrofobina','Catalasa'],1,'El biofilm protege de la fagocitosis y, complementariamente, reduce la penetración del antifúngico, favoreciendo la persistencia.','Las otras no forman matriz.'),
+Q('Factores de virulencia','¿Qué propiedad es esencial para que un hongo ambiental como <i>A. fumigatus</i> se comporte como patógeno oportunista humano?',['Crecer a 37 °C','Producir pigmento rojo','Formar cápsula polisacárida','Ser dimórfico','Requerir CO₂'],0,'Murray: un hongo oportunista debe poder crecer a la temperatura corporal (37 °C).','<i>Aspergillus</i> no tiene cápsula ni es dimórfico.'),
+/* Patogenia (4) */
+Q('Patogenia','Un paciente en tratamiento con corticoides a dosis altas presenta aspergilosis. ¿Qué célula/proceso es el principal afectado en las fases iniciales?',['Neutrófilos, que dejan de reconocer hifas','Macrófagos alveolares, que no destruyen eficazmente los conidios','Células ciliadas, que dejan de moverse','Plaquetas, que no forman trombos','Eritrocitos, que se hemolizan'],1,'Los corticoides alteran la función del macrófago alveolar (y quizás linfocitos T); los conidios sobreviven y germinan.','Los neutrófilos son el eje de la neutropenia/EGC.'),
+Q('Patogenia','Autopsia de un neutropénico: trombosis de arterias pulmonares con hifas intraluminales y áreas de infarto hemorrágico. ¿Qué proceso representa?',['Colonización de una cavidad','Hipersensibilidad tipo I','Angioinvasión','Aspergiloma','Sinusitis alérgica'],2,'La invasión vascular por hifas provoca trombosis, isquemia, infarto, necrosis y hemorragia.','Las demás son formas no invasivas.'),
+Q('Patogenia','¿En qué fase de la patogenia interviene el reconocimiento del β-glucano por Dectin-1 de los macrófagos alveolares?',['Reconocimiento y defensa inmunitaria','Angioinvasión','Diseminación hematógena','Resultado clínico','Transmisión'],0,'El β-glucano del conidio es reconocido por Dectin-1, lo que desencadena fagocitosis.','Las otras fases ocurren después.'),
+Q('Patogenia','Neutropénico con nódulo pulmonar periférico y dolor pleurítico. ¿Qué mecanismo lo explica mejor?',['Hipersensibilidad bronquial','Infarto subpleural por oclusión vascular que irrita la pleura','Colonización de bronquiectasias','Aumento de IgE','Obstrucción por tapón mucoso'],1,'La angioinvasión causa infartos periféricos que afectan la pleura y producen dolor pleurítico.','Las demás son mecanismos de formas no invasivas.'),
+/* Manifestaciones clínicas (3) */
+Q('Manifestaciones clínicas','Adulto inmunocompetente con atopia, obstrucción nasal crónica, cefalea y dolor facial. En el moco espeso se encuentran eosinófilos, cristales de Charcot-Leyden e hifas. ¿Cuál es el diagnóstico más probable?',['Rinosinusitis invasiva aguda','Sinusitis fúngica alérgica','Mucormicosis rinocerebral','Aspergiloma','Otomicosis'],1,'Hipersensibilidad localizada a <i>Aspergillus</i> en los senos paranasales, sin invasión tisular.','La invasiva y la mucormicosis ocurren en inmunodeprimidos.'),
+Q('Manifestaciones clínicas','Paciente con leucemia, fiebre de 6 días pese a antibióticos, tos, dolor pleurítico y hemoptisis. La TC muestra nódulos con halo. ¿Cuál es el diagnóstico más probable?',['ABPA','Aspergiloma','Aspergilosis pulmonar invasiva','Aspergilosis bronquial','Sinusitis alérgica'],2,'El contexto de neutropenia con fiebre persistente y nódulos con halo sugiere API (angioinvasión).','Las otras son alérgicas, colonizantes o de cavidad preexistente.'),
+Q('Manifestaciones clínicas','Receptor de médula ósea con API desarrolla convulsiones y lesiones cerebrales ocupantes. ¿Cuál es el mecanismo?',['Inhalación directa de conidios al cerebro','Diseminación hematógena desde el foco pulmonar con angioinvasión cerebral','Ingestión de esporas','Contacto con el LCR por una herida','Reacción de hipersensibilidad cerebral'],1,'Las hifas pasan a sangre y ocluyen vasos cerebrales, produciendo infartos y abscesos.','Las demás no describen la fisiopatología.'),
+/* Tratamiento (1) */
+Q('Tratamiento','Trasplantado con API en tratamiento con voriconazol presenta alteraciones visuales transitorias y alucinaciones. ¿Qué alternativa tiene eficacia no inferior y menos eventos adversos relacionados con el fármaco?',['Fluconazol','Ketoconazol','Nistatina','Isavuconazol','Flucitosina en monoterapia'],3,'Isavuconazol fue no inferior a voriconazol en aspergilosis invasiva, con menos eventos adversos (Murray).','Fluconazol y ketoconazol no son activos frente a <i>Aspergillus</i>.')
+];
+
+/* ============ RENDER DEL BANCO (con mezcla determinista de alternativas) ============ */
+const L=['A','B','C','D','E'];
+function rng(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function shuffleQ(q,i){const r=rng(i*7919+13),idx=[0,1,2,3,4];
+  for(let k=4;k>0;k--){const j=Math.floor(r()*(k+1));[idx[k],idx[j]]=[idx[j],idx[k]]}
+  const map={};idx.forEach((orig,nw)=>map[L[orig]]=L[nw]);
+  const fix=t=>t.replace(/([A-E])–([A-E])|(?<![\w<\/])([A-E])(?=[,;:)\s])/g,(m,a,b,c)=>{
+    if(a){const o=[];for(let x=a.charCodeAt(0);x<=b.charCodeAt(0);x++)o.push(map[L[x-65]]);return o.sort().join(', ')}
+    return map[c]});
+  return{...q,o:idx.map(k=>q.o[k]),a:idx.indexOf(q.a),w:fix(q.w)}}
+const BANKS=BANK.map(shuffleQ);
+$('#bank').innerHTML=BANKS.map((q,i)=>`<div class="q"><div class="qt"><span class="tema">${q.t}</span>${i+1}. ${q.q}</div><ol>${q.o.map(o=>`<li>${o}</li>`).join('')}</ol>
+<details><summary>Ver respuesta</summary><div><p><b>Respuesta correcta: ${L[q.a]}.</b> ${q.j}</p><p><b>Por qué las demás son incorrectas:</b> ${q.w}</p></div></details></div>`).join('');
+
+/* ============ SIMULACRO INTERACTIVO ============ */
+const SIMS=SIM.map((q,i)=>shuffleQ(q,i+101));
+const sim={ans:Array(SIMS.length).fill(-1),cur:0,done:false};
+function simRender(){
+  const box=$('#simBox');const q=SIMS[sim.cur];
+  const nav=`<div class="qnav">${SIMS.map((x,i)=>{let c='';if(sim.done)c=sim.ans[i]===x.a?'ok':'bad';else if(sim.ans[i]>=0)c='done';if(i===sim.cur)c+=' cur';return`<button class="${c}" data-i="${i}">${i+1}</button>`}).join('')}</div>`;
+  let html=nav;
+  if(sim.done){const r=simResult();html+=`<div class="box info"><div class="score">${r.pts} / ${SIMS.length}</div><p>Calificación sobre 20 · <b>${r.pct}%</b> de respuestas correctas (${r.pts} correctas, ${SIMS.length-r.pts} incorrectas o sin responder).</p><p><b>Temas a reforzar:</b> ${r.weak.length?r.weak.join(' · '):'¡Ninguno! Buen dominio de todos los temas.'}</p><button class="or" id="simReset">🔄 Reiniciar simulacro</button></div>`}
+  html+=`<div class="sim-q"><div class="qt"><span class="tema">${q.t}</span>Pregunta ${sim.cur+1} de ${SIMS.length}</div><p>${q.q}</p>`;
+  q.o.forEach((o,i)=>{let c='opt';if(sim.done){if(i===q.a)c+=' ok';else if(i===sim.ans[sim.cur])c+=' bad'}else if(sim.ans[sim.cur]===i)c+=' sel';
+    html+=`<label class="${c}"><input type="radio" name="sq" value="${i}" ${sim.ans[sim.cur]===i?'checked':''} ${sim.done?'disabled':''}>${L[i]}. ${o}</label>`});
+  if(sim.done){const ok=sim.ans[sim.cur]===q.a;html+=`<div class="box ${ok?'info':'disc'}"><b class="t">${ok?'✔ Correcta':(sim.ans[sim.cur]<0?'✖ Sin responder':'✖ Incorrecta')} — respuesta correcta: ${L[q.a]}</b>${q.j}<br><b>Por qué las demás no:</b> ${q.w}</div>`}
+  html+=`<div class="tools" style="margin-top:12px"><button class="ghost" id="simPrev" ${sim.cur===0?'disabled':''}>← Anterior</button><button class="ghost" id="simNext" ${sim.cur===SIMS.length-1?'disabled':''}>Siguiente →</button>${sim.done?'':'<button class="or" id="simEnd">Finalizar examen</button>'}</div></div>`;
+  box.innerHTML=html;
+  box.querySelectorAll('.qnav button').forEach(b=>b.onclick=()=>{sim.cur=+b.dataset.i;simRender()});
+  box.querySelectorAll('input[name=sq]').forEach(r=>r.onchange=()=>{sim.ans[sim.cur]=+r.value;simRender()});
+  const g=id=>box.querySelector(id);
+  g('#simPrev').onclick=()=>{sim.cur--;simRender()};g('#simNext').onclick=()=>{sim.cur++;simRender()};
+  if(g('#simEnd'))g('#simEnd').onclick=()=>{const un=sim.ans.filter(a=>a<0).length;if(un&&!confirm(`Tienes ${un} pregunta(s) sin responder. ¿Finalizar de todos modos?`))return;sim.done=true;sim.cur=0;simRender();$('#simulacro').scrollIntoView()};
+  if(g('#simReset'))g('#simReset').onclick=()=>{sim.ans.fill(-1);sim.cur=0;sim.done=false;simRender()};
+}
+function simResult(){const by={};let pts=0;
+  SIMS.forEach((q,i)=>{by[q.t]=by[q.t]||{ok:0,n:0};by[q.t].n++;if(sim.ans[i]===q.a){pts++;by[q.t].ok++}});
+  const weak=Object.entries(by).filter(([t,v])=>v.ok/v.n<0.7).map(([t,v])=>`${t} (${v.ok}/${v.n})`);
+  return{pts,pct:Math.round(pts/SIMS.length*100),weak}}
+simRender();
+
+/* ============ INTERFAZ GENERAL ============ */
+const prog=$('#prog'),topB=$('#top'),links=[...document.querySelectorAll('#toc a')];
+function onScroll(){const h=document.documentElement;const p=h.scrollTop/(h.scrollHeight-h.clientHeight)*100;prog.style.width=p+'%';topB.style.display=h.scrollTop>400?'block':'none';
+  let cur=null;links.forEach(a=>{const s=document.querySelector(a.getAttribute('href'));if(s&&s.getBoundingClientRect().top<140)cur=a});links.forEach(a=>a.classList.toggle('act',a===cur))}
+addEventListener('scroll',onScroll);onScroll();
+topB.onclick=()=>scrollTo({top:0});
+$('#menuBtn').onclick=()=>$('#toc').classList.toggle('open');
+links.forEach(a=>a.addEventListener('click',()=>$('#toc').classList.remove('open')));
+$('#quickBtn').onclick=e=>{document.body.classList.toggle('quick');e.target.textContent='⚡ Modo repaso rápido: '+(document.body.classList.contains('quick')?'ON':'OFF')};
+let allOpen=false;$('#expandBtn').onclick=()=>{allOpen=!allOpen;document.querySelectorAll('main details').forEach(d=>d.open=allOpen)};
+</script>
+</body>
+</html>
