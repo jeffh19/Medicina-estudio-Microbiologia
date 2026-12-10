@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cryptococcus – Guía de estudio</title>
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--tx:#1d2a2e;--mu:#5b6b70;--ac:#6a3d8f;--ac2:#b5502b;--bd:#d9d4c8;--ok:#1f7a45;--no:#b3261e;--hl:#f1eaf6}
+@media(prefers-color-scheme:dark){:root{--bg:#16141a;--card:#201d27;--tx:#ece8f0;--mu:#a9a3b5;--ac:#c39be6;--ac2:#f0956f;--bd:#3a3445;--ok:#6fd199;--no:#ff8a80;--hl:#2b2436}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.65 Georgia,serif}
+header,nav,main{max-width:980px;margin:auto;padding:0 18px}
+h1{font-size:2rem;margin:.6em 0 .1em;color:var(--ac)}h2{color:var(--ac);border-bottom:2px solid var(--bd);padding-bottom:.2em;margin-top:2em}h3{color:var(--ac2);margin-bottom:.2em}
+#bar{position:fixed;top:0;left:0;height:4px;background:var(--ac2);width:0;z-index:9}
+nav{position:sticky;top:0;background:var(--bg);z-index:5;padding:8px 18px;display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--bd)}
+nav a{font:600 .8rem system-ui;color:var(--ac);text-decoration:none;padding:4px 9px;border:1px solid var(--bd);border-radius:14px;background:var(--card)}
+.card,details{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:12px 16px;margin:12px 0}
+summary{cursor:pointer;font:600 1rem system-ui;color:var(--ac)}
+.key{background:var(--hl);border-left:5px solid var(--ac);padding:10px 14px;border-radius:6px;margin:12px 0}
+.warn{background:#fdf0e9;color:#4a2412;border-left:5px solid var(--ac2);padding:10px 14px;border-radius:6px;margin:12px 0}
+.comp{font:italic .85rem system-ui;color:var(--mu)}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font:.88rem/1.4 system-ui;min-width:560px}
+th,td{border:1px solid var(--bd);padding:7px 9px;text-align:left;vertical-align:top}th{background:var(--hl)}
+.flow{display:flex;flex-direction:column;gap:6px;font:.92rem system-ui}
+.flow div{background:var(--card);border:1px solid var(--bd);border-left:5px solid var(--ac);padding:8px 12px;border-radius:6px}.flow b{color:var(--ac2)}
+.fc{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.fc button{min-height:92px;padding:10px;border:1px solid var(--bd);border-radius:10px;background:var(--card);color:var(--tx);font:.9rem/1.35 system-ui;cursor:pointer;text-align:left}
+.fc button.on{background:var(--hl);border-color:var(--ac)}
+.q{margin:14px 0}.q p{font-weight:600}.opt{display:block;width:100%;text-align:left;margin:4px 0;padding:8px 10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:8px;font:.92rem system-ui;cursor:pointer}
+.opt.sel{border-color:var(--ac);background:var(--hl)}
+.btn{font:600 .9rem system-ui;padding:8px 14px;border-radius:8px;border:1px solid var(--ac);background:var(--ac);color:#fff;cursor:pointer;margin:4px 4px 4px 0}
+.btn.alt{background:transparent;color:var(--ac)}.ans{display:none;margin-top:6px;font:.9rem system-ui}.ans.show{display:block}
+#top{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));border-radius:50%}
+.card>table,details>table{display:block;overflow-x:auto;min-width:0}svg{max-width:100%;height:auto}svg text{font:12px system-ui;fill:currentColor}
+</style></head><body>
+<div id="bar"></div>
+<nav><a href="#s1">1 Generalidades</a><a href="#s2">2 Epidemiología</a><a href="#s3">3 Estructura</a><a href="#s4">4 Patogenia</a><a href="#s5">5 Transmisión</a><a href="#s6">6 Virulencia</a><a href="#s7">7 Clínica</a><a href="#s8">8 Dx y Tto</a><a href="#s9">Integración</a><a href="#s10">Imprescindible</a><a href="#s11">Banco</a><a href="#s12">Simulacro</a></nav>
+<header><h1>Cryptococcus</h1>
+<p class="comp">Fuente principal: Murray (Cap. 58, 60, 61 y 65). Complementaria: diapositivas de la exposición (Mamani Ahumada). «Complemento» = no está en las fuentes; verifícalo.</p></header>
+<main>
+
+<h2 id="s1">1. Introducción y generalidades</h2>
+<div class="card"><table><tr><th>Dato</th><th>Contenido</th></tr>
+<tr><td>Definición</td><td>Levadura encapsulada basidiomicética; causa <b>criptococosis</b>, micosis sistémica oportunista (Murray 65).</td></tr>
+<tr><td>Especies</td><td><i>C. neoformans</i> y <i>C. gattii</i>. Murray conserva los serotipos A y D (neoformans) y B y C (gattii).</td></tr>
+<tr><td>Fases</td><td>Saprobia y parasitaria son la misma: levadura encapsulada con gemación (Tabla 58.1).</td></tr>
+<tr><td>Marcador</td><td>Cápsula polisacárida, hasta 5 veces el diámetro celular.</td></tr>
+<tr><td>Trigger words</td><td>Tinta china, halo, palomas, meningitis, SIDA con CD4 &lt; 100, antígeno criptocócico.</td></tr></table></div>
+<div class="tw"><table><tr><th>Característica</th><th>C. neoformans</th><th>C. gattii</th></tr>
+<tr><td>Nicho</td><td>Suelo con excrementos de aves (palomas)</td><td>Árboles: <i>Eucalyptus camaldulensis</i> y otras plantas (diapositivas: «árbol»)</td></tr>
+<tr><td>Distribución</td><td>Mundial</td><td>Subtropical y templada; foco endémico en Vancouver Island, Oregón, Washington y California</td></tr>
+<tr><td>Hospedador</td><td>Oportunista; defecto de inmunidad celular</td><td>Tiende a ocurrir en inmunocompetentes</td></tr>
+<tr><td>Clínica</td><td>Meningitis; criptococomas poco frecuentes</td><td>Criptococomas parenquimatosos: presentación más común en el SNC del inmunocompetente; menor mortalidad pero secuelas neurológicas más severas por granulomas</td></tr></table></div>
+<div class="warn">Ambas especies infectan inmunocompetentes: lo anterior son <b>tendencias</b>, no reglas absolutas. Ambas causan enfermedad similar.</div>
+<p class="comp">Complemento: la taxonomía actual propone reorganizar los complejos de especies. Murray lo menciona (<i>C. deneoformans</i> para serotipo D, y al menos 5 especies crípticas en <i>C. gattii</i>) pero limita su discusión a las dos especies.</p>
+
+<h2 id="s2">2. Epidemiología</h2>
+<ul><li><i>C. neoformans</i> es mundial, saprofito ubicuo del suelo enriquecido con excrementos de paloma.</li>
+<li>Incidencia en EE. UU. con pico a inicios de los 90 (65,5 por millón/año) y descenso por fluconazol y, sobre todo, tratamiento antirretroviral.</li>
+<li><b>SIDA:</b> CD4 &lt; 100/mm³ (generalmente &lt; 200) = alto riesgo de enfermedad del SNC y diseminada.</li>
+<li>Corticoides y otros inmunosupresores (trasplante, caso de trasplante cardiaco en Murray) aumentan el riesgo.</li></ul>
+<div class="key"><b>Cadena:</b> reservorio (guano o árbol) → aerosolización → inhalación → infección pulmonar → diseminación hematógena y linfática (principalmente al SNC).</div>
+<p>Por qué la inmunosupresión importa: el desarrollo de la enfermedad depende de la competencia de las defensas celulares y del número y virulencia de las levaduras inhaladas (Murray 58).</p>
+<p class="comp">Perú y América Latina: las fuentes no dan datos; no se incluyen.</p>
+
+<h2 id="s3">3. Fisiología y estructura</h2>
+<p><b>Morfología:</b> levaduras esféricas u ovales de 2 a 20 µm, con <b>gemación de base estrecha</b> (generalmente una yema; a veces yemas múltiples o cadenas). En material clínico no hay hifas ni seudohifas ni tubos germinativos. Se tiñe mal con H&amp;E y bien con PAS y GMS.</p>
+<div class="tw"><svg viewBox="0 0 700 260" role="img" aria-label="Célula de Cryptococcus"><circle cx="250" cy="130" r="115" fill="none" stroke="#6a3d8f" stroke-width="2" stroke-dasharray="3 5"/>
+<circle cx="250" cy="130" r="55" fill="none" stroke="currentColor" stroke-width="6"/><circle cx="250" cy="130" r="48" fill="none" stroke="#b5502b" stroke-width="4"/>
+<circle cx="250" cy="130" r="38" fill="none" stroke="currentColor"/><text x="222" y="134">citoplasma</text>
+<circle cx="310" cy="95" r="16" fill="none" stroke="currentColor" stroke-width="4"/><path d="M297 105 L303 112" stroke="currentColor" stroke-width="3"/>
+<path d="M370 30 L255 17 M400 100 L300 100 M400 160 L297 160 M400 215 L255 177" stroke="currentColor"/>
+<text x="405" y="34" font-weight="700">Cápsula polisacárida (halo; hasta 5× la célula)</text>
+<text x="405" y="104">Pared celular (glucano, quitina) con melanina</text>
+<text x="405" y="164">Yema: base estrecha</text>
+<text x="405" y="219">Membrana con fenoloxidasa (produce melanina)</text></svg></div>
+<div class="tw"><svg viewBox="0 0 700 150" role="img" aria-label="Cápsula frente a pared"><text x="10" y="18" font-weight="700">Corte de la envoltura (de fuera hacia dentro)</text>
+<rect x="10" y="30" width="250" height="60" fill="#6a3d8f" opacity=".25" stroke="currentColor"/><rect x="260" y="30" width="60" height="60" fill="#b5502b" opacity=".45" stroke="currentColor"/><rect x="320" y="30" width="20" height="60" fill="currentColor" opacity=".5"/><rect x="340" y="30" width="150" height="60" fill="none" stroke="currentColor"/>
+<text x="60" y="65">CÁPSULA (polisacárido)</text><text x="256" y="110">PARED</text><text x="256" y="125">+ melanina</text><text x="305" y="140">membrana</text><text x="370" y="65">citoplasma</text>
+<text x="510" y="50">La cápsula es EXTERNA a la pared;</text><text x="510" y="68">no forma parte de ella.</text></svg></div>
+<div class="tw"><svg viewBox="0 0 700 140" role="img" aria-label="Tinta china y gemación"><rect x="5" y="5" width="330" height="130" rx="8" fill="currentColor" opacity=".85"/>
+<circle cx="100" cy="70" r="40" fill="var(--bg)"/><circle cx="100" cy="70" r="16" fill="none" stroke="#b5502b" stroke-width="3"/><circle cx="125" cy="55" r="7" fill="none" stroke="#b5502b" stroke-width="2"/>
+<circle cx="250" cy="75" r="34" fill="var(--bg)"/><circle cx="250" cy="75" r="12" fill="none" stroke="#b5502b" stroke-width="3"/>
+<text x="350" y="40" font-weight="700">Tinta china (LCR)</text><text x="350" y="60">Halo claro = cápsula que excluye la tinta</text><text x="350" y="80">Célula pequeña central con yema de base estrecha</text><text x="350" y="100">Tamaño variable (2–20 µm)</text></svg></div>
+<div class="tw"><svg viewBox="0 0 700 90" role="img" aria-label="Melanina"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="25" width="150" height="40" rx="8"/><rect x="190" y="25" width="150" height="40" rx="8"/><rect x="375" y="25" width="150" height="40" rx="8"/><rect x="555" y="25" width="140" height="40" rx="8"/><path d="M155 45h35M340 45h35M525 45h30"/></g>
+<text x="14" y="50">Fenoloxidasa</text><text x="198" y="50">Melanina en pared</text><text x="383" y="50">Carga negativa</text><text x="563" y="45">Protege y</text><text x="563" y="60">neurotropismo</text></svg></div>
+<div class="flow"><div><b>Melanina:</b> fenoloxidasa de membrana → polimeriza fenoles a melanina → depósito en la pared → pared reforzada y carga negativa → protege de oxidación, temperatura, reducción de hierro y péptidos → vinculada al neurotropismo. Prueba: colonias pardas en agar semilla de níger y Fontana-Masson.</div></div>
+<div class="tw"><table><tr><th>Estructura</th><th>Descripción</th><th>Importancia</th></tr>
+<tr><td>Cápsula</td><td>Zona externa polisacárida (halo claro en tinta china), de tamaño variable. Se demuestra con mucicarmín de Mayer.</td><td>Antifagocítica; supresión inmune; su antígeno se detecta en LCR y suero.</td></tr>
+<tr><td>Pared celular</td><td>Debajo de la cápsula; contiene melanina (Fontana-Masson).</td><td>Integridad celular y protección. Es distinta de la cápsula.</td></tr>
+<tr><td>Gemación</td><td>Base estrecha, yema única habitual.</td><td>Reconocimiento en tinta china.</td></tr>
+<tr><td>Melanina</td><td>Pigmento de la pared por fenoloxidasa de membrana; colonias pardas a negras en agar semilla de níger.</td><td>Virulencia e identificación (fenoloxidasa positiva).</td></tr>
+<tr><td>Ureasa</td><td>Positiva en 3–5 días.</td><td>Identificación (Murray y diapositivas). Su papel en virulencia no se desarrolla en las fuentes.</td></tr>
+<tr><td>Crecimiento</td><td>Colonias mucoides en medios habituales; crece a 37 °C.</td><td>Crecer a 37 °C es factor de virulencia.</td></tr></table></div>
+<div class="warn"><b>Confusión frecuente:</b> cápsula ≠ pared. La cápsula es externa a la pared. Las diapositivas citan «hifas, esporas» y «basidiosporas»: son del ciclo ambiental; en tejido solo hay levaduras.</div>
+<p class="comp">Complemento (no está en Murray ni en las diapositivas): la cápsula contiene glucuronoxilomanano (GXM, el componente mayoritario), galactoxilomanano (GalXM) y manoproteínas. Murray solo habla de «polisacárido capsular»; no desarrolla estos componentes, laccasa, <i>titan cells</i> ni vesículas.</p>
+
+<h2 id="s4">4. Patogenia</h2>
+<div class="flow">
+<div><b>1 · Inhalación.</b> Levaduras secas o basidiosporas aerosolizadas (diapositivas) llegan al alvéolo.</div>
+<div><b>2 · Macrófago alveolar.</b> Primera línea de defensa: los fagocita pero <b>mata mal</b>. Libera citocinas que reclutan neutrófilos, monocitos y NK, y presenta antígeno a linfocitos T y B.</div>
+<div><b>3 · Supervivencia.</b> La cápsula inhibe fagocitosis; cápsula y melanina protegen del daño oxidativo. Puede sobrevivir intracelularmente.</div>
+<div><b>4 · Inmunidad.</b> Las células reclutadas matan con mecanismos oxidativos y no oxidativos. Los anticuerpos no protegen pero opsonizan; el complemento aporta opsoninas y quimiotaxis. Las diapositivas señalan lesión granulomatosa.</div>
+<div><b>5 · Resolución o latencia.</b> Resolución, latencia, neumopatía o propagación (diapositivas).</div>
+<div><b>6 · Diseminación.</b> Con defensas deficientes, macrófagos con levaduras viables migran por linfa y sangre al cerebro.</div>
+<div><b>7 · SNC.</b> Meningitis y afectación del parénquima; neurotropismo vinculado a la melanina (Murray).</div></div>
+<div class="tw"><svg viewBox="0 0 700 120" role="img" aria-label="Diseminación"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="30" width="110" height="60" rx="8"/><rect x="170" y="30" width="110" height="60" rx="8"/><rect x="335" y="30" width="110" height="60" rx="8"/><rect x="500" y="30" width="190" height="60" rx="8"/><path d="M115 60h55M280 60h55M445 60h55"/></g>
+<text x="14" y="55">Alvéolo:</text><text x="14" y="72">inhalación</text><text x="178" y="55">Macrófago con</text><text x="178" y="72">levadura viva</text><text x="343" y="55">Linfa y sangre</text><text x="343" y="72">(hematógena)</text><text x="508" y="55">SNC: meninges y</text><text x="508" y="72">parénquima</text></svg></div>
+<div class="comp">Complemento: la hipertensión intracraneal se atribuye a obstrucción del drenaje del LCR por levaduras y polisacárido capsular. Murray solo describe el manejo de la presión del SNC y el caso con presión de apertura de 420 mm H₂O. El mecanismo de cruce de la barrera hematoencefálica no está desarrollado en las fuentes.</div>
+
+<div class="tw"><svg viewBox="0 0 700 150" role="img" aria-label="Hongo y macrófago"><ellipse cx="230" cy="75" rx="170" ry="62" fill="none" stroke="currentColor" stroke-dasharray="5"/><text x="150" y="30" font-weight="700">Macrófago alveolar</text>
+<circle cx="230" cy="80" r="22" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="230" cy="80" r="40" fill="none" stroke="#6a3d8f" stroke-dasharray="3 3"/>
+<text x="400" y="35">1 Ingiere la levadura (cápsula limita la fagocitosis)</text><text x="400" y="60">2 Mata poco; sobrevive intracelularmente</text><text x="400" y="85">3 Cápsula y melanina: protección oxidativa</text><text x="400" y="110">4 Libera citocinas: recluta neutrófilos, monocitos, NK</text><text x="400" y="135">5 Presenta antígeno a linfocitos T y B</text></svg></div>
+<h3>Factores de virulencia por etapa</h3><div class="tw"><table><tr><th>Etapa</th><th>Factor</th></tr><tr><td>Inhalación y alvéolo</td><td>Crecimiento a 37 °C</td></tr><tr><td>Fagocitosis</td><td>Cápsula (antifagocítica, antiopsonizante)</td></tr><tr><td>Supervivencia</td><td>Melanina y cápsula (estrés oxidativo, óxido nítrico)</td></tr><tr><td>Diseminación y SNC</td><td>Macrófagos con levaduras viables; melanina (neurotropismo)</td></tr><tr><td>Regulación</td><td>MATα / STE12α (cápsula y melanina)</td></tr></table></div>
+<h3>Etapas 6 y 7: SNC y evolución</h3><div class="tw"><svg viewBox="0 0 700 90" role="img" aria-label="LCR y presión"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="25" width="150" height="40" rx="8"/><rect x="190" y="25" width="150" height="40" rx="8"/><rect x="375" y="25" width="150" height="40" rx="8"/><rect x="555" y="25" width="140" height="40" rx="8"/><path d="M155 45h35M340 45h35M525 45h30"/></g>
+<text x="14" y="50">Meningitis</text><text x="198" y="45">Obstruye el</text><text x="198" y="60">drenaje del LCR*</text><text x="383" y="50">↑ presión intracraneal</text><text x="563" y="45">Cefalea, vómito,</text><text x="563" y="60">visión y mente</text></svg><p class="comp">*Complemento (hipótesis); Murray documenta la presión elevada y su manejo.</p></div>
+
+<div class="flow"><div>Inhalación → infección pulmonar → macrófago → supervivencia → diseminación hematógena → SNC → meningitis criptocócica</div>
+<div><b>Evolución:</b> depende de la inmunidad celular, la especie (gattii: criptococomas; neoformans: meningitis en inmunodeprimidos) y del inóculo. Sin tratamiento es fatal.</div>
+<div><b>Complemento (hipótesis docente):</b> levaduras y polisacárido capsular obstruyen la circulación o reabsorción del LCR → ↑ presión intracraneal → cefalea, vómito, alteración visual y mental. En Murray se documenta la presión de apertura elevada (420 mm H₂O) y la necesidad de manejarla.</div></div>
+<h2 id="s5">5. Modos de transmisión</h2>
+<ul><li>Vía habitual: <b>inhalación</b> de células aerosolizadas desde el ambiente (Murray).</li>
+<li>Rara: inoculación transcutánea, que causa criptococosis cutánea primaria.</li>
+<li>Las diapositivas indican: no hay vector. El hospedador es el hombre.</li>
+<li>La fuente es el ambiente (excrementos de ave o árbol). Las fuentes no describen transmisión interpersonal.</li></ul>
+<div class="flow"><div>Excretas de paloma / árbol → aerosolización → inhalación → pulmón → ± diseminación</div></div>
+
+<h2 id="s6">6. Factores de virulencia</h2>
+<div class="tw"><table><tr><th>Factor</th><th>Naturaleza</th><th>Mecanismo</th><th>Beneficio / relación</th></tr>
+<tr><td>Crecimiento a 37 °C</td><td>Propiedad fisiológica</td><td>Permite crecer en el hospedador</td><td>Base para infectar</td></tr>
+<tr><td>Cápsula</td><td>Polisacárido extracelular</td><td>Impide fagocitosis y las citocinas inducidas; bloquea opsonización por complemento y anticuerpos; carga negativa (repulsión electrostática); interfiere con presentación antigénica; limita el óxido nítrico</td><td>Supresión de inmunidad celular y humoral; antígeno diagnóstico</td></tr>
+<tr><td>Melanina</td><td>Pigmento en la pared; la sintetiza una fenoloxidasa de membrana</td><td>Refuerza la pared y aumenta la carga negativa; protege del estrés oxidativo, temperaturas extremas, reducción de hierro y péptidos microbicidas</td><td>Se vincula con el neurotropismo</td></tr>
+<tr><td>Fenotipo MATα (gen STE12α)</td><td>Tipo de apareamiento / gen regulador</td><td>Modula genes para la cápsula y la melanina</td><td>Mayor virulencia (Murray)</td></tr>
+<tr><td>Manitol, proteasas, fosfolipasas, polisacáridos</td><td>Los cita la diapositiva</td><td>Mecanismo no desarrollado en las fuentes</td><td>Asociados a lesión granulomatosa y diseminación hematógena</td></tr></table></div>
+<details><summary>Ficha detallada: cápsula</summary><p><b>Naturaleza:</b> polisacárido. <b>Localización:</b> externa a la pared. <b>Función:</b> protección. <b>Mecanismo:</b> bloquea opsonización por complemento y anticuerpos, repele al fagocito (carga negativa), interfiere con la presentación y limita el óxido nítrico. <b>Efecto inmunitario:</b> suprime inmunidad celular y humoral. <b>Beneficio:</b> evita la fagocitosis. <b>Patogenia:</b> favorece persistencia y diseminación. <b>Clínica:</b> su antígeno permite el diagnóstico en LCR y suero.</p></details>
+<details><summary>Ficha detallada: melanina</summary><p><b>Naturaleza:</b> pigmento; la fenoloxidasa de membrana lo produce. <b>Localización:</b> pared. <b>Mecanismo:</b> refuerza la pared y aumenta la carga negativa. <b>Efecto:</b> protege de oxidación, temperatura, reducción de hierro y péptidos microbicidas. <b>Patogenia:</b> se vincula al neurotropismo. <b>Clínica:</b> colonias pardas en agar semilla de níger; fenoloxidasa positiva.</p></details>
+<details><summary>Autoevaluación breve</summary><p>¿Qué distingue cápsula de pared? <i>La cápsula es externa; la melanina está en la pared.</i><br>¿Qué regula STE12α? <i>Cápsula y melanina.</i><br>¿Por qué el anticuerpo no protege? <i>Solo opsoniza.</i></p></details>
+<details><summary>Complemento externo: componentes de la cápsula y otros factores (no están en Murray ni en las diapositivas)</summary>
+<p class="comp">Información general de la literatura, sin referencia verificada en esta sesión. Contrástala con tu docente antes de usarla en el examen.</p>
+<div class="tw"><table><tr><th>Factor</th><th>Naturaleza y función</th></tr>
+<tr><td>GXM (glucuronoxilomanano)</td><td>Polisacárido; componente mayoritario de la cápsula. Se libera a LCR y suero y es el antígeno que detectan el látex, el EIA y la tira de flujo lateral. Se le atribuyen efectos inmunosupresores.</td></tr>
+<tr><td>GalXM (galactoxilomanano)</td><td>Polisacárido minoritario con efectos inmunomoduladores descritos sobre linfocitos T.</td></tr>
+<tr><td>Manoproteínas</td><td>Fracción menor, muy inmunogénica; estimulan respuestas T. No tienen el mismo peso que GXM en la evasión.</td></tr>
+<tr><td>Laccasa</td><td>Enzima que sintetiza melanina a partir de difenoles; es la fenoloxidasa que Murray cita. Los catecoles del cerebro serían sustrato (hipótesis del neurotropismo).</td></tr>
+<tr><td>Ureasa</td><td>En modelos experimentales se asocia con invasión del SNC; en Murray solo sirve para identificar.</td></tr>
+<tr><td>Fosfolipasa B</td><td>Hidroliza fosfolípidos; ayuda a invadir tejido y a sobrevivir en el macrófago. La diapositiva solo la menciona.</td></tr>
+<tr><td>Titan cells</td><td>Células agrandadas (hasta ~100 µm) que resisten la fagocitosis; descritas en el pulmón.</td></tr>
+<tr><td>Vesículas extracelulares</td><td>Transportan componentes capsulares y enzimas fuera de la célula.</td></tr></table></div></details>
+<div class="key"><b>MEMORIZAR:</b> cápsula = antifagocítica + antiopsonización + supresión inmune · melanina = antioxidante + neurotropismo · STE12α regula ambas · anticuerpo no protege pero opsoniza.</div>
+<div class="tw"><svg viewBox="0 0 700 150" role="img" aria-label="Evasión"><circle cx="150" cy="75" r="26" fill="none" stroke="currentColor" stroke-width="5"/><circle cx="150" cy="75" r="62" fill="none" stroke="#6a3d8f" stroke-dasharray="4 4" stroke-width="2"/>
+<path d="M30 40l50 20M30 75h50M30 110l50-20" stroke="#b5502b" stroke-width="3"/><text x="10" y="30">complemento / anticuerpos</text><text x="10" y="135">fagocito (repelido: carga −)</text>
+<text x="250" y="45" font-weight="700">La cápsula:</text><text x="250" y="65">· bloquea la opsonización</text><text x="250" y="83">· repele al fagocito</text><text x="250" y="101">· interfiere con la presentación de antígeno</text><text x="250" y="119">· limita el óxido nítrico</text>
+<text x="520" y="65">Melanina (pared):</text><text x="520" y="83">antioxidante</text></svg></div>
+<div class="fc" id="fc"></div>
+
+<h2 id="s7">7. Manifestaciones clínicas</h2>
+<div class="tw"><table><tr><th>Forma</th><th>Órgano y mecanismo</th><th>Manifestaciones</th><th>Contexto</th></tr>
+<tr><td>Pulmonar</td><td>Inhalación y foco alveolar</td><td>Asintomática a neumonía bilateral fulminante; infiltrados nodulares uni o bilaterales; cavitación rara. Tos, disnea, dolor torácico y fiebre.</td><td>Variable</td></tr>
+<tr><td>Meningoencefalitis</td><td>Diseminación hematógena y linfática al SNC; compromiso de meninges y parénquima</td><td>Fiebre, cefalea, rigidez de nuca, visión alterada, estado mental alterado, convulsiones; náuseas, vómitos, fotofobia (diapositivas)</td><td>Forma más común. Mortal sin tratamiento. Muy grave en SIDA y con esteroides.</td></tr>
+<tr><td>Criptococoma</td><td>Lesión parenquimatosa</td><td>Déficit focal según ubicación</td><td>Poco frecuente en neoformans; típico de gattii en inmunocompetentes</td></tr>
+<tr><td>Cutánea</td><td>Diseminación (primaria rara por inoculación)</td><td>Lesiones en 10–15 %, pueden imitar molusco contagioso; celulitis en el caso de trasplante</td><td>Orienta a enfermedad diseminada</td></tr>
+<tr><td>Otras</td><td>Diseminación</td><td>Coriorretinitis, vitritis, invasión del nervio óptico; lesiones óseas (vértebras); próstata (reservorio asintomático)</td><td>Inmunodeprimidos</td></tr></table></div>
+<div class="tw"><svg viewBox="0 0 700 170" role="img" aria-label="Órganos"><rect x="270" y="8" width="160" height="34" rx="8" fill="none" stroke="#b5502b" stroke-width="2"/><text x="300" y="30" font-weight="700">Pulmón (foco)</text>
+<path d="M350 42V70M90 70H610M90 70V88M250 70V88M410 70V88M610 70V88" stroke="currentColor" fill="none"/>
+<text x="20" y="104">SNC: meningitis</text><text x="20" y="120">y criptococoma</text><text x="190" y="104">Piel: lesiones</text><text x="190" y="120">tipo molusco</text><text x="350" y="104">Ojo: coriorretinitis,</text><text x="350" y="120">nervio óptico</text><text x="520" y="104">Hueso y próstata</text><text x="520" y="120">(reservorio)</text></svg></div>
+<div class="warn"><b>Caso:</b> receptor de trasplante cardiaco con celulitis rebelde a nafcilina y cefalea de 2 semanas; LCR turbio con presión de apertura de 420 mm H₂O, levaduras encapsuladas y antígeno elevado → criptococosis diseminada con meningitis (Murray 65.2). La alta presión intracraneal explica cefalea y deterioro mental.</div>
+<p class="comp">Mecanismo de cada síntoma: deducido (meninges inflamadas → cefalea, rigidez; hipertensión intracraneal → vómitos, visión, alteración mental). Murray no lo detalla.</p>
+
+<details><summary>Más casos clínicos (clic para ver la respuesta)</summary>
+<p>1. Paloma en el balcón; paciente VIH con tos, fiebre y nódulos pulmonares bilaterales.<br><b>→ Criptococosis pulmonar; buscar antígeno en suero y descartar SNC.</b></p>
+<p>2. Paciente con SIDA, lesiones umbilicadas en la cara.<br><b>→ Diseminada cutánea (imita molusco contagioso); punción lumbar.</b></p></details>
+<h2 id="s8">8. Diagnóstico y tratamiento</h2>
+<ul><li><b>Tinta china (LCR):</b> levaduras con halo capsular y gemación. Sensibilidad en meningitis: 82 % en SIDA y 50 % en no SIDA.</li>
+<li><b>Antígeno capsular (látex, EIA, tira de flujo lateral):</b> en suero o LCR; sensibilidad 100 % en SIDA y 86–95 % en no SIDA. Es el método más usado.</li>
+<li><b>Cultivo:</b> colonias mucoides, ureasa positiva en 3–5 días; sensibilidad 100 % y 90 %. Agar semilla de níger: colonias pardas a negras; fenoloxidasa positiva.</li>
+<li><b>Histopatología:</b> GMS, PAS, mucicarmín (cápsula), Fontana-Masson (melanina). <b>β-D-glucano no sirve.</b> PCR: prometedora.</li>
+<li>LCR: presión de apertura, citoquímico, cultivo de seguimiento.</li></ul>
+<div class="tw"><table><tr><th>Fase</th><th>Murray</th><th>Diapositiva</th></tr>
+<tr><td>Inducción</td><td>Anfotericina B + flucitosina, 2 semanas</td><td>Igual (2 sem)</td></tr>
+<tr><td>Consolidación</td><td>8 semanas, fluconazol (preferido) o itraconazol</td><td>8 sem, fluconazol 400–800 mg/día</td></tr>
+<tr><td>Mantenimiento</td><td>SIDA: de por vida (fluconazol o itraconazol). No SIDA: puede suspenderse tras la consolidación, aunque hay recaída hasta 26 %; considerar azol hasta 1 año.</td><td>Fluconazol 200 mg/día, mínimo 6–12 meses</td></tr></table></div>
+<div class="warn"><b>Discrepancia:</b> la diapositiva da mantenimiento de 6–12 meses, y Murray indica de por vida en SIDA. Manejo imprescindible: presión del SNC y síndrome inflamatorio de reconstitución inmune (IRIS). Se requiere punción lumbar de control al día 14: si el LCR no se esteriliza, el fracaso de la consolidación es más probable. La flucitosina nunca debe usarse sola por resistencia secundaria. No se agregan otras dosis.</div>
+
+<div class="tw"><table><tr><th>Fármaco</th><th>Clase y mecanismo (Murray)</th><th>Papel</th></tr>
+<tr><td>Anfotericina B</td><td>Polieno; se une al ergosterol, forma canales iónicos y rompe la integridad osmótica. También se une al colesterol (toxicidad, nefrotoxicidad).</td><td>Inducción</td></tr>
+<tr><td>Flucitosina</td><td>Antimetabolito, análogo de pirimidina fluorada; entra por citosina permeasa y se convierte en 5-FU, que altera RNA, DNA y proteínas. No se usa sola.</td><td>Inducción</td></tr>
+<tr><td>Fluconazol</td><td>Triazol; alcanza el SNC, fungistático. <span class="comp">Complemento: inhibe la 14α-demetilasa y reduce el ergosterol.</span></td><td>Consolidación y mantenimiento</td></tr></table></div>
+<p class="comp">En trasplantados e inmunodeprimidos el pronóstico es peor (caso de Murray con muerte tras 13 días). Material educativo; no sustituye indicación médica individual.</p>
+<h2 id="s9">Integración</h2>
+<div class="flow">
+<div><b>Cápsula</b> → bloquea opsonización y fagocitosis → macrófago ingiere pero no mata → persistencia → diseminación en macrófagos → SNC</div>
+<div><b>Melanina</b> (fenoloxidasa) → protege del estrés oxidativo → supervivencia intracelular → neurotropismo → meningoencefalitis</div>
+<div><b>Inmunidad celular defectuosa</b> (SIDA, esteroides) → no hay contención → enfermedad diseminada y meningitis grave</div></div>
+<div class="flow"><div><b>Mapa:</b> cápsula / melanina → bloquea opsonización, repele fagocitos y resiste oxidación → evasión inmunitaria → persistencia en macrófago y diseminación → pulmón y SNC → neumonía, meningoencefalitis, lesiones cutáneas</div>
+<div><b>Inmunosupresión celular</b> (SIDA, esteroides, trasplante) → no se contiene el hongo → diseminación al SNC y enfermedad grave.</div></div>
+<p class="comp">Los esquemas de evasión (sec. 6) y diseminación (sec. 4) resumen estas relaciones.</p>
+
+<h2 id="s10">Lo imprescindible</h2>
+<ul><li>Levadura encapsulada con gemación de base estrecha; halo con tinta china; mucicarmín tiñe la cápsula.</li>
+<li>Palomas = <i>neoformans</i>; eucalipto/árboles = <i>gattii</i>.</li>
+<li>Cápsula y melanina: evasión; MATα/STE12α regula ambas.</li>
+<li>Meningitis: la forma más frecuente; antígeno en LCR; anfotericina B + flucitosina → fluconazol.</li></ul>
+<details><summary>Preguntas probables con respuesta</summary>
+<p><b>¿Cómo se identifica la cápsula?</b> Halo en tinta china y mucicarmín de Mayer.</p><p><b>Función de la cápsula:</b> antifagocítica, antiopsonizante y supresora de la inmunidad.</p><p><b>¿Dónde está la melanina?</b> En la pared, producida por fenoloxidasa.</p><p><b>Forma clínica más común:</b> cerebromeníngea.</p><p><b>Prueba más usada:</b> antígeno capsular en LCR o suero.</p><p><b>Tratamiento de la meningitis:</b> anfotericina B + flucitosina 2 semanas; fluconazol 8 semanas; mantenimiento.</p></details>
+<details><summary>Preguntas trampa</summary><ul><li>Cápsula ≠ pared; la melanina está en la pared.</li><li>Detectar levaduras (tinta china) ≠ detectar antígeno (más sensible).</li><li>El anticuerpo no es protector.</li><li>No todo criptococo es inmunocomprometido: gattii afecta inmunocompetentes.</li><li>Neoformans = palomas; gattii = árboles. Meningitis criptocócica ≠ otras meningitis fúngicas: levaduras encapsuladas con antígeno positivo.</li><li>Infección pulmonar puede ser asintomática; el SNC es la forma que mata.</li></ul></details>
+
+<h2 id="s11">Banco de preguntas</h2><div id="bank"></div>
+<h2 id="s12">Simulacro de examen</h2><div class="card" id="exam"></div>
+</main>
+<button class="btn" id="top" onclick="scrollTo({top:0})" aria-label="Inicio">↑</button>
+<script>
+// [pregunta, alternativas, índice correcto, explicación, por qué las demás son incorrectas]
+const Q=[
+["Árbol del que se aisló originalmente C. gattii:",["Roble","Pino","Eucalyptus camaldulensis","Olivo","Cedro"],2,"Murray: hábitat original de C. gattii, el eucalipto, aunque hay otras plantas.","Las demás no son el hábitat descrito."],
+["La vía habitual de adquisición es:",["Picadura de vector","Contacto directo con aves","Ingestión","Inhalación de células aerosolizadas","Transmisión sexual"],3,"Se adquiere por inhalación desde el ambiente; no hay vector (diapositivas).","A: no hay vector. B: es adquisición ambiental. C y E: no descritas."],
+["En una preparación con tinta china, el halo claro alrededor de la levadura representa:",["Pared celular","Cápsula polisacárida","Melanina","Membrana","Núcleo"],1,"El halo es la cápsula extracelular, que excluye las partículas de tinta.","A: la pared está debajo. C: la melanina está en la pared. D y E: no forman halo."],
+["Tinción que demuestra la cápsula en tejido:",["Fontana-Masson","H&E","Gram","Ziehl-Neelsen","Mucicarmín de Mayer"],4,"El mucicarmín tiñe la cápsula.","A: tiñe melanina. B: tiñe mal. C: no es específica de la cápsula. D: es para micobacterias."],
+["Tinción de Fontana-Masson demuestra:",["Melanina en la pared","La cápsula","Quitina","Ureasa","Glucano"],0,"Murray: la pared contiene melanina, visible con Fontana-Masson.","B: la cápsula se tiñe con mucicarmín. C, D y E: no es el objetivo de esa tinción."],
+["Rasgo típico de la gemación de C. neoformans:",["Gemación múltiple en rueda","Hifas septadas","Base estrecha, generalmente una yema","Esférulas","Seudohifas abundantes"],2,"Gemación de base estrecha; no hay hifas ni seudohifas en material clínico.","A: Paracoccidioides. B y E: ausentes. D: Coccidioides."],
+["¿Cómo contribuye la cápsula a la virulencia?",["Hidroliza fosfolípidos","Capta hierro","Produce melanina","Bloquea opsonización y fagocitosis; su carga negativa repele fagocitos","Fija calcio"],3,"Murray: inhibe fagocitosis, bloquea complemento y anticuerpos, interfiere con la presentación y limita el óxido nítrico.","A: fosfolipasas. B y E: no son funciones capsulares descritas. C: la melanina la sintetiza la fenoloxidasa."],
+["Melanina en C. neoformans:",["La produce la ureasa","La produce una fenoloxidasa de membrana y protege del estrés oxidativo; se vincula al neurotropismo","Está en la cápsula","Es proteína antifagocítica","No tiene relación con la virulencia"],1,"Murray: depositada en la pared; protege de oxidación, temperatura, reducción de hierro y péptidos.","A: es fenoloxidasa. C: está en la pared. D: es pigmento. E: sí es virulencia."],
+["STE12α se relaciona con:",["Resistencia a anfotericina B","Producción de ureasa","Formación de hifas","Fijación de complemento","Modular genes para producción de cápsula y melanina"],4,"Gen del fenotipo MATα (Murray).","Las demás no están respaldadas."],
+["La ureasa y la fenoloxidasa positivas se usan para:",["Identificar el hongo en el laboratorio","Medir la cápsula","Tratar","Diferenciar especies sin duda","Detectar antígeno"],0,"Son pruebas de identificación (Murray y diapositivas).","B, C y E: no. D: la especie se orienta con otras pruebas."],
+["Sobre el macrófago alveolar:",["Mata fácilmente al hongo","No lo fagocita","Solo presenta antígeno","Lo ingiere pero mata poco; puede transportar levaduras viables y diseminarlas","Es irrelevante"],3,"Primera línea limitada en matar; la diseminación ocurre en macrófagos con levaduras viables.","A y B: contrario. C y E: incompletos."],
+["Respuesta de anticuerpos en criptococosis:",["Es la principal defensa","No es protectora, pero opsoniza y favorece la citotoxicidad celular","Elimina el hongo","Impide la diseminación","Reemplaza a los linfocitos T"],1,"Murray lo describe así.","A, C, D y E: sobrestiman su papel."],
+["Varón con SIDA (CD4 40/mm³), cefalea de 3 semanas, fiebre, rigidez de nuca y presión de apertura de LCR muy elevada. Prueba más sensible y tratamiento inicial:",["Tinta china sola; fluconazol","Cultivo de esputo; itraconazol","β-D-glucano; caspofungina","Serología cutánea; observación","Antígeno en LCR; anfotericina B más flucitosina"],4,"Meningitis criptocócica. El antígeno tiene 100 % de sensibilidad en SIDA y la inducción es anfotericina B más flucitosina.","A: tinta china 82 % y el fluconazol es consolidación. B y D: no corresponden. C: el β-D-glucano no sirve."],
+["Fases del tratamiento de la meningitis (Murray):",["Fluconazol 2 semanas, luego anfotericina","Solo fluconazol","Anfotericina B + flucitosina 2 semanas; 8 semanas de fluconazol; mantenimiento","Anfotericina sola 1 año","Flucitosina sola"],2,"Inducción, consolidación y mantenimiento (de por vida en SIDA).","A: invertido. B, D y E: esquemas no recomendados; la flucitosina no se usa sola."],
+["Presentación más común de criptococosis del SNC en inmunocompetentes por C. gattii:",["Criptococoma parenquimatoso","Meningitis fulminante sin lesión","Cavitación pulmonar","Lesión cutánea aislada","Uveítis aislada"],0,"Murray: parenquimatosos, con granulomas y secuelas graves.","Las demás no son la presentación típica."],
+["Sensibilidad de la tinta china en meningitis (SIDA vs no SIDA):",["100 % y 100 %","82 % y 50 %","86 % y 95 %","90 % y 100 %","No se usa"],1,"Antígeno y cultivo superan a la tinta china.","A, C y D: son valores de antígeno o cultivo. E: sí se usa."],
+["En SIDA, el riesgo alto de criptococosis del SNC y diseminada se da con CD4:",["< 500/mm³","< 350/mm³","< 300/mm³","< 100/mm³ (generalmente < 200)","Cualquier valor"],3,"Murray: CD4 < 100/mm³, usualmente < 200.","A, B y C: umbrales demasiado altos. E: la inmunidad celular deficiente es lo determinante."],
+["Foco endémico de C. gattii descrito por Murray:",["Vancouver Island, Oregón y Washington","Amazonia","Mediterráneo","Sahel","Himalaya"],0,"También se extiende hacia California.","Las demás no son el foco descrito."],
+["El descenso de la incidencia en EE. UU. tras los años 90 se debió, sobre todo, a:",["Vacunación","Aislamiento de las aves","Cirugía de las lesiones","Cultivo de rutina","El tratamiento eficaz del VIH con antirretrovirales (además del fluconazol)"],4,"Murray: fluconazol y, más importante, la terapia antirretroviral.","A, B, C y D: no se mencionan."],
+["Criptococosis cutánea primaria se produce por:",["Inhalación","Ingestión","Inoculación transcutánea (rara)","Picadura","Contacto con personas"],2,"Es poco frecuente; la vía habitual es la inhalación.","A: es la vía habitual del resto. B, D y E: no descritas."],
+["Tamaño de las células de Cryptococcus:",["0,5–1 µm","2–20 µm","50–100 µm","100–200 µm","Solo 2–4 µm"],1,"Esféricas a ovales, variables.","Los demás rangos no corresponden."],
+["Rasgo AUSENTE en el material clínico:",["Cápsula","Gemación","Levaduras redondeadas","Tamaño variable","Hifas y seudohifas"],4,"Murray: tubos germinativos, hifas y seudohifas suelen estar ausentes.","A–D: sí se observan."],
+["En agar semilla de níger C. neoformans forma colonias:",["Pardas a negras","Blancas","Verdes","Rosadas","Azules"],0,"Por actividad de fenoloxidasa (melanina).","Las otras no corresponden."],
+["Las colonias en medios habituales son:",["Secas y pulverulentas","Filamentosas","Hialinas","Mucoides, con ureasa positiva en 3–5 días","Negras a las 24 horas"],3,"La cápsula da el aspecto mucoide.","A, B y C: no son mucoides. E: crece en días."],
+["El diámetro capsular puede llegar a:",["La mitad de la célula","Igual a la célula","Hasta 5 veces el de la célula","50 veces","Es de 0,1 µm siempre"],2,"Marcador distintivo (Murray).","Los demás no concuerdan."],
+["La cápsula limita en el hospedador la producción de:",["Interferón","Óxido nítrico, tóxico para la levadura","Complemento","Anticuerpos","Lisozima"],1,"Murray: limita el óxido nítrico producido por las células del hospedador.","Las demás no son lo descrito."],
+["La carga negativa de la cápsula y de la melanina:",["Atrae a los fagocitos","Neutraliza el complemento","Fija hierro","Activa linfocitos","Produce repulsión electrostática con las células efectoras y protege de la fagocitosis"],4,"Murray.","A: es lo contrario. B, C y D: no."],
+["La melanina puede proteger a la célula de:",["Antifúngicos azólicos únicamente","El complemento únicamente","Estrés oxidativo, temperaturas extremas, reducción de hierro y péptidos microbicidas","La cápsula","La ureasa"],2,"Murray.","Las otras opciones no están respaldadas."],
+["¿Cuál NO es factor de virulencia de C. neoformans según Murray?",["Crecimiento a 37 °C","Cápsula","Melanina","Fenotipo MATα","Formación de hifas en el tejido"],4,"En tejido hay levaduras, no hifas.","A–D: sí figuran."],
+["La cápsula interfiere con:",["La presentación de antígeno","La síntesis de melanina","El crecimiento a 37 °C","La gemación","La ureasa"],0,"Murray.","Las demás no son efectos capsulares descritos."],
+["Factores de virulencia citados en las diapositivas:",["Solo cápsula","Hifas y toxinas","Solo melanina","Cápsula, melanina, manitol, proteasas, fosfolipasas y polisacáridos","Endotoxina"],3,"Murray amplía cápsula, melanina, 37 °C y MATα.","Las demás son incompletas o falsas."],
+["La melanización se considera responsable de:",["La gemación","El neurotropismo","La mucoidía","La resistencia a flucitosina","La ureasa"],1,"Murray: se cree responsable del neurotropismo.","Las demás no."],
+["Las tres líneas de defensa contra C. neoformans son:",["Piel, mucosa y saliva","Solo anticuerpos","Macrófagos alveolares, células fagocíticas inflamatorias y respuestas T y B","Neutrófilos únicamente","Complemento únicamente"],2,"Murray 58.","Las demás son incompletas."],
+["La diseminación al SNC ocurre por:",["Migración de macrófagos con levaduras viables por linfa y sangre","Vía olfatoria demostrada","Ingestión","Contacto con el LCR","Inoculación"],0,"Murray: usualmente en macrófagos con levaduras viables. (El cruce de la barrera hematoencefálica no está desarrollado.)","Las demás no están respaldadas."],
+["El desarrollo de la criptococosis depende de:",["La edad únicamente","La temperatura","El sexo","La competencia de las defensas celulares y el número y virulencia de las levaduras inhaladas","El grupo sanguíneo"],3,"Murray 58.","Las demás no."],
+["En criptococosis, el complemento aporta:",["Melanina","Cápsula","Antígeno","Anticuerpos","Opsoninas y factores quimiotácticos"],4,"Aumenta la eficacia de los anticuerpos y recluta células.","Las demás no."],
+["Las lesiones cutáneas de la criptococosis diseminada (10–15 %) pueden imitar:",["Psoriasis","Molusco contagioso","Impétigo","Escabiosis","Herpes zóster"],1,"Murray.","Las demás no se mencionan."],
+["La próstata en criptococosis diseminada puede ser:",["Siempre sintomática","Inmune","Un reservorio asintomático de infección","Inafectable","El sitio primario"],2,"Murray.","Las demás son falsas."],
+["Mujer con lupus tratada con prednisona: fiebre, cefalea progresiva, alteración visual y confusión; LCR con levaduras encapsuladas. El mecanismo central es:",["Hipersensibilidad","Toxina","Infección bacteriana","Diseminación hematógena desde un foco pulmonar, favorecida por la inmunosupresión celular","Meningitis aséptica viral"],3,"Meningoencefalitis criptocócica en inmunosupresión por esteroides.","A, B, C y E: no explican levaduras encapsuladas."],
+["Hombre sano de Vancouver Island con convulsiones y lesión parenquimatosa cerebral; levaduras encapsuladas. Lo más probable:",["Criptococoma por C. neoformans en SIDA","Tuberculoma","Criptococoma por C. gattii en inmunocompetente","Toxoplasmosis","Absceso bacteriano"],2,"Murray: forma más común de SNC por C. gattii en inmunocompetentes; endemismo local.","A: no es SIDA. B, D y E: no hay levaduras encapsuladas."]];
+const CAT="eessssvvvsppcccceeeesssssvvvvvvvppppcccc";
+
+const FC=[["Cápsula","Polisacárido: bloquea fagocitosis y opsonización; suprime inmunidad"],["Melanina","Pared; fenoloxidasa; antioxidante; neurotropismo"],["STE12α","Gen MATα: regula cápsula y melanina"],["37 °C","Crecer a temperatura corporal"],["Anticuerpo","No protege; opsoniza"],["Antígeno capsular","Detección en suero o LCR; el más sensible"]];
+const L="ABCDE",$=s=>document.querySelector(s);
+$('#fc').innerHTML=FC.map(c=>`<button onclick="this.classList.toggle('on');this.textContent=this.classList.contains('on')?'${c[1]}':'${c[0]}'">${c[0]}</button>`).join('');
+$('#bank').innerHTML=Q.map((q,i)=>`<div class="card q"><p>${i+1}. ${q[0]}</p>${q[1].map((o,j)=>`<div>${L[j]}) ${o}</div>`).join('')}<button class="btn alt" onclick="tg(${i},this)">Mostrar respuesta</button><div class="ans" id="a${i}"><b>Correcta: ${L[q[2]]}.</b> ${q[3]}<br><i>Incorrectas: ${q[4]}</i></div></div>`).join('');
+function tg(i,b){const a=$('#a'+i);a.classList.toggle('show');b.textContent=a.classList.contains('show')?'Ocultar respuesta':'Mostrar respuesta'}
+// Simulacro: 20 preguntas (3 epid., 5 estr., 5 vir., 3 pat., 4 clín.)
+const ALL=Q.slice();let cur=0,ans=[],done=false;
+function reset(){const r=[];[['e',3],['s',5],['v',5],['p',3],['c',4]].forEach(([c,n])=>ALL.map((x,i)=>i).filter(i=>CAT[i]==c).sort(()=>Math.random()-.5).slice(0,n).forEach(i=>r.push(ALL[i])));r.sort(()=>Math.random()-.5);Q.length=0;Q.push(...r);cur=0;ans=Array(Q.length).fill(-1);done=false;draw()}
+function pick(j){ans[cur]=j;draw()}
+function go(d){cur=Math.max(0,Math.min(Q.length-1,cur+d));draw()}
+function submit(){done=true;draw()}
+function draw(){const e=$('#exam'),n=Q.length;
+if(done){const ok=ans.filter((a,i)=>a===Q[i][2]).length,blank=ans.filter(a=>a<0).length;
+e.innerHTML=`<h3>Resultado</h3><p>Correctas: <b>${ok}</b> · Incorrectas: <b>${n-ok-blank}</b> · Sin responder: <b>${blank}</b> · Porcentaje: <b>${(ok/n*100).toFixed(0)} %</b> · Nota sobre 20: <b>${(ok/n*20).toFixed(1)}</b></p>`+Q.map((q,i)=>`<div class="q"><p>${i+1}. ${q[0]}</p><div>Tu respuesta: ${ans[i]<0?'sin responder':L[ans[i]]+') '+q[1][ans[i]]}</div><div>Correcta: <b>${L[q[2]]}) ${q[1][q[2]]}</b></div><div class="ans show">${q[3]}<br><i>Incorrectas: ${q[4]}</i></div></div>`).join('')+'<button class="btn" onclick="reset()">Reiniciar</button>';return}
+const q=Q[cur],k=ans.filter(a=>a>=0).length;
+e.innerHTML=`<p class="comp">Pregunta ${cur+1} de ${n} · respondidas ${k}</p><progress max="${n}" value="${k}" style="width:100%"></progress><div class="q"><p>${q[0]}</p>${q[1].map((o,j)=>`<button class="opt ${ans[cur]===j?'sel':''}" onclick="pick(${j})">${L[j]}) ${o}</button>`).join('')}</div><button class="btn alt" onclick="go(-1)">← Anterior</button><button class="btn alt" onclick="go(1)">Siguiente →</button><button class="btn" onclick="submit()">Entregar examen</button>`}
+reset();
+addEventListener('scroll',()=>{const h=document.documentElement;$('#bar').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'});
+</script></body></html>

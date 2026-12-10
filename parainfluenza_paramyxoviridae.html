@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parainfluenza humana (HPIV) – Paramyxoviridae</title>
+<style>
+:root{--navy:#14284b;--teal:#0e6e7e;--pur:#5b3a9d;--ok:#12806f;--warn:#c2571a;--bg:#f6f8fa;--ln:#d5dce4;font-family:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#1d2733;line-height:1.6}
+#bar{position:fixed;top:0;left:0;height:4px;background:var(--pur);width:0;z-index:20}
+header{background:var(--navy);color:#fff;padding:48px 20px 36px}
+.w{max-width:960px;margin:auto;padding:0 18px}
+h1{font-size:2.1rem;margin:0 0 8px;line-height:1.2}header p{max-width:62ch;margin:0;color:#cfd9ea}
+nav{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--ln);z-index:10;overflow-x:auto;white-space:nowrap;padding:8px 12px;margin-top:4px}
+nav a{font:600 .85rem system-ui,sans-serif;color:var(--navy);text-decoration:none;padding:6px 10px;border-radius:6px;display:inline-block}
+nav a:hover,nav a:focus-visible{background:#e8eef6;outline:2px solid var(--teal)}
+section{padding:34px 0 8px}h2{color:var(--navy);font-size:1.6rem;margin:0 0 6px;border-bottom:3px solid var(--teal);padding-bottom:6px}
+.pur h2{border-color:var(--pur)}.red h2{border-color:var(--warn)}
+h3{color:var(--navy);margin:20px 0 6px}
+.tag{font:600 .8rem system-ui;color:#fff;background:var(--warn);padding:2px 8px;border-radius:4px}
+.card{background:#fff;border:1px solid var(--ln);border-left:5px solid var(--teal);padding:12px 16px;margin:12px 0;border-radius:4px}
+.card.p{border-left-color:var(--pur)}.card.a{border-left-color:var(--warn);background:#fff6f0}.card.k{border-left-color:var(--ok);background:#effaf7}
+table{border-collapse:collapse;width:100%;font:.88rem/1.45 system-ui,sans-serif;background:#fff}
+th{background:var(--navy);color:#fff;text-align:left}th,td{padding:7px 9px;border:1px solid var(--ln);vertical-align:top}
+.tw{overflow-x:auto;margin:12px 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font:.85rem system-ui}
+.flow span{background:#fff;border:1.5px solid var(--teal);border-radius:6px;padding:5px 9px}.flow i{color:var(--teal);font-style:normal}
+.pur .flow span{border-color:var(--pur)}.pur .flow i{color:var(--pur)}
+details{background:#fff;border:1px solid var(--ln);border-radius:6px;margin:8px 0;padding:8px 14px}
+summary{cursor:pointer;font-weight:700;color:var(--navy)}summary:focus-visible{outline:2px solid var(--teal)}
+button{font:600 .9rem system-ui;background:var(--navy);color:#fff;border:0;border-radius:6px;padding:8px 14px;cursor:pointer}
+button:hover{background:var(--teal)}button.s{background:#fff;color:var(--navy);border:1px solid var(--navy)}
+.q{background:#fff;border:1px solid var(--ln);border-radius:6px;padding:12px 16px;margin:12px 0}
+.q label{display:block;padding:5px 8px;border-radius:5px;cursor:pointer;font:.92rem system-ui}
+.q label:hover{background:#eef3f8}.q .ex{display:none;margin-top:8px;font:.88rem system-ui;background:#effaf7;padding:8px 10px;border-radius:5px}
+.ok{background:#d9f3ec!important}.bad{background:#fbe0d4!important}
+.pg{height:8px;background:#dde4ec;border-radius:4px;overflow:hidden}.pg div{height:100%;background:var(--ok);width:0;transition:width .2s}
+#top{position:fixed;right:14px;bottom:14px;z-index:15}
+footer{padding:30px;text-align:center;font:.8rem system-ui;color:#566}
+svg text{font:11px system-ui,sans-serif}
+@media(max-width:600px){h1{font-size:1.6rem}}
+</style></head><body><div id="bar"></div>
+<header><div class="w"><h1>Virus de la parainfluenza humana (HPIV)<br>Familia Paramyxoviridae</h1>
+<p>Guía de estudio de Microbiología (Medicina Humana). Fuentes: Murray, <i>Microbiología Médica</i> (cap. 35 y 48) y diapositivas del grupo expositor. Prioridades del examen: estructura y proteínas, factores de virulencia, manifestaciones clínicas.</p></div></header>
+<nav id="toc"><a href="#taxo">Taxonomía</a><a href="#estr">Estructura</a><a href="#repl">Replicación</a><a href="#pato">Patogenia</a><a href="#viru">Virulencia</a><a href="#clin">Clínica y crup</a><a href="#epi">Epidemiología</a><a href="#dx">Diagnóstico y tratamiento</a><a href="#repaso">Repaso</a><a href="#banco">Banco</a><a href="#sim">Simulacro</a></nav>
+
+<main class="w">
+<section id="taxo"><h2>1. Generalidades y taxonomía</h2>
+<p>Los HPIV son virus respiratorios exclusivamente humanos. Los tipos 1, 2 y 3 son, tras el VRS, la causa más importante de infección grave de vías bajas en lactantes y niños pequeños (Murray); el tipo 4 causa sobre todo infección leve de vías altas.</p>
+<div class="card a"><b>Discrepancia entre fuentes (no se unifica):</b> Murray (Tabla 48.1) coloca HPIV-1, 3 y 4 en <i>Respirovirus</i> y HPIV-2 (con parotiditis) en <i>Rubulavirus</i>. Las diapositivas indican taxonomía actual: HPIV-1 y 3 = <i>Respirovirus</i>; HPIV-2 y HPIV-4 = <i>Orthorubulavirus</i>. La diferencia está sobre todo en el HPIV-4.</div>
+<div class="tw"><table><tr><th>Característica</th><th>HPIV-1</th><th>HPIV-2</th><th>HPIV-3</th><th>HPIV-4</th></tr>
+<tr><td>Género según Murray</td><td>Respirovirus</td><td>Rubulavirus</td><td>Respirovirus</td><td>Respirovirus</td></tr>
+<tr><td>Género según diapositivas</td><td>Respirovirus</td><td>Orthorubulavirus</td><td>Respirovirus</td><td>Orthorubulavirus</td></tr>
+<tr><td>Manifestación característica</td><td>Crup (el más frecuente)</td><td>Crup, menos intenso</td><td>Bronquiolitis y neumonía (&lt;1 año)</td><td>Cuadros leves de vías altas</td></tr>
+<tr><td>Patrón estacional</td><td>Otoño (brotes bianuales según diapositivas)</td><td>Otoño</td><td>Todo el año (pico primaveral en diapositivas)</td><td>Poco reconocido</td></tr>
+<tr><td>Gravedad habitual</td><td>Moderada</td><td>Moderada–leve</td><td>La mayor en lactantes</td><td>Leve</td></tr></table></div>
+<div class="card k">Estas asociaciones son tendencias, no reglas absolutas: cualquier tipo puede dar un cuadro alto o bajo.</div></section>
+
+<section id="estr"><h2>2. Estructura viral <span class="tag">Prioridad</span></h2>
+<p>Virión grande y pleomórfico (~156–300 nm), <b>ARN monocatenario de sentido negativo, no segmentado</b>, en una nucleocápside helicoidal rodeada de envoltura lipídica. La envoltura lo hace lábil: se inactiva con desecación, ácido y detergentes, por lo que se transmite por contacto cercano y gotículas grandes.</p>
+<svg viewBox="0 0 620 330" role="img" aria-label="Esquema del virión" style="width:100%;max-width:620px;background:#fff;border:1px solid var(--ln);border-radius:6px">
+<circle cx="260" cy="165" r="120" fill="#eaf4f6" stroke="#0e6e7e" stroke-width="5"/>
+<circle cx="260" cy="165" r="104" fill="none" stroke="#7aa9b3" stroke-width="8" stroke-dasharray="3 3"/>
+<path d="M180 165 q20-40 40 0 t40 0 t40 0 t40 0" fill="none" stroke="#14284b" stroke-width="7"/><path d="M190 190 q20-40 40 0 t40 0 t40 0 t40 0" fill="none" stroke="#14284b" stroke-width="7" opacity=".6"/>
+<g stroke="#5b3a9d" stroke-width="4"><path d="M260 45v-24M200 62l-12-20M320 62l12-20M150 100l-20-14M370 100l20-14M140 165h-24M380 165h24"/></g>
+<g stroke="#c2571a" stroke-width="4"><path d="M230 47l-4-24M290 47l4-24M170 80l-16-16M350 80l16-16"/></g>
+<text x="410" y="60" fill="#5b3a9d">HN: unión a ácido siálico</text><text x="410" y="80" fill="#c2571a">F: fusión (F1+F2)</text>
+<text x="410" y="140" fill="#0e6e7e">Envoltura lipídica</text><text x="410" y="170" fill="#0e6e7e">M: matriz (cara interna)</text>
+<text x="410" y="200" fill="#14284b">Nucleocápside: ARN(−)+N</text><text x="410" y="220" fill="#14284b">P (cofactor) + L (polimerasa)</text>
+<text x="410" y="260" fill="#555">V y C: no son estructurales,</text><text x="410" y="275" fill="#555">se producen en la célula (gen P)</text></svg>
+<h3>Proteínas</h3>
+<div class="tw"><table><tr><th>Proteína</th><th>Localización</th><th>Función molecular</th><th>Importancia en la infección</th></tr>
+<tr><td>N</td><td>Nucleocápside</td><td>Cubre el ARN y mantiene su estructura helicoidal</td><td>Protege el genoma y es el molde funcional de la polimerasa</td></tr>
+<tr><td>P</td><td>Nucleocápside</td><td>Cofactor de la polimerasa; parte del complejo de transcripción</td><td>Sin P la síntesis de ARN no es eficiente</td></tr>
+<tr><td>L</td><td>Nucleocápside</td><td>ARN polimerasa dependiente de ARN: transcribe y replica</td><td>Viaja en el virión porque la célula no tiene esa enzima</td></tr>
+<tr><td>M</td><td>Cara interna de la envoltura</td><td>Une nucleocápside y glicoproteínas</td><td>Ensamblaje y gemación</td></tr>
+<tr><td>HN</td><td>Envoltura (espícula)</td><td>Se une a ácido siálico; hemaglutinina y neuraminidasa</td><td>Adhesión y salida sin agregación</td></tr>
+<tr><td>F</td><td>Envoltura (espícula)</td><td>Fusiona membranas; requiere corte proteolítico a F1+F2 (unidas por puente disulfuro)</td><td>Entrada y fusión célula-célula (sincitios)</td></tr>
+<tr><td>V y C</td><td>Intracelulares</td><td>Surgen de transcritos alternativos del gen P</td><td>Antagonizan interferón tipo I (ver sección 5)</td></tr></table></div></section>
+
+<section id="repl"><h2>3. Replicación (citoplasmática)</h2>
+<div class="flow"><span>HN se une a ácido siálico</span><i>→</i><span>F fusiona envoltura y membrana</span><i>→</i><span>Nucleocápside al citoplasma</span><i>→</i><span>L transcribe ARNm</span><i>→</i><span>Ribosomas traducen</span><i>→</i><span>Intermediario (+)</span><i>→</i><span>Nuevos genomas (−)</span><i>→</i><span>N, P, L los encapsidan</span><i>→</i><span>M + glicoproteínas en membrana</span><i>→</i><span>Gemación (membrana apical)</span></div>
+<details open><summary>¿Por qué el ARN(−) no sirve como ARNm y por qué viaja la polimerasa?</summary><p>El ribosoma solo traduce ARN de sentido positivo. El genoma (−) debe copiarse a ARNm y la célula no posee una polimerasa dependiente de ARN; por eso L entra con la nucleocápside. Como el proceso es citoplasmático, no se necesita el núcleo. Murray usa la analogía del negativo fotográfico: cada cuadro codifica una foto (ARNm), pero para copiar el rollo entero se necesita el positivo completo.</p></details>
+<details><summary>Gemación</summary><p>El virus brota por la membrana plasmática sin matar necesariamente a la célula (Murray). Según las diapositivas, ocurre en la membrana apical del epitelio respiratorio, lo que libera partículas hacia la luz de la vía aérea. La neuraminidasa de HN elimina ácido siálico para que los viriones no se aglomeren ni queden pegados a la célula.</p></details></section>
+
+<section id="pato" class="pur"><h2>4. Patogenia e inmunidad</h2>
+<div class="flow"><span>Inhalación de gotículas</span><i>→</i><span>HN se une al epitelio</span><i>→</i><span>F: entrada</span><i>→</i><span>Replicación rápida</span><i>→</i><span>Sincitios y muerte celular</span><i>→</i><span>Inflamación y edema</span><i>→</i><span>Crup / bronquiolitis</span></div>
+<h3>Dos rutas según el nivel afectado</h3>
+<div class="flow"><b>Vías altas:</b><span>Epitelio nasofaríngeo</span><i>→</i><span>Coriza, faringitis, fiebre, tos</span><i>→</i><span>Resolución en la mayoría</span></div><br>
+<div class="flow"><b>Vías bajas:</b><span>Laringe y subglotis</span><i>→</i><span>Edema subglótico: crup</span><i>→</i><span>Bronquiolos</span><i>→</i><span>Bronquiolitis</span><i>→</i><span>Alvéolos</span><i>→</i><span>Neumonía e hipoxemia</span></div>
+<details open><summary>Fases</summary><p><b>Ingreso:</b> HN reconoce glicoproteínas sialiladas; F, ya activada, fusiona y abre la célula (HN adhiere, F entra). <b>Replicación:</b> más rápida que sarampión y parotiditis; produce células gigantes y lisis. <b>Diseminación:</b> suele quedar en vías altas; en ~25% pasa a vías bajas y en 2–3% causa laringotraqueobronquitis. No hay viremia habitual. <b>Daño:</b> necrosis epitelial, respuesta inflamatoria, edema y estrechamiento de la vía aérea.</p></details>
+<details><summary>Respuesta inmunitaria y reinfecciones</summary><p>Interferones α/β se inducen pero son parcialmente antagonizados. La respuesta celular T daña tejido y protege. La IgA protege, pero poco tiempo. Los HPIV manipulan la inmunidad celular para limitar la memoria (Murray). Con varios serotipos y protección breve, las reinfecciones son frecuentes y habitualmente más leves (inmunidad parcial).</p></details></section>
+
+<section id="viru" class="pur"><h2>5. Factores de virulencia <span class="tag">Prioridad</span></h2>
+<div class="tw"><table><tr><th>Factor (tipo)</th><th>Mecanismo molecular</th><th>Ventaja para el virus</th><th>Consecuencia fisiopatológica</th><th>Clínica</th></tr>
+<tr><td>HN (adhesión)</td><td>Une ácido siálico; neuraminidasa</td><td>Elige células diana; sale y evita agregarse</td><td>Infección del epitelio respiratorio</td><td>Coriza, faringitis</td></tr>
+<tr><td>F (fusión)</td><td>Fusión de membranas tras activación proteolítica</td><td>Entra y pasa de célula a célula, eludiendo anticuerpos</td><td>Sincitios, daño epitelial</td><td>Inflamación de la vía aérea</td></tr>
+<tr><td>V y C (antagonistas de inmunidad innata)</td><td>Interfieren con inducción y acción de interferón I</td><td>Replicación inicial sin control</td><td>Mayor carga viral temprana</td><td>Evidencia parcial según serotipo</td></tr>
+<tr><td>Manipulación de inmunidad celular</td><td>Limita la formación de memoria</td><td>Permite reinfecciones</td><td>Protección corta</td><td>Infecciones repetidas</td></tr>
+<tr><td>Replicación rápida</td><td>Alta producción viral antes de la respuesta</td><td>Ventaja temprana</td><td>Células gigantes, lisis, inflamación</td><td>Síntomas agudos</td></tr>
+<tr><td>L, P, N (replicación) y M (ensamblaje)</td><td>Síntesis de ARN; ensamblaje y gemación</td><td>Producción de progenie</td><td>Carga viral</td><td>—</td></tr></table></div>
+<h3>Esquema: función de HN y F</h3>
+<svg viewBox="0 0 640 190" role="img" aria-label="Función de HN y F" style="width:100%;max-width:640px;background:#fff;border:1px solid var(--ln);border-radius:6px">
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#5b3a9d"/></marker></defs>
+<rect x="8" y="10" width="200" height="170" rx="8" fill="#f4effb" stroke="#5b3a9d"/><text x="18" y="28" font-weight="700">1. Adhesión (HN)</text>
+<circle cx="70" cy="95" r="30" fill="#eaf4f6" stroke="#0e6e7e" stroke-width="3"/><path d="M95 85l30 0" stroke="#5b3a9d" stroke-width="3" marker-end="url(#ar)"/><rect x="140" y="50" width="12" height="100" fill="#e8e0f4" stroke="#5b3a9d"/><text x="40" y="150">HN se une a ácido siálico</text><text x="40" y="165">de la célula epitelial</text>
+<rect x="218" y="10" width="200" height="170" rx="8" fill="#fff6f0" stroke="#c2571a"/><text x="228" y="28" font-weight="700">2. Fusión (F1+F2)</text>
+<circle cx="280" cy="95" r="30" fill="#eaf4f6" stroke="#0e6e7e" stroke-width="3"/><path d="M310 95h20" stroke="#c2571a" stroke-width="4"/><rect x="330" y="50" width="12" height="100" fill="#fbe0d4" stroke="#c2571a"/><text x="238" y="150">Las membranas se fusionan y</text><text x="238" y="165">la nucleocápside entra</text>
+<rect x="428" y="10" width="204" height="170" rx="8" fill="#effaf7" stroke="#12806f"/><text x="438" y="28" font-weight="700">3. Liberación (HN)</text>
+<circle cx="480" cy="85" r="18" fill="#eaf4f6" stroke="#0e6e7e" stroke-width="3"/><circle cx="530" cy="110" r="18" fill="#eaf4f6" stroke="#0e6e7e" stroke-width="3"/><path d="M500 92l10 10" stroke="#12806f" stroke-width="3" stroke-dasharray="3 3"/><text x="438" y="150">La neuraminidasa quita ácido</text><text x="438" y="165">siálico: no se agregan</text></svg>
+<div class="card k"><b>Clave:</b> HN adhiere al inicio y libera al final; F solo fusiona. Una sola proteína (HN) actúa en dos etapas del ciclo.</div>
+<h3>Esquema: formación de sincitios</h3>
+<svg viewBox="0 0 640 180" role="img" aria-label="Formación de sincitios" style="width:100%;max-width:640px;background:#fff;border:1px solid var(--ln);border-radius:6px">
+<g fill="#f4effb" stroke="#5b3a9d" stroke-width="2"><circle cx="90" cy="90" r="55"/><circle cx="200" cy="90" r="55" fill="#fff"/></g>
+<circle cx="90" cy="90" r="14" fill="#5b3a9d" opacity=".5"/><circle cx="200" cy="90" r="14" fill="#14284b" opacity=".5"/><path d="M140 70v40" stroke="#c2571a" stroke-width="5" stroke-dasharray="4 3"/>
+<text x="20" y="165">Célula infectada con F en superficie</text><text x="130" y="30" fill="#c2571a">F</text>
+<path d="M270 90h50" stroke="#5b3a9d" stroke-width="3" marker-end="url(#ar)"/><text x="268" y="78">fusión</text>
+<ellipse cx="450" cy="90" rx="110" ry="58" fill="#f4effb" stroke="#5b3a9d" stroke-width="2"/><g fill="#5b3a9d" opacity=".6"><circle cx="400" cy="90" r="11"/><circle cx="450" cy="75" r="11"/><circle cx="500" cy="95" r="11"/><circle cx="440" cy="115" r="11"/></g>
+<text x="360" y="170">Sincitio (célula multinucleada) → muerte celular</text></svg>
+<div class="card p"><b>Consecuencia:</b> el virus pasa de célula a célula sin exponerse a anticuerpos, y el epitelio se pierde: más inflamación y edema.</div>
+<h3>Mapa de factores de virulencia</h3>
+<div class="flow"><span style="border-color:var(--pur)"><b>Adhesión:</b> HN</span><span style="border-color:var(--warn)"><b>Fusión:</b> F</span><span><b>Replicación:</b> N, P, L</span><span><b>Ensamblaje:</b> M</span><span style="border-color:var(--ok)"><b>Antagonistas innatos:</b> V, C</span><i>→</i><span><b>Lesión epitelial e inflamación</b></span><i>→</i><span><b>Crup, bronquiolitis, neumonía</b></span></div>
+<div class="card p"><b>HN frente a F.</b> HN adhiere (y libera); F fusiona (y forma sincitios). Sin HN no se une; sin F se une pero no entra. HN actúa al inicio y al final del ciclo.</div>
+<div class="card a"><b>Cuidado con la familia:</b> Murray atribuye a Paramyxoviridae en general la evasión de interferón por V y C (gen P). Las diapositivas la presentan para HPIV como evidencia parcial según serotipo; los datos detallados de proteína V (STAT1, MDA-5) y SH que aparecen en ellas corresponden a <b>parotiditis</b>, no a HPIV. Viremia: sarampión y parotiditis sí; HPIV no.</div>
+<h3>Preguntas que el doctor podría hacer sobre los factores de virulencia</h3>
+<details><summary>1. Diferencie HN y F.</summary><p>HN adhiere al ácido siálico y, con su neuraminidasa, libera viriones y evita su agregación. F fusiona la envoltura con la membrana celular (entrada) y las membranas de células vecinas (sincitios). Sin HN no hay unión eficiente; sin F hay unión pero no entrada.</p></details>
+<details><summary>2. ¿Por qué los sincitios favorecen al virus y dañan al paciente?</summary><p>Propagan la infección célula a célula sin exponerse a anticuerpos, pero producen células multinucleadas que mueren, con pérdida de epitelio, inflamación y edema.</p></details>
+<details><summary>3. ¿Qué papel tienen V y C y qué precaución hay que tener?</summary><p>Se originan en el gen P y antagonizan la respuesta de interferón tipo I, lo que favorece la replicación temprana. Murray lo describe para Paramyxoviridae; las diapositivas presentan evidencia parcial según serotipo en HPIV.</p></details>
+<details><summary>4. ¿Cómo explica las reinfecciones frecuentes?</summary><p>Los HPIV limitan la memoria de la inmunidad celular, la IgA local dura poco y hay varios tipos: la protección es parcial y breve.</p></details>
+<details><summary>5. Relacione un mecanismo molecular con una manifestación clínica.</summary><p>La replicación con sincitios y lisis en laringe y subglotis causa edema; el calibre reducido genera flujo turbulento y estridor inspiratorio, con tos perruna y ronquera.</p></details></section>
+
+<section id="clin" class="red"><h2>6. Manifestaciones clínicas <span class="tag">Prioridad</span></h2>
+<h3>Crup (laringotraqueobronquitis)</h3>
+<svg viewBox="0 0 520 170" role="img" aria-label="Laringe normal frente a crup" style="width:100%;max-width:520px;background:#fff;border:1px solid var(--ln);border-radius:6px">
+<rect x="60" y="20" width="60" height="110" fill="#fbe0d4" stroke="#c2571a"/><rect x="75" y="20" width="30" height="110" fill="#fff"/><text x="55" y="150">Normal: luz amplia</text>
+<rect x="330" y="20" width="60" height="110" fill="#fbe0d4" stroke="#c2571a"/><path d="M335 20h20l-10 55 10 55h-20z M385 20h-20l10 55-10 55h20z" fill="#c2571a"/><rect x="352" y="20" width="16" height="110" fill="#fff"/><text x="290" y="150">Crup: edema subglótico, luz estrecha</text></svg>
+<div class="card a">El virus infecta laringe y tráquea; el edema subglótico (la zona más estrecha del niño) reduce el calibre. Un menor diámetro eleva mucho la resistencia y crea flujo turbulento: <b>estridor inspiratorio</b>. Las cuerdas edematosas dan <b>ronquera y tos perruna</b> (“seal bark”). Compensación: taquipnea, taquicardia y tiraje supraesternal. Riesgo: fatiga y obstrucción; la intubación es excepcional. Incubación 2–6 días; la mayoría mejora en 48 h (Murray).</div>
+<div class="tw"><table><tr><th>Tipo</th><th>Manifestación predominante</th><th>Población</th><th>Características</th></tr>
+<tr><td>HPIV-1</td><td>Crup</td><td>Lactantes y niños pequeños</td><td>El más frecuente en crup</td></tr>
+<tr><td>HPIV-2</td><td>Crup</td><td>Niños pequeños</td><td>Menos intenso que HPIV-1</td></tr>
+<tr><td>HPIV-3</td><td>Bronquiolitis y neumonía</td><td>Lactantes &lt;1 año</td><td>Circula todo el año</td></tr>
+<tr><td>HPIV-4</td><td>Infección leve de vías altas</td><td>Niños y adultos</td><td>Poco reconocido</td></tr></table></div>
+<div class="tw"><table><tr><th>Manifestación</th><th>Alteración anatómica</th><th>Mecanismo</th><th>Explicación</th></tr>
+<tr><td>Estridor inspiratorio</td><td>Luz subglótica estrecha</td><td>Flujo turbulento al inspirar</td><td>El aire vibra al pasar por el estrechamiento</td></tr>
+<tr><td>Tos perruna, ronquera</td><td>Cuerdas y subglotis edematosas</td><td>Inflamación laríngea</td><td>Vibración alterada</td></tr>
+<tr><td>Sibilancias, taquipnea</td><td>Bronquiolos inflamados</td><td>Edema y menor calibre distal</td><td>Resistencia espiratoria elevada</td></tr>
+<tr><td>Disnea, hipoxemia</td><td>Alvéolos afectados</td><td>Inflamación pulmonar</td><td>Intercambio gaseoso reducido</td></tr></table></div>
+<details><summary>Vías altas, bronquitis, bronquiolitis y neumonía</summary>
+<p><b>Vías altas:</b> el epitelio infectado se inflama y produce moco: coriza, odinofagia, tos y fiebre. La bronquitis leve es la extensión a bronquios.</p>
+<p><b>Bronquiolitis:</b> el edema y el exudado reducen mucho el calibre de bronquiolos, que ya son pequeños en lactantes; sube la resistencia, sobre todo al espirar: sibilancias, taquipnea y dificultad respiratoria. HPIV-3 es el tipo más asociado a este cuadro en menores de un año.</p>
+<p><b>Neumonía:</b> la inflamación alveolar dificulta el intercambio gaseoso: disnea, taquipnea e hipoxemia.</p></details>
+<details><summary>Crup en detalle: por qué el niño pequeño es más vulnerable</summary>
+<p>La región subglótica es la parte más estrecha de la vía aérea infantil y está rodeada por el cartílago cricoides, que no se expande. El edema solo puede reducir la luz. En un conducto estrecho, una pequeña reducción del radio aumenta mucho la resistencia (la resistencia depende del radio elevado a la cuarta potencia). El lactante tiene reserva menor y se fatiga antes. El estridor inspiratorio aparece porque el aire pasa a mayor velocidad por la zona estrecha y se vuelve turbulento.</p></details>
+<details><summary>Casos para reconocer la parainfluenza</summary>
+<p><b>1.</b> Niño de 2 años, otoño, tos perruna, ronquera y estridor al llorar: crup, probablemente HPIV-1 (o HPIV-2).</p>
+<p><b>2.</b> Lactante de 5 meses, primavera, sibilancias y taquipnea: bronquiolitis, sospechar HPIV-3.</p>
+<p><b>3.</b> Adulto con coriza y odinofagia tras contacto con niños: reinfección leve, quizá HPIV-4.</p>
+<p><b>4.</b> Niño con fiebre alta, aspecto tóxico y estridor sin tos perruna: sospechar epiglotitis, no crup.</p></details>
+<div class="card k"><b>Diferencial:</b> la epiglotitis por <i>Haemophilus influenzae</i> es el diagnóstico diferencial principal (Murray); se distingue clínicamente porque requiere manejo urgente de la vía aérea. <b>Resumen:</b> vías altas = coriza, faringitis, bronquitis leve; HPIV-3 en lactante con sibilancias = bronquiolitis; disnea e hipoxemia = neumonía.</div></section>
+
+<section id="epi"><h2>7. Epidemiología y transmisión</h2>
+<p>Ubicuo; transmisión por contacto persona a persona y gotículas grandes. Primoinfección en menores de 5 años; reinfecciones toda la vida; solo humanos. Se contagia antes de los síntomas y en ausencia de ellos. Hay brotes en guarderías, salas pediátricas y hospitales; mayor gravedad en inmunocomprometidos, lactantes y ancianos. Murray no menciona fómites; el virus es frágil ante la desecación.</p>
+<div class="flow"><span>Reservorio humano</span><i>→</i><span>Secreciones respiratorias</span><i>→</i><span>Gotículas / contacto</span><i>→</i><span>Vías altas</span><i>→</i><span>Huésped susceptible</span></div>
+<details><summary>Epidemiología por serotipo</summary><div class="tw"><table><tr><th>Tipo</th><th>Estacionalidad</th><th>Población</th><th>Cuadro típico</th></tr>
+<tr><td>HPIV-1</td><td>Otoño (brotes bianuales según diapositivas)</td><td>Lactantes y preescolares</td><td>Crup</td></tr>
+<tr><td>HPIV-2</td><td>Otoño</td><td>Niños pequeños</td><td>Crup, menos intenso</td></tr>
+<tr><td>HPIV-3</td><td>Todo el año (pico primaveral en diapositivas)</td><td>Lactantes &lt;1 año</td><td>Bronquiolitis y neumonía</td></tr>
+<tr><td>HPIV-4</td><td>Menos definida</td><td>Niños y adultos</td><td>Infección leve de vías altas</td></tr></table></div></details>
+<details><summary>Inmunidad y reinfección</summary><p>La infección previa confiere protección parcial. La IgA local es importante pero dura poco, los HPIV limitan la memoria celular y existen cuatro tipos, de modo que se reinfecta toda la vida. Las reinfecciones suelen ser más leves porque quedan anticuerpos y células T residuales. La vigilancia estacional ayuda a anticipar la demanda pediátrica de camas y a reconocer brotes.</p></details>
+<details><summary>Población en riesgo</summary><p>Primoinfección en menores de 5 años; mayor gravedad en lactantes, inmunocomprometidos y ancianos. En hospitales y guarderías hay brotes y riesgo de infección nosocomial.</p></details>
+<details><summary>Medidas para romper la cadena</summary><p>Reservorio humano: no hay control específico. Secreciones y gotículas: higiene de manos, cubrir tos y estornudos, limpieza de superficies. Huésped susceptible: aislamiento de pacientes con síntomas en salas pediátricas y evitar que niños enfermos asistan a guarderías. Como hay contagio antes de los síntomas y en asintomáticos, la higiene de manos debe ser constante, no solo ante casos evidentes.</p></details>
+</section>
+
+<section id="dx"><h2>8. Diagnóstico, tratamiento y prevención</h2>
+<h3>Proceso diagnóstico</h3>
+<div class="flow"><span>Sospecha clínica</span><i>→</i><span>Aspirado, lavado o hisopado nasofaríngeo</span><i>→</i><span>RT-PCR (elección)</span><i>→</i><span>Cultivo: sincitios, hemadsorción, hemaglutinación</span><i>→</i><span>Inmunofluorescencia</span><i>→</i><span>Serotipificación</span></div>
+<div class="tw"><table><tr><th>Aspecto</th><th>Murray</th><th>Diapositivas</th></tr>
+<tr><td>Diagnóstico</td><td>RT-PCR rápida (método de elección, sensible y tipifica); cultivo en células de riñón de mono; sincitios, hemadsorción, hemaglutinación; inmunofluorescencia; inhibición de la hemaglutinación para serotipo. Virión lábil, no congelar a −20 °C.</td><td>Aspirado, lavado o hisopado nasofaríngeo; paneles multiplex</td></tr>
+<tr><td>Tratamiento</td><td>Vapor frío o caliente, vigilancia de la vía aérea, intubación rara; sin antivirales</td><td>Añaden corticoides (dexametasona; la imagen indica dosis única de 0,6 mg/kg, no como recomendación aquí) y adrenalina nebulizada. Objetivo: reducir edema subglótico</td></tr>
+<tr><td>Prevención</td><td>Vacuna inactivada ineficaz; no hay vacuna atenuada</td><td>Higiene de manos, aislamiento, control nosocomial; sin vacuna de uso general</td></tr></table></div>
+<h3>Objetivo fisiopatológico de cada medida</h3>
+<div class="tw"><table><tr><th>Medida</th><th>Fuente</th><th>Objetivo</th></tr>
+<tr><td>Corticoides</td><td>Diapositivas</td><td>Reducir la inflamación y el edema subglótico</td></tr>
+<tr><td>Adrenalina nebulizada</td><td>Diapositivas</td><td>Aliviar rápido el edema en crup moderado a grave (efecto breve; el mecanismo es conocimiento clínico general, no dado en las fuentes)</td></tr>
+<tr><td>Vapor frío o caliente</td><td>Murray</td><td>Medida de confort; humidificar la vía aérea</td></tr>
+<tr><td>Vigilancia de la vía aérea</td><td>Murray</td><td>Detectar fatiga u obstrucción a tiempo</td></tr>
+<tr><td>Intubación</td><td>Murray</td><td>Excepcional, ante obstrucción grave</td></tr></table></div>
+<div class="card a">Las dosis no se presentan como recomendación clínica: deben tomarse de guías vigentes y de la indicación médica.</div>
+<div class="card k"><b>Prevención:</b> como no hay antiviral ni vacuna de uso general, el control de la transmisión es la principal herramienta: higiene de manos, control de secreciones, aislamiento y control de infecciones nosocomiales en hospitales y guarderías.</div></section>
+
+<section id="repaso"><h2>9. Repaso de alta prioridad</h2>
+<details open><summary>Lo esencial</summary><ul>
+<li><b>Estructura:</b> ARN(−) no segmentado, helicoidal, envuelto; L viaja en el virión.</li>
+<li><b>HN adhiere y libera; F fusiona y forma sincitios.</b> V y C salen del gen P.</li>
+<li><b>Patogenia:</b> inhalación → HN → F → replicación → sincitios → inflamación; sin viremia.</li>
+<li><b>Clínica:</b> HPIV-1/2 crup; HPIV-3 bronquiolitis y neumonía; HPIV-4 leve.</li>
+<li><b>Epidemiología:</b> &lt;5 años, otoño (1 y 2), todo el año (3), reinfecciones.</li>
+<li><b>Tratamiento:</b> soporte, sin antiviral ni vacuna.</li></ul></details><h3>25 conceptos que no puedo olvidar para mi examen de parainfluenza</h3><div class="tw"><table><tr><th>#</th><th>Concepto</th><th>Mecanismo que lo explica</th></tr><tr><td>1</td><td>ARN(−) no segmentado</td><td>Debe copiarse a ARNm antes de traducirse</td></tr><tr><td>2</td><td>L viaja en el virión</td><td>La célula no tiene polimerasa dependiente de ARN</td></tr><tr><td>3</td><td>Replicación citoplasmática</td><td>L transcribe y replica sin pasar por el núcleo</td></tr><tr><td>4</td><td>N</td><td>Cubre el ARN y da forma helicoidal</td></tr><tr><td>5</td><td>P</td><td>Cofactor de L</td></tr><tr><td>6</td><td>M</td><td>Une nucleocápside y glicoproteínas; gemación</td></tr><tr><td>7</td><td>HN</td><td>Une ácido siálico; adhesión</td></tr><tr><td>8</td><td>Neuraminidasa</td><td>Evita agregación y favorece la salida</td></tr><tr><td>9</td><td>F</td><td>Fusiona membranas; entrada y sincitios</td></tr><tr><td>10</td><td>F1 + F2</td><td>Corte proteolítico que activa la fusión</td></tr><tr><td>11</td><td>Sincitios</td><td>F fusiona células vecinas</td></tr><tr><td>12</td><td>V y C</td><td>Gen P; antagonizan interferón I</td></tr><tr><td>13</td><td>Manipulación inmune celular</td><td>Limita la memoria; reinfecciones</td></tr><tr><td>14</td><td>Sin viremia habitual</td><td>Infección limitada al aparato respiratorio</td></tr><tr><td>15</td><td>Envoltura lipídica</td><td>Sensible a desecación, ácido y detergentes</td></tr><tr><td>16</td><td>Gemación apical</td><td>Libera virus a la luz de la vía aérea</td></tr><tr><td>17</td><td>HPIV-1 y 2</td><td>Crup</td></tr><tr><td>18</td><td>HPIV-3</td><td>Bronquiolitis y neumonía en lactantes</td></tr><tr><td>19</td><td>HPIV-4</td><td>Vías altas, leve</td></tr><tr><td>20</td><td>Estridor inspiratorio</td><td>Edema subglótico y flujo turbulento</td></tr><tr><td>21</td><td>Tos perruna y ronquera</td><td>Inflamación laríngea</td></tr><tr><td>22</td><td>Sibilancias</td><td>Edema de bronquiolos</td></tr><tr><td>23</td><td>Hipoxemia</td><td>Inflamación alveolar reduce el intercambio gaseoso</td></tr><tr><td>24</td><td>RT-PCR</td><td>Rápida, sensible y específica</td></tr><tr><td>25</td><td>Sin vacuna ni antiviral</td><td>Se trata el soporte y se previene la transmisión</td></tr></table></div></section>
+
+<section id="banco"><h2>10. Banco de preguntas</h2>
+<div class="pg"><div id="bpg"></div></div><p id="btxt" style="font:.85rem system-ui">0 de 0 reveladas</p><div id="bank"></div></section>
+
+<section id="sim"><h2>11. Simulacro de examen</h2>
+<div class="pg"><div id="spg"></div></div><p id="stxt" style="font:.85rem system-ui"></p><div id="exam"></div>
+<button id="fin">Finalizar examen</button> <button class="s" id="retry" style="display:none">Volver a intentar</button><div id="res" class="card k" style="display:none"></div></section>
+</main>
+<button id="top" onclick="scrollTo({top:0})">Inicio</button>
+<footer>Material de estudio basado en Murray y en las diapositivas del grupo. Verifica con tu docente.</footer>
+<script>
+var L="ABCD";
+var WB=["N cubre el ARN, P es cofactor y M organiza el ensamblaje; ninguna copia ARN.", "HN adhiere y libera, M ensambla y N encapsida; no fusionan.", "La replicación es citoplasmática; L está en la nucleocápside, no en la envoltura; no activa a F.", "Fusionar es función de F; F la activa una proteasa del huésped; inhibir interferón es de V y C.", "El gen de F y el de M codifican esas proteínas; el genoma no es segmentado.", "No hay viremia habitual ni en lactantes; la parotiditis es otra enfermedad.", "Los alvéolos se afectan en neumonía, los bronquiolos dan sibilancias y la fiebre no estrecha la vía aérea.", "HPIV-1 y 2 se asocian a crup y HPIV-4 a cuadros leves de vías altas.", "El genoma es ARN y no se integra; sí hay IgA, pero breve; hay inmunidad innata, parcialmente antagonizada.", "La serología es tardía, el cultivo es lento y la biopsia es invasiva e innecesaria.", "F fusiona, L es la polimerasa y V y C antagonizan el interferón.", "P está en la nucleocápside, M es de matriz y la neuraminidasa es de HN.", "N, P y L forman la nucleocápside, HN y F son las espículas y la replicación no es nuclear.", "Es lábil: se inactiva con detergentes, desecación y ácido.", "El genoma es (−), no segmentado (el segmentado es de influenza) y no es ADN.", "HN no se corta, el gen P da V y C, y M no se glicosila para eso.", "El ARN(−) no se traduce directo, no se integra y no entra al núcleo.", "Los ARNm son copias individuales; no forma la envoltura y el intermediario no es infeccioso.", "No hay lisis obligatoria, no es nuclear y los viriones sí se liberan.", "CD46, SLAM y nectina 4 son receptores de sarampión.", "HN sí se une, y sin F no hay fusión ni sincitios.", "Los sincitios no frenan la replicación ni causan viremia; la protección del interferón es de V y C.", "IgA, linfocitos B y complemento no son blancos descritos de V y C.", "Está invertido: HN adhiere y F fusiona; ninguna hace solo lo mismo.", "Disminuir memoria es lo que describe Murray, no aumentarla; no evita inflamación ni causa viremia.", "No reduce el daño, no hay latencia y no se integra.", "L es polimerasa, HN adhiere y P es cofactor.", "Esa evidencia no se atribuye a HPIV-1, 3 ni 4.", "HN sí une y F sí fusiona; la replicación es intracelular.", "El área es la más estrecha, no ancha; los alvéolos y el moco no explican el estridor.", "No indican neumonía obligada, viremia ni meningitis.", "Cuerdas vocales dan ronquera, la epiglotis es epiglotitis y la faringitis es alta.", "Hiperventilación y obstrucción nasal o laríngea no alteran el intercambio alveolar.", "Solo proteger o solo dañar ignora la dualidad; participa activamente.", "1–2 semanas, 1 mes y horas no corresponden a lo descrito.", "Crup grave y bronquiolitis grave son de otros tipos; la parotiditis es otra enfermedad.", "No hay verano ni solo invierno, y sí hay patrones definidos.", "No requiere fiebre ni rinorrea, y sí hay contagio asintomático.", "Aciclovir actúa en herpesvirus, no hay vacuna y no hay antiviral de rutina.", "Negri es rabia, ojo de búho es CMV y Cowdry A es herpes."];
+var WE=["F fusiona, M ensambla y L es polimerasa.", "Respirovirus corresponde a HPIV-1, 3 y 4 en Murray; Morbillivirus es sarampión; Pneumovirus es VRS.", "No es nuclear ni mitocondrial; L es propia del virus.", "No hay vacuna atenuada ni inactivada eficaz, ni antiviral profiláctico.", "La adhesión es de HN; el genoma replica en el citoplasma sin F; M no depende de F.", "Lisis es consecuencia; M y N no unen células.", "Todos comparten envoltura, ARN(−) y sincitios; la diferencia es la viremia.", "El corticoide no mata virus, no bloquea F ni sube IgA.", "La adhesión y la fusión son de HN y F; sin L tampoco hay transcripción.", "Está invertido; no ambas fusionan; HN no corta M.", "No hay pérdida de receptor, atenuación viral ni inmunidad permanente.", "Ninguno afecta solo faringe ni solo alvéolo; los bronquiolos son de bronquiolitis.", "La obstrucción laríngea es crup, la viremia no es habitual y la faringitis es alta.", "1%, 50% y 80% no coinciden con Murray.", "Los alvéolos son neumonía, los bronquiolos bronquiolitis y la pleura no explica el cuadro.", "No es primoinfección grave ni viremia, y la neumonía no es obligatoria.", "HPIV-1 y 2 dan crup; HPIV-4 es leve.", "HPIV-3 da bronquiolitis; HPIV-4 es leve; la opción ninguno es falsa.", "Rinitis, faringitis y bronquitis no explican aspecto tóxico y estridor.", "La vacuna inactivada es ineficaz, no hay antiviral y sí hay medidas útiles."];
+var BL=["Estructura","Virulencia","Estructura","Virulencia","Estructura","Patogenia y clínica","Patogenia y clínica","Patogenia y clínica","Epidemiología","Tratamiento y diagnóstico"].concat(Array(9).fill("Estructura"),Array(10).fill("Virulencia"),Array(7).fill("Patogenia y clínica"),Array(2).fill("Epidemiología"),Array(2).fill("Tratamiento y diagnóstico"));
+var BANK=[
+["¿Qué proteína es la ARN polimerasa dependiente de ARN?",["N","P","L","M"],2,"L transcribe y replica el genoma. N lo cubre, P es cofactor y M ordena el ensamblaje."],
+["¿Qué proteína promueve la fusión y la formación de sincitios?",["HN","F","M","N"],1,"F fusiona membranas, incluso entre células vecinas. HN solo adhiere y libera."],
+["¿Por qué la polimerasa viaja en el virión?",["El ARN(−) no es traducible y la célula carece de esa enzima","Replica en el núcleo","Es una proteína de envoltura","Activa a F"],0,"El ribosoma solo traduce ARN(+). La replicación es citoplasmática, no nuclear."],
+["La actividad neuraminidasa de HN sirve para:",["Fusionar membranas","Cortar a F","Eliminar ácido siálico y evitar agregación y facilitar la salida","Inhibir interferón"],2,"Elimina ácido siálico de viriones y célula para que no se peguen entre sí."],
+["Las proteínas V y C derivan de:",["El gen de F","El gen de M","Un segundo segmento","Transcritos alternativos del gen P"],3,"No son estructurales; antagonizan el interferón tipo I."],
+["¿Cuál es correcta sobre HPIV y viremia?",["Es característica","Rara; infección limitada al tracto respiratorio","Es obligatoria en lactantes","Causa parotiditis"],1,"La viremia es propia de sarampión y parotiditis, no de HPIV."],
+["¿Qué causa el estridor del crup?",["Edema subglótico con flujo turbulento inspiratorio","Obstrucción alveolar","Bronquiolos edematosos","Fiebre"],0,"El estrechamiento de la subglotis genera turbulencia al inspirar."],
+["Lactante de 5 meses con sibilancias y taquipnea, otoño-primavera: ¿qué tipo es más probable?",["HPIV-1","HPIV-2","HPIV-3","HPIV-4"],2,"HPIV-3 se asocia a bronquiolitis y neumonía en &lt;1 año; los tipos 1 y 2 al crup."],
+["¿Por qué son frecuentes las reinfecciones?",["Virus integrado","IgA breve, varios serotipos y manipulación de inmunidad celular","Ausencia de IgA","No hay inmunidad innata"],1,"La protección es corta y parcial; por eso la reinfección suele ser más leve."],
+["Método de elección según Murray:",["Serología","Cultivo","RT-PCR","Biopsia"],2,"RT-PCR es rápida y específica; cultivo e inhibición de hemaglutinación son más lentos."],
+["¿Qué función cumple la proteína N?",["Cubre el ARN y mantiene la estructura de la nucleocápside","Fusiona membranas","Actúa como polimerasa","Antagoniza el interferón"],0,"N protege el genoma. La polimerasa es L, la fusión es de F y el antagonismo de interferón corresponde a V y C."],
+["La proteína P es:",["Atribuible a la envoltura","Cofactor de la polimerasa, parte del complejo de transcripción","Proteína de matriz","Neuraminidasa"],1,"P ayuda a L en la síntesis de ARN. Está en la nucleocápside, no en la envoltura."],
+["¿Dónde se ubica la proteína M?",["Dentro de la nucleocápside","En las espículas","En la cara interna de la envoltura","En el núcleo celular"],2,"M conecta nucleocápside y glicoproteínas, y participa en ensamblaje y gemación."],
+["La envoltura lipídica explica que el virus sea:",["Resistente a detergentes","Estable en superficies secas","Resistente al ácido","Sensible a desecación, ácido y detergentes"],3,"Los lípidos se alteran con esos agentes; por eso la transmisión requiere contacto cercano."],
+["El genoma de HPIV es:",["ARN monocatenario (−), no segmentado","ARN monocatenario (+)","ARN segmentado","ADN bicatenario"],0,"El segmentado es de influenza. Al ser (−) necesita polimerasa propia."],
+["F1 y F2 resultan de:",["Corte de HN","Gen P alternativo","Corte proteolítico de F, unidos por puente disulfuro","Glicosilación de M"],2,"Sin este corte F no expresa actividad de fusión."],
+["Tras la fusión, el primer paso con el genoma es:",["Traducción directa del genoma","Transcripción de ARNm por L","Integración en ADN","Entrada al núcleo"],1,"El ARN(−) no se traduce; L lo copia primero a ARNm."],
+["El intermediario de sentido positivo sirve para:",["Ser el ARNm de F","Formar la envoltura","Infectar otras células","Ser molde de nuevos genomas (−)"],3,"Es un molde completo; los ARNm son copias individuales de cada gen."],
+["Gemación en la membrana apical significa que:",["Los viriones salen hacia la luz de la vía aérea","Hay lisis obligatoria","Ocurre en el núcleo","Se retienen en la célula"],0,"Facilita la liberación y transmisión; Murray indica que la célula no muere necesariamente."],
+["HN reconoce:",["Proteínas CD46","Ácido siálico de glicoproteínas y glicolípidos","SLAM (CD150)","Nectina 4"],1,"CD46, SLAM y nectina 4 son receptores de sarampión; HPIV usa ácido siálico."],
+["Si un virión tiene HN pero F no funcional, ocurre que:",["Se fusiona normalmente","No se une","Se une pero no entra eficientemente","Forma sincitios"],2,"HN adhiere; F es quien abre la membrana. Distingue adhesión de fusión."],
+["Ventaja de los sincitios para el virus:",["Propagación célula a célula que escapa a anticuerpos","Evita la replicación","Induce viremia","Protege del interferón"],0,"Murray: la fusión permite pasar de célula a célula y generar fábricas virales."],
+["V y C se oponen a:",["La IgA","Linfocitos B","El complemento","El interferón tipo I y la respuesta innata"],3,"Murray lo describe para Paramyxoviridae; en HPIV las diapositivas indican evidencia parcial según serotipo."],
+["¿Cuál relación es correcta?",["HN fusiona, F adhiere","HN adhiere y F fusiona","Ambas solo fusionan","Ambas solo adhieren"],1,"Es la diferencia funcional central. Además HN libera con su neuraminidasa."],
+["Los HPIV manipulan la inmunidad celular para:",["Aumentar la memoria","Evitar la inflamación","Limitar el desarrollo de memoria","Producir viremia"],2,"Eso favorece reinfecciones y protección breve."],
+["La replicación rápida contribuye a:",["Formación de células gigantes, lisis e inflamación","Menor daño","Latencia","Integración"],0,"Murray señala que es más rápida que en sarampión y parotiditis."],
+["La proteína de ensamblaje y gemación es:",["L","M","HN","P"],1,"M organiza el virión; L, P y N replican y encapsidan."],
+["La proteína V con acción sobre STAT1 y MDA-5, y SH, que citan las diapositivas, corresponde a:",["HPIV-1","HPIV-3","HPIV-4","Parotiditis"],3,"No debe atribuirse a HPIV; para estos, la evidencia es parcial."],
+["Sin actividad neuraminidasa de HN:",["No hay unión","No hay fusión","Los viriones quedarían agregados y la salida sería deficiente","No hay replicación"],2,"Elimina ácido siálico para evitar que el virus se una a sí mismo."],
+["¿Por qué el edema subglótico es peligroso en niños pequeños?",["Es zona ancha","Es la zona más estrecha y el edema reduce mucho el calibre","Hay más alvéolos","Hay menos moco"],1,"Poco edema reduce mucho el radio y aumenta la resistencia."],
+["Taquipnea y tiraje supraesternal en crup reflejan:",["Compensación del esfuerzo por la obstrucción","Neumonía necesaria","Viremia","Meningitis"],0,"Con fatiga puede haber obstrucción; la intubación es excepcional."],
+["Las sibilancias de la bronquiolitis resultan de:",["Edema de cuerdas vocales","Epiglotis inflamada","Edema y estrechamiento de bronquiolos","Faringitis"],2,"El estrechamiento distal aumenta la resistencia espiratoria."],
+["La hipoxemia en neumonía se debe a:",["Hiperventilación","Obstrucción nasal","Mucosa laríngea","Inflamación alveolar que reduce el intercambio gaseoso"],3,"Las otras opciones afectan vías altas o no explican el defecto de intercambio."],
+["Respecto de la respuesta celular T:",["Solo protege","Daña tejido y también protege","Solo daña","No participa"],1,"Murray: causa daño y confiere protección."],
+["La incubación del crup es de aproximadamente:",["2 a 6 días","1 a 2 semanas","1 mes","Horas"],0,"La mayoría se recupera en unas 48 horas."],
+["HPIV-4 causa principalmente:",["Crup grave","Bronquiolitis grave","Infección leve de vías altas","Parotiditis"],2,"Murray: infección leve de vías altas en niños y adultos."],
+["Estacionalidad según Murray:",["HPIV-1 y 2 en verano","HPIV-1 y 2 en otoño; HPIV-3 todo el año","HPIV-3 solo en invierno","Ninguna"],1,"La estacionalidad ayuda a la vigilancia."],
+["Contagiosidad:",["Antes de los síntomas y a veces sin ellos","Solo con fiebre","Solo tras la rinorrea","Nunca en asintomáticos"],0,"Por eso los brotes en guarderías y hospitales son difíciles de frenar."],
+["Tratamiento del crup según Murray:",["Aciclovir","Vacuna","Vapor frío o caliente y vigilancia de la vía aérea; sin antivirales","Ribavirina rutinaria"],2,"Intubación rara; los corticoides y la adrenalina las aportan las diapositivas."],
+["¿Qué hallazgo en cultivo sugiere paramixovirus?",["Cuerpos de Negri","Sincitios y hemadsorción","Ojo de búho","Cowdry A"],1,"Se confirma con inmunofluorescencia; la serotipificación usa neutralización o inhibición de hemaglutinación."]];
+var EX=[
+["¿Qué proteína media la adhesión inicial?",["F","HN","M","L"],1,"HN une ácido siálico; F actúa después.","Estructura"],
+["Según Murray, HPIV-2 pertenece al género:",["Respirovirus","Rubulavirus","Morbillivirus","Pneumovirus"],1,"Murray agrupa HPIV-1, 3 y 4 en Respirovirus. Las diapositivas usan la taxonomía actual (Orthorubulavirus).","Estructura"],
+["La replicación del genoma HPIV ocurre en:",["Núcleo","Citoplasma","Mitocondria","Nucléolo"],1,"El virus trae su propia polimerasa.","Replicación"],
+["¿Qué opción es correcta sobre prevención?",["Vacuna atenuada disponible","Vacuna inactivada eficaz","Higiene de manos y aislamiento; sin vacuna general","Antiviral profiláctico"],2,"Murray: vacunas inactivadas ineficaces; no hay atenuada.","Tratamiento"],
+["¿Qué ocurre si F no se activa por proteólisis?",["No hay adhesión","No hay fusión eficiente","No se replica el genoma","No hay M"],1,"F1+F2 activa la fusión; la unión sigue siendo posible.","Virulencia"],
+["¿Por qué los HPIV forman sincitios?",["Lisis celular","F en la membrana fusiona células vecinas","M une células","N une ARN"],1,"El cuerpo multinucleado también propaga el virus escapando de anticuerpos.","Virulencia"],
+["¿Qué distingue a HPIV de sarampión?",["Envoltura","ARN(−)","Sin viremia habitual","Sincitios"],2,"Sarampión y parotiditis hacen viremia; HPIV no.","Patogenia"],
+["Lactante con crup recibe dexametasona. ¿Objetivo?",["Matar el virus","Reducir edema laríngeo","Bloquear F","Aumentar IgA"],1,"No hay antiviral; se reduce la inflamación (según diapositivas).","Tratamiento"],
+["Si un fármaco inhibiera L, ¿qué fallaría primero?",["La adhesión","La fusión","La transcripción de ARNm y la replicación del genoma","La gemación solamente"],2,"L es la única polimerasa; sin ella no hay ARNm ni genomas nuevos.","Replicación"],
+["¿Cómo cooperan HN y F al entrar?",["F adhiere y HN fusiona","HN acerca el virión a la célula y F fusiona las membranas","Ambas solo fusionan","HN corta a M"],1,"Primero adhesión (HN), luego fusión (F).","Virulencia"],
+["¿Por qué las reinfecciones suelen ser más leves?",["Inmunidad parcial previa","Pérdida del receptor","El virus se atenúa","Hay inmunidad de por vida"],0,"La inmunidad es incompleta y breve, pero atenúa la enfermedad.","Patogenia"],
+["La diferencia anatómica entre crup y bronquiolitis es:",["Ambos afectan la faringe","Crup: laringe y subglotis; bronquiolitis: bronquiolos","Ambos son alveolares","Crup: bronquiolos"],1,"La ubicación del edema explica estridor frente a sibilancias.","Clínica"],
+["¿Por qué la neumonía causa hipoxemia?",["Por obstrucción laríngea","Por la inflamación alveolar que reduce el intercambio gaseoso","Por viremia","Por faringitis"],1,"El daño alveolar impide la oxigenación de la sangre.","Clínica"],
+["Aproximadamente, ¿qué proporción de infecciones llega a vías bajas según Murray?",["1%","50%","80%","25%"],3,"Y solo el 2–3% desarrolla laringotraqueobronquitis.","Patogenia"],
+["Niño de 2 años con tos perruna, ronquera y estridor inspiratorio. ¿Zona afectada?",["Alvéolos","Bronquiolos","Subglotis","Pleura"],2,"Edema subglótico: zona más estrecha en el niño.","Clínica"],
+["Adulto con coriza y faringitis tras contacto con niños. ¿Interpretación?",["Reinfección leve","Primoinfección grave","Viremia","Neumonía necesaria"],0,"Inmunidad parcial y corta; reinfecciones leves.","Epidemiología"],
+["Lactante de 4 meses con sibilancias y taquipnea durante un brote en sala pediátrica. ¿Tipo más probable?",["HPIV-1","HPIV-2","HPIV-3","HPIV-4"],2,"HPIV-3: bronquiolitis y neumonía en menores de 1 año.","Clínica"],
+["Niño de 3 años, otoño, tos perruna y estridor. ¿Tipo más probable?",["HPIV-1","HPIV-3","HPIV-4","Ninguno"],0,"HPIV-1 es el más frecuente en crup; HPIV-2 es menos intenso.","Clínica"],
+["Niño con fiebre alta, aspecto tóxico, babeo y estridor sin tos perruna. ¿Qué descartar con urgencia?",["Rinitis","Epiglotitis por H. influenzae","Faringitis","Bronquitis"],1,"Es el diagnóstico diferencial principal del crup y requiere asegurar la vía aérea.","Clínica"],
+["Brote en una guardería. ¿Qué medida es más útil?",["Vacunar con virus inactivado","Higiene de manos y aislamiento","Antiviral a todos","Ninguna"],1,"El contagio ocurre antes de los síntomas; no hay vacuna ni antiviral.","Epidemiología"]];
+function $(i){return document.getElementById(i)}
+(function(){var b=$("bank"),n=0,h="";
+BANK.forEach(function(q,i){h+='<div class="q"><small style="font:.75rem system-ui;color:var(--teal)">Bloque: '+BL[i]+'</small><br><b>'+(i+1)+'. '+q[0]+'</b>';q[1].forEach(function(o,k){h+='<label>'+L[k]+') '+o+'</label>'});
+h+='<button class="s" data-i="'+i+'">Ver respuesta</button><div class="ex" id="e'+i+'"><b>Correcta: '+L[q[2]]+'</b>. '+q[3]+'<br><b>Por qué las otras no:</b> '+WB[i]+'</div></div>'});
+b.innerHTML=h;$("btxt").textContent="0 de "+BANK.length+" reveladas";
+b.onclick=function(e){var i=e.target.getAttribute&&e.target.getAttribute("data-i");if(i===null||i===undefined)return;
+$("e"+i).style.display="block";e.target.disabled=true;n++;$("bpg").style.width=n*100/BANK.length+"%";$("btxt").textContent=n+" de "+BANK.length+" reveladas"}})();
+var done=false,ans={};
+function build(){var h="";done=false;ans={};
+EX.forEach(function(q,i){h+='<div class="q" id="q'+i+'"><b>'+(i+1)+'. '+q[0]+'</b>';q[1].forEach(function(o,k){h+='<label><input type="radio" name="x'+i+'" value="'+k+'"> '+L[k]+') '+o+'</label>'});h+='<div class="ex" id="x'+i+'"></div></div>'});
+$("exam").innerHTML=h;$("res").style.display="none";$("retry").style.display="none";$("fin").disabled=false;prog()}
+function prog(){var c=Object.keys(ans).length;$("spg").style.width=c*100/EX.length+"%";$("stxt").textContent="Respondidas: "+c+" de "+EX.length}
+$("exam").onchange=function(e){if(done)return;ans[e.target.name.slice(1)]=+e.target.value;prog()};
+$("fin").onclick=function(){if(done)return;done=true;var s=0,T={};
+EX.forEach(function(q,i){var a=ans[i],ls=$("q"+i).querySelectorAll("label");
+ls.forEach(function(l,k){l.querySelector("input").disabled=true;if(k===q[2])l.className="ok";else if(k===a)l.className="bad"});
+var t=T[q[4]]=T[q[4]]||[0,0];t[1]++;if(a===q[2]){s++;t[0]++}var x=$("x"+i);x.style.display="block";x.innerHTML=(a===undefined?"Sin responder. ":"")+"<b>Correcta: "+L[q[2]]+"</b>. "+q[3]+"<br><b>Por qué las otras no:</b> "+WE[i]});
+var p=Math.round(s*100/EX.length),m=s>=18?"Dominio excelente":s>=15?"Buen dominio":s>=11?"Necesitas reforzar algunos conceptos":"Necesitas repasar el tema";
+$("res").style.display="block";$("res").innerHTML="<b>Puntuación: "+s+" / "+EX.length+"</b> ("+p+"% correctas). "+m+". Revisa las preguntas marcadas en rojo.<ul>"+Object.keys(T).map(function(k){return"<li>"+k+": "+T[k][0]+"/"+T[k][1]+(T[k][0]/T[k][1]>=.7?" — dominado":" — necesita repaso")+"</li>"}).join("")+"</ul>";
+$("fin").disabled=true;$("retry").style.display="inline-block";$("res").scrollIntoView({behavior:"smooth"})};
+$("retry").onclick=function(){build();$("exam").scrollIntoView()};
+build();
+addEventListener("scroll",function(){var d=document.documentElement;$("bar").style.width=(d.scrollTop/(d.scrollHeight-d.clientHeight)*100)+"%"});
+</script></body></html>

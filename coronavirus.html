@@ -1,0 +1,229 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Coronavirus – Microbiología Médica</title>
+<style>
+:root{--ink:#0f2a4a;--tl:#0e7c86;--pu:#6b46a8;--rd:#c2410c;--bg:#f4f7fa;--bd:#d9e0ea}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,sans-serif;background:var(--bg);color:#222}
+#pg{position:fixed;top:0;left:0;height:4px;background:var(--rd);width:0;z-index:9}
+nav{position:sticky;top:0;background:var(--ink);padding:9px;overflow-x:auto;white-space:nowrap;z-index:5}nav a{color:#fff;text-decoration:none;margin-right:14px;font-size:14px}
+header{background:linear-gradient(135deg,var(--ink),var(--tl));color:#fff;padding:38px 20px}main{max-width:980px;margin:auto;padding:0 16px 60px}
+h2{color:var(--ink);border-bottom:3px solid var(--tl);padding-bottom:4px;margin-top:40px}h2.pu{border-color:var(--pu)}h3{color:var(--tl)}
+table{border-collapse:collapse;width:100%;background:#fff;font-size:14px;display:block;overflow-x:auto}th{background:var(--ink);color:#fff;text-align:left}th,td{padding:7px 9px;border:1px solid var(--bd);vertical-align:top}
+.box{background:#fff;border-left:5px solid var(--tl);padding:10px 14px;margin:12px 0;border-radius:4px}.box.pu{border-color:var(--pu)}.box.rd{border-color:var(--rd);background:#fff7ed}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:12px 0}.flow span{background:#fff;border:2px solid var(--tl);border-radius:8px;padding:5px 9px;font-size:13px}.flow.pu span{border-color:var(--pu)}
+details{background:#fff;border:1px solid var(--bd);border-radius:6px;padding:8px 12px;margin:8px 0}summary{cursor:pointer;font-weight:600}
+button{background:var(--tl);color:#fff;border:0;border-radius:6px;padding:9px 16px;cursor:pointer;font-size:15px;margin:3px}button:disabled{opacity:.4}
+.q{background:#fff;border:1px solid var(--bd);border-radius:8px;padding:12px;margin:12px 0}.q label{display:block;padding:5px 7px;cursor:pointer}.ok{background:#dcfce7}.no{background:#fee2e2}
+#bar{height:10px;background:#dde3ec;border-radius:5px}#bar i{display:block;height:100%;background:var(--pu);width:0;border-radius:5px}
+.nb{display:inline-block;min-width:34px;padding:5px;background:#fff;color:#222;border:1px solid var(--bd)}.nb.a{background:#c9eef1}.nb.c{outline:2px solid var(--pu)}
+#top{position:fixed;right:14px;bottom:14px}@media print{nav,#top,#pg,#examen{display:none}details{display:block}}
+</style></head><body><div id="pg"></div>
+<nav><a href="#g">Generalidades</a><a href="#e">Estructura</a><a href="#n">Entrada</a><a href="#r">Replicación</a><a href="#p">Patogenia</a><a href="#v">Virulencia</a><a href="#t">Transmisión</a><a href="#c">Clínica</a><a href="#d">Dx y tratamiento</a><a href="#x">No confundir</a><a href="#repaso">Repaso</a><a href="#banco">Banco</a><a href="#examen">Simulacro</a></nav>
+<header><h1 style="margin:0">Coronavirus</h1><p>Coronaviridae · Microbiología Médica, UNA Puno<br>Prioridad: <b>estructura, proteína S, replicación, factores de virulencia, patogenia y clínica</b>.</p></header><main>
+<div class="box rd"><b>Aviso sobre las fuentes:</b> el archivo de Murray proporcionado contiene solo los capítulos generales de virología; <b>el capítulo 46 (Coronaviruses) no está incluido</b>. El contenido específico de coronavirus proviene de las <b>diapositivas 54–81</b> (casi todas son figuras; sus rótulos y leyendas se transcriben en el archivo de diapositivas) y de lo que Murray dice sobre virología general. Lo marcado «complemento» no está en las fuentes: es conocimiento general y debes verificarlo con tu texto.</div>
+
+<h2 id="g">I. Generalidades y epidemiología</h2>
+<p>Los coronavirus son virus ARN (+) envueltos de la familia Coronaviridae; su nombre y aspecto de «corona» vienen de las glucoproteínas que rodean la envoltura en la micrografía electrónica. Los coronavirus humanos se clasifican así en las diapositivas:</p>
+<table><tr><th>Virus</th><th>Género / subgrupo</th><th>Receptor descrito</th><th>Cuadro</th></tr>
+<tr><td>HCoV-229E</td><td>Alphacoronavirus</td><td>No especificado en las fuentes</td><td>Resfriado común</td></tr><tr><td>HCoV-NL63</td><td>Alphacoronavirus</td><td>No especificado</td><td>Resfriado común</td></tr>
+<tr><td>HCoV-OC43</td><td>Betacoronavirus, Embecovirus</td><td>No especificado</td><td>Resfriado común</td></tr><tr><td>HCoV-HKU1</td><td>Betacoronavirus, Embecovirus</td><td>No especificado</td><td>Resfriado común</td></tr>
+<tr><td>SARS-CoV</td><td>Betacoronavirus, Sarbecovirus</td><td>ACE2 (diap. 59)</td><td>Infección grave</td></tr><tr><td>MERS-CoV</td><td>Betacoronavirus, Merbecovirus</td><td>DPP4 (diap. 59)</td><td>Infección grave</td></tr>
+<tr><td>SARS-CoV-2</td><td>Betacoronavirus, Sarbecovirus (con variantes)</td><td>ACE2; proteasa TMPRSS2</td><td>COVID-19</td></tr></table>
+<p>La clasificación también incluye subgrupos Hibecovirus y Nobecovirus y los géneros Gamma y Delta. <b>Zoonosis (figura de las diapositivas):</b> HCoV-NL63 (murciélago → ? → humano), 229E (murciélago → alpaca/llama), OC43 (roedor → bovino), HKU1 (roedor → ?), SARS-CoV (murciélago → civeta), MERS-CoV (murciélago → camello). Los coronavirus estacionales causan infección leve; SARS-CoV, MERS-CoV y SARS-CoV-2 causan infección grave.</p>
+<h3>Línea de tiempo (datos con fecha de corte de las diapositivas)</h3>
+<div class="flow"><span>Dic. 2019: primeros casos en Wuhan, China</span>→<span>6 mar. 2020: primer caso confirmado en Perú</span>→<span>11 mar. 2020: la OMS declara la pandemia</span>→<span>Hasta junio de 2026: más de 779 millones de casos y más de 7 millones de muertes (diap. 78)</span></div>
+<p style="font-size:13px">Las gráficas de las diapositivas tienen cortes propios: mundial al 9 de febrero de 2023, variación semanal de casos del MINSA al 30 de junio de 2022 y mapa regional al 2 de mayo de 2021. No se mezclan ni se actualizan. Las fuentes no dan fechas ni cifras de los brotes de SARS y MERS. Las diapositivas señalan como vulnerables a adultos mayores y a personas con enfermedades crónicas, inmunodepresión u otras comorbilidades; la lista detallada de factores de riesgo no está desarrollada en ellas.</p>
+
+<h2 id="e" class="pu">II. Estructura viral</h2>
+<p>Virión envuelto con genoma ARN monocatenario (+) y nucleocápside; Murray (virología general) explica que, aunque está envuelto, el coronavirus resiste detergentes y la vía digestiva por el «corona» de glucoproteínas, a diferencia de la mayoría de virus envueltos (frágiles frente a ácido y detergentes).</p>
+<svg viewBox="0 0 520 250" width="100%" role="img" aria-label="Virión de coronavirus"><circle cx="150" cy="125" r="95" fill="#e8f4f5" stroke="#0e7c86" stroke-width="4"/><circle cx="150" cy="125" r="62" fill="none" stroke="#6b46a8" stroke-width="5" stroke-dasharray="3 4"/><text x="150" y="122" text-anchor="middle" font-size="11">ARN (+)</text><text x="150" y="138" text-anchor="middle" font-size="11">+ proteína N</text>
+<g stroke="#0f2a4a" stroke-width="3"><line x1="150" y1="30" x2="150" y2="5"/><line x1="83" y1="58" x2="66" y2="38"/><line x1="217" y1="58" x2="234" y2="38"/><line x1="55" y1="125" x2="28" y2="125"/><line x1="245" y1="125" x2="272" y2="125"/><line x1="83" y1="192" x2="66" y2="212"/><line x1="217" y1="192" x2="234" y2="212"/></g>
+<g font-size="13"><text x="300" y="40"><tspan font-weight="700">S</tspan>: trímero (espiga, ACE2/DPP4)</text><text x="300" y="75"><tspan font-weight="700">E</tspan>: proteína transmembrana (viroporina)</text><text x="300" y="110"><tspan font-weight="700">M</tspan>: matriz, organiza el virión</text><text x="300" y="145"><tspan font-weight="700">N</tspan>: nucleocápside con el ARN</text><text x="300" y="180"><tspan font-weight="700">Bicapa lipídica</tspan> (envoltura)</text></g></svg>
+<table><tr><th>Proteína</th><th>Localización</th><th>Función</th></tr>
+<tr><td>S (Spike)</td><td>Superficie, trímero (1273 aa)</td><td>Adhesión al receptor y fusión de membranas</td></tr>
+<tr><td>M</td><td>Envoltura (residuos 1–222; dominios EC, TM, CTD)</td><td>Organiza el virión; participa en ensamblaje en el ERGIC</td></tr>
+<tr><td>E</td><td>Envoltura (residuos 1–75; ECD, TM, CTD)</td><td>Viroporina; modifica el pH y la degradación (rótulos de las diapositivas)</td></tr>
+<tr><td>N</td><td>Nucleocápside (residuos 1–419)</td><td>NTD une ARN; CTD dimeriza; dominio rico en serina y arginina</td></tr></table>
+<h3>Proteína S: dominios y activación</h3>
+<p>Dominios (diap. 58): péptido señal, NTD, <b>RBD</b>, sitio de escisión S1/S2 (furina), <b>S2′ con péptido de fusión (FP)</b>, HR1, CH, CD, HR2, TM y CT. S1 reconoce el receptor; S2 fusiona. En el RBD, hACE2 interactúa por Lys31 y Lys353 (diap. 58).</p>
+<div class="flow pu"><span>1 RBD de S1 se une al receptor</span>→<span>2 Escisión S1/S2</span>→<span>3 Escisión S2′ (TMPRSS2)</span>→<span>4 Exposición del péptido de fusión (S2)</span>→<span>5 Intermediario de prehorquilla (HR1)</span>→<span>6 Plegamiento HR1–HR2: 6HB</span>→<span>7 Fusión y liberación del ARN</span></div>
+<p><b>Unión no es fusión:</b> S1/RBD une; S2 fusiona. Las diapositivas muestran inhibidores: anticuerpo contra el RBD (bloquea la unión) y HR2P (bloquea la fusión).</p>
+<svg viewBox="0 0 520 190" width="100%" role="img" aria-label="Spike trimérica"><g stroke="#0f2a4a" stroke-width="2"><rect x="40" y="160" width="440" height="14" fill="#e8f4f5"/></g><text x="260" y="186" text-anchor="middle" font-size="11">Envoltura lipídica (E y M insertadas)</text>
+<g><rect x="95" y="95" width="16" height="65" fill="#6b46a8"/><ellipse cx="103" cy="75" rx="34" ry="26" fill="#0e7c86"/><rect x="235" y="95" width="16" height="65" fill="#6b46a8"/><ellipse cx="243" cy="75" rx="34" ry="26" fill="#0e7c86"/><rect x="375" y="95" width="16" height="65" fill="#6b46a8"/><ellipse cx="383" cy="75" rx="34" ry="26" fill="#0e7c86"/></g>
+<g font-size="12" fill="#fff" text-anchor="middle"><text x="103" y="79">S1 (RBD)</text><text x="243" y="79">S1 (RBD)</text><text x="383" y="79">S1 (RBD)</text></g><g font-size="11"><text x="125" y="130">S2 (FP, HR1, HR2)</text><text x="265" y="130">S2: tallo de fusión</text><text x="170" y="30">Tres protómeros forman el trímero; S1 reconoce ACE2 y S2 fusiona tras la escisión</text></g></svg>
+<h3>Genoma</h3>
+<svg viewBox="0 0 520 90" width="100%" role="img" aria-label="Genoma"><rect x="10" y="30" width="190" height="26" fill="#0e7c86"/><rect x="200" y="30" width="100" height="26" fill="#6b46a8"/><rect x="300" y="30" width="60" height="26" fill="#c2410c"/><rect x="360" y="30" width="30" height="26" fill="#0f2a4a"/><rect x="390" y="30" width="30" height="26" fill="#0f2a4a"/><rect x="420" y="30" width="30" height="26" fill="#0f2a4a"/><rect x="450" y="30" width="55" height="26" fill="#94a3b8"/>
+<g font-size="11" fill="#fff" text-anchor="middle"><text x="105" y="47">ORF1a (nsp1–11)</text><text x="250" y="47">ORF1b (nsp12–16)</text><text x="330" y="47">S</text><text x="375" y="47">E</text><text x="405" y="47">M</text><text x="435" y="47">N</text></g><g font-size="11"><text x="10" y="20">5′</text><text x="500" y="20">3′</text><text x="455" y="80">accesorias</text></g></svg>
+<p>Es ARN (+): puede funcionar como ARNm y traducirse directamente (Murray). Las proteínas accesorias (3a, 3b, 6, 7a, 7b, 8, 9b, 9c, 10) se intercalan entre los genes; la figura no especifica su orden exacto. Murray resume que en coronavirus se producen primero proteínas tempranas a partir del genoma y después ARNm más pequeños para las proteínas tardías. El tamaño del genoma y los detalles del cambio de marco −1 los explican las diapositivas por esquema (diap. 67).</p>
+<table><tr><th>Proteína</th><th>Función (Tabla 46.1 de las diapositivas)</th></tr>
+<tr><td>nsp1</td><td>Inhibe la traducción del huésped y degrada ARNm celular (bloquea el ribosoma 40S)</td></tr><tr><td>nsp3 y nsp5</td><td>Proteasas de la poliproteína (nsp3 = PLpro; nsp5 = 3CLpro/Mpro, complemento)</td></tr>
+<tr><td>nsp4 y nsp6</td><td>Interacción con membranas; nsp6 también «escapa a defensas antivirales»</td></tr><tr><td>nsp7, nsp8, nsp12</td><td>nsp7 asociada a la polimerasa; nsp8 sintetiza cebadores; nsp12 es la ARN-polimerasa dependiente de ARN (RdRp)</td></tr>
+<tr><td>nsp9, nsp10, nsp13, nsp16</td><td>nsp9 une ARN; nsp10 regula la polimerasa; nsp13 helicasa; nsp16 metiltransferasa del capuchón</td></tr>
+<tr><td>3a</td><td>Induce apoptosis, liberación viral, activación del inflamasoma y patogenicidad</td></tr><tr><td>6</td><td>Inhibe la síntesis proteica celular e inhibe el IFN tipo I</td></tr><tr><td>8b</td><td>Evasión inmunitaria; inhibe el IFN</td></tr><tr><td>9c</td><td>Actúa sobre las mitocondrias</td></tr></table>
+
+<h2 id="n">III. Receptores y entrada</h2>
+<table><tr><th>Virus</th><th>Receptor</th><th>Entrada</th></tr><tr><td>SARS-CoV</td><td>ACE2 (peptidasa con sitio activo de zinc)</td><td>RBD unido a ACE2 (diap. 59)</td></tr><tr><td>SARS-CoV-2</td><td>ACE2</td><td>Escisión S1/S2 y S2′ por TMPRSS2 en la superficie; vía endosomal con catepsinas B/L; NRP1 y heparán sulfato como cofactores (diap. 65)</td></tr><tr><td>MERS-CoV</td><td>DPP4 (RBD con RBM)</td><td>—</td></tr><tr><td>Estacionales</td><td>No se les atribuye ACE2; las fuentes no especifican otro</td><td>—</td></tr></table>
+<p>ACE2 es el receptor; TMPRSS2, las catepsinas y la furina son proteasas celulares que activan S, no receptores. Las proteasas virales (nsp3 y nsp5) procesan la poliproteína dentro de la célula.</p>
+
+<h2 id="r">IV. Replicación (SARS-CoV-2 como modelo)</h2>
+<div class="flow pu"><span>1 S1 se une a ACE2; TMPRSS2/catepsinas escinden S</span>→<span>2 Fusión; ARN al citoplasma</span>→<span>3 Traducción de ORF1a/1b (cambio de marco −1) → pp1a/pp1ab</span>→<span>4 Proteasas virales liberan nsp1–16</span>→<span>5 nsp3, nsp4, nsp6 remodelan el retículo: DMV</span>→<span>6 RTC (nsp7, 8, 12 + nsp13) en las DMV</span>→<span>7 ARN (−) y nuevos ARN (+) genómicos</span>→<span>8 Transcripción discontinua (TRS-L/TRS-B): ARN subgenómicos</span>→<span>9 S, E, M, N y accesorias</span>→<span>10 Ensamblaje en ERGIC con N + ARN</span>→<span>11 Egresión por exocitosis (vía lisosomal)</span></div>
+<p>Las DMV compartimentan la replicación y protegen del reconocimiento innato; según las diapositivas son blanco de inhibidores (de proteasa del huésped, de proteasa viral, de RdRp y de maduración). La transcripción discontinua usa salto de plantilla entre TRS-L y TRS-B. Remdesivir (RDV-TP) y molnupiravir (NHC-TP) actúan sobre el RTC (diap. 69).</p>
+
+<h3>Vesículas de doble membrana (DMV)</h3>
+<svg viewBox="0 0 520 180" width="100%" role="img" aria-label="DMV"><path d="M10 150Q130 140 250 150T510 150" fill="none" stroke="#0f2a4a" stroke-width="4"/><text x="20" y="172" font-size="11">Retículo endoplásmico</text>
+<circle cx="200" cy="100" r="50" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/><circle cx="200" cy="100" r="38" fill="#e8f4f5" stroke="#0e7c86" stroke-width="3"/><text x="200" y="96" text-anchor="middle" font-size="11">RTC + ARN</text><text x="200" y="111" text-anchor="middle" font-size="11">(RdRp nsp12)</text>
+<g font-size="12"><text x="270" y="60">nsp3, nsp4 y nsp6 remodelan la membrana</text><text x="270" y="90">El ARNds queda compartimentado:</text><text x="270" y="108">protección parcial frente a RIG-I/MDA5</text><text x="270" y="140">Salen ARN genómico y ARNm</text></g></svg>
+<h2 id="p" class="pu">V. Patogenia</h2>
+<div class="flow pu"><span>Inhalación</span>→<span>S–ACE2/TMPRSS2</span>→<span>Replicación (DMV)</span>→<span>IFN retrasado</span>→<span>Lesión epitelial</span>→<span>TNF, IL-1, IL-6; NLRP3</span>→<span>Daño alveolar y endotelial</span>→<span>Inmunotrombosis</span>→<span>Hipoxemia y SDRA (complemento)</span>→<span>Daño multiorgánico</span></div>
+<table><tr><th>Mecanismo</th><th>Qué muestran las diapositivas</th></tr>
+<tr><td>Desbalance renina-angiotensina</td><td>El virus entra por ACE2/TMPRSS2; baja ACE2, sube la actividad de AT1; aumentan kininas (kalikreína, kininógeno) y óxido nítrico; hay edema y daño endotelial (diap. 71, etapa tardía con neutrófilos, TNF, IL-1, IL-6 y microtrombos)</td></tr>
+<tr><td>Interferón tipo I y III</td><td>El ARNds viral se reconoce por RIG-I y MDA5 → MAVS → IRF3/IRF7 → IFN → JAK1/TYK2 → STAT1/STAT2/IRF9 → ISGs. En casos leves hay respuesta rápida y replicación controlada; en la COVID-19 grave la respuesta de IFN es retrasada o pobre, la replicación aumenta y hay anticuerpos anti-IFN (diap. 72)</td></tr>
+<tr><td>NLRP3 y piróptosis</td><td>Inflamasoma con liberación de IL-1β; muerte celular inflamatoria; en el curso grave, neutrófilos, NET y citocinas (diap. 73)</td></tr>
+<tr><td>Inmunotrombosis</td><td>Activación endotelial, plaquetas, neutrófilos y monocitos; NETosis, factor tisular activo, PAI-1 ↑ y fibrinólisis ↓, fibrina y microtrombos (diap. 74)</td></tr></table>
+<p><b>Fases histopatológicas (diap. 75):</b> exudativa (aguda, días 1–7), proliferativa u organizativa (días 7–14) y fibrótica (tardía, >14 días; TGF-β); son tiempos de la presentación y no límites absolutos. La lesión miocárdica y las alteraciones digestivas se muestran en la diapositiva 77. <b>Por qué hay inflamación y trombosis a la vez:</b> el daño endotelial, el factor tisular y la inhibición de la fibrinólisis (PAI-1) se combinan con la hiperinflamación. El daño depende tanto de la replicación (viral directa) como de la respuesta del huésped (inmunopatología). La patogenia de los coronavirus estacionales (restricción térmica al tracto superior) no está desarrollada en las fuentes; es complemento general.</p>
+
+<h3>Lesión alveolar e inmunotrombosis</h3>
+<svg viewBox="0 0 520 190" width="100%" role="img" aria-label="Alveolo"><circle cx="110" cy="95" r="80" fill="#e8f4f5" stroke="#0e7c86" stroke-width="4"/><text x="110" y="92" text-anchor="middle" font-size="12">Luz alveolar</text><text x="110" y="108" text-anchor="middle" font-size="10">(virus; edema)</text><rect x="190" y="25" width="16" height="140" fill="#c2410c"/><text x="215" y="60" font-size="12">Epitelio (neumocitos): ACE2/TMPRSS2, lesión</text><text x="215" y="95" font-size="12">Intersticio: macrófagos, T, neutrófilos; TNF, IL-1, IL-6</text><rect x="480" y="25" width="16" height="140" fill="#6b46a8"/><text x="215" y="130" font-size="12">Capilar: activación endotelial, plaquetas, NET,</text><text x="215" y="146" font-size="12">factor tisular, PAI-1 ↑, microtrombos</text></svg>
+<div class="flow pu"><span>Activación endotelial y colágeno expuesto</span>→<span>Plaquetas, neutrófilos y monocitos</span>→<span>NETosis y factor tisular activo</span>→<span>Coagulación intrínseca y extrínseca; PAI-1 ↑</span>→<span>Fibrinólisis ↓, fibrina</span>→<span>Microtrombos y trombos</span></div>
+<h2 id="v" class="pu">VI. Factores de virulencia</h2>
+<table><tr><th>Factor</th><th>Categoría</th><th>Diana</th><th>Mecanismo y consecuencia</th></tr>
+<tr><td>Spike S1</td><td>Adhesión</td><td>ACE2</td><td>RBD une ACE2; define el tropismo</td></tr><tr><td>Spike S2</td><td>Fusión</td><td>Membrana</td><td>Tras la escisión S2′ forma 6HB y fusiona; libera el ARN</td></tr>
+<tr><td>M, E, N</td><td>Ensamblaje, envoltura/liberación, nucleocápside</td><td>Membranas / ARN</td><td>Organizan el virión; E es viroporina; N une el ARN</td></tr>
+<tr><td>nsp1</td><td>Evasión celular</td><td>Ribosoma 40S, ARNm</td><td>Apaga la traducción del huésped y degrada ARNm: menos IFN</td></tr>
+<tr><td>nsp3, nsp5</td><td>Replicación</td><td>Poliproteínas</td><td>Liberan las nsp funcionales</td></tr><tr><td>nsp4, nsp6</td><td>Replicación/evasión</td><td>Membranas</td><td>Forman las DMV; nsp6 escapa de defensas antivirales</td></tr>
+<tr><td>nsp12, nsp13, nsp16</td><td>Replicación y capuchón</td><td>ARN</td><td>RdRp; helicasa; metiltransferasa del capuchón</td></tr>
+<tr><td>ORF3a</td><td>Patogenia</td><td>Vías de muerte e inflamación</td><td>Apoptosis, liberación viral e inflamasoma</td></tr><tr><td>ORF6, ORF8b</td><td>Evasión</td><td>IFN</td><td>Inhiben el IFN tipo I; ORF6 inhibe además la síntesis proteica celular</td></tr><tr><td>ORF9c</td><td>Interacción celular</td><td>Mitocondrias</td><td>Actúa sobre las mitocondrias</td></tr></table>
+<p style="font-size:13px">Todo lo de la tabla procede de la Tabla 46.1 y las figuras de las diapositivas. Murray (parte general) también señala que las variantes de Spike pueden escapar parcialmente a anticuerpos neutralizantes; no hay detalle por variante en las fuentes. Los fármacos dirigen su acción a proteasas virales y a la RdRp.</p>
+<details><summary>Preguntas trampa</summary><ul><li>S1 une el receptor; S2 fusiona.</li><li>ACE2 es receptor de SARS-CoV y SARS-CoV-2; DPP4 lo es de MERS-CoV.</li><li>TMPRSS2 es una proteasa celular, no el receptor; nsp3 y nsp5 son proteasas virales.</li><li>nsp12 es la polimerasa; nsp13 es la helicasa.</li><li>N une ARN; M organiza el virión; E es viroporina; S es el trímero de superficie.</li><li>Los mediadores como TNF, IL-1 e IL-6 son del huésped; ORF6 y ORF8b son virales.</li><li>La replicación viral no es lo mismo que la inmunopatología.</li></ul></details>
+
+<h2 id="t">VII. Transmisión</h2>
+<table><tr><th>Vía</th><th>Qué dicen las fuentes</th></tr><tr><td>Respiratoria</td><td>Murray incluye al SARS-CoV-2 entre los virus de transmisión respiratoria (gotículas); las diapositivas no desarrollan aerosoles frente a gotículas</td></tr><tr><td>Fecal-oral</td><td>Murray: los coronavirus son excepción a la fragilidad ácida de los virus envueltos, pero el capítulo general no desarrolla su importancia epidemiológica</td></tr><tr><td>Zoonosis</td><td>Se describe el salto desde murciélagos con huéspedes intermediarios; SARS-CoV-2 aparece también entre los virus de zoonosis</td></tr></table>
+<p>Aerosoles, contacto con fómites y eliminación asintomática no se desarrollan en las fuentes proporcionadas; son complemento general y aquí no se afirman como datos de ellas.</p>
+
+<p><b>Resistencia y vía digestiva (Murray, parte general):</b> la mayoría de los virus envueltos son frágiles frente a ácido y detergentes y no se transmiten por la vía fecal-oral; los coronavirus (y el VHB) son la excepción, porque el «corona» de glucoproteínas los protege. Esto explica por qué los coronavirus resisten condiciones gastrointestinales; las fuentes no cuantifican la importancia epidemiológica de esa ruta.</p>
+<h3>Complemento sobre transmisión (no desarrollado en las fuentes)</h3>
+<table><tr><th>Vía</th><th>Mecanismo</th><th>Importancia</th></tr><tr><td>Aerosoles y gotículas</td><td>Partículas respiratorias de una persona infectada</td><td>Vía principal en la bibliografía general</td></tr><tr><td>Contacto y fómites</td><td>Manos o superficies contaminadas</td><td>Complementaria</td></tr><tr><td>Eliminación asintomática</td><td>Personas sin síntomas que transmiten</td><td>Dificulta el control</td></tr></table>
+<h2 id="c">VIII. Manifestaciones clínicas</h2>
+<p>Las diapositivas citan como orientación fiebre, tos, odinofagia, congestión nasal, fatiga y dificultad respiratoria; infiltrados pulmonares en neumonía y opacidades en vidrio esmerilado en la TC; compromiso miocárdico y digestivo en la diapositiva 77. El resto de esta sección es <b>complemento clínico general</b>, no desarrollado en las fuentes.</p>
+<table><tr><th>Cuadro</th><th>Orientación</th><th>Mecanismo relacionado</th></tr><tr><td>Resfriado común (estacionales)</td><td>Rinorrea, congestión, odinofagia, tos leves</td><td>Infección del epitelio de vías altas</td></tr><tr><td>SARS</td><td>Fiebre alta, tos, neumonía y SDRA</td><td>Daño alveolar e hiperinflamación</td></tr><tr><td>MERS</td><td>Enfermedad respiratoria grave con neumonía</td><td>Receptor DPP4</td></tr><tr><td>COVID-19 leve</td><td>Fiebre, tos, fatiga, anosmia</td><td>Replicación en vías altas</td></tr><tr><td>COVID-19 grave</td><td>Hipoxemia, SDRA, trombosis, fallo multiorgánico</td><td>IFN retrasado, NLRP3, inmunotrombosis</td></tr><tr><td>Secuelas</td><td>Fatiga y alteraciones cognitivas persistentes (COVID prolongada)</td><td>No desarrollado en las fuentes</td></tr></table>
+
+<h3>Mapa clínico por órganos</h3>
+<table><tr><th>Órgano</th><th>Hallazgo (fuente)</th><th>Mecanismo</th></tr><tr><td>Pulmón</td><td>Infiltrados, opacidades en vidrio esmerilado, neumonía (diap. 76, 80)</td><td>Daño alveolar, edema, hiperinflamación</td></tr><tr><td>Corazón</td><td>Lesión miocárdica (diap. 77)</td><td>Inflamación y daño endotelial (interpretación)</td></tr><tr><td>Tubo digestivo</td><td>Alteraciones histológicas (diap. 77)</td><td>ACE2 en tejidos digestivos (complemento)</td></tr><tr><td>Endotelio y coagulación</td><td>Microtrombos, trombos (diap. 74)</td><td>Inmunotrombosis</td></tr><tr><td>Neurológico, renal y sistémico (MIS-C/MIS-A)</td><td>No desarrollados en las fuentes</td><td>Complemento general</td></tr></table>
+<p>Las diapositivas separan un curso leve con IFN rápido de un curso grave con IFN retrasado; esa evolución se sugiere con tres momentos (inicial, pulmonar, hiperinflamatorio) como complemento general, sin que sea secuencia obligatoria.</p>
+<h2 id="d">IX. Diagnóstico, tratamiento y prevención</h2>
+<table><tr><th>Prueba</th><th>Qué detecta (diap. 80)</th></tr><tr><td>RT-PCR (hisopado nasofaríngeo)</td><td>ARN viral; alta sensibilidad y especificidad; referencia para confirmar</td></tr><tr><td>Antígeno</td><td>Proteínas virales; resultado en 15–30 min</td></tr><tr><td>Serología IgM/IgG</td><td>Exposición previa o respuesta inmunitaria; no diagnostica infección aguda</td></tr><tr><td>Radiografía / TC</td><td>Infiltrados; opacidades en vidrio esmerilado</td></tr></table>
+<table><tr><th>Tratamiento (diap. 81)</th><th>Mecanismo</th></tr><tr><td>Sintomático</td><td>Paracetamol, hidratación, reposo, vigilancia de la saturación</td></tr><tr><td>Nirmatrelvir/ritonavir</td><td>Inhibe la proteasa viral 3CL</td></tr><tr><td>Remdesivir</td><td>Inhibe la RdRp</td></tr><tr><td>Molnupiravir</td><td>Provoca errores en la replicación del ARN; alternativa en pacientes seleccionados</td></tr><tr><td>Dexametasona</td><td>Corticoide; indicado en quienes requieren oxígeno</td></tr><tr><td>Tocilizumab / baricitinib</td><td>Anti-IL-6R / inhibidor de JAK; pacientes graves seleccionados</td></tr><tr><td>Oxigenoterapia</td><td>Oxígeno, cánula de alto flujo o ventilación mecánica según gravedad</td></tr></table>
+<p>Son esquemas de las diapositivas, no protocolos universales actuales. Los antivirales son para pacientes con riesgo de progresión; los antiinflamatorios actúan sobre la respuesta del huésped. La prevención (vacunas, mascarillas, aislamiento) no se desarrolla en las fuentes.</p>
+
+<h2 id="x">No confundir en el examen</h2>
+<ul><li>Estacionales ≠ SARS-CoV, MERS-CoV, SARS-CoV-2 (receptores y gravedad distintos).</li><li>ACE2 (SARS-CoV, SARS-CoV-2) ≠ DPP4 (MERS-CoV) ≠ TMPRSS2 (proteasa celular).</li><li>S1 (unión) ≠ S2 (fusión).</li><li>Estructurales (S, E, M, N) ≠ no estructurales (nsp) ≠ accesorias (ORF).</li><li>nsp12 (RdRp) ≠ nsp13 (helicasa); ORF1a (nsp1–11) ≠ ORF1b (nsp12–16).</li><li>Replicación (genoma) ≠ transcripción discontinua (ARN subgenómicos).</li><li>IFN temprano (protege) ≠ inflamación tardía (daño).</li><li>RT-PCR (ARN) ≠ antígeno (proteínas) ≠ serología (anticuerpos).</li></ul>
+<h2 id="repaso">Repaso de alto rendimiento</h2><div id="rep"></div>
+<h2 id="banco" class="pu">Banco de 40 preguntas</h2><p>Piensa tu respuesta y pulsa «Ver respuesta».</p><div id="bank"></div>
+
+<h2 id="examen" class="pu">Simulacro: 20 preguntas</h2>
+<div id="bar"><i></i></div><p id="pr"></p><div id="nums"></div><div id="qv"></div>
+<button id="prev">Anterior</button><button id="next">Siguiente</button><button id="fin" style="background:var(--pu)">Finalizar examen</button><button id="re" style="display:none">Volver a intentar</button><div id="res"></div>
+</main><button id="top" onclick="scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script>
+addEventListener('scroll',function(){var d=document.documentElement;pg.style.width=(scrollY/(d.scrollHeight-innerHeight)*100)+'%'});
+var Q=[
+"¿Qué proteína forma el trímero de superficie que da el aspecto de corona?|N|S|M|E|1|Spike (S) se une al receptor y fusiona.|Estructura",
+"¿Qué proteína actúa como viroporina?|E|M|N|S|0|E modifica membranas y pH.|Estructura",
+"El genoma de los coronavirus es:|ARN (−) segmentado|ADN bicatenario|ARN (+) monocatenario que puede actuar como ARNm|ARN bicatenario|2|Se traduce directamente al entrar.|Estructura",
+"nsp12 está codificada en:|ORF1b (nsp12–nsp16)|ORF1a|Gen S|Gen N|0|ORF1a codifica nsp1–nsp11.|Estructura",
+"La proteína N:|Une el ARN y forma la nucleocápside|Fusiona membranas|Es la polimerasa|Es una proteasa|0|Tiene un NTD de unión a ARN.|Estructura",
+"nsp12 y nsp13 son, respectivamente:|Helicasa y polimerasa|Polimerasa (RdRp) y helicasa|Proteasa y helicasa|Metiltransferasa y polimerasa|1|Ojo con confundirlas.|Virulencia",
+"nsp1 se caracteriza por:|Inhibir la traducción del huésped y degradar ARNm|Ser la polimerasa|Formar el capuchón|Ser un receptor|0|Reduce la respuesta antiviral.|Virulencia",
+"Las vesículas de doble membrana se forman por:|nsp3, nsp4 y nsp6|nsp12|ORF9c|Proteína E|0|Remodelan el retículo endoplásmico.|Virulencia",
+"TRS-L y TRS-B se relacionan con:|Transcripción discontinua y ARN subgenómicos|Fusión|Receptor ACE2|Cambio de marco|0|Salto de plantilla.|Virulencia",
+"El ensamblaje de los viriones ocurre en:|Núcleo|ERGIC|Mitocondria|Membrana plasmática únicamente|1|Después hay egresión por exocitosis.|Virulencia",
+"TMPRSS2 es:|Receptor de MERS|Proteasa celular que escinde S2′|Proteasa viral|Parte del RTC|1|ACE2 es el receptor.|Virulencia",
+"El receptor de MERS-CoV es:|ACE2|DPP4|NRP1|Heparán sulfato|1|ACE2 lo usan SARS-CoV y SARS-CoV-2.|Patogenia",
+"Un IFN retrasado o pobre se asocia con:|Mayor replicación y COVID-19 grave|Enfermedad leve|Menos inflamación|Eliminación rápida del virus|0|Hay también anticuerpos anti-IFN.|Patogenia",
+"El inflamasoma NLRP3 conduce a:|IL-1β y piróptosis|Fusión|Latencia|Formación de DMV|0|Muerte celular inflamatoria.|Patogenia",
+"En la inmunotrombosis se encuentran:|NETosis, factor tisular y PAI-1 elevado|Fibrinólisis aumentada|Plaquetas inactivas|Ausencia de neutrófilos|0|La fibrinólisis está disminuida.|Patogenia",
+"En el desbalance renina-angiotensina, según las diapositivas:|Sube ACE2 y bajan las kininas|Baja ACE2 y suben las kininas|No hay cambios|Se bloquea AT1|1|Hay edema y daño endotelial.|Patogenia",
+"La fase fibrótica tardía (>14 días) se asocia con:|TGF-β|IL-1|Interferón|Heparán sulfato|0|Según el esquema de las diapositivas.|Patogenia",
+"El primer caso confirmado en Perú fue el:|6 de marzo de 2020|11 de marzo de 2020|Diciembre de 2019|1 de enero de 2021|0|La pandemia se declaró el 11 de marzo de 2020.|Epidemiología",
+"La serología (IgM/IgG):|Diagnostica la infección aguda|Orienta sobre exposición previa; no diagnostica infección aguda|Detecta el ARN|Detecta proteínas virales|1|La RT-PCR detecta el ARN.|Diagnóstico",
+"¿Qué fármaco inhibe la proteasa viral 3CL?|Remdesivir|Molnupiravir|Nirmatrelvir/ritonavir|Tocilizumab|2|Remdesivir inhibe la RdRp.|Diagnóstico"];
+var sel=[],cur=0,done=false;
+function q(i){return Q[i].split('|')}
+function show(){var a=q(cur);qv.innerHTML='<div class="q"><b>'+(cur+1)+'. '+a[0]+'</b>'+[1,2,3,4].map(function(k,j){return '<label><input type="radio" name="o" value="'+j+'"'+(sel[cur]===j?' checked':'')+(done?' disabled':'')+'> '+'ABCD'[j]+') '+a[k]+'</label>'}).join('')+'</div>';
+qv.querySelectorAll('input').forEach(function(x){x.onchange=function(){sel[cur]=+x.value;upd()}});upd()}
+function upd(){var n=sel.filter(function(v){return v!==undefined}).length;bar.firstChild.style.width=n*5+'%';pr.textContent=n+'/20 respondidas · pregunta '+(cur+1);
+nums.innerHTML=Q.map(function(_,i){return '<button class="nb'+(sel[i]!==undefined?' a':'')+(i==cur?' c':'')+'" data-i="'+i+'">'+(i+1)+'</button>'}).join('');nums.querySelectorAll('button').forEach(function(b){b.onclick=function(){cur=+b.dataset.i;show()}});prev.disabled=cur==0;next.disabled=cur==19}
+prev.onclick=function(){cur--;show()};next.onclick=function(){cur++;show()};
+fin.onclick=function(){if(done)return;done=true;var s=0,bad={},h='';
+Q.forEach(function(_,i){var a=q(i),ok=sel[i]===+a[5];if(ok)s++;else bad[a[7]]=1;
+h+='<div class="q"><b>'+(i+1)+'. '+a[0]+'</b><div class="'+(ok?'ok':'no')+'">Tu respuesta: '+(sel[i]===undefined?'sin responder':a[sel[i]+1])+'</div><div class="ok">Correcta: '+a[1+ +a[5]]+'</div><div style="font-size:14px">'+a[6]+'</div></div>'});
+res.innerHTML='<div class="box pu"><h3>Nota: '+s+'/20 ('+s*5+' %)</h3><p>Aciertos: '+s+' · Errores: '+(20-s)+'</p><p>'+(s>=18?'Dominio excelente':s>=15?'Buen dominio':s>=11?'Necesita reforzar algunos temas':'Necesita repasar el contenido')+'. '+(Object.keys(bad).length?'Reforzar: '+Object.keys(bad).join(', ')+'.':'')+'</p></div>'+h;
+fin.style.display='none';re.style.display='inline-block';show()};
+re.onclick=function(){sel=[];cur=0;done=false;res.innerHTML='';fin.style.display='inline-block';re.style.display='none';show()};
+show();
+</script><script>
+var T=[["1. Clasificación",["Virus","Grupo"],[["229E, NL63","Alphacoronavirus"],["OC43, HKU1","Betacoronavirus, Embecovirus"],["SARS-CoV, SARS-CoV-2","Sarbecovirus"],["MERS-CoV","Merbecovirus"]]],
+["2. Estacionales y zoonóticos",["Virus","Rasgo"],[["Estacionales","Infección leve, resfriado"],["SARS-CoV","Murciélago → civeta; ACE2; grave"],["MERS-CoV","Murciélago → camello; DPP4; grave"],["SARS-CoV-2","ACE2 + TMPRSS2; COVID-19"]]],
+["3. Estructura",["Elemento","Dato"],[["Envoltura","Bicapa lipídica con S, E y M"],["Nucleocápside","N + ARN (+)"],["Genoma","ORF1a, ORF1b, estructurales y accesorias"]]],
+["4. Proteínas S, E, M, N",["Proteína","Función"],[["S","Adhesión y fusión"],["E","Viroporina"],["M","Organiza el virión; ERGIC"],["N","Une el ARN"]]],
+["5. No estructurales",["nsp","Función"],[["nsp1","Apaga la traducción del huésped"],["nsp3/nsp5","Proteasas"],["nsp12/nsp13","RdRp / helicasa"],["nsp16","Capuchón (metiltransferasa)"]]],
+["6. Accesorias",["ORF","Función"],[["3a","Apoptosis, inflamasoma"],["6, 8b","Inhiben IFN"],["9c","Mitocondrias"]]],
+["7. Receptores",["Virus","Receptor"],[["SARS-CoV, SARS-CoV-2","ACE2"],["MERS-CoV","DPP4"],["SARS-CoV-2 (cofactores)","TMPRSS2, catepsinas B/L, NRP1, heparán sulfato"]]],
+["8. Replicación",["Etapa","Dato"],[["Entrada","S1–ACE2; escisión S1/S2 y S2′; fusión"],["Traducción","ORF1a/1b; −1; pp1a/pp1ab"],["Replicación","DMV; RTC; ARN (−)"],["Transcripción","TRS-L/TRS-B; ARN subgenómicos"],["Salida","ERGIC; exocitosis"]]],
+["9. Virulencia",["Factor","Papel"],[["S1","Unión a ACE2"],["S2","Fusión"],["nsp1","Evasión"],["ORF6, ORF8b","Evasión de IFN"]]],
+["10. Evasión inmunitaria",["Mecanismo","Dato"],[["nsp1","Menos traducción celular"],["ORF6, ORF8b","Inhiben IFN"],["DMV","Ocultan el ARNds"],["nsp6","Escapa de defensas"]]],
+["11. Patogenia",["Mecanismo","Dato"],[["RAAS","↓ACE2, ↑kininas"],["IFN retrasado","Más replicación"],["NLRP3","IL-1β, piróptosis"],["Inmunotrombosis","NET, PAI-1 ↑"]]],
+["12. Clínica",["Cuadro","Dato"],[["Estacionales","Resfriado"],["SARS, MERS","Graves"],["COVID-19","Leve a grave; neumonía, trombosis"]]],
+["13. Epidemiología y transmisión",["Tema","Dato"],[["Wuhan","Dic. 2019"],["Perú","1.er caso 6 mar. 2020"],["Pandemia","11 mar. 2020"],["Cifras","Con fecha de corte de la fuente"]]],
+["14. Diagnóstico",["Prueba","Qué detecta"],[["RT-PCR","ARN"],["Antígeno","Proteínas"],["Serología","IgM/IgG; no agudo"],["TC","Vidrio esmerilado"]]],
+["15. Tratamiento",["Fármaco","Blanco"],[["Nirmatrelvir","Proteasa 3CL"],["Remdesivir","RdRp"],["Molnupiravir","Errores en el ARN"],["Dexametasona","Inflamación; si requiere oxígeno"]]]];
+rep.innerHTML=T.map(function(t){return '<h3>'+t[0]+'</h3><table><tr>'+t[1].map(function(h){return '<th>'+h+'</th>'}).join('')+'</tr>'+t[2].map(function(r){return '<tr>'+r.map(function(c){return '<td>'+c+'</td>'}).join('')+'</tr>'}).join('')+'</table>'}).join('');
+var BL=[["Estructura, genoma y proteínas",[
+"Familia del virus:|Coronaviridae|Orthomyxoviridae|Paramyxoviridae|Picornaviridae|0|Coronaviridae; las otras son familias distintas.",
+"HCoV-229E y HCoV-NL63 son:|Alphacoronavirus|Sarbecovirus|Merbecovirus|Gamma|0|Los otros son betacoronavirus o géneros distintos.",
+"SARS-CoV-2 pertenece a:|Merbecovirus|Embecovirus|Sarbecovirus|Alphacoronavirus|2|MERS-CoV es merbecovirus; OC43 y HKU1 son embecovirus.",
+"La proteína S de SARS-CoV-2 tiene:|1273 aa|222 aa|75 aa|419 aa|0|222 = M; 75 = E; 419 = N.",
+"La proteína E (75 residuos) es:|Viroporina|Polimerasa|Proteasa|Receptor|0|N une ARN; S une receptor.",
+"Residuos de hACE2 que contactan el RBD:|Lys31 y Lys353|Lys222|Cys75|Ser419|0|Diapositiva 58.",
+"ORF1a codifica:|nsp1–nsp11|nsp12–nsp16|S|N|0|ORF1b codifica nsp12–nsp16.",
+"La resistencia a detergentes se explica por:|El corona de glucoproteínas|Cápside desnuda|Genoma ADN|Ausencia de envoltura|0|Aunque están envueltos, resisten (Murray, parte general).",
+"La nucleocápside está formada por:|N + ARN|M + ARN|E + ARN|S + ARN|0|M y E están en la envoltura.",
+"El genoma funciona inicialmente como:|ARNm|ADN|ARN (−) sin traducir|Proteína|0|Es ARN (+)."]],
+["Factores de virulencia y replicación",[
+"El péptido de fusión (FP) está en:|S2′|NTD|RBD|N-tail|0|El RBD está en S1.",
+"Seis hélices (6HB) se forman por:|HR1 y HR2|NTD y RBD|SR-R y LQ-R|TM y CT|0|Es el paso final de la fusión.",
+"HR2P es un inhibidor de:|Fusión|Unión al receptor|Traducción|Ensamblaje|0|El anticuerpo anti-RBD bloquea la unión.",
+"Procesan pp1a/pp1ab:|nsp3 y nsp5 (proteasas)|nsp12|nsp13|nsp16|0|nsp12 es la polimerasa.",
+"nsp8 sintetiza:|Cebadores de ARN|Capuchón|Proteínas S|Lípidos|0|nsp16 añade el capuchón.",
+"El capuchón del ARN viral lo forma:|nsp16|nsp8|nsp1|nsp13|0|Metiltransferasa.",
+"nsp7 está:|Asociada a la polimerasa|Degradando ARNm|Formando DMV|Uniendo ACE2|0|nsp1 degrada ARNm.",
+"El RTC incluye:|nsp7, nsp8 y nsp12|nsp1 y nsp3|ORF3a|M|0|La tabla agrega nsp13 como helicasa.",
+"ORF3a:|Apoptosis, liberación viral e inflamasoma|Inhibe IFN solamente|Actúa en mitocondrias|Es la polimerasa|0|ORF9c actúa en mitocondrias.",
+"ORF6 y ORF8b:|Inhiben el IFN|Son proteasas|Forman el trímero|Son receptores|0|Evasión inmunitaria.",
+"ORF9c:|Actúa sobre mitocondrias|Fusiona membranas|Es helicasa|Une ARN|0|Es accesoria.",
+"En la entrada participan como cofactores:|NRP1 y heparán sulfato|DPP4|MAVS|STAT1|0|Según las diapositivas; DPP4 es de MERS."]],
+["Patogenia y manifestaciones clínicas",[
+"Reconocen el ARNds viral:|RIG-I y MDA5|JAK1|STAT2|TMPRSS2|0|Activan MAVS.",
+"La vía de IFN continúa con:|JAK1/TYK2 → STAT1/STAT2/IRF9 → ISGs|NLRP3|PAI-1|TGF-β|0|Es la señalización de tipo I/III.",
+"Adulto mayor con fiebre, tos, disnea e hipoxemia por SARS-CoV-2. Cuadro:|COVID-19 con neumonía|Resfriado común|Sarampión|Gripe estacional leve|0|Compromiso pulmonar con hipoxemia.",
+"Joven con rinorrea y congestión, sin disnea, compatible con:|Coronavirus estacional|MERS|SARS grave|COVID-19 crítico|0|Infección leve de vías altas.",
+"La piróptosis se relaciona con:|NLRP3 e IL-1β|Fusión|DMV|Heparán sulfato|0|Muerte celular inflamatoria.",
+"En la inmunotrombosis:|PAI-1 aumenta y la fibrinólisis disminuye|La fibrinólisis aumenta|No hay NET|Hay ausencia de plaquetas|0|Hay NETosis y factor tisular.",
+"La fase exudativa corresponde a:|Días 1–7|Días 7–14|Más de 14 días|Meses|0|La fibrótica (>14 días) tiene TGF-β.",
+"La diapositiva 77 muestra:|Lesión miocárdica y alteraciones digestivas|Neuropatías|Insuficiencia renal|Hepatitis|0|También cortes de pulmón.",
+"Opacidades en vidrio esmerilado se ven en:|TC|Serología|RT-PCR|Antígeno|0|Es imagen, no detección viral.",
+"La COVID-19 grave tardía se explica por:|Hiperinflamación y trombosis, además de la replicación|Solo replicación viral|Ausencia de respuesta inmunitaria|Solo coinfección|0|Daño viral e inmunopatología."]],
+["Epidemiología y transmisión",[
+"Los primeros casos se identificaron en:|Wuhan, China, en diciembre de 2019|Lima en 2020|Arabia en 2012|Hong Kong en 2003|0|Dato de las diapositivas.",
+"La pandemia fue declarada el:|11 de marzo de 2020|6 de marzo de 2020|Diciembre de 2019|9 de febrero de 2023|0|El 6 de marzo es el primer caso en Perú.",
+"La cifra de más de 779 millones de casos corresponde a:|Hasta junio de 2026 (diap. 78)|9 de febrero de 2023|30 de junio de 2022|2 de mayo de 2021|0|Cada gráfica tiene su corte.",
+"Reservorios intermedios:|Civeta (SARS-CoV) y camello (MERS-CoV)|Cerdo (MERS)|Bovino (SARS)|Alpaca (SARS-CoV-2)|0|Figura de las diapositivas."]],
+["Diagnóstico, tratamiento y prevención",[
+"Prueba de referencia para confirmar:|RT-PCR|Serología|Radiografía|Antígeno solo|0|Detecta ARN con alta sensibilidad.",
+"El antígeno:|Detecta proteínas en 15–30 min|Detecta anticuerpos|Detecta ARN|Es imagen|0|La serología detecta anticuerpos.",
+"Molnupiravir:|Genera errores en el ARN viral|Inhibe la proteasa 3CL|Bloquea IL-6R|Es un corticoide|0|Nirmatrelvir inhibe 3CL.",
+"La dexametasona se indica en quienes:|Requieren oxígeno|Son asintomáticos|Solo tienen congestión|Tienen RT-PCR negativa|0|Es antiinflamatoria, no antiviral."]]];
+var bk=document.getElementById('bank'),n=0,hh='';
+BL.forEach(function(b){hh+='<h3>'+b[0]+'</h3>';b[1].forEach(function(r){var a=r.split('|');n++;
+var k=n%4,o=[],c=(+a[5]+k)%4;for(var i=0;i<4;i++)o[(i+k)%4]=a[i+1];
+hh+='<div class="q"><b>'+n+'. '+a[0]+'</b>'+o.map(function(t,j){return '<div>'+'ABCD'[j]+') '+t+'</div>'}).join('')+'<details><summary>Ver respuesta</summary><b>'+'ABCD'[c]+') '+o[c]+'</b>. '+a[6]+'</details></div>'})});
+bk.innerHTML=hh;
+</script></body></html>

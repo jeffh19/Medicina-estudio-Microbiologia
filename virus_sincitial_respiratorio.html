@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Virus respiratorio sincitial (VRS) · Guía de estudio de Microbiología</title>
+<style>
+:root{--ink:#14213d;--bg:#f5f6f8;--card:#fff;--line:#dde2ea;--txt:#1f2937;--mut:#5b6678;--teal:#0e7490;--tealbg:#e6f4f8;--prot:#0f766e;--protbg:#e3f5f1;--pur:#6d28d9;--purbg:#f1ecfd;--warn:#c2410c;--warnbg:#fff0e6;--ok:#15803d;--okbg:#e8f6ec;--bad:#b91c1c;--badbg:#fdecec}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--txt);font:17px/1.65 Charter,"Iowan Old Style",Palatino,Georgia,serif}
+h1,h2,h3,h4,nav,table,button,.ui,summary,.tag,.src{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+#prog{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--teal),var(--pur));z-index:50}
+#side{position:fixed;inset:0 auto 0 0;width:280px;background:#fff;border-right:1px solid var(--line);overflow:auto;padding:18px 14px 40px;z-index:40}
+#side h2{font-size:15px;margin:0 0 4px;color:var(--ink)}
+#side .sub{font-size:12px;color:var(--mut);margin-bottom:12px}
+#side a{display:block;padding:6px 10px;border-radius:7px;color:#334155;text-decoration:none;font:14px/1.3 "Segoe UI",system-ui,sans-serif;border-left:4px solid transparent}
+#side a:hover{background:#f1f5f9}
+#side a.on{background:var(--tealbg);color:var(--ink);font-weight:600}
+#side a.pri{border-left-color:var(--pur)}
+#side .grp{font:700 12px "Segoe UI",sans-serif;color:var(--mut);margin:14px 10px 4px}
+#menuBtn{display:none;position:fixed;top:10px;left:10px;z-index:60;background:var(--ink);color:#fff;border:0;border-radius:8px;padding:9px 13px;font:600 14px "Segoe UI",sans-serif}
+main{margin-left:280px;padding:0 28px 80px}
+.wrap{max-width:900px;margin:0 auto}
+header.hero{background:var(--ink);color:#fff;margin:0 -28px 34px;padding:54px 28px 46px}
+header.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:center}
+header.hero h1{font-size:40px;line-height:1.1;margin:0 0 12px;letter-spacing:-.5px}
+header.hero p{color:#cbd5e1;margin:0 0 14px;font-size:16px}
+header.hero .hv{background:#fff;border-radius:14px;padding:6px}
+.pill{display:inline-block;font:600 12px "Segoe UI",sans-serif;padding:4px 10px;border-radius:99px;margin:0 6px 6px 0}
+.pill.a{background:var(--purbg);color:var(--pur)}.pill.b{background:var(--tealbg);color:var(--teal)}.pill.c{background:var(--warnbg);color:var(--warn)}
+section.sec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:30px 32px;margin:0 0 26px}
+section.sec>h2{font-size:28px;color:var(--ink);margin:0 0 6px;line-height:1.2}
+section.sec.pri{border-top:6px solid var(--pur)}
+section.sec.est{border-top:6px solid var(--teal)}
+section.sec.cli{border-top:6px solid var(--warn)}
+.lead{color:var(--mut);margin:0 0 18px}
+h3{font-size:20px;color:var(--ink);margin:28px 0 8px}
+h4{font-size:16px;color:var(--teal);margin:20px 0 6px}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 14px;padding-left:22px}li{margin:3px 0}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;border-radius:99px;vertical-align:middle}
+.src{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:5px;margin-left:4px;vertical-align:1px}
+.src.m{background:#dbeafe;color:#1e40af}.src.d{background:#dcfce7;color:#166534}.src.r{background:#fef3c7;color:#92400e}
+.legend{font:13px "Segoe UI",sans-serif;color:var(--mut);background:#f8fafc;border:1px dashed var(--line);border-radius:10px;padding:10px 14px;margin:14px 0}
+.card{border-radius:12px;padding:16px 18px;margin:16px 0;border:1px solid var(--line);background:#fafbfc}
+.card.rem{background:var(--tealbg);border-color:#b6dde7}
+.card.pur{background:var(--purbg);border-color:#d8cbf7}
+.card.warn{background:var(--warnbg);border-color:#fbd2b5}
+.card.prot{background:var(--protbg);border-color:#b8e3da}
+.card.diff{background:#fffbeb;border-color:#f3dd9b}
+.card h4,.card h3{margin-top:0}
+.card>:last-child{margin-bottom:0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin:14px 0;line-height:1.45}
+.tw{overflow-x:auto;margin:14px 0}.tw table{margin:0;min-width:620px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--ink);color:#fff;font-weight:600}
+tr:nth-child(even) td{background:#f8fafc}
+td.k{font-weight:700;color:var(--ink);background:#f1f5f9}
+details{border:1px solid var(--line);border-radius:10px;margin:12px 0;background:#fff}
+summary{cursor:pointer;padding:11px 14px;font-weight:600;color:var(--ink);list-style:none;border-radius:10px}
+summary::-webkit-details-marker{display:none}
+summary:before{content:"▸";display:inline-block;margin-right:8px;transition:transform .15s;color:var(--teal)}
+details[open]>summary:before{transform:rotate(90deg)}
+details[open]>summary{border-bottom:1px solid var(--line);border-radius:10px 10px 0 0;background:#f8fafc}
+details>.in{padding:12px 16px}
+.fig{width:100%;height:auto;display:block;background:#fff}
+.sm{max-width:300px;margin:0 auto}
+figure{margin:18px 0;border:1px solid var(--line);border-radius:12px;padding:10px;background:#fff}
+figcaption{font:13px/1.45 "Segoe UI",sans-serif;color:var(--mut);padding:6px 6px 2px}
+.flow{display:flex;flex-direction:column;align-items:stretch;gap:0;margin:16px 0}
+.node{border:2px solid var(--teal);background:var(--tealbg);border-radius:10px;padding:9px 14px;font:600 14.5px/1.35 "Segoe UI",sans-serif;color:var(--ink)}
+.node small{display:block;font-weight:400;color:#334155;margin-top:2px}
+.node.p{border-color:var(--pur);background:var(--purbg)}.node.w{border-color:var(--warn);background:var(--warnbg)}.node.g{border-color:var(--prot);background:var(--protbg)}
+.arr{align-self:center;font:12.5px "Segoe UI",sans-serif;color:var(--mut);padding:3px 0 3px 0;text-align:center}
+.arr:before{content:"↓ ";color:var(--ink);font-weight:700}
+.hflow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+.hflow .node{flex:1 1 130px;text-align:center}
+.hflow .ha{font-size:20px;color:var(--ink);flex:0 0 auto}
+.vmap{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.vcol{border-radius:12px;padding:12px;font:14px/1.4 "Segoe UI",sans-serif}
+.vcol h5{margin:0 0 8px;font-size:14px}
+.vcol .chip{display:block;background:#fff;border-radius:8px;padding:7px 9px;margin:6px 0;border:1px solid rgba(0,0,0,.08)}
+.vcol .chip b{display:block}
+.tl{border-left:4px solid var(--pur);margin:16px 0 16px 8px;padding-left:18px}
+.tl .ph{position:relative;margin:0 0 16px}
+.tl .ph:before{content:"";position:absolute;left:-28px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--pur);border:3px solid #fff;box-shadow:0 0 0 2px var(--pur)}
+.tl .ph b{font-family:"Segoe UI",sans-serif;color:var(--ink)}
+.btn{background:var(--ink);color:#fff;border:0;border-radius:9px;padding:9px 16px;font:600 14px "Segoe UI",sans-serif;cursor:pointer}
+.btn:hover{background:#1e3a8a}.btn.alt{background:#fff;color:var(--ink);border:1px solid var(--ink)}
+.btn.sm2{padding:6px 12px;font-size:13px}
+#top{position:fixed;right:18px;bottom:18px;z-index:45;background:var(--pur);color:#fff;border:0;border-radius:99px;padding:10px 16px;font:600 13px "Segoe UI",sans-serif;cursor:pointer;display:none;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.q{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0;background:#fff}
+.q .qh{font:600 13px "Segoe UI",sans-serif;color:var(--mut);margin-bottom:6px}
+.q .qt{font-weight:600;margin-bottom:10px}
+.opt{display:block;width:100%;text-align:left;background:#f8fafc;border:1px solid var(--line);border-radius:9px;padding:9px 12px;margin:6px 0;font:15px/1.45 "Segoe UI",sans-serif;cursor:pointer;color:var(--txt)}
+.opt:hover:not([disabled]){border-color:var(--teal);background:var(--tealbg)}
+.opt.sel{border-color:var(--pur);background:var(--purbg);box-shadow:inset 0 0 0 1px var(--pur)}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}.opt.no{border-color:var(--bad);background:var(--badbg)}
+.opt .nt{display:block;font-size:13.5px;color:#334155;margin-top:4px}
+.ans{display:none;margin-top:10px;border-top:1px dashed var(--line);padding-top:10px}
+.ans.open{display:block}
+.prog{height:10px;background:#e5e7eb;border-radius:99px;overflow:hidden;margin:6px 0 4px}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--pur));transition:width .25s}
+.stat{font:14px "Segoe UI",sans-serif;color:var(--mut)}
+.score{font:700 44px "Segoe UI",sans-serif;color:var(--ink)}
+.bar{display:flex;align-items:center;gap:10px;font:14px "Segoe UI",sans-serif;margin:6px 0}
+.bar span.l{flex:0 0 260px}.bar .t{flex:1;height:12px;background:#e5e7eb;border-radius:99px;overflow:hidden}.bar .t i{display:block;height:100%}
+.chk li{list-style:none;margin-left:-20px}.chk li:before{content:"✓ ";color:var(--ok);font-weight:700}
+@media(max-width:980px){#side{transform:translateX(-100%);transition:transform .2s;box-shadow:0 0 30px rgba(0,0,0,.2)}#side.open{transform:none}#menuBtn{display:block}main{margin-left:0;padding:0 14px 80px}header.hero{margin:0 -14px 24px;padding:64px 16px 30px}header.hero .wrap{grid-template-columns:1fr}header.hero h1{font-size:30px}section.sec{padding:20px 16px}.grid2,.grid3,.vmap{grid-template-columns:1fr}.bar span.l{flex-basis:140px}}
+@media print{#side,#menuBtn,#top,#prog{display:none}main{margin:0}.ans{display:block}}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<button id="menuBtn" aria-label="Abrir índice">☰ Índice</button>
+<nav id="side" aria-label="Índice">
+<h2>Virus respiratorio sincitial</h2><div class="sub">Microbiología · Medicina Humana</div>
+<a href="#inicio">Portada</a>
+<div class="grp">Contenido</div>
+<a href="#a">A · Introducción y generalidades</a>
+<a href="#b">B · Epidemiología</a>
+<a href="#c" class="pri">C · Fisiología y estructura viral</a>
+<a href="#d">D · Patogenia e inmunidad</a>
+<a href="#e" class="pri">E · Factores de virulencia</a>
+<a href="#f">F · Modos de transmisión</a>
+<a href="#g" class="pri">G · Manifestaciones clínicas</a>
+<a href="#h">H · Diagnóstico</a>
+<a href="#i">I · Tratamiento</a>
+<a href="#j">J · Prevención y control</a>
+<div class="grp">Repaso y práctica</div>
+<a href="#repaso">Repaso de alta prioridad</a>
+<a href="#banco">Banco de 40 preguntas</a>
+<a href="#simulacro">Simulacro de 20 preguntas</a>
+<a href="#calidad">Control de calidad</a>
+</nav>
+<main id="main">
+<header class="hero" id="inicio"><div class="wrap">
+<div>
+<h1>Virus respiratorio sincitial (VRS)</h1>
+<p>De la estructura molecular a la bronquiolitis grave del lactante. Guía interactiva para el examen de Microbiología, construida sobre Murray (virología) y las diapositivas de tus compañeros.</p>
+<span class="pill a">Factores de virulencia</span><span class="pill b">Estructura y fisiología viral</span><span class="pill c">Manifestaciones clínicas</span>
+<p style="margin-top:12px;font-size:14px">Las tres prioridades del doctor tienen más diagramas, más tablas y más preguntas. Navega con el índice o ve directo al <a href="#banco" style="color:#fde68a">banco</a> y al <a href="#simulacro" style="color:#fde68a">simulacro</a>.</p>
+</div>
+<div class="hv"><svg viewBox="0 0 800 440" role="img" class="fig"><title>Estructura del virión del VRS</title><desc>Corte esquemático del virión con envoltura lipídica, glucoproteínas G y F, proteína SH, matriz M, nucleocápside helicoidal con ARN negativo, P y L.</desc><circle cx="230" cy="215" r="160" fill="#e6f4f8" stroke="#0e7490" stroke-width="3"/><circle cx="230" cy="215" r="146" fill="#fff" stroke="#0e7490" stroke-width="2"/><circle cx="230" cy="215" r="133" fill="none" stroke="#0f766e" stroke-width="6" stroke-dasharray="10 4" opacity=".85"/><path d="M387.6 242.8L403.3 245.6M419.3 231.6L403.3 245.6L413.5 264.2" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="380.4" y1="269.7" x2="414.2" y2="282.0" stroke="#0f766e" stroke-width="3"/><circle cx="414.2" cy="282.0" r="5" fill="#0f766e"/><path d="M368.6 295.0L382.4 303.0M402.2 295.3L382.4 303.0L385.6 324.0" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="352.6" y1="317.8" x2="380.1" y2="341.0" stroke="#0f766e" stroke-width="3"/><circle cx="380.1" cy="341.0" r="5" fill="#0f766e"/><path d="M332.8 337.6L343.1 349.8M364.4 349.4L343.1 349.8L339.0 370.6" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="310.0" y1="353.6" x2="328.0" y2="384.7" stroke="#0f766e" stroke-width="3"/><circle cx="328.0" cy="384.7" r="5" fill="#0f766e"/><path d="M284.7 365.4L290.2 380.4M310.3 387.2L290.2 380.4L279.2 398.5" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="257.8" y1="372.6" x2="264.0" y2="408.0" stroke="#0f766e" stroke-width="3"/><circle cx="264.0" cy="408.0" r="5" fill="#0f766e"/><path d="M230.0 375.0L230.0 391.0M246.6 404.3L230.0 391.0L213.4 404.3" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="202.2" y1="372.6" x2="196.0" y2="408.0" stroke="#0f766e" stroke-width="3"/><circle cx="196.0" cy="408.0" r="5" fill="#0f766e"/><path d="M175.3 365.4L169.8 380.4M180.8 398.5L169.8 380.4L149.7 387.2" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="150.0" y1="353.6" x2="132.0" y2="384.7" stroke="#0f766e" stroke-width="3"/><circle cx="132.0" cy="384.7" r="5" fill="#0f766e"/><path d="M127.2 337.6L116.9 349.8M121.0 370.6L116.9 349.8L95.6 349.4" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="107.4" y1="317.8" x2="79.9" y2="341.0" stroke="#0f766e" stroke-width="3"/><circle cx="79.9" cy="341.0" r="5" fill="#0f766e"/><path d="M91.4 295.0L77.6 303.0M74.4 324.0L77.6 303.0L57.8 295.3" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="79.6" y1="269.7" x2="45.8" y2="282.0" stroke="#0f766e" stroke-width="3"/><circle cx="45.8" cy="282.0" r="5" fill="#0f766e"/><path d="M72.4 242.8L56.7 245.6M46.5 264.2L56.7 245.6L40.7 231.6" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="70.0" y1="215.0" x2="34.0" y2="215.0" stroke="#0f766e" stroke-width="3"/><circle cx="34.0" cy="215.0" r="5" fill="#0f766e"/><path d="M72.4 187.2L56.7 184.4M40.7 198.4L56.7 184.4L46.5 165.8" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="79.6" y1="160.3" x2="45.8" y2="148.0" stroke="#0f766e" stroke-width="3"/><circle cx="45.8" cy="148.0" r="5" fill="#0f766e"/><path d="M91.4 135.0L77.6 127.0M57.8 134.7L77.6 127.0L74.4 106.0" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="107.4" y1="112.2" x2="79.9" y2="89.0" stroke="#0f766e" stroke-width="3"/><circle cx="79.9" cy="89.0" r="5" fill="#0f766e"/><path d="M127.2 92.4L116.9 80.2M95.6 80.6L116.9 80.2L121.0 59.4" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="150.0" y1="76.4" x2="132.0" y2="45.3" stroke="#0f766e" stroke-width="3"/><circle cx="132.0" cy="45.3" r="5" fill="#0f766e"/><path d="M175.3 64.6L169.8 49.6M149.7 42.8L169.8 49.6L180.8 31.5" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="202.2" y1="57.4" x2="196.0" y2="22.0" stroke="#0f766e" stroke-width="3"/><circle cx="196.0" cy="22.0" r="5" fill="#0f766e"/><path d="M230.0 55.0L230.0 39.0M213.4 25.7L230.0 39.0L246.6 25.7" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="257.8" y1="57.4" x2="264.0" y2="22.0" stroke="#0f766e" stroke-width="3"/><circle cx="264.0" cy="22.0" r="5" fill="#0f766e"/><path d="M284.7 64.6L290.2 49.6M279.2 31.5L290.2 49.6L310.3 42.8" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="310.0" y1="76.4" x2="328.0" y2="45.3" stroke="#0f766e" stroke-width="3"/><circle cx="328.0" cy="45.3" r="5" fill="#0f766e"/><line x1="352.6" y1="112.2" x2="380.1" y2="89.0" stroke="#0f766e" stroke-width="3"/><circle cx="380.1" cy="89.0" r="5" fill="#0f766e"/><path d="M368.6 135.0L382.4 127.0M385.6 106.0L382.4 127.0L402.2 134.7" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="380.4" y1="160.3" x2="414.2" y2="148.0" stroke="#0f766e" stroke-width="3"/><circle cx="414.2" cy="148.0" r="5" fill="#0f766e"/><path d="M387.6 187.2L403.3 184.4M413.5 165.8L403.3 184.4L419.3 198.4" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="332.8" y1="92.4" x2="357.3" y2="63.3" stroke="#0f766e" stroke-width="4"/><circle cx="357.3" cy="63.3" r="7" fill="#0f766e"/><path d="M375.0 147.4L393.1 138.9M398.0 114.1L393.1 138.9L415.3 151.2" stroke="#7c3aed" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="383.0" cy="215.0" r="5.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/><circle cx="282.3" cy="358.8" r="5.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/><circle cx="112.8" cy="313.3" r="5.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/><circle cx="97.5" cy="138.5" r="5.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/><circle cx="256.6" cy="64.3" r="5.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/><circle cx="362.5" cy="138.5" r="5.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/><path d="M120.0 215.0 L122.2 225.0 L124.4 233.8 L126.6 240.3 L128.8 243.7 L131.0 243.7 L133.2 240.2 L135.4 233.6 L137.6 224.6 L139.8 214.3 L142.0 203.9 L144.2 194.6 L146.4 187.5 L148.6 183.4 L150.8 182.7 L153.0 185.6 L155.2 191.6 L157.4 200.0 L159.6 209.9 L161.8 219.9 L164.0 229.0 L166.2 236.0 L168.4 240.1 L170.6 240.7 L172.8 237.8 L175.0 231.7 L177.2 223.1 L179.4 213.0 L181.6 202.5 L183.8 192.9 L186.0 185.3 L188.2 180.6 L190.4 179.3 L192.6 181.5 L194.8 187.0 L197.0 195.1 L199.2 204.8 L201.4 214.9 L203.6 224.2 L205.8 231.7 L208.0 236.3 L210.2 237.6 L212.4 235.3 L214.6 229.8 L216.8 221.5 L219.0 211.6 L221.2 201.1 L223.4 191.3 L225.6 183.2 L227.8 178.0 L230.0 176.0 L232.2 177.6 L234.4 182.5 L236.6 190.2 L238.8 199.7 L241.0 209.8 L243.2 219.4 L245.4 227.2 L247.6 232.5 L249.8 234.4 L252.0 232.7 L254.2 227.7 L256.4 219.9 L258.6 210.2 L260.8 199.7 L263.0 189.7 L265.2 181.3 L267.4 175.4 L269.6 172.8 L271.8 173.8 L274.0 178.1 L276.2 185.4 L278.4 194.6 L280.6 204.7 L282.8 214.5 L285.0 222.7 L287.2 228.5 L289.4 231.0 L291.6 230.0 L293.8 225.6 L296.0 218.2 L298.2 208.8 L300.4 198.4 L302.6 188.1 L304.8 179.3 L307.0 173.0 L309.2 169.8 L311.4 170.1 L313.6 173.8 L315.8 180.6 L318.0 189.5 L320.2 199.6 L322.4 209.5 L324.6 218.1 L326.8 224.4 L329.0 227.5 L331.2 227.2 L333.4 223.4 L335.6 216.5 L337.8 207.3 L340.0 197.0" fill="none" stroke="#6d28d9" stroke-width="11" stroke-linecap="round" opacity=".9"/><path d="M120.0 215.0 L122.2 225.0 L124.4 233.8 L126.6 240.3 L128.8 243.7 L131.0 243.7 L133.2 240.2 L135.4 233.6 L137.6 224.6 L139.8 214.3 L142.0 203.9 L144.2 194.6 L146.4 187.5 L148.6 183.4 L150.8 182.7 L153.0 185.6 L155.2 191.6 L157.4 200.0 L159.6 209.9 L161.8 219.9 L164.0 229.0 L166.2 236.0 L168.4 240.1 L170.6 240.7 L172.8 237.8 L175.0 231.7 L177.2 223.1 L179.4 213.0 L181.6 202.5 L183.8 192.9 L186.0 185.3 L188.2 180.6 L190.4 179.3 L192.6 181.5 L194.8 187.0 L197.0 195.1 L199.2 204.8 L201.4 214.9 L203.6 224.2 L205.8 231.7 L208.0 236.3 L210.2 237.6 L212.4 235.3 L214.6 229.8 L216.8 221.5 L219.0 211.6 L221.2 201.1 L223.4 191.3 L225.6 183.2 L227.8 178.0 L230.0 176.0 L232.2 177.6 L234.4 182.5 L236.6 190.2 L238.8 199.7 L241.0 209.8 L243.2 219.4 L245.4 227.2 L247.6 232.5 L249.8 234.4 L252.0 232.7 L254.2 227.7 L256.4 219.9 L258.6 210.2 L260.8 199.7 L263.0 189.7 L265.2 181.3 L267.4 175.4 L269.6 172.8 L271.8 173.8 L274.0 178.1 L276.2 185.4 L278.4 194.6 L280.6 204.7 L282.8 214.5 L285.0 222.7 L287.2 228.5 L289.4 231.0 L291.6 230.0 L293.8 225.6 L296.0 218.2 L298.2 208.8 L300.4 198.4 L302.6 188.1 L304.8 179.3 L307.0 173.0 L309.2 169.8 L311.4 170.1 L313.6 173.8 L315.8 180.6 L318.0 189.5 L320.2 199.6 L322.4 209.5 L324.6 218.1 L326.8 224.4 L329.0 227.5 L331.2 227.2 L333.4 223.4 L335.6 216.5 L337.8 207.3 L340.0 197.0" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="3 7"/><line x1="118" y1="215" x2="342" y2="197" stroke="#111827" stroke-width="2" stroke-dasharray="1 0"/><circle cx="122" cy="225" r="14" fill="#ea580c" stroke="#7c2d12" stroke-width="2"/><circle cx="150" cy="190" r="8" fill="#0891b2" stroke="#164e63" stroke-width="2"/><path d="M357.3 63.3L470 40" stroke="#0f766e" stroke-width="1.5" fill="none"/><circle cx="357.3" cy="63.3" r="2.5" fill="#0f766e"/><text x="476" y="45" font-size="15" fill="#14213d" font-weight="600">Proteína G (adhesión)</text><path d="M407.6 132.2L470 84" stroke="#7c3aed" stroke-width="1.5" fill="none"/><circle cx="407.6" cy="132.2" r="2.5" fill="#7c3aed"/><text x="476" y="89" font-size="15" fill="#14213d" font-weight="600">Proteína F (fusión)</text><path d="M150.0 190.0L470 128" stroke="#0891b2" stroke-width="1.5" fill="none"/><circle cx="150.0" cy="190.0" r="2.5" fill="#0891b2"/><text x="476" y="133" font-size="15" fill="#14213d" font-weight="600">P (fosfoproteína, cofactor)</text><path d="M300.0 205.0L470 172" stroke="#111827" stroke-width="1.5" fill="none"/><circle cx="300.0" cy="205.0" r="2.5" fill="#111827"/><text x="476" y="177" font-size="15" fill="#14213d" font-weight="600">ARN monocatenario (−), no segmentado</text><path d="M383.0 215.0L470 216" stroke="#92400e" stroke-width="1.5" fill="none"/><circle cx="383.0" cy="215.0" r="2.5" fill="#92400e"/><text x="476" y="221" font-size="15" fill="#14213d" font-weight="600">Proteína SH</text><path d="M122.0 225.0L470 260" stroke="#ea580c" stroke-width="1.5" fill="none"/><circle cx="122.0" cy="225.0" r="2.5" fill="#ea580c"/><text x="476" y="265" font-size="15" fill="#14213d" font-weight="600">L (ARN polimerasa ARN-dependiente)</text><path d="M300.0 246.0L470 304" stroke="#6d28d9" stroke-width="1.5" fill="none"/><circle cx="300.0" cy="246.0" r="2.5" fill="#6d28d9"/><text x="476" y="309" font-size="15" fill="#14213d" font-weight="600">Nucleocápside helicoidal (N + ARN)</text><path d="M362.5 291.5L470 348" stroke="#0e7490" stroke-width="1.5" fill="none"/><circle cx="362.5" cy="291.5" r="2.5" fill="#0e7490"/><text x="476" y="353" font-size="15" fill="#14213d" font-weight="600">Envoltura lipídica (bicapa)</text><path d="M306.3 323.9L470 392" stroke="#0f766e" stroke-width="1.5" fill="none"/><circle cx="306.3" cy="323.9" r="2.5" fill="#0f766e"/><text x="476" y="397" font-size="15" fill="#14213d" font-weight="600">Proteína M (matriz)</text><text x="230" y="428" text-anchor="middle" font-size="12" fill="#475569">Esquema didáctico, no a escala · virión pleomórfico de 150–300 nm (diapositivas)</text></svg></div>
+</div></header>
+<div class="wrap">
+<div class="legend"><b>Cómo leer las etiquetas:</b> <span class="src m">Murray</span> dato del libro (edición aportada) · <span class="src d">Diapositivas</span> dato solo de la exposición de tus compañeros · <span class="src r">Razonamiento</span> explicación fisiopatológica integradora que no aparece literalmente en las fuentes. Sin etiqueta: coincide en ambas o es la estructura lógica del tema.</div>
+<section class="sec" id="a">
+<h2>A · Introducción y generalidades</h2>
+<p class="lead">Qué es el VRS y por qué importa tanto en lactantes.</p>
+<p>El virus respiratorio sincitial es un virus ARN envuelto que infecta de forma casi exclusiva el epitelio del aparato respiratorio humano. <span class="src m">Murray</span> lo describe como la causa más frecuente de infección respiratoria aguda mortal en lactantes y niños pequeños, y como causa de enfermedad grave en adultos mayores e inmunocomprometidos. Fue aislado por primera vez de un chimpancé en 1956 <span class="src m">Murray</span>. Su nombre viene de su efecto en cultivo y en tejido: hace que las células se fusionen en <b>sincitios</b>.</p>
+<p>Solo infecta a humanos (rango de hospedador limitado a humanos <span class="src m">Murray</span>) y su tropismo es respiratorio: la infección se mantiene localizada en el epitelio, sin viremia. Produce desde un resfriado hasta bronquiolitis y neumonía. Casi todos los niños se infectan antes de los 2 años y las reinfecciones ocurren toda la vida.</p>
+
+<h3>Clasificación taxonómica: dos nomenclaturas distintas</h3>
+<div class="card diff">
+<h4>Diferencia entre fuentes (no las mezcles en el examen)</h4>
+<div class="grid2">
+<div><b>Murray</b> <span class="src m">Murray</span><ul><li>Familia <i>Paramyxoviridae</i>.</li><li>Subfamilia <i>Pneumovirinae</i>.</li><li>Género <i>Pneumovirus</i> (tabla 48.1). El metaneumovirus humano figura aparte, como <i>Metapneumovirus</i>.</li></ul></div>
+<div><b>Diapositivas</b> <span class="src d">Diapositivas</span><ul><li>Familia <i>Pneumoviridae</i> («clasificado clásicamente como <i>Pneumovirus</i>»).</li><li>Género <i>Ortopneumovirus</i> (<i>Orthopneumovirus</i>).</li><li>Especie <i>Ortopneumovirus hominis</i>.</li></ul></div>
+</div>
+<p style="margin-top:10px">Ambas describen el mismo virus; la diferencia es de nomenclatura. Si el doctor pregunta «familia del VRS», responde según la fuente que él use en clase y aclara la equivalencia.</p>
+</div>
+
+<h3>Grupos antigénicos</h3>
+<p>Existen dos tipos, <b>VRS-A y VRS-B</b>, y muchas cepas, todas causantes de las mismas enfermedades <span class="src m">Murray</span> <span class="src d">Diapositivas</span>. Murray no desarrolla diferencias clínicas entre A y B, y las diapositivas tampoco; no las inventes.</p>
+
+<h3>Tabla de identificación rápida</h3>
+<div class="tw"><table>
+<tr><th>Característica</th><th>Descripción</th></tr>
+<tr><td class="k">Nombre</td><td>Virus respiratorio sincitial (VRS / RSV)</td></tr>
+<tr><td class="k">Familia según Murray</td><td><i>Paramyxoviridae</i></td></tr>
+<tr><td class="k">Subfamilia según Murray</td><td><i>Pneumovirinae</i> (género <i>Pneumovirus</i>)</td></tr>
+<tr><td class="k">Familia según diapositivas</td><td><i>Pneumoviridae</i></td></tr>
+<tr><td class="k">Género</td><td>Murray: <i>Pneumovirus</i> · Diapositivas: <i>Ortopneumovirus</i></td></tr>
+<tr><td class="k">Especie</td><td><i>Ortopneumovirus hominis</i> <span class="src d">Diapositivas</span> (Murray no da especie)</td></tr>
+<tr><td class="k">Grupos antigénicos</td><td>VRS-A y VRS-B</td></tr>
+<tr><td class="k">Tipo de genoma</td><td>ARN monocatenario</td></tr>
+<tr><td class="k">Polaridad</td><td>Negativa (−)</td></tr>
+<tr><td class="k">Segmentación</td><td>No segmentado (a diferencia de influenza)</td></tr>
+<tr><td class="k">Envoltura</td><td>Sí, lipídica; virión pleomórfico (150–300 nm <span class="src d">Diapositivas</span>)</td></tr>
+<tr><td class="k">Nucleocápside</td><td>Helicoidal</td></tr>
+<tr><td class="k">Lugar de replicación</td><td>Citoplasma de la célula epitelial</td></tr>
+<tr><td class="k">Hospedador</td><td>Humano (único)</td></tr>
+</table></div>
+
+<h3>Tres grupos que concentran la gravedad</h3>
+<ul>
+<li><b>Lactantes:</b> bronquiolitis y neumonía; es la principal causa de hospitalización por bronquiolitis <span class="src d">Diapositivas</span>.</li>
+<li><b>Adultos mayores:</b> neumonía, sobre todo con enfermedad cardíaca o pulmonar previa; hay brotes en centros de cuidados prolongados <span class="src m">Murray</span>.</li>
+<li><b>Inmunocomprometidos:</b> mayor riesgo de enfermedad grave y de desenlace fatal <span class="src m">Murray</span>.</li>
+</ul>
+<div class="card rem"><h4>Lo que debes recordar antes de comenzar a estudiar</h4>
+<ul class="chk">
+<li>ARN monocatenario (−), no segmentado, envuelto, nucleocápside helicoidal, replicación citoplasmática.</li>
+<li><b>G adhiere, F fusiona.</b> G no es hemaglutinina ni neuraminidasa.</li>
+<li>F en prefusión es el blanco de los anticuerpos más neutralizantes; F también forma sincitios.</li>
+<li>NS1 y NS2 bloquean el interferón tipo I.</li>
+<li>Infección localizada, sin viremia. El daño es citopático e inmunomediado; los neutrófilos pesan mucho.</li>
+<li>Tapón de moco + fibrina + detritos necróticos en bronquiolos estrechos del lactante → atrapamiento aéreo, atelectasia, alteración V/Q, hipoxemia.</li>
+<li>La infección natural no protege de reinfecciones.</li>
+</ul></div>
+</section>
+
+<section class="sec" id="b">
+<h2>B · Epidemiología</h2>
+<p class="lead">Quién se infecta, cuándo y dónde. Separo lo que dice Murray de lo que dicen las diapositivas.</p>
+
+<h3>1. Distribución mundial</h3>
+<p>El VRS es ubicuo y está presente en todo el mundo <span class="src m">Murray</span> <span class="src d">Diapositivas</span>. Virtualmente todos los niños se infectan antes de los 2 años y hay reinfecciones durante toda la vida. Las diapositivas lo llaman la principal causa de hospitalización por bronquiolitis en lactantes y señalan mayor gravedad en menores de seis meses, prematuros y adultos mayores.</p>
+<div class="card diff"><h4>Cifras de Murray (edición aportada, no son datos epidemiológicos actuales verificados)</h4>
+<ul>
+<li>Infecciones anuales en el mundo: 64 millones; mortalidad: 160 000.</li>
+<li>Entre 25 % y 40 % de esos casos comprometen vías respiratorias inferiores; cerca de 1 % requiere hospitalización (hasta 95 000 niños al año en EE. UU.).</li>
+<li>Mayores de 65 años: al menos 60 000 a 160 000 hospitalizaciones y 6000 a 10 000 muertes por año.</li>
+<li>Periodo de incubación: 4 a 5 días.</li>
+</ul>
+<p>Usa estas cifras como «lo que dice el libro», nunca como estadística vigente. Las diapositivas incluyen mapas mundiales de tasas estandarizadas (ASDR y DALY) pero no dan cifras en el texto.</p></div>
+<p><b>VRS-A y VRS-B:</b> ambos circulan; las fuentes aportadas no detallan diferencias epidemiológicas entre ellos.</p>
+
+<h3>2. Epidemiología por grupos etarios</h3>
+<div class="tw"><table>
+<tr><th>Grupo</th><th>Qué ocurre</th></tr>
+<tr><td class="k">Lactantes</td><td>Altísima susceptibilidad; bronquiolitis y neumonía; riesgo de hospitalización, apnea y dificultad respiratoria (apnea: complicación listada en diapositivas).</td></tr>
+<tr><td class="k">Prematuros</td><td>Riesgo de enfermedad grave y fatal <span class="src m">Murray</span>. Murray no explica la causa; la inmadurez respiratoria y la vía aérea pequeña son el razonamiento habitual <span class="src r">Razonamiento</span>.</td></tr>
+<tr><td class="k">Niños pequeños</td><td>Espectro de leve a neumonía; rinitis febril y faringitis (tabla 48.4). Los menores de 2 años con cardiopatía congénita compleja o enfermedad pulmonar crónica tienen alto riesgo <span class="src m">Murray</span>.</td></tr>
+<tr><td class="k">Adultos</td><td>Reinfección con síntomas más leves: rinorrea, resfriado común; la reinfección puede presentarse como exacerbación de asma <span class="src m">Murray</span>.</td></tr>
+<tr><td class="k">Adultos mayores</td><td>Mayor riesgo de enfermedad grave con EPOC, asma o enfermedad cardíaca; neumonía y hospitalización; brotes en residencias <span class="src m">Murray</span>.</td></tr>
+<tr><td class="k">Inmunocomprometidos</td><td>Mayor riesgo de infección grave y complicaciones <span class="src m">Murray</span>.</td></tr>
+</table></div>
+
+<h3>3. Estacionalidad</h3>
+<p>Las infecciones ocurren casi siempre en <b>otoño e invierno</b> <span class="src m">Murray</span> (en EE. UU., de septiembre a enero). A diferencia de la influenza, que a veces «salta» un año, <b>las epidemias de VRS ocurren todos los años</b>. Las diapositivas añaden que la circulación estacional varía según la región. Murray no explica el mecanismo ambiental; el libro sí señala que el virión envuelto se inactiva fácilmente con sequedad y ácido (Box 48.10).</p>
+
+<h3>4. Perú y Puno <span class="src d">Diapositivas</span></h3>
+<ul>
+<li>Circulación nacional vigilada por el INS.</li>
+<li>Importante agente de infecciones respiratorias agudas graves.</li>
+<li>Circulación estacional variable según la región.</li>
+<li>Cocirculación con influenza, SARS-CoV-2 y otros virus respiratorios.</li>
+<li><b>Puno:</b> las bajas temperaturas y los ambientes cerrados favorecen la transmisión; atención especial a lactantes y niños pequeños; importa la vigilancia de bronquiolitis y neumonía; la DIRESA Puno realiza actividades de inmunización para proteger a gestantes y recién nacidos.</li>
+</ul>
+<p>Estos datos son cualitativos y provienen solo de la exposición. No hay cifras peruanas en las fuentes; no las busques de memoria.</p>
+
+<h3>5. Grupos de riesgo</h3>
+<div class="tw"><table>
+<tr><th>Grupo poblacional</th><th>Motivo de susceptibilidad</th><th>Complicaciones posibles</th></tr>
+<tr><td class="k">Menores de 6 meses</td><td>Bronquiolos muy estrechos; anticuerpos maternos no bastan (Box 48.9)</td><td>Bronquiolitis grave, apnea, insuficiencia respiratoria</td></tr>
+<tr><td class="k">Prematuros</td><td>Vía aérea y pulmón inmaduros <span class="src r">Razonamiento</span></td><td>Enfermedad grave, a veces fatal</td></tr>
+<tr><td class="k">&lt;2 años con cardiopatía congénita o enfermedad pulmonar crónica</td><td>Reserva cardiopulmonar limitada <span class="src r">Razonamiento</span></td><td>Descompensación cardiopulmonar, hipoxemia grave</td></tr>
+<tr><td class="k">Adultos mayores</td><td>Enfermedad pulmonar o cardíaca previa</td><td>Neumonía, hospitalización, descompensación</td></tr>
+<tr><td class="k">Asma / EPOC</td><td>Vía aérea ya reactiva o dañada</td><td>Exacerbación de la enfermedad de base (Murray)</td></tr>
+<tr><td class="k">Inmunocomprometidos</td><td>Control inmunitario deficiente</td><td>Infección grave, desenlace fatal</td></tr>
+</table></div>
+
+<div class="card pur"><h4>¿Por qué el VRS es un problema especialmente importante en los lactantes?</h4>
+<ol>
+<li><b>Todos se infectan</b> antes de los 2 años y no hay inmunidad previa en la primoinfección.</li>
+<li><b>Calibre bronquiolar mínimo:</b> los tapones de moco, fibrina y detritos obstruyen con facilidad vías tan estrechas <span class="src m">Murray</span>.</li>
+<li><b>La protección materna no basta</b> si la madre no fue inmunizada (Box 48.9).</li>
+<li><b>Alta transmisión</b> en hogares, guarderías y hospitales; un brote en una unidad neonatal puede ser devastador <span class="src m">Murray</span>.</li>
+<li>La infección natural <b>no deja inmunidad duradera</b>, pero la primera infección es la más grave porque ocurre cuando las vías aéreas son más pequeñas <span class="src r">Razonamiento</span>.</li>
+</ol></div>
+</section>
+<section class="sec est" id="c">
+<h2>C · Fisiología y estructura viral</h2>
+<p class="lead">Prioridad máxima del examen. Aquí se decide cómo entra el virus, cómo se propaga y por qué es tan eficaz sobre el epitelio respiratorio.</p>
+
+<h3>1. Morfología</h3>
+<ul>
+<li><b>Pleomórfico</b>, de <b>150–300 nm</b> <span class="src d">Diapositivas</span> (Murray da 156–300 nm para los paramixovirus en general).</li>
+<li><b>Envoltura lipídica</b> derivada de la membrana plasmática de la célula; sobre ella emergen las glucoproteínas.</li>
+<li><b>Nucleocápside helicoidal:</b> ARN (−) recubierto por N, con P y L asociadas.</li>
+<li><b>Proteína M</b> tapizando la cara interna de la envoltura.</li>
+<li>Replicación <b>citoplasmática</b> y salida por <b>gemación</b> sin matar de inmediato a la célula <span class="src m">Murray</span> (Box 48.1).</li>
+</ul>
+<figure><svg viewBox="0 0 800 440" role="img" class="fig"><title>Estructura del virión del VRS</title><desc>Corte esquemático del virión con envoltura lipídica, glucoproteínas G y F, proteína SH, matriz M, nucleocápside helicoidal con ARN negativo, P y L.</desc><circle cx="230" cy="215" r="160" fill="#e6f4f8" stroke="#0e7490" stroke-width="3"/><circle cx="230" cy="215" r="146" fill="#fff" stroke="#0e7490" stroke-width="2"/><circle cx="230" cy="215" r="133" fill="none" stroke="#0f766e" stroke-width="6" stroke-dasharray="10 4" opacity=".85"/><path d="M387.6 242.8L403.3 245.6M419.3 231.6L403.3 245.6L413.5 264.2" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="380.4" y1="269.7" x2="414.2" y2="282.0" stroke="#0f766e" stroke-width="3"/><circle cx="414.2" cy="282.0" r="5" fill="#0f766e"/><path d="M368.6 295.0L382.4 303.0M402.2 295.3L382.4 303.0L385.6 324.0" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="352.6" y1="317.8" x2="380.1" y2="341.0" stroke="#0f766e" stroke-width="3"/><circle cx="380.1" cy="341.0" r="5" fill="#0f766e"/><path d="M332.8 337.6L343.1 349.8M364.4 349.4L343.1 349.8L339.0 370.6" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="310.0" y1="353.6" x2="328.0" y2="384.7" stroke="#0f766e" stroke-width="3"/><circle cx="328.0" cy="384.7" r="5" fill="#0f766e"/><path d="M284.7 365.4L290.2 380.4M310.3 387.2L290.2 380.4L279.2 398.5" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="257.8" y1="372.6" x2="264.0" y2="408.0" stroke="#0f766e" stroke-width="3"/><circle cx="264.0" cy="408.0" r="5" fill="#0f766e"/><path d="M230.0 375.0L230.0 391.0M246.6 404.3L230.0 391.0L213.4 404.3" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="202.2" y1="372.6" x2="196.0" y2="408.0" stroke="#0f766e" stroke-width="3"/><circle cx="196.0" cy="408.0" r="5" fill="#0f766e"/><path d="M175.3 365.4L169.8 380.4M180.8 398.5L169.8 380.4L149.7 387.2" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="150.0" y1="353.6" x2="132.0" y2="384.7" stroke="#0f766e" stroke-width="3"/><circle cx="132.0" cy="384.7" r="5" fill="#0f766e"/><path d="M127.2 337.6L116.9 349.8M121.0 370.6L116.9 349.8L95.6 349.4" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="107.4" y1="317.8" x2="79.9" y2="341.0" stroke="#0f766e" stroke-width="3"/><circle cx="79.9" cy="341.0" r="5" fill="#0f766e"/><path d="M91.4 295.0L77.6 303.0M74.4 324.0L77.6 303.0L57.8 295.3" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="79.6" y1="269.7" x2="45.8" y2="282.0" stroke="#0f766e" stroke-width="3"/><circle cx="45.8" cy="282.0" r="5" fill="#0f766e"/><path d="M72.4 242.8L56.7 245.6M46.5 264.2L56.7 245.6L40.7 231.6" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="70.0" y1="215.0" x2="34.0" y2="215.0" stroke="#0f766e" stroke-width="3"/><circle cx="34.0" cy="215.0" r="5" fill="#0f766e"/><path d="M72.4 187.2L56.7 184.4M40.7 198.4L56.7 184.4L46.5 165.8" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="79.6" y1="160.3" x2="45.8" y2="148.0" stroke="#0f766e" stroke-width="3"/><circle cx="45.8" cy="148.0" r="5" fill="#0f766e"/><path d="M91.4 135.0L77.6 127.0M57.8 134.7L77.6 127.0L74.4 106.0" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="107.4" y1="112.2" x2="79.9" y2="89.0" stroke="#0f766e" stroke-width="3"/><circle cx="79.9" cy="89.0" r="5" fill="#0f766e"/><path d="M127.2 92.4L116.9 80.2M95.6 80.6L116.9 80.2L121.0 59.4" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="150.0" y1="76.4" x2="132.0" y2="45.3" stroke="#0f766e" stroke-width="3"/><circle cx="132.0" cy="45.3" r="5" fill="#0f766e"/><path d="M175.3 64.6L169.8 49.6M149.7 42.8L169.8 49.6L180.8 31.5" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="202.2" y1="57.4" x2="196.0" y2="22.0" stroke="#0f766e" stroke-width="3"/><circle cx="196.0" cy="22.0" r="5" fill="#0f766e"/><path d="M230.0 55.0L230.0 39.0M213.4 25.7L230.0 39.0L246.6 25.7" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="257.8" y1="57.4" x2="264.0" y2="22.0" stroke="#0f766e" stroke-width="3"/><circle cx="264.0" cy="22.0" r="5" fill="#0f766e"/><path d="M284.7 64.6L290.2 49.6M279.2 31.5L290.2 49.6L310.3 42.8" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="310.0" y1="76.4" x2="328.0" y2="45.3" stroke="#0f766e" stroke-width="3"/><circle cx="328.0" cy="45.3" r="5" fill="#0f766e"/><line x1="352.6" y1="112.2" x2="380.1" y2="89.0" stroke="#0f766e" stroke-width="3"/><circle cx="380.1" cy="89.0" r="5" fill="#0f766e"/><path d="M368.6 135.0L382.4 127.0M385.6 106.0L382.4 127.0L402.2 134.7" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="380.4" y1="160.3" x2="414.2" y2="148.0" stroke="#0f766e" stroke-width="3"/><circle cx="414.2" cy="148.0" r="5" fill="#0f766e"/><path d="M387.6 187.2L403.3 184.4M413.5 165.8L403.3 184.4L419.3 198.4" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/><line x1="332.8" y1="92.4" x2="357.3" y2="63.3" stroke="#0f766e" stroke-width="4"/><circle cx="357.3" cy="63.3" r="7" fill="#0f766e"/><path d="M375.0 147.4L393.1 138.9M398.0 114.1L393.1 138.9L415.3 151.2" stroke="#7c3aed" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="383.0" cy="215.0" r="5.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/><circle cx="282.3" cy="358.8" r="5.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/><circle cx="112.8" cy="313.3" r="5.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/><circle cx="97.5" cy="138.5" r="5.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/><circle cx="256.6" cy="64.3" r="5.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/><circle cx="362.5" cy="138.5" r="5.5" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/><path d="M120.0 215.0 L122.2 225.0 L124.4 233.8 L126.6 240.3 L128.8 243.7 L131.0 243.7 L133.2 240.2 L135.4 233.6 L137.6 224.6 L139.8 214.3 L142.0 203.9 L144.2 194.6 L146.4 187.5 L148.6 183.4 L150.8 182.7 L153.0 185.6 L155.2 191.6 L157.4 200.0 L159.6 209.9 L161.8 219.9 L164.0 229.0 L166.2 236.0 L168.4 240.1 L170.6 240.7 L172.8 237.8 L175.0 231.7 L177.2 223.1 L179.4 213.0 L181.6 202.5 L183.8 192.9 L186.0 185.3 L188.2 180.6 L190.4 179.3 L192.6 181.5 L194.8 187.0 L197.0 195.1 L199.2 204.8 L201.4 214.9 L203.6 224.2 L205.8 231.7 L208.0 236.3 L210.2 237.6 L212.4 235.3 L214.6 229.8 L216.8 221.5 L219.0 211.6 L221.2 201.1 L223.4 191.3 L225.6 183.2 L227.8 178.0 L230.0 176.0 L232.2 177.6 L234.4 182.5 L236.6 190.2 L238.8 199.7 L241.0 209.8 L243.2 219.4 L245.4 227.2 L247.6 232.5 L249.8 234.4 L252.0 232.7 L254.2 227.7 L256.4 219.9 L258.6 210.2 L260.8 199.7 L263.0 189.7 L265.2 181.3 L267.4 175.4 L269.6 172.8 L271.8 173.8 L274.0 178.1 L276.2 185.4 L278.4 194.6 L280.6 204.7 L282.8 214.5 L285.0 222.7 L287.2 228.5 L289.4 231.0 L291.6 230.0 L293.8 225.6 L296.0 218.2 L298.2 208.8 L300.4 198.4 L302.6 188.1 L304.8 179.3 L307.0 173.0 L309.2 169.8 L311.4 170.1 L313.6 173.8 L315.8 180.6 L318.0 189.5 L320.2 199.6 L322.4 209.5 L324.6 218.1 L326.8 224.4 L329.0 227.5 L331.2 227.2 L333.4 223.4 L335.6 216.5 L337.8 207.3 L340.0 197.0" fill="none" stroke="#6d28d9" stroke-width="11" stroke-linecap="round" opacity=".9"/><path d="M120.0 215.0 L122.2 225.0 L124.4 233.8 L126.6 240.3 L128.8 243.7 L131.0 243.7 L133.2 240.2 L135.4 233.6 L137.6 224.6 L139.8 214.3 L142.0 203.9 L144.2 194.6 L146.4 187.5 L148.6 183.4 L150.8 182.7 L153.0 185.6 L155.2 191.6 L157.4 200.0 L159.6 209.9 L161.8 219.9 L164.0 229.0 L166.2 236.0 L168.4 240.1 L170.6 240.7 L172.8 237.8 L175.0 231.7 L177.2 223.1 L179.4 213.0 L181.6 202.5 L183.8 192.9 L186.0 185.3 L188.2 180.6 L190.4 179.3 L192.6 181.5 L194.8 187.0 L197.0 195.1 L199.2 204.8 L201.4 214.9 L203.6 224.2 L205.8 231.7 L208.0 236.3 L210.2 237.6 L212.4 235.3 L214.6 229.8 L216.8 221.5 L219.0 211.6 L221.2 201.1 L223.4 191.3 L225.6 183.2 L227.8 178.0 L230.0 176.0 L232.2 177.6 L234.4 182.5 L236.6 190.2 L238.8 199.7 L241.0 209.8 L243.2 219.4 L245.4 227.2 L247.6 232.5 L249.8 234.4 L252.0 232.7 L254.2 227.7 L256.4 219.9 L258.6 210.2 L260.8 199.7 L263.0 189.7 L265.2 181.3 L267.4 175.4 L269.6 172.8 L271.8 173.8 L274.0 178.1 L276.2 185.4 L278.4 194.6 L280.6 204.7 L282.8 214.5 L285.0 222.7 L287.2 228.5 L289.4 231.0 L291.6 230.0 L293.8 225.6 L296.0 218.2 L298.2 208.8 L300.4 198.4 L302.6 188.1 L304.8 179.3 L307.0 173.0 L309.2 169.8 L311.4 170.1 L313.6 173.8 L315.8 180.6 L318.0 189.5 L320.2 199.6 L322.4 209.5 L324.6 218.1 L326.8 224.4 L329.0 227.5 L331.2 227.2 L333.4 223.4 L335.6 216.5 L337.8 207.3 L340.0 197.0" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="3 7"/><line x1="118" y1="215" x2="342" y2="197" stroke="#111827" stroke-width="2" stroke-dasharray="1 0"/><circle cx="122" cy="225" r="14" fill="#ea580c" stroke="#7c2d12" stroke-width="2"/><circle cx="150" cy="190" r="8" fill="#0891b2" stroke="#164e63" stroke-width="2"/><path d="M357.3 63.3L470 40" stroke="#0f766e" stroke-width="1.5" fill="none"/><circle cx="357.3" cy="63.3" r="2.5" fill="#0f766e"/><text x="476" y="45" font-size="15" fill="#14213d" font-weight="600">Proteína G (adhesión)</text><path d="M407.6 132.2L470 84" stroke="#7c3aed" stroke-width="1.5" fill="none"/><circle cx="407.6" cy="132.2" r="2.5" fill="#7c3aed"/><text x="476" y="89" font-size="15" fill="#14213d" font-weight="600">Proteína F (fusión)</text><path d="M150.0 190.0L470 128" stroke="#0891b2" stroke-width="1.5" fill="none"/><circle cx="150.0" cy="190.0" r="2.5" fill="#0891b2"/><text x="476" y="133" font-size="15" fill="#14213d" font-weight="600">P (fosfoproteína, cofactor)</text><path d="M300.0 205.0L470 172" stroke="#111827" stroke-width="1.5" fill="none"/><circle cx="300.0" cy="205.0" r="2.5" fill="#111827"/><text x="476" y="177" font-size="15" fill="#14213d" font-weight="600">ARN monocatenario (−), no segmentado</text><path d="M383.0 215.0L470 216" stroke="#92400e" stroke-width="1.5" fill="none"/><circle cx="383.0" cy="215.0" r="2.5" fill="#92400e"/><text x="476" y="221" font-size="15" fill="#14213d" font-weight="600">Proteína SH</text><path d="M122.0 225.0L470 260" stroke="#ea580c" stroke-width="1.5" fill="none"/><circle cx="122.0" cy="225.0" r="2.5" fill="#ea580c"/><text x="476" y="265" font-size="15" fill="#14213d" font-weight="600">L (ARN polimerasa ARN-dependiente)</text><path d="M300.0 246.0L470 304" stroke="#6d28d9" stroke-width="1.5" fill="none"/><circle cx="300.0" cy="246.0" r="2.5" fill="#6d28d9"/><text x="476" y="309" font-size="15" fill="#14213d" font-weight="600">Nucleocápside helicoidal (N + ARN)</text><path d="M362.5 291.5L470 348" stroke="#0e7490" stroke-width="1.5" fill="none"/><circle cx="362.5" cy="291.5" r="2.5" fill="#0e7490"/><text x="476" y="353" font-size="15" fill="#14213d" font-weight="600">Envoltura lipídica (bicapa)</text><path d="M306.3 323.9L470 392" stroke="#0f766e" stroke-width="1.5" fill="none"/><circle cx="306.3" cy="323.9" r="2.5" fill="#0f766e"/><text x="476" y="397" font-size="15" fill="#14213d" font-weight="600">Proteína M (matriz)</text><text x="230" y="428" text-anchor="middle" font-size="12" fill="#475569">Esquema didáctico, no a escala · virión pleomórfico de 150–300 nm (diapositivas)</text></svg><figcaption>Figura 1. Virión del VRS. Glucoproteínas G y F, SH y bicapa lipídica afuera; matriz M debajo de la envoltura; adentro, nucleocápside helicoidal con el ARN (−), P y L. Esquema original didáctico basado en las figuras 48.1 de Murray y el esquema de las diapositivas.</figcaption></figure>
+<div class="card prot"><h4>¿Por qué importa que sea envuelto?</h4>
+<p>La envoltura es una membrana lipídica robusta para entrar (se fusiona con la célula) pero frágil fuera del cuerpo: Murray indica que el virión se inactiva con facilidad por sequedad y ácido (Box 48.10). Por eso la transmisión necesita <b>contacto estrecho, gotículas grandes, manos y fómites húmedos recientes</b>, y por eso lavarse las manos y desinfectar superficies funcionan <span class="src r">Razonamiento</span>.</p></div>
+
+<h3>2. Organización del genoma</h3>
+<ul>
+<li>ARN monocatenario, polaridad negativa, <b>no segmentado</b>.</li>
+<li>Aproximadamente <b>15,2 kb</b>; <b>10 genes que codifican 11 proteínas</b> <span class="src d">Diapositivas</span>.</li>
+</ul>
+<div class="hflow ui" aria-label="Orden génico">
+<span class="node p">3′</span><span class="node g">NS1</span><span class="node g">NS2</span><span class="node">N</span><span class="node">P</span><span class="node">M</span><span class="node">SH</span><span class="node g">G</span><span class="node g">F</span><span class="node">M2</span><span class="node">L</span><span class="node p">5′</span>
+</div>
+<p style="font-size:14px;color:var(--mut)">Orden génico 3′→5′ y la razón de las 11 proteínas (el gen M2 codifica M2-1 y M2-2): conocimiento general de virología <span class="src r">Razonamiento</span>; no aparece en los dos archivos. Los genes no segmentados se leen en cadena desde el extremo 3′.</p>
+<div class="card rem"><h4>¿Qué significa «ARN de sentido negativo» y por qué lleva una polimerasa?</h4>
+<p>El ARN (−) es complementario al ARNm: los ribosomas no pueden traducirlo directamente. Para producir ARNm primero hay que copiarlo, y la célula humana no tiene una ARN polimerasa dependiente de ARN. Por eso el virión trae <b>L</b> (con P) dentro de la nucleocápside <span class="src m">Murray</span>: «la ARN polimerasa es transportada a la célula como parte de la nucleocápside». Además, el genoma desnudo no es infeccioso; el complejo ribonucleoproteico sí.</p></div>
+
+<h3>3. Proteínas virales</h3>
+<figure><div class="vmap">
+<div class="vcol" style="background:#e3f5f1"><h5 style="color:var(--prot)">Superficie (envoltura)</h5><span class="chip"><b>G</b>adhesión</span><span class="chip"><b>F</b>fusión, sincitios</span><span class="chip"><b>SH</b>proteína hidrofóbica pequeña</span></div>
+<div class="vcol" style="background:#e6f4f8"><h5 style="color:var(--teal)">Interior estructural</h5><span class="chip"><b>M</b>matriz, ensamblaje</span><span class="chip"><b>N</b>cubre el ARN</span><span class="chip"><b>P</b>cofactor de la polimerasa</span><span class="chip"><b>L</b>polimerasa</span></div>
+<div class="vcol" style="background:#f1ecfd"><h5 style="color:var(--pur)">Reguladoras / no estructurales</h5><span class="chip"><b>NS1, NS2</b>antagonistas del interferón</span><span class="chip"><b>M2-1</b>antiterminación</span><span class="chip"><b>M2-2</b>equilibrio transcripción/replicación</span></div>
+</div><figcaption>Figura 2. Mapa de proteínas por localización y función. NS1 y NS2 son no estructurales: se producen en la célula infectada y no forman parte del virión.</figcaption></figure>
+
+<h4>Proteína G (adhesión) <span class="src m">Murray</span> <span class="src d">Diapositivas</span></h4>
+<ul>
+<li>Glucoproteína transmembrana de la envoltura: es la <b>proteína de adhesión</b>.</li>
+<li>Diapositivas: se une al receptor <b>CX3CR1</b> del epitelio y a <b>glucosaminoglucanos (heparán sulfato)</b>. Murray: se une a «muchas proteínas de superficie celular» y a proteoglicanos de heparán sulfato. La figura de las diapositivas también rotula nucleolina.</li>
+<li>Determina el reconocimiento del epitelio respiratorio, es decir, contribuye al <b>tropismo</b>.</li>
+<li><b>No es hemaglutinina ni neuraminidasa:</b> no se une a ácido siálico ni a eritrocitos, por lo que el virus no necesita neuraminidasa (Murray). La HN de parainfluenza y paperas sí se une a ácido siálico y usa la neuraminidasa para cortarlo y liberarse.</li>
+</ul>
+
+<h4>Proteína F (fusión)</h4>
+<ul>
+<li>Glucoproteína transmembrana de la envoltura. Para fusionar, debe activarse por escisión proteolítica en F1 y F2 unidas por puente disulfuro <span class="src m">Murray</span> (descrito para paramixovirus en general).</li>
+<li>Al unirse, F «se pliega sobre sí misma» y expone regiones hidrófobas que facilitan la entrada por fusión <span class="src m">Murray</span>.</li>
+<li>Fusiona la envoltura viral con la membrana celular (entrada) y fusiona células vecinas (<b>sincitios</b>), lo que permite propagarse célula a célula evadiendo anticuerpos <span class="src d">Diapositivas</span>.</li>
+<li>Principal blanco de anticuerpos neutralizantes y base de vacunas y anticuerpos monoclonales.</li>
+</ul>
+<figure><svg viewBox="0 0 760 400" class="fig" role="img" aria-labelledby="t2"><title id="t2">Proteína F en conformación prefusión y posfusión</title><text x="110" y="28" font-size="15" font-weight="700" fill="#6d28d9" text-anchor="middle">F prefusión</text><rect x="20" y="330" width="180" height="26" rx="6" fill="#e6f4f8" stroke="#0e7490"/><text x="110" y="347" font-size="12" text-anchor="middle" fill="#0e7490">envoltura viral</text><path d="M110 330V250" stroke="#7c3aed" stroke-width="8"/><ellipse cx="110" cy="215" rx="42" ry="48" fill="#ddd6fe" stroke="#7c3aed" stroke-width="3"/><circle cx="110" cy="240" r="8" fill="#f59e0b" stroke="#92400e"/><text x="110" y="205" font-size="11" text-anchor="middle" fill="#4c1d95">cabeza</text><text x="110" y="219" font-size="11" text-anchor="middle" fill="#4c1d95">compacta</text><path d="M110 163V135M110 135L88 108M110 135L132 108" stroke="#0f766e" stroke-width="6" stroke-linecap="round" fill="none"/><text x="110" y="92" font-size="12" text-anchor="middle" fill="#0f766e" font-weight="600">anticuerpo neutralizante</text><text x="110" y="96" font-size="12" text-anchor="middle" fill="#0f766e" font-weight="600" dy="0"></text><text x="110" y="385" font-size="12" text-anchor="middle" fill="#334155">péptido de fusión oculto (punto naranja)</text><path d="M235 200H325" stroke="#14213d" stroke-width="4" marker-end="url(#ar)"/><defs><marker id="ar" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 0L14 7L0 14z" fill="#14213d"/></marker></defs><text x="280" y="180" font-size="12" text-anchor="middle" fill="#14213d" font-weight="600">activación</text><text x="280" y="225" font-size="11" text-anchor="middle" fill="#475569">cambio irreversible</text><text x="560" y="28" font-size="15" font-weight="700" fill="#c2410c" text-anchor="middle">F posfusión</text><rect x="360" y="40" width="360" height="26" rx="6" fill="#fde68a" stroke="#92400e"/><text x="540" y="57" font-size="12" text-anchor="middle" fill="#78350f">membrana de la célula del hospedador</text><rect x="360" y="330" width="360" height="26" rx="6" fill="#e6f4f8" stroke="#0e7490"/><text x="540" y="347" font-size="12" text-anchor="middle" fill="#0e7490">envoltura viral (se fusiona con la membrana)</text><path d="M540 330V80" stroke="#c2410c" stroke-width="9"/><path d="M522 330L540 250L558 330" fill="#fed7aa" stroke="#c2410c" stroke-width="3"/><circle cx="540" cy="68" r="8" fill="#f59e0b" stroke="#92400e"/><text x="590" y="150" font-size="12" fill="#334155">estructura alargada y estable</text><text x="590" y="166" font-size="12" fill="#334155">péptido de fusión insertado</text><text x="590" y="182" font-size="12" fill="#334155">en la membrana celular</text><text x="540" y="378" font-size="12" text-anchor="middle" fill="#334155">conformación final tras la fusión</text><text x="540" y="394" font-size="12" text-anchor="middle" fill="#334155">(no es el blanco principal de los anticuerpos más neutralizantes)</text></svg><figcaption>Figura 3. F prefusión frente a posfusión (esquema didáctico). Prefusión: cabeza compacta, péptido de fusión escondido, blanco de los anticuerpos altamente neutralizantes (diapositivas). Posfusión: conformación final tras la fusión.</figcaption></figure>
+<div class="tw"><table>
+<tr><th>F prefusión</th><th>F posfusión</th></tr>
+<tr><td>Conformación inicial en el virión, metaestable <span class="src r">Razonamiento</span></td><td>Conformación final, tras la fusión <span class="src d">Diapositivas</span></td></tr>
+<tr><td>Blanco principal de anticuerpos <b>altamente neutralizantes</b> <span class="src d">Diapositivas</span></td><td>No es el blanco principal de los anticuerpos más potentes <span class="src d">Diapositivas</span></td></tr>
+<tr><td>Es la forma que usan las vacunas (F estabilizada en prefusión, Murray) y nirsevimab (diapositivas)</td><td>Resulta del cambio estructural irreversible que acompaña a la fusión</td></tr>
+</table></div>
+
+<h4>Proteína SH (small hydrophobic)</h4>
+<p>Proteína pequeña, hidrofóbica, ubicada en la envoltura. Las diapositivas le atribuyen <b>modulación de respuestas celulares</b>. Murray solo indica que los pneumovirus codifican SH y M2 (tabla 48.2). <b>Las fuentes no desarrollan un mecanismo molecular concreto de SH</b>; en el examen responde con eso y no inventes otro.</p>
+
+<h4>NS1 y NS2</h4>
+<p>No estructurales. Son <b>antagonistas de la inmunidad innata</b> que bloquean la señalización del <b>interferón tipo I</b> <span class="src d">Diapositivas</span> (NS1: inhibición de respuestas antivirales; NS2: interferencia con la señalización de IFN). Murray señala de manera general que los paramixovirus codifican proteínas para evadir al IFN tipo I (en otros géneros, V y C).</p>
+
+<h4>N, P, L, M, M2-1, M2-2</h4>
+<ul>
+<li><b>N:</b> nucleoproteína; cubre el ARN y forma la nucleocápside helicoidal; protege al genoma y mantiene su estructura.</li>
+<li><b>P:</b> fosfoproteína; cofactor de la polimerasa, parte del complejo de transcripción.</li>
+<li><b>L:</b> la ARN polimerasa dependiente de ARN; hace ARNm y copia el genoma.</li>
+<li><b>M:</b> matriz, bajo la envoltura; organiza la nucleocápside y dirige el ensamblaje y la gemación.</li>
+<li><b>M2-1:</b> factor de <b>antiterminación</b> de la transcripción. <b>M2-2:</b> regula el equilibrio entre transcripción y replicación <span class="src d">Diapositivas</span>. No son la proteína M2 (canal iónico) de influenza.</li>
+</ul>
+
+<h4>Tabla maestra de proteínas</h4>
+<div class="tw"><table>
+<tr><th>Proteína</th><th>Naturaleza / localización</th><th>Función molecular</th><th>Importancia para la infección</th></tr>
+<tr><td class="k">G</td><td>Glucoproteína de envoltura</td><td>Adhesión a CX3CR1 y heparán sulfato; sin actividad HA ni NA</td><td>Inicia la infección; tropismo respiratorio</td></tr>
+<tr><td class="k">F</td><td>Glucoproteína de envoltura (F1/F2)</td><td>Fusión de membranas; sincitios</td><td>Entrada, propagación, blanco de neutralización</td></tr>
+<tr><td class="k">SH</td><td>Proteína de envoltura, hidrofóbica</td><td>Modulación de respuestas celulares (diapositivas)</td><td>Interacción con la célula hospedadora; mecanismo no detallado en las fuentes</td></tr>
+<tr><td class="k">NS1</td><td>No estructural (célula infectada)</td><td>Inhibe respuestas antivirales; bloquea IFN tipo I</td><td>Permite replicar pese a la defensa innata</td></tr>
+<tr><td class="k">NS2</td><td>No estructural</td><td>Interfiere con la señalización de IFN</td><td>Evasión de la inmunidad innata</td></tr>
+<tr><td class="k">N</td><td>Nucleocápside</td><td>Cubre el ARN</td><td>Protege el genoma; forma la hélice</td></tr>
+<tr><td class="k">P</td><td>Nucleocápside / complejo polimerasa</td><td>Cofactor de L</td><td>Transcripción y replicación</td></tr>
+<tr><td class="k">L</td><td>Nucleocápside</td><td>ARN polimerasa dependiente de ARN</td><td>Síntesis de ARNm y de genomas</td></tr>
+<tr><td class="k">M</td><td>Cara interna de la envoltura</td><td>Estructural; organiza la nucleocápside</td><td>Ensamblaje y gemación</td></tr>
+<tr><td class="k">M2-1</td><td>Proteína reguladora</td><td>Antiterminación de la transcripción</td><td>Eficiencia de la transcripción</td></tr>
+<tr><td class="k">M2-2</td><td>Proteína reguladora</td><td>Equilibrio transcripción/replicación</td><td>Regula el ciclo viral</td></tr>
+</table></div>
+
+<h3>4. G frente a F</h3>
+<div class="tw"><table>
+<tr><th>Proteína G</th><th>Proteína F</th></tr>
+<tr><td>Adhesión</td><td>Fusión</td></tr>
+<tr><td>Reconocimiento celular (CX3CR1, heparán sulfato)</td><td>Entrada viral</td></tr>
+<tr><td>Interacción con receptores</td><td>Fusión de membranas (envoltura-célula y célula-célula)</td></tr>
+<tr><td>Se relaciona con el tropismo</td><td>Forma sincitios y permite diseminación célula a célula</td></tr>
+<tr><td>No es HA ni NA</td><td>Se activa por escisión; cambia de prefusión a posfusión</td></tr>
+</table></div>
+<div class="card pur"><p><b>No son intercambiables:</b> G coloca al virus sobre la célula correcta, pero no abre la membrana; F abre la membrana, pero necesita que el virus ya esté anclado. Funcionan en secuencia: primero G (adhesión), luego F (fusión). En esto se apoya la distinción más preguntada: <b>adhesión ≠ fusión</b>. Las dos son blancos de anticuerpos (diapositivas), pero F en prefusión concentra los más neutralizantes.</p></div>
+
+<h3>5. Replicación viral</h3>
+<div class="flow">
+<div class="node">1–3 · Adhesión <small>G y otras moléculas se unen al epitelio respiratorio (CX3CR1, heparán sulfato)</small></div><div class="arr">activa a F</div>
+<div class="node p">4–6 · Fusión mediada por F → entrada de la nucleocápside <small>libera el complejo ribonucleoproteico (RNP) en el citoplasma</small></div><div class="arr">la polimerasa viene en el RNP</div>
+<div class="node g">7–9 · Transcripción del ARN (−) → ARNm → traducción <small>L + P, ribosomas de la célula; M2-1 evita la terminación prematura</small></div><div class="arr">cuando se acumulan proteínas</div>
+<div class="node g">10–11 · Replicación: intermediario (+) (antigenoma) → nuevos genomas (−) <small>M2-2 regula el equilibrio transcripción/replicación</small></div><div class="arr">N cubre cada genoma nuevo</div>
+<div class="node">12–13 · Nucleocápsides + ensamblaje con M junto a la membrana con G y F</div><div class="arr">sin lisis inmediata</div>
+<div class="node w">14–15 · Gemación y diseminación célula a célula (sincitios)</div>
+</div>
+<p><b>¿Por qué es citoplasmática?</b> Porque el genoma ARN (−) se copia con una polimerasa viral que ya viaja en la nucleocápside; no necesita la maquinaria de ADN del núcleo <span class="src m">Murray</span>. La fusión pasa en la membrana plasmática; la figura de las diapositivas muestra además fusión en endosoma (endocitosis o macropinocitosis) como ruta posible, por lo que no la memorices como única.</p>
+<details><summary>Dónde se separan las fuentes en el ciclo</summary><div class="in">
+<ul><li>Murray describe el ciclo general de los paramixovirus (fig. 48.2): ARNm individuales y una plantilla (+) de longitud completa; genoma nuevo + L, N y P → nucleocápsides que se asocian con M en membranas modificadas por glucoproteínas.</li>
+<li>Las diapositivas añaden las 8 etapas, los receptores (CX3CR1, HSPG, nucleolina) y la posibilidad de fusión en endosoma.</li></ul></div></details>
+
+<h3>6. Formación de sincitios</h3>
+<figure><svg viewBox="0 0 780 290" class="fig" role="img" aria-labelledby="t3"><title id="t3">Formación de un sincitio</title><defs><marker id="a3" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0L12 6L0 12z" fill="#14213d"/></marker></defs><ellipse cx="70" cy="130" rx="50" ry="42" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/><circle cx="70" cy="130" r="9" fill="#6d28d9" opacity=".85"/><circle cx="22" cy="100" r="5" fill="#7c3aed"/><circle cx="110" cy="95" r="5" fill="#7c3aed"/><circle cx="25" cy="165" r="5" fill="#7c3aed"/><circle cx="115" cy="168" r="5" fill="#7c3aed"/><ellipse cx="175" cy="130" rx="40" ry="38" fill="#ecfeff" stroke="#0e7490" stroke-width="2.5"/><circle cx="175" cy="130" r="9" fill="#6d28d9" opacity=".85"/><text x="95" y="215" font-size="12" text-anchor="middle" fill="#14213d" font-weight="600">1. Célula infectada</text><text x="95" y="231" font-size="11" text-anchor="middle" fill="#475569">F en la superficie</text><text x="175" y="255" font-size="11" text-anchor="middle" fill="#475569">vecina sana</text><path d="M240 130H300" stroke="#14213d" stroke-width="3" marker-end="url(#a3)"/><ellipse cx="380" cy="130" rx="50" ry="42" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/><circle cx="370" cy="130" r="9" fill="#6d28d9" opacity=".85"/><ellipse cx="445" cy="130" rx="40" ry="38" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/><circle cx="450" cy="130" r="9" fill="#6d28d9" opacity=".85"/><path d="M425 98V162" stroke="#7c3aed" stroke-width="5" stroke-dasharray="3 3"/><text x="425" y="86" font-size="11" text-anchor="middle" fill="#6d28d9" font-weight="700">F fusiona membranas</text><text x="415" y="215" font-size="12" text-anchor="middle" fill="#14213d" font-weight="600">2. Fusión con la vecina</text><text x="415" y="231" font-size="11" text-anchor="middle" fill="#475569">poro → citoplasma continuo</text><path d="M520 130H580" stroke="#14213d" stroke-width="3" marker-end="url(#a3)"/><path d="M640 70C690 50 740 80 745 130C750 180 700 215 650 208C595 205 585 150 600 110C605 90 620 78 640 70Z" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/><circle cx="630" cy="110" r="9" fill="#6d28d9" opacity=".85"/><circle cx="665" cy="100" r="9" fill="#6d28d9" opacity=".85"/><circle cx="700" cy="125" r="9" fill="#6d28d9" opacity=".85"/><circle cx="655" cy="150" r="9" fill="#6d28d9" opacity=".85"/><circle cx="690" cy="175" r="9" fill="#6d28d9" opacity=".85"/><circle cx="625" cy="170" r="9" fill="#6d28d9" opacity=".85"/><text x="668" y="238" font-size="12" text-anchor="middle" fill="#14213d" font-weight="600">3. Sincitio multinucleado</text><text x="668" y="254" font-size="11" text-anchor="middle" fill="#475569">propagación sin salir al medio</text><text x="668" y="268" font-size="11" text-anchor="middle" fill="#475569">y necrosis del epitelio</text></svg><figcaption>Figura 4. Una célula infectada expone F en su superficie; F fusiona su membrana con la de la vecina sana; el citoplasma queda continuo y aparece una célula multinucleada.</figcaption></figure>
+<ul>
+<li><b>Sincitio:</b> célula gigante multinucleada por fusión de células vecinas.</li>
+<li>La proteína <b>F</b> expresada en la superficie de la célula infectada fusiona su membrana con las vecinas.</li>
+<li><b>Propagación:</b> el virus pasa de célula a célula sin exponerse a anticuerpos extracelulares <span class="src d">Diapositivas</span>.</li>
+<li><b>Consecuencia en el epitelio:</b> pérdida de células ciliadas y necrosis, que alimentan los tapones bronquiolares. Murray atribuye la neumonía a la extensión citopática del virus, incluidos los sincitios (Box 48.9).</li>
+</ul>
+</section>
+<section class="sec pri" id="d">
+<h2>D · Patogenia e inmunidad</h2>
+<p class="lead">Una cadena causal: cada fenómeno explica el siguiente. Léela en orden y verás cómo un virus que no sale del epitelio termina obstruyendo bronquiolos.</p>
+
+<div class="card diff"><h4>Diferencia de énfasis entre fuentes</h4>
+<p><span class="src m">Murray</span> dice que el efecto patológico se debe <b>principalmente a lesión celular inmunomediada</b>, que los <b>neutrófilos</b> intervienen mucho, que la <b>neumonía</b> resulta de la extensión citopática del virus (con sincitios) y que la <b>bronquiolitis</b> probablemente está mediada por la respuesta inmunitaria del hospedador. <span class="src d">Diapositivas</span> presentan juntos la citopatía directa (sincitios, necrosis de células ciliadas) y la respuesta inflamatoria «exuberante». Para el examen: <b>el daño no depende solo del virus</b>; hay un componente directo y uno inmunopatológico.</p></div>
+
+<div class="tl">
+<div class="ph"><b>Fase 1 · Entrada del virus</b><br>Se inhalan gotículas o se inoculan secreciones con las manos en mucosas nasales y oculares; el virus llega a la nasofaringe. <b>G</b> se une a CX3CR1 y a heparán sulfato del epitelio ciliado; esa unión ancla el virión. Luego <b>F</b> se activa, se pliega, expone regiones hidrófobas y fusiona envoltura y membrana: la nucleocápside entra al citoplasma. <i>Por qué importa:</i> sin adhesión no hay fusión útil, y sin fusión no hay infección.</div>
+<div class="ph"><b>Fase 2 · Replicación local</b><br>La polimerasa L transcribe en el citoplasma, se sintetizan proteínas y genomas, y se forman viriones que gemman. Las células infectadas muestran F en su superficie, lo que las fusiona con vecinas: <b>sincitios</b>. Así el epitelio se infecta sin necesidad de que el virus salga al medio extracelular.</div>
+<div class="ph"><b>Fase 3 · Extensión por el aparato respiratorio</b><br>Nasofaringe → vías superiores → bronquios → bronquiolos → pulmón. La infección <b>se mantiene localizada</b> en el epitelio respiratorio; no hay viremia ni diseminación sistémica (Box 48.9 y diapositivas). Murray señala que el virus <b>no causa viremia</b>, a diferencia de sarampión y paperas. <i>Consecuencia:</i> los síntomas sistémicos son secundarios a la inflamación y a la hipoxemia <span class="src r">Razonamiento</span>.</div>
+<div class="ph"><b>Fase 4 · Daño citopático y necrosis</b><br>Se infectan las <b>células epiteliales ciliadas</b>; se forman sincitios, hay necrosis y descamación. Los cilios dejan de barrer, aumentan las secreciones y la barrera mucociliar se pierde: se acumulan moco, restos y virus, y las vías aéreas quedan menos protegidas.</div>
+<div class="ph"><b>Fase 5 · Respuesta inflamatoria</b><br>Llegan <b>neutrófilos</b> (muy destacados por Murray), linfocitos y macrófagos, con liberación de citocinas proinflamatorias <span class="src d">Diapositivas</span>. La inflamación aumenta la permeabilidad vascular y produce <b>edema</b> de la mucosa. Es una lesión inmunomediada: parte del daño tisular lo causa la respuesta del hospedador, y por eso la gravedad no es proporcional solo a la carga viral <span class="src r">Razonamiento</span>.</div>
+<div class="ph"><b>Fase 6 · Obstrucción bronquiolar (mecanismo central)</b><br>Ver esquema abajo. Resumen: necrosis y descamación + cilios inmóviles + hipersecreción + edema → un <b>tapón de moco, fibrina y detritos necróticos</b> que estrecha u obstruye bronquiolos.</div>
+<div class="ph"><b>Fase 7 · Vulnerabilidad del lactante</b><br>La resistencia de una vía aérea aumenta con la <b>cuarta potencia inversa del radio</b> (Poiseuille) <span class="src r">Razonamiento</span>: un milímetro de edema en un bronquiolo de lactante reduce muchísimo más la luz que en un adulto. A eso se suman: tapón por muy poca secreción, tos poco eficaz, mayor trabajo respiratorio, dificultad para alimentarse y mayor riesgo de desaturación. Murray: las vías estrechas del lactante «se obstruyen con facilidad» por los efectos patológicos del virus.</div>
+<div class="ph"><b>Fase 8 · Respuesta inmunitaria y memoria</b><br>Ver más abajo.</div>
+<div class="ph"><b>Fase 9 · Resultados</b><br>Resolución con regeneración del epitelio; o bronquiolitis y neumonía con atelectasias e insuficiencia respiratoria; o descompensación de cardiopatía o neumopatía previas (diapositivas); en asmáticos, exacerbación (Murray).</div>
+</div>
+
+<h3>Esquema general de patogenia</h3>
+<div class="flow">
+<div class="node">Inhalación de gotículas / contacto con secreciones</div><div class="arr">G adhiere, F fusiona</div>
+<div class="node">Infección del epitelio respiratorio ciliado</div><div class="arr">replicación citoplasmática</div>
+<div class="node g">Replicación viral y expresión de F en superficie</div><div class="arr">F fusiona células vecinas</div>
+<div class="node p">Formación de sincitios</div><div class="arr">pérdida de la integridad celular</div>
+<div class="node p">Necrosis y descamación epitelial; cilios inmóviles</div><div class="arr">daño + señales celulares atraen leucocitos</div>
+<div class="node p">Inflamación: neutrófilos, linfocitos, macrófagos, citocinas</div><div class="arr">permeabilidad vascular, hipersecreción</div>
+<div class="node w">Edema de mucosa + secreciones espesas + fibrina + detritos</div><div class="arr">se aglutinan en la luz estrecha</div>
+<div class="node w">Tapones bronquiolares → obstrucción parcial o completa</div><div class="arr">válvula espiratoria / absorción del aire</div>
+<div class="node w">Atrapamiento aéreo, hiperinsuflación, atelectasias, alteración V/Q</div><div class="arr">hipoxemia, aumento del trabajo respiratorio</div>
+<div class="node w">Manifestaciones clínicas: taquipnea, sibilancias, tirajes, aleteo nasal, dificultad para alimentarse</div>
+</div>
+
+<h3>Fase 6 en detalle: cómo se tapona un bronquiolo</h3>
+<figure><div class="grid2"><div><svg viewBox="0 0 300 310" class="fig sm" role="img" aria-label="Bronquiolo normal"><circle cx="150" cy="150" r="125" fill="#fde8e8" stroke="#b45309" stroke-width="8" opacity=".9"/><circle cx="150" cy="150" r="114" fill="#fbcfe8" stroke="#be185d" stroke-width="2"/><circle cx="150" cy="150" r="100" fill="#ffffff" stroke="#0e7490" stroke-width="3"/><line x1="250.0" y1="150.0" x2="236.0" y2="150.0" stroke="#0e7490" stroke-width="2"/><line x1="247.8" y1="170.8" x2="234.1" y2="167.9" stroke="#0e7490" stroke-width="2"/><line x1="241.4" y1="190.7" x2="228.6" y2="185.0" stroke="#0e7490" stroke-width="2"/><line x1="230.9" y1="208.8" x2="219.6" y2="200.5" stroke="#0e7490" stroke-width="2"/><line x1="216.9" y1="224.3" x2="207.5" y2="213.9" stroke="#0e7490" stroke-width="2"/><line x1="200.0" y1="236.6" x2="193.0" y2="224.5" stroke="#0e7490" stroke-width="2"/><line x1="180.9" y1="245.1" x2="176.6" y2="231.8" stroke="#0e7490" stroke-width="2"/><line x1="160.5" y1="249.5" x2="159.0" y2="235.5" stroke="#0e7490" stroke-width="2"/><line x1="139.5" y1="249.5" x2="141.0" y2="235.5" stroke="#0e7490" stroke-width="2"/><line x1="119.1" y1="245.1" x2="123.4" y2="231.8" stroke="#0e7490" stroke-width="2"/><line x1="100.0" y1="236.6" x2="107.0" y2="224.5" stroke="#0e7490" stroke-width="2"/><line x1="83.1" y1="224.3" x2="92.5" y2="213.9" stroke="#0e7490" stroke-width="2"/><line x1="69.1" y1="208.8" x2="80.4" y2="200.5" stroke="#0e7490" stroke-width="2"/><line x1="58.6" y1="190.7" x2="71.4" y2="185.0" stroke="#0e7490" stroke-width="2"/><line x1="52.2" y1="170.8" x2="65.9" y2="167.9" stroke="#0e7490" stroke-width="2"/><line x1="50.0" y1="150.0" x2="64.0" y2="150.0" stroke="#0e7490" stroke-width="2"/><line x1="52.2" y1="129.2" x2="65.9" y2="132.1" stroke="#0e7490" stroke-width="2"/><line x1="58.6" y1="109.3" x2="71.4" y2="115.0" stroke="#0e7490" stroke-width="2"/><line x1="69.1" y1="91.2" x2="80.4" y2="99.5" stroke="#0e7490" stroke-width="2"/><line x1="83.1" y1="75.7" x2="92.5" y2="86.1" stroke="#0e7490" stroke-width="2"/><line x1="100.0" y1="63.4" x2="107.0" y2="75.5" stroke="#0e7490" stroke-width="2"/><line x1="119.1" y1="54.9" x2="123.4" y2="68.2" stroke="#0e7490" stroke-width="2"/><line x1="139.5" y1="50.5" x2="141.0" y2="64.5" stroke="#0e7490" stroke-width="2"/><line x1="160.5" y1="50.5" x2="159.0" y2="64.5" stroke="#0e7490" stroke-width="2"/><line x1="180.9" y1="54.9" x2="176.6" y2="68.2" stroke="#0e7490" stroke-width="2"/><line x1="200.0" y1="63.4" x2="193.0" y2="75.5" stroke="#0e7490" stroke-width="2"/><line x1="216.9" y1="75.7" x2="207.5" y2="86.1" stroke="#0e7490" stroke-width="2"/><line x1="230.9" y1="91.2" x2="219.6" y2="99.5" stroke="#0e7490" stroke-width="2"/><line x1="241.4" y1="109.3" x2="228.6" y2="115.0" stroke="#0e7490" stroke-width="2"/><line x1="247.8" y1="129.2" x2="234.1" y2="132.1" stroke="#0e7490" stroke-width="2"/><text x="150" y="154" text-anchor="middle" font-size="14" fill="#64748b">luz amplia · aire</text></svg><p style="text-align:center;font:600 14px 'Segoe UI',sans-serif;margin:4px 0">Bronquiolo normal</p></div><div><svg viewBox="0 0 300 310" class="fig sm" role="img" aria-label="Bronquiolo infectado"><circle cx="150" cy="150" r="125" fill="#fde8e8" stroke="#b45309" stroke-width="12" opacity=".9"/><circle cx="150" cy="150" r="76" fill="#fbcfe8" stroke="#be185d" stroke-width="2"/><circle cx="150" cy="150" r="62" fill="#ffffff" stroke="#0e7490" stroke-width="3"/><circle cx="150" cy="150" r="30" fill="#fde68a" stroke="#b45309" stroke-width="2"/><circle cx="136" cy="142" r="5" fill="#94a3b8"/><circle cx="160" cy="138" r="5" fill="#94a3b8"/><circle cx="152" cy="162" r="5" fill="#94a3b8"/><circle cx="140" cy="164" r="5" fill="#94a3b8"/><circle cx="166" cy="156" r="5" fill="#94a3b8"/><circle cx="195.1" cy="166.4" r="6" fill="#7c3aed"/><circle cx="200.1" cy="168.4" r="4" fill="#a78bfa"/><circle cx="158.7" cy="199.2" r="6" fill="#7c3aed"/><circle cx="163.7" cy="201.2" r="4" fill="#a78bfa"/><circle cx="114.8" cy="179.6" r="6" fill="#7c3aed"/><circle cx="119.8" cy="181.6" r="4" fill="#a78bfa"/><circle cx="101.1" cy="132.2" r="6" fill="#7c3aed"/><circle cx="106.1" cy="134.2" r="4" fill="#a78bfa"/><circle cx="141.8" cy="103.7" r="6" fill="#7c3aed"/><circle cx="146.8" cy="105.7" r="4" fill="#a78bfa"/><circle cx="188.3" cy="117.9" r="6" fill="#7c3aed"/><circle cx="193.3" cy="119.9" r="4" fill="#a78bfa"/><path d="M180.0 150.0L204.5 169.8" stroke="#dc2626" stroke-width="1.5"/><path d="M171.2 171.2L174.5 202.6" stroke="#dc2626" stroke-width="1.5"/><path d="M150.0 180.0L130.2 204.5" stroke="#dc2626" stroke-width="1.5"/><path d="M128.8 171.2L97.4 174.5" stroke="#dc2626" stroke-width="1.5"/><path d="M120.0 150.0L95.5 130.2" stroke="#dc2626" stroke-width="1.5"/><path d="M128.8 128.8L125.5 97.4" stroke="#dc2626" stroke-width="1.5"/><path d="M150.0 120.0L169.8 95.5" stroke="#dc2626" stroke-width="1.5"/><path d="M171.2 128.8L202.6 125.5" stroke="#dc2626" stroke-width="1.5"/><text x="150" y="198" text-anchor="middle" font-size="11" fill="#7f1d1d"></text></svg><p style="text-align:center;font:600 14px 'Segoe UI',sans-serif;margin:4px 0">Bronquiolo con VRS</p></div></div>
+<figcaption>Figura 5. Izquierda: epitelio ciliado ordenado, pared fina, luz amplia. Derecha: pared edematosa, neutrófilos (morado), células descamadas y un tapón central de moco, fibrina y detritos que reduce mucho la luz.</figcaption></figure>
+<ol>
+<li><b>Infección del epitelio bronquiolar</b> por la entrada mediada por G y F.</li>
+<li><b>Necrosis y descamación:</b> las células muertas se desprenden a la luz.</li>
+<li><b>Cilios alterados:</b> sin transporte mucociliar, nada sale.</li>
+<li><b>Más secreciones</b> producidas por la irritación e inflamación.</li>
+<li><b>Edema de la mucosa:</b> la pared se engrosa hacia adentro.</li>
+<li><b>Moco</b> espeso se acumula.</li>
+<li><b>Fibrina</b> exudada por el aumento de permeabilidad vascular lo vuelve más compacto <span class="src r">Razonamiento</span>.</li>
+<li><b>Detritos necróticos</b> (células muertas) se incorporan.</li>
+<li>Se forman <b>tapones intrabronquiolares</b>.</li>
+<li>Se estrecha u obstruye la vía aérea pequeña.</li>
+</ol>
+<p>Murray lo resume así: la necrosis de bronquios y bronquiolos lleva a «tapones» de moco, fibrina y material necrótico en las vías pequeñas; las diapositivas agregan <b>hiperreactividad bronquial</b> como componente del taponamiento.</p>
+
+<h4>De la obstrucción a la hipoxemia</h4>
+<figure><svg viewBox="0 0 800 300" class="fig" role="img" aria-labelledby="t5"><title id="t5">Atrapamiento aéreo, hiperinsuflación y atelectasia</title><defs><marker id="a5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#14213d"/></marker></defs><rect x="10" y="125" width="70" height="30" fill="#fff" stroke="#0e7490" stroke-width="3"/><circle cx="130" cy="140" r="40" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/><ellipse cx="72" cy="140" rx="8" ry="12" fill="#fde68a" stroke="#b45309" stroke-width="2"/><text x="70" y="30" font-size="14" font-weight="700" fill="#14213d" text-anchor="middle">1. Obstrucción parcial</text><text x="70" y="250" font-size="12" text-anchor="middle" fill="#334155">entra aire al inspirar,</text><text x="70" y="266" font-size="12" text-anchor="middle" fill="#334155">sale poco al espirar</text><path d="M20 100H70" stroke="#16a34a" stroke-width="3" marker-end="url(#a5)"/><text x="45" y="92" font-size="11" fill="#166534" text-anchor="middle">inspira</text><path d="M70 175H20" stroke="#dc2626" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#a5)"/><text x="45" y="192" font-size="11" fill="#991b1b" text-anchor="middle">espira (difícil)</text><rect x="280" y="125" width="70" height="30" fill="#fff" stroke="#0e7490" stroke-width="3"/><circle cx="400" cy="140" r="58" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="3"/><ellipse cx="342" cy="140" rx="10" ry="14" fill="#fde68a" stroke="#b45309" stroke-width="2"/><text x="340" y="30" font-size="14" font-weight="700" fill="#14213d" text-anchor="middle">2. Aire atrapado</text><text x="340" y="250" font-size="12" text-anchor="middle" fill="#334155">alvéolo hiperinsuflado</text><text x="340" y="266" font-size="12" text-anchor="middle" fill="#334155">(hiperinsuflación)</text><rect x="550" y="125" width="70" height="30" fill="#fff" stroke="#0e7490" stroke-width="3"/><circle cx="670" cy="140" r="18" fill="#e5e7eb" stroke="#6b7280" stroke-width="3"/><ellipse cx="612" cy="140" rx="12" ry="16" fill="#fde68a" stroke="#b45309" stroke-width="2"/><text x="610" y="30" font-size="14" font-weight="700" fill="#14213d" text-anchor="middle">3. Obstrucción completa</text><text x="610" y="250" font-size="12" text-anchor="middle" fill="#334155">aire absorbido → colapso</text><text x="610" y="266" font-size="12" text-anchor="middle" fill="#334155">(atelectasia)</text><path d="M200 140H270" stroke="#14213d" stroke-width="3" marker-end="url(#a5)"/><path d="M470 140H540" stroke="#14213d" stroke-width="3" marker-end="url(#a5)"/><text x="400" y="292" font-size="12" text-anchor="middle" fill="#475569">Amarillo: tapón de moco, fibrina y detritos · Esquema didáctico</text></svg><figcaption>Figura 6. Atrapamiento aéreo y atelectasia. Etapas de las diapositivas: (1) liberación de células, más moco, cilios alterados e infiltración inmunitaria; (2) edema, obstrucción e hiperinsuflación alveolar; (3) reabsorción del aire atrapado, colapso alveolar y atelectasias locales.</figcaption></figure>
+<div class="tw"><table>
+<tr><th>Fenómeno</th><th>Mecanismo</th></tr>
+<tr><td class="k">Atrapamiento aéreo e hiperinsuflación</td><td>Al inspirar, la tracción radial dilata un poco la vía y entra aire; al espirar, la vía se estrecha y el tapón impide la salida: el aire queda atrapado y el alvéolo se distiende <span class="src r">Razonamiento</span>. Murray: «hay atrapamiento aéreo y disminución de la ventilación».</td></tr>
+<tr><td class="k">Alteración de la ventilación</td><td>Menos recambio gaseoso en las unidades distales a la obstrucción; mayor espacio muerto funcional y retención de aire viciado.</td></tr>
+<tr><td class="k">Atelectasia</td><td>Con obstrucción completa, el aire distal se reabsorbe a la sangre y el alvéolo se colapsa <span class="src d">Diapositivas</span>.</td></tr>
+<tr><td class="k">Alteración V/Q</td><td>Las unidades obstruidas o colapsadas siguen perfundidas pero no ventiladas (V/Q bajo, similar a un cortocircuito), y la sangre sale insuficientemente oxigenada <span class="src d">Diapositivas</span> (V/Q) <span class="src r">Razonamiento</span> (mecanismo).</td></tr>
+<tr><td class="k">Hipoxemia</td><td>Resultado de la V/Q alterada; en cuadros graves, cianosis.</td></tr>
+</table></div>
+
+<h3>Fase 8 · Inmunidad</h3>
+<div class="grid2">
+<div class="card prot"><h4>Innata</h4><ul><li>Interferón tipo I como primera línea antiviral.</li><li><b>NS1 y NS2</b> la bloquean: el virus replica pese a las defensas <span class="src d">Diapositivas</span>.</li><li>Inflamación con neutrófilos: protege y, a la vez, daña (Murray).</li></ul></div>
+<div class="card pur"><h4>Adaptativa</h4><ul><li>Respuesta humoral contra <b>F (prefusión)</b> y <b>G</b> <span class="src d">Diapositivas</span>.</li><li>Los anticuerpos más neutralizantes reconocen F prefusión.</li><li>Murray: la inmunidad natural no previene la reinfección; los anticuerpos maternos de madres no vacunadas no protegen al lactante (Box 48.9).</li></ul></div>
+</div>
+<p><b>¿Por qué hay reinfecciones toda la vida?</b> Las fuentes dicen que la infección natural no confiere inmunidad permanente («memoria limitada»). No explican el mecanismo exacto. Se suelen invocar la evasión del interferón, la propagación célula a célula por sincitios y la variación antigénica entre cepas, pero esas explicaciones no están desarrolladas en los archivos <span class="src r">Razonamiento</span>.</p>
+</section>
+
+<section class="sec pri" id="e">
+<h2>E · Factores de virulencia</h2>
+<p class="lead">Prioridad máxima. Organízalos por <b>qué paso de la infección habilitan</b>: reconocer, entrar, propagarse, evadir y lesionar.</p>
+
+<figure><div class="vmap">
+<div class="vcol" style="background:#e3f5f1"><h5 style="color:var(--prot)">1 · Adhesión</h5><span class="chip"><b>G</b>CX3CR1, heparán sulfato; tropismo respiratorio</span><div style="text-align:center">↓</div><h5 style="color:var(--prot)">2 · Entrada y fusión</h5><span class="chip"><b>F</b>fusiona envoltura y membrana; cambia prefusión → posfusión</span></div>
+<div class="vcol" style="background:#f1ecfd"><h5 style="color:var(--pur)">3 · Propagación</h5><span class="chip"><b>F → sincitios</b>diseminación célula a célula; evasión parcial de anticuerpos</span><h5 style="color:var(--pur)">4 · Evasión innata</h5><span class="chip"><b>NS1</b>inhibe respuestas antivirales / IFN tipo I</span><span class="chip"><b>NS2</b>interfiere con la señalización de IFN</span><span class="chip"><b>SH</b>modula respuestas celulares (sin mecanismo detallado)</span></div>
+<div class="vcol" style="background:#fff0e6"><h5 style="color:var(--warn)">5 · Lesión del hospedador</h5><span class="chip"><b>Citopatía</b>sincitios, necrosis ciliada</span><span class="chip"><b>Inmunopatología</b>neutrófilos, citocinas, edema</span><span class="chip"><b>Resultado</b>tapones y obstrucción bronquiolar</span><p style="font-size:12.5px;color:#7c2d12;margin:8px 0 0">N, P, L, M2-1, M2-2 y M son maquinaria de replicación o ensamblaje, no factores de adhesión, fusión o evasión.</p></div>
+</div><figcaption>Figura 7. Mapa de factores de virulencia por función.</figcaption></figure>
+
+<h3>1. G: adhesión celular</h3>
+<p>G une el virión a moléculas de superficie del epitelio respiratorio: <b>CX3CR1</b> y <b>heparán sulfato</b>. Esa unión inicia la infección y fija el tropismo; además es un antígeno blanco de anticuerpos. No tiene actividad de hemaglutinina ni de neuraminidasa.</p>
+<h3>2. F: fusión celular</h3>
+<p>F fusiona la envoltura con la membrana celular y permite el ingreso del RNP; expresada en la célula infectada, fusiona células vecinas y forma sincitios. Cambia de prefusión (blanco de anticuerpos potentes) a posfusión (forma final), lo que implica que los anticuerpos deben alcanzarla antes del cambio.</p>
+<h3>3. NS1 y NS2: evasión inmunitaria</h3>
+<p>Bloquean la señalización del IFN tipo I, de modo que la célula no establece el estado antiviral. Ventaja: el virus replica y se propaga antes de que la inmunidad innata lo contenga. Mecanismos moleculares más finos no figuran en las fuentes.</p>
+<h3>4. SH: modulación de respuestas celulares</h3>
+<p>Proteína pequeña e hidrofóbica de la envoltura; las diapositivas le atribuyen modulación de respuestas celulares. No hay detalle adicional en las fuentes.</p>
+<h3>5. Formación de sincitios y 6. Modulación inmunitaria</h3>
+<p>Los sincitios (actividad de F) amplían la infección local con poca exposición a anticuerpos y dañan el epitelio. NS1 y NS2 evitan la respuesta antiviral; la inflamación posterior, con neutrófilos, completa el daño. Resultado: replicación local persistente en la vía aérea y obstrucción.</p>
+
+<h3>Tabla obligatoria de factores de virulencia</h3>
+<div class="tw"><table>
+<tr><th>Factor</th><th>Mecanismo molecular</th><th>Ventaja para el virus</th><th>Consecuencia fisiopatológica</th><th>Relevancia clínica</th></tr>
+<tr><td class="k">G</td><td>Une CX3CR1 y heparán sulfato</td><td>Reconoce y se ancla al epitelio respiratorio</td><td>Inicio de la infección; tropismo</td><td>Blanco de anticuerpos</td></tr>
+<tr><td class="k">F</td><td>Fusión envoltura–membrana; prefusión → posfusión</td><td>Entrada directa por fusión; fusiona también células vecinas</td><td>Infección del epitelio</td><td>Blanco de nirsevimab y de la vacuna</td></tr>
+<tr><td class="k">Sincitios (F)</td><td>Fusión de células vecinas</td><td>Propagación célula a célula, evita anticuerpos</td><td>Células multinucleadas, necrosis, descamación</td><td>Neumonía por extensión citopática (Murray)</td></tr>
+<tr><td class="k">NS1</td><td>Inhibe respuestas antivirales; bloquea IFN tipo I</td><td>Replica pese a la defensa innata</td><td>Mayor carga viral local</td><td>Mayor daño y mayor inflamación <span class="src r">Razonamiento</span></td></tr>
+<tr><td class="k">NS2</td><td>Interfiere con la señalización del IFN</td><td>Evasión innata</td><td>Retraso de la respuesta antiviral</td><td>Persistencia local de la replicación</td></tr>
+<tr><td class="k">SH</td><td>Modulación de respuestas celulares</td><td>Favorece la interacción con la célula</td><td>No detallada en las fuentes</td><td>No detallada en las fuentes</td></tr>
+<tr><td class="k">Respuesta inflamatoria (efecto del hospedador)</td><td>Neutrófilos, linfocitos, macrófagos, citocinas</td><td>No es una ventaja directa: es daño indirecto</td><td>Edema, moco, fibrina, tapones</td><td>Bronquiolitis, obstrucción, hipoxemia</td></tr>
+</table></div>
+
+<details open><summary>Preguntas difíciles sobre factores de virulencia (toca para ver cada respuesta)</summary><div class="in">
+<details><summary>¿Qué diferencia funcional existe entre G y F?</summary><div class="in">G adhiere y reconoce receptores (CX3CR1, heparán sulfato); F fusiona membranas y forma sincitios. G ancla, F abre.</div></details>
+<details><summary>¿Por qué F permite la formación de sincitios?</summary><div class="in">Porque, tras activarse, F inserta regiones hidrófobas y fusiona membranas. Cuando F está en la superficie de la célula infectada, fusiona con la membrana de células vecinas, no solo con la envoltura viral.</div></details>
+<details><summary>¿Por qué la conformación prefusión es importante para la generación de anticuerpos neutralizantes?</summary><div class="in">Es el blanco principal de los anticuerpos altamente neutralizantes (diapositivas). Por eso las vacunas estabilizan F en prefusión (Murray) y nirsevimab la reconoce.</div></details>
+<details><summary>¿Por qué el VRS no necesita neuraminidasa?</summary><div class="in">Su proteína de unión (G) no se une a ácido siálico ni a eritrocitos (Murray), así que no hay ácido siálico que cortar para liberarse.</div></details>
+<details><summary>¿Cómo contribuyen NS1 y NS2 a evadir las defensas innatas?</summary><div class="in">Bloquean la señalización del interferón tipo I, que es la alarma antiviral inicial de la célula.</div></details>
+<details><summary>¿Cómo se relaciona la lesión epitelial con los tapones bronquiolares?</summary><div class="in">Necrosis y descamación aportan detritos; los cilios alterados no los eliminan; la inflamación aporta edema, fibrina y más moco. Todo se compacta en un tapón en un bronquiolo estrecho.</div></details>
+</div></details>
+</section>
+
+<section class="sec" id="f">
+<h2>F · Modos de transmisión</h2>
+<div class="hflow"><span class="node">Reservorio humano</span><span class="ha">→</span><span class="node">Persona infectada</span><span class="ha">→</span><span class="node">Secreciones respiratorias</span><span class="ha">→</span><span class="node w">Gotículas · contacto · fómites</span><span class="ha">→</span><span class="node">Mucosas respiratorias (y oculares)</span><span class="ha">→</span><span class="node p">Nuevo huésped</span></div>
+<ul>
+<li><b>Gotículas grandes y aerosoles</b> («inhalación de aerosoles de gotas grandes», Box 48.10 <span class="src m">Murray</span>).</li>
+<li><b>Contacto directo y manos contaminadas; fómites y superficies</b> <span class="src m">Murray</span>.</li>
+<li><b>Contagiosidad previa a los síntomas</b> y posible sin síntomas <span class="src m">Murray</span>. Se elimina virus durante muchos días, sobre todo en lactantes. Incubación de 4–5 días.</li>
+<li><b>Hospitales y guarderías:</b> Murray advierte que introducir el virus en una sala de neonatos, sobre todo cuidados intensivos, puede ser devastador: virtualmente todos se infectan y hay morbilidad considerable.</li>
+</ul>
+<div class="card rem"><h4>Por qué importa el contacto</h4><p>Las secreciones respiratorias contaminan manos y superficies; se tocan ojos, nariz y boca; el virión envuelto sobrevive poco pero lo suficiente en superficies húmedas recientes. En una unidad neonatal los lactantes son inmunológicamente ingenuos, tienen vías aéreas minúsculas, están agrupados y reciben muchas manipulaciones: el contacto mediado por personal y equipos es la vía de brote <span class="src r">Razonamiento</span>.</p></div>
+</section>
+<section class="sec cli" id="g">
+<h2>G · Manifestaciones clínicas</h2>
+<p class="lead">Cada signo es la consecuencia visible de un cambio anatómico. Las fuentes enumeran los signos; la explicación del porqué es razonamiento fisiopatológico <span class="src r">Razonamiento</span> apoyado en los mecanismos que sí aparecen en ellas.</p>
+<div class="card diff"><p style="margin:0"><b>Espectro según Murray (tabla 48.4):</b> bronquiolitis, neumonía o ambas (fiebre, tos, disnea y cianosis en menores de 1 año; neumonía en ancianos, cardiópatas, neumópatas e inmunocomprometidos) · rinitis febril y faringitis en niños · resfriado común en niños mayores y adultos.</p></div>
+
+<h3>1. Infección de vías respiratorias superiores</h3>
+<p>Rinorrea, congestión nasal, tos, estornudos, fiebre variable, faringitis; es el cuadro típico de reinfecciones, de adultos y de niños mayores (Murray: rinorrea prominente). <b>Mecanismo:</b> la infección del epitelio nasofaríngeo produce inflamación, edema y aumento de secreciones; la rinorrea y la congestión son moco y edema de la mucosa; la tos y el estornudo son reflejos de limpieza de la vía aérea irritada.</p>
+
+<h3>2. Bronquiolitis aguda</h3>
+<div class="card warn"><h4>Cadena fisiopatológica</h4>
+<p>Infección del epitelio bronquiolar → daño de células ciliadas → necrosis y descamación → inflamación y edema → hiperproducción de moco → tapón de moco + fibrina + restos → estrechamiento → obstrucción parcial o completa → <b>atrapamiento aéreo e hiperinsuflación</b> (parcial) o <b>atelectasia</b> (completa) → alteración V/Q.</p></div>
+<p>Murray: bronquiolitis con aire atrapado y menor ventilación; el paciente suele tener fiebre baja, taquipnea, taquicardia y sibilancias espiratorias. Suele ser autolimitada, pero impresiona mucho en el lactante.</p>
+<div class="tw"><table>
+<tr><th>Hallazgo</th><th>¿Por qué aparece?</th></tr>
+<tr><td class="k">Sibilancias espiratorias</td><td>En la espiración la presión intratorácica comprime las vías pequeñas, ya estrechadas por edema y moco; el flujo turbulento por una luz mínima produce un sonido agudo. Por eso se oyen sobre todo al espirar (Murray: «expiratory wheezes»).</td></tr>
+<tr><td class="k">Taquipnea</td><td>La hipoxemia, la rigidez del pulmón hiperinsuflado y la resistencia elevada estimulan aumentar la frecuencia respiratoria; en un lactante el volumen corriente es pequeño y no puede aumentarlo mucho.</td></tr>
+<tr><td class="k">Taquicardia</td><td>Respuesta a hipoxemia, fiebre y mayor esfuerzo respiratorio.</td></tr>
+<tr><td class="k">Tirajes intercostales / retracciones</td><td>Para vencer la obstrucción se genera una presión inspiratoria más negativa; la pared torácica del lactante es muy complaciente y se hunde en los espacios intercostales y subcostales.</td></tr>
+<tr><td class="k">Aleteo nasal</td><td>Reduce la resistencia de la vía aérea superior para facilitar la entrada de aire.</td></tr>
+<tr><td class="k">Hipoxemia y cianosis</td><td>Unidades obstruidas o colapsadas siguen perfundidas sin ventilación (V/Q bajo); en graves aparece cianosis (Table 48.4).</td></tr>
+<tr><td class="k">Dificultad para alimentarse</td><td>Congestión nasal en un lactante que respira por la nariz, taquipnea que interfiere con coordinar succión, deglución y respiración, y fatiga por el trabajo respiratorio.</td></tr>
+<tr><td class="k">Apnea</td><td>Complicación listada en las diapositivas, sobre todo en lactantes pequeños y prematuros. Las fuentes no explican el mecanismo; se atribuye a inmadurez del control respiratorio y fatiga <span class="src r">Razonamiento</span>.</td></tr>
+</table></div>
+<figure><div class="grid2"><div><svg viewBox="0 0 300 310" class="fig sm" role="img" aria-label="Bronquiolo normal"><circle cx="150" cy="150" r="125" fill="#fde8e8" stroke="#b45309" stroke-width="8" opacity=".9"/><circle cx="150" cy="150" r="114" fill="#fbcfe8" stroke="#be185d" stroke-width="2"/><circle cx="150" cy="150" r="100" fill="#ffffff" stroke="#0e7490" stroke-width="3"/><line x1="250.0" y1="150.0" x2="236.0" y2="150.0" stroke="#0e7490" stroke-width="2"/><line x1="247.8" y1="170.8" x2="234.1" y2="167.9" stroke="#0e7490" stroke-width="2"/><line x1="241.4" y1="190.7" x2="228.6" y2="185.0" stroke="#0e7490" stroke-width="2"/><line x1="230.9" y1="208.8" x2="219.6" y2="200.5" stroke="#0e7490" stroke-width="2"/><line x1="216.9" y1="224.3" x2="207.5" y2="213.9" stroke="#0e7490" stroke-width="2"/><line x1="200.0" y1="236.6" x2="193.0" y2="224.5" stroke="#0e7490" stroke-width="2"/><line x1="180.9" y1="245.1" x2="176.6" y2="231.8" stroke="#0e7490" stroke-width="2"/><line x1="160.5" y1="249.5" x2="159.0" y2="235.5" stroke="#0e7490" stroke-width="2"/><line x1="139.5" y1="249.5" x2="141.0" y2="235.5" stroke="#0e7490" stroke-width="2"/><line x1="119.1" y1="245.1" x2="123.4" y2="231.8" stroke="#0e7490" stroke-width="2"/><line x1="100.0" y1="236.6" x2="107.0" y2="224.5" stroke="#0e7490" stroke-width="2"/><line x1="83.1" y1="224.3" x2="92.5" y2="213.9" stroke="#0e7490" stroke-width="2"/><line x1="69.1" y1="208.8" x2="80.4" y2="200.5" stroke="#0e7490" stroke-width="2"/><line x1="58.6" y1="190.7" x2="71.4" y2="185.0" stroke="#0e7490" stroke-width="2"/><line x1="52.2" y1="170.8" x2="65.9" y2="167.9" stroke="#0e7490" stroke-width="2"/><line x1="50.0" y1="150.0" x2="64.0" y2="150.0" stroke="#0e7490" stroke-width="2"/><line x1="52.2" y1="129.2" x2="65.9" y2="132.1" stroke="#0e7490" stroke-width="2"/><line x1="58.6" y1="109.3" x2="71.4" y2="115.0" stroke="#0e7490" stroke-width="2"/><line x1="69.1" y1="91.2" x2="80.4" y2="99.5" stroke="#0e7490" stroke-width="2"/><line x1="83.1" y1="75.7" x2="92.5" y2="86.1" stroke="#0e7490" stroke-width="2"/><line x1="100.0" y1="63.4" x2="107.0" y2="75.5" stroke="#0e7490" stroke-width="2"/><line x1="119.1" y1="54.9" x2="123.4" y2="68.2" stroke="#0e7490" stroke-width="2"/><line x1="139.5" y1="50.5" x2="141.0" y2="64.5" stroke="#0e7490" stroke-width="2"/><line x1="160.5" y1="50.5" x2="159.0" y2="64.5" stroke="#0e7490" stroke-width="2"/><line x1="180.9" y1="54.9" x2="176.6" y2="68.2" stroke="#0e7490" stroke-width="2"/><line x1="200.0" y1="63.4" x2="193.0" y2="75.5" stroke="#0e7490" stroke-width="2"/><line x1="216.9" y1="75.7" x2="207.5" y2="86.1" stroke="#0e7490" stroke-width="2"/><line x1="230.9" y1="91.2" x2="219.6" y2="99.5" stroke="#0e7490" stroke-width="2"/><line x1="241.4" y1="109.3" x2="228.6" y2="115.0" stroke="#0e7490" stroke-width="2"/><line x1="247.8" y1="129.2" x2="234.1" y2="132.1" stroke="#0e7490" stroke-width="2"/><text x="150" y="154" text-anchor="middle" font-size="14" fill="#64748b">luz amplia · aire</text></svg></div><div><svg viewBox="0 0 300 310" class="fig sm" role="img" aria-label="Bronquiolo infectado"><circle cx="150" cy="150" r="125" fill="#fde8e8" stroke="#b45309" stroke-width="12" opacity=".9"/><circle cx="150" cy="150" r="76" fill="#fbcfe8" stroke="#be185d" stroke-width="2"/><circle cx="150" cy="150" r="62" fill="#ffffff" stroke="#0e7490" stroke-width="3"/><circle cx="150" cy="150" r="30" fill="#fde68a" stroke="#b45309" stroke-width="2"/><circle cx="136" cy="142" r="5" fill="#94a3b8"/><circle cx="160" cy="138" r="5" fill="#94a3b8"/><circle cx="152" cy="162" r="5" fill="#94a3b8"/><circle cx="140" cy="164" r="5" fill="#94a3b8"/><circle cx="166" cy="156" r="5" fill="#94a3b8"/><circle cx="195.1" cy="166.4" r="6" fill="#7c3aed"/><circle cx="200.1" cy="168.4" r="4" fill="#a78bfa"/><circle cx="158.7" cy="199.2" r="6" fill="#7c3aed"/><circle cx="163.7" cy="201.2" r="4" fill="#a78bfa"/><circle cx="114.8" cy="179.6" r="6" fill="#7c3aed"/><circle cx="119.8" cy="181.6" r="4" fill="#a78bfa"/><circle cx="101.1" cy="132.2" r="6" fill="#7c3aed"/><circle cx="106.1" cy="134.2" r="4" fill="#a78bfa"/><circle cx="141.8" cy="103.7" r="6" fill="#7c3aed"/><circle cx="146.8" cy="105.7" r="4" fill="#a78bfa"/><circle cx="188.3" cy="117.9" r="6" fill="#7c3aed"/><circle cx="193.3" cy="119.9" r="4" fill="#a78bfa"/><path d="M180.0 150.0L204.5 169.8" stroke="#dc2626" stroke-width="1.5"/><path d="M171.2 171.2L174.5 202.6" stroke="#dc2626" stroke-width="1.5"/><path d="M150.0 180.0L130.2 204.5" stroke="#dc2626" stroke-width="1.5"/><path d="M128.8 171.2L97.4 174.5" stroke="#dc2626" stroke-width="1.5"/><path d="M120.0 150.0L95.5 130.2" stroke="#dc2626" stroke-width="1.5"/><path d="M128.8 128.8L125.5 97.4" stroke="#dc2626" stroke-width="1.5"/><path d="M150.0 120.0L169.8 95.5" stroke="#dc2626" stroke-width="1.5"/><path d="M171.2 128.8L202.6 125.5" stroke="#dc2626" stroke-width="1.5"/><text x="150" y="198" text-anchor="middle" font-size="11" fill="#7f1d1d"></text></svg></div></div><figcaption>Figura 8. Bronquiolo normal (izquierda) frente a bronquiolitis (derecha): la luz amplia pasa a ser una luz mínima ocupada por un tapón.</figcaption></figure>
+
+<h3>3. Neumonía por VRS</h3>
+<p>Afectación de vías respiratorias inferiores y parénquima: fiebre, tos persistente, disnea, crepitantes, hipoxemia e infiltrados radiológicos <span class="src d">Diapositivas</span>. Murray atribuye la neumonía a la extensión citopática del virus, con sincitios. <b>Mecanismo:</b> inflamación y exudado en alvéolos y vía aérea distal (crepitantes), reducción del intercambio gaseoso (hipoxemia, disnea) e infiltrados por las zonas comprometidas <span class="src r">Razonamiento</span>. Contraste útil: <b>bronquiolitis = obstrucción de vía aérea pequeña (sibilancias, aire atrapado); neumonía = compromiso del parénquima (crepitantes, infiltrados)</b>. En lactantes pueden coexistir.</p>
+
+<h3>4. Manifestaciones según edad</h3>
+<div class="tw"><table>
+<tr><th>Grupo</th><th>Presentación clínica</th><th>Complicaciones relevantes</th></tr>
+<tr><td class="k">Lactantes</td><td>Rinorrea que progresa a tos, taquipnea, sibilancias, tirajes, rechazo del alimento</td><td>Hipoxemia, apnea, atelectasia, insuficiencia respiratoria, neumonía</td></tr>
+<tr><td class="k">Prematuros</td><td>Cuadro más grave; fatal en algunos (Murray)</td><td>Apnea, desaturación, insuficiencia respiratoria</td></tr>
+<tr><td class="k">Niños mayores</td><td>Resfriado, rinitis febril, faringitis</td><td>Exacerbación de asma; reinfecciones</td></tr>
+<tr><td class="k">Adultos</td><td>Rinorrea, resfriado común</td><td>Exacerbación de asma o EPOC</td></tr>
+<tr><td class="k">Adultos mayores</td><td>Resfriado a neumonía; síntomas de enfermedad de base</td><td>Descompensación cardiopulmonar, hospitalización</td></tr>
+<tr><td class="k">Inmunocomprometidos</td><td>Infección respiratoria inferior grave</td><td>Desenlace fatal posible (Murray)</td></tr>
+</table></div>
+<p><b>¿Por qué cambia la gravedad?</b> Por el calibre de la vía aérea (lactante), la reserva cardiopulmonar (enfermedad previa, prematuridad) y la inmunidad (anticuerpos previos y capacidad de control).</p>
+
+<h3>5. Complicaciones</h3>
+<ul>
+<li><b>Apnea</b> y <b>desaturación</b> en lactantes pequeños.</li>
+<li><b>Atelectasias</b> por obstrucción completa y reabsorción del aire.</li>
+<li><b>Insuficiencia respiratoria</b> e <b>hipoxemia grave</b>.</li>
+<li><b>Descompensación</b> de cardiopatías y neumopatías; <b>exacerbación del asma</b> y agravamiento de enfermedades pulmonares previas.</li>
+</ul>
+
+<h3>6. Correlación clínica y fisiopatológica</h3>
+<div class="tw"><table>
+<tr><th>Hallazgo clínico</th><th>Mecanismo fisiopatológico</th><th>Alteración anatómica o funcional</th></tr>
+<tr><td class="k">Rinorrea, congestión</td><td>Infección e inflamación del epitelio superior</td><td>Edema y secreción nasal</td></tr>
+<tr><td class="k">Sibilancias</td><td>Flujo turbulento en vía pequeña estrechada durante la espiración</td><td>Obstrucción bronquiolar</td></tr>
+<tr><td class="k">Taquipnea</td><td>Hipoxemia, resistencia alta, pulmón rígido</td><td>V/Q alterada, hiperinsuflación</td></tr>
+<tr><td class="k">Tirajes</td><td>Presión inspiratoria muy negativa sobre pared complaciente</td><td>Aumento del trabajo respiratorio</td></tr>
+<tr><td class="k">Hipoxemia</td><td>Perfusión sin ventilación</td><td>Atelectasia y tapones</td></tr>
+<tr><td class="k">Crepitantes, infiltrados</td><td>Inflamación y exudado alveolar</td><td>Neumonía</td></tr>
+<tr><td class="k">Hiperinsuflación (tórax en barril, radiografía)</td><td>Válvula espiratoria por tapón parcial</td><td>Aire atrapado</td></tr>
+<tr><td class="k">Rechazo alimentario</td><td>Congestión, taquipnea, fatiga</td><td>Trabajo respiratorio elevado</td></tr>
+<tr><td class="k">Apnea</td><td>No desarrollado en fuentes; inmadurez y fatiga</td><td>Control respiratorio inmaduro</td></tr>
+</table></div>
+
+<h3>7. Cómo reconocer un caso clínico</h3>
+<p style="font-size:14px;color:var(--mut)">Son casos ilustrativos, no criterios diagnósticos absolutos. Orientan, pero la confirmación es de laboratorio.</p>
+<details><summary>Caso 1 · Lactante de 4 meses con rinorrea que progresa a dificultad respiratoria</summary><div class="in">Tres días de rinorrea y tos en otoño, ahora taquipnea, sibilancias espiratorias, tirajes y rechazo al biberón. <b>Orienta a VRS:</b> edad, estación, pródromo de vía alta y progresión a vía baja. <b>Mecanismo:</b> la infección bajó desde la nasofaringe a los bronquiolos; tapones y edema producen sibilancias, tirajes y taquipnea; el esfuerzo respiratorio y la congestión impiden alimentarse.</div></details>
+<details><summary>Caso 2 · Prematuro con apnea y desaturación</summary><div class="in">Lactante prematuro de 6 semanas con pausas respiratorias, desaturación y mala alimentación tras contacto con un hermano resfriado. <b>Orienta a VRS grave:</b> prematuridad, el factor de riesgo de Murray. <b>Mecanismo:</b> obstrucción bronquiolar con V/Q alterada y fatiga; la apnea figura entre las complicaciones.</div></details>
+<details><summary>Caso 3 · Lactante con sibilancias, taquipnea y tirajes</summary><div class="in">Un lactante de 8 meses con sibilancias espiratorias, taquipnea, aleteo nasal y fiebre baja. <b>Mecanismo:</b> obstrucción de la vía pequeña por tapones y edema con atrapamiento de aire; el aleteo y los tirajes compensan la resistencia. No es asma clásica: es el cuadro de bronquiolitis de un lactante en su primer episodio.</div></details>
+<details><summary>Caso 4 · Adulto mayor con neumonía y enfermedad cardiopulmonar previa</summary><div class="in">Hombre de 74 años con EPOC e insuficiencia cardíaca, fiebre, tos persistente, disnea y crepitantes; infiltrados en la radiografía, durante un brote en su residencia. <b>Orienta a VRS:</b> brotes en residencias, enfermedad de base y época invernal. <b>Mecanismo:</b> compromiso del parénquima con hipoxemia y descompensación de la patología de base.</div></details>
+</section>
+
+<section class="sec" id="h">
+<h2>H · Diagnóstico</h2>
+<p><b>Sospecha clínica:</b> lactante con cuadro respiratorio en otoño o invierno; en adultos mayores, neumonía durante brotes. Diagnóstico diferencial: influenza, SARS-CoV-2, metapneumovirus, rinovirus y adenovirus <span class="src d">Diapositivas</span>.</p>
+<p><b>Muestras:</b> aspirado, hisopado y lavado nasofaríngeos; secreciones respiratorias inferiores en pacientes seleccionados <span class="src m">Murray</span> <span class="src d">Diapositivas</span>.</p>
+<div class="tw"><table>
+<tr><th>Método</th><th>Qué detecta</th><th>Ventajas</th><th>Limitaciones</th></tr>
+<tr><td class="k">RT-PCR / RT-qPCR</td><td>ARN viral (genoma)</td><td>Alta sensibilidad y especificidad <span class="src d">Diapositivas</span></td><td>Requiere laboratorio y equipos; detecta ARN, no necesariamente virus viable <span class="src r">Razonamiento</span></td></tr>
+<tr><td class="k">Detección de antígenos</td><td>Antígenos virales en la muestra</td><td>Rápida, a la cabecera del paciente</td><td>Menor sensibilidad</td></tr>
+<tr><td class="k">Inmunofluorescencia</td><td>Antígenos virales en células</td><td>Identificación directa en células de la muestra</td><td>Depende de la calidad de la muestra y del observador <span class="src r">Razonamiento</span></td></tr>
+<tr><td class="k">Cultivo viral</td><td>Virus infeccioso (sincitios en células)</td><td>Aísla el virus</td><td>Difícil de aislar (Murray); uso limitado en diagnóstico rutinario (diapositivas)</td></tr>
+<tr><td class="k">Paneles moleculares respiratorios</td><td>ARN de varios virus a la vez, incluido VRS</td><td>Cubre el diagnóstico diferencial</td><td>Requiere plataforma; solo detecta lo incluido en el panel</td></tr>
+</table></div>
+<p><b>Por qué RT-PCR:</b> el VRS se aísla con dificultad y el cultivo tarda; amplificar el ARN permite detectarlo con gran sensibilidad y distinguirlo de otros virus respiratorios. Murray también destaca la RT-PCR para el metapneumovirus, que tampoco crece bien.</p>
+<div class="hflow"><span class="node">Obtención de la muestra</span><span class="ha">→</span><span class="node">Extracción de ARN</span><span class="ha">→</span><span class="node">Retrotranscripción a ADNc</span><span class="ha">→</span><span class="node">Amplificación</span><span class="ha">→</span><span class="node">Detección de fluorescencia</span><span class="ha">→</span><span class="node g">Interpretación con controles</span></div>
+</section>
+
+<section class="sec" id="i">
+<h2>I · Tratamiento</h2>
+<h3>1. Soporte</h3>
+<p>En lactantes sanos el tratamiento es de soporte: <b>oxígeno</b>, <b>líquidos intravenosos</b> y vapor frío nebulizado <span class="src m">Murray</span>; vigilancia respiratoria y hospitalización en casos graves. <b>Lógica:</b> la hipoxemia por V/Q alterada se corrige con oxígeno; la taquipnea y la dificultad para alimentarse llevan a deshidratación, que se corrige con líquidos; la enfermedad es en gran parte autolimitada, de modo que se sostiene al paciente mientras el epitelio se regenera.</p>
+<h3>2. Ribavirina <span class="src m">Murray</span></h3>
+<p>Análogo de la guanosina (análogo nucleosídico); su efecto se describe como hipermutación del ARN viral (tabla de Murray sobre antivirales). Se administra en <b>aerosol</b> a lactantes con enfermedad grave, pero «su uso es infrecuente» y puede tener efectos adversos graves. No es tratamiento de rutina universal. Las diapositivas no la mencionan.</p>
+<h3>3. Inmunoglobulina anti-VRS y anticuerpos monoclonales</h3>
+<ul>
+<li><b>Inmunoglobulina anti-VRS:</b> inmunización pasiva profiláctica y terapéutica para niños con alto riesgo de enfermedad grave <span class="src m">Murray</span>.</li>
+<li><b>Nirsevimab:</b> anticuerpo monoclonal de acción prolongada dirigido contra F en prefusión; neutraliza el virus, da inmunidad pasiva y reduce la enfermedad respiratoria baja grave y la hospitalización <span class="src d">Diapositivas</span>; Murray lo menciona como inmunización pasiva disponible.</li>
+</ul>
+<figure><svg viewBox="0 0 780 330" class="fig" role="img" aria-labelledby="t6"><title id="t6">Mecanismo de nirsevimab</title><circle cx="120" cy="190" r="85" fill="#e6f4f8" stroke="#0e7490" stroke-width="3"/><text x="120" y="195" font-size="13" text-anchor="middle" fill="#0e7490" font-weight="700">VRS</text><path d="M185.1 135.4L208.1 116.1" stroke="#7c3aed" stroke-width="7"/><ellipse cx="208.1" cy="116.1" rx="11" ry="9" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2.5"/><path d="M223.4 103.2L245.4 91.2M223.4 103.2L245.4 115.2M223.4 103.2L213.4 103.2" stroke="#0f766e" stroke-width="5" stroke-linecap="round"/><path d="M203.7 175.2L233.3 170.0" stroke="#7c3aed" stroke-width="7"/><ellipse cx="233.3" cy="170.0" rx="11" ry="9" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2.5"/><path d="M252.9 166.6L274.9 154.6M252.9 166.6L274.9 178.6M252.9 166.6L242.9 166.6" stroke="#0f766e" stroke-width="5" stroke-linecap="round"/><path d="M199.9 219.1L228.1 229.3" stroke="#7c3aed" stroke-width="7"/><ellipse cx="228.1" cy="229.3" rx="11" ry="9" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2.5"/><path d="M246.9 236.2L268.9 224.2M246.9 236.2L268.9 248.2M246.9 236.2L236.9 236.2" stroke="#0f766e" stroke-width="5" stroke-linecap="round"/><text x="260" y="95" font-size="13" fill="#0f766e" font-weight="700">nirsevimab (IgG monoclonal)</text><text x="260" y="112" font-size="12" fill="#334155">se une a F en prefusión (VRS-A y VRS-B)</text><rect x="520" y="50" width="240" height="230" rx="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="640" y="80" font-size="13" text-anchor="middle" fill="#78350f" font-weight="700">célula del epitelio respiratorio</text><path d="M240 200H500" stroke="#dc2626" stroke-width="4" stroke-dasharray="8 6"/><path d="M360 178L400 222M400 178L360 222" stroke="#dc2626" stroke-width="7"/><text x="380" y="248" font-size="13" text-anchor="middle" fill="#991b1b" font-weight="700">F bloqueada: sin fusión, sin entrada</text><text x="380" y="310" font-size="12" text-anchor="middle" fill="#475569">Inmunización pasiva: el lactante recibe el anticuerpo ya formado (acción prolongada, según diapositivas)</text></svg><figcaption>Figura 9. Nirsevimab se une a F prefusión y bloquea la fusión: el virus no entra a la célula.</figcaption></figure>
+<div class="card pur"><p><b>Pasiva ≠ vacunación.</b> El monoclonal entrega anticuerpos ya hechos: protección inmediata pero temporal, sin memoria inmunitaria. La vacuna induce al organismo a producir sus propios anticuerpos y memoria.</p></div>
+<h3>4. Vacunación materna</h3>
+<p><span class="src d">Diapositivas</span> vacuna basada en la proteína F aplicada durante el embarazo «según el esquema nacional»; genera IgG materna que cruza la placenta y protege al recién nacido durante los primeros meses. <span class="src m">Murray</span> describe vacunas de F estabilizada en prefusión (mRNA en nanopartículas lipídicas) y, para embarazadas, la vacuna sin adyuvante en las semanas 32 a 36 durante la temporada.</p>
+<div class="hflow"><span class="node g">Vacunación materna (F prefusión)</span><span class="ha">→</span><span class="node">Producción de IgG materna</span><span class="ha">→</span><span class="node">Transferencia transplacentaria</span><span class="ha">→</span><span class="node">Anticuerpos en el recién nacido</span><span class="ha">→</span><span class="node p">Protección pasiva</span></div>
+<div class="card diff"><p style="margin:0"><b>Advertencia:</b> el esquema y las semanas gestacionales son los de las fuentes aportadas; no los uses como recomendación vigente sin verificar la norma actual. Además, Box 48.9 recuerda que los anticuerpos de madres no vacunadas no protegen al lactante.</p></div>
+</section>
+
+<section class="sec" id="j">
+<h2>J · Prevención y control</h2>
+<ul>
+<li><b>Higiene:</b> lavado de manos, higiene respiratoria (cubrir nariz y boca), no tocarse la cara y desinfectar superficies <span class="src d">Diapositivas</span>.</li>
+<li><b>Aislamiento</b> de niños infectados; en hospitales, precauciones con <b>bata, guantes, protección ocular y mascarilla</b> <span class="src m">Murray</span> (Murray menciona lavado de manos, batas, gafas y mascarillas).</li>
+<li><b>Inmunización:</b> materna (F) y pasiva del lactante (monoclonal).</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Medida preventiva</th><th>Mecanismo de protección</th><th>Población protegida</th></tr>
+<tr><td class="k">Higiene de manos</td><td>Elimina virus de manos contaminadas, bloqueando la vía de contacto</td><td>Todos; personal y pacientes hospitalizados</td></tr>
+<tr><td class="k">Cubrir nariz y boca</td><td>Reduce gotículas y aerosoles</td><td>Contactos y entorno</td></tr>
+<tr><td class="k">Desinfección de superficies</td><td>Inactiva viriones envueltos (lábiles) en fómites</td><td>Hogares, guarderías, hospitales</td></tr>
+<tr><td class="k">Aislamiento y precauciones</td><td>Corta la cadena de transmisión nosocomial</td><td>Unidades neonatales y pediátricas</td></tr>
+<tr><td class="k">Vacunación materna</td><td>IgG transplacentaria contra F</td><td>Recién nacido (primeros meses)</td></tr>
+<tr><td class="k">Nirsevimab</td><td>Anticuerpo anti-F prefusión que bloquea la fusión</td><td>Lactantes</td></tr>
+</table></div>
+<p>El control es especialmente importante en unidades neonatales y pediátricas porque un solo caso puede infectar a «virtualmente todos» los lactantes (Murray).</p>
+<div class="card diff"><p style="margin:0"><b>Vigencia:</b> calendarios, edades y poblaciones objetivo cambian. En las fuentes: Murray (edición aportada) indica vacunación en menores de 2 años, mayores de 60 y personas susceptibles; las diapositivas indican vacunación gestacional «según el esquema nacional». Usa esto como contenido de examen, no como indicación actual.</p></div>
+</section>
+<section class="sec pri" id="repaso">
+<h2>Repaso de alta prioridad para el examen</h2>
+<p class="lead">Abre cada bloque, cúbrelo con la mano y respóndelo en voz alta antes de leer.</p>
+<details open><summary>Estructura</summary><div class="in"><ul><li>ARN monocatenario (−), no segmentado, ~15,2 kb, 10 genes, 11 proteínas.</li><li>Envuelto, pleomórfico (150–300 nm), nucleocápside helicoidal.</li><li>Replicación citoplasmática; la polimerasa L viaja en el virión.</li></ul></div></details>
+<details><summary>Proteínas</summary><div class="in"><ul><li><b>G</b> adhesión (CX3CR1, heparán sulfato); <b>F</b> fusión y sincitios; <b>SH</b> modula respuestas celulares.</li><li><b>NS1 / NS2</b> bloquean interferón tipo I.</li><li><b>N</b> cubre el ARN; <b>P</b> cofactor; <b>L</b> polimerasa; <b>M</b> matriz y ensamblaje.</li><li><b>M2-1</b> antiterminación; <b>M2-2</b> equilibrio transcripción/replicación.</li></ul></div></details>
+<details><summary>Factores de virulencia</summary><div class="in">Adhesión (G) → fusión (F) → sincitios y propagación (F) → evasión innata (NS1, NS2; SH modula) → lesión inmunomediada con neutrófilos.</div></details>
+<details><summary>Patogenia</summary><div class="in">Nasofaringe → bronquiolos; sin viremia; sincitios y necrosis → inflamación → edema + moco + fibrina + detritos → tapón → atrapamiento aéreo / atelectasia → V/Q alterada → hipoxemia.</div></details>
+<details><summary>Manifestaciones clínicas</summary><div class="in"><b>Vía alta:</b> rinorrea, congestión, tos. <b>Bronquiolitis:</b> taquipnea, sibilancias, tirajes, aleteo, rechazo de alimento, hipoxemia. <b>Neumonía:</b> fiebre, tos persistente, crepitantes, infiltrados.</div></details>
+<details><summary>Epidemiología</summary><div class="in">Ubicuo; casi todos infectados a los 2 años; reinfecciones; otoño-invierno con epidemias anuales; riesgo en lactantes, prematuros, ancianos e inmunocomprometidos; transmisión por gotículas, manos y fómites.</div></details>
+<details><summary>Tratamiento y prevención</summary><div class="in">Soporte (oxígeno, líquidos); ribavirina en aerosol solo en casos graves (uso infrecuente); nirsevimab (pasivo, F prefusión); vacunación materna (IgG transplacentaria); higiene, aislamiento y precauciones.</div></details>
+
+<h3>30 conceptos que no puedo olvidar sobre el VRS</h3>
+<div class="tw"><table id="t30"><tr><th>#</th><th>Concepto</th><th>Explicación breve</th></tr></table></div>
+
+<h3>Preguntas trampa que podría hacer el doctor</h3>
+<div id="trampas"></div>
+</section>
+
+<section class="sec" id="banco">
+<h2>Banco de 40 preguntas</h2>
+<p class="lead">Elige una alternativa; usa «Ver respuesta» para ver la explicación y por qué las otras fallan.</p>
+<div class="card" style="position:sticky;top:8px;z-index:5"><div class="stat" id="bkStat">Preguntas vistas: 0 de 40</div><div class="prog"><i id="bkBar"></i></div></div>
+<div id="bank"></div>
+</section>
+
+<section class="sec" id="simulacro">
+<h2>Simulacro de examen · 20 preguntas</h2>
+<p class="lead">Marca una alternativa por pregunta; la corrección y las explicaciones aparecen al finalizar. Antes de finalizar no se muestra qué respuesta es correcta.</p>
+<div class="card" style="position:sticky;top:8px;z-index:5"><div class="stat" id="smStat">Contestadas: 0 de 20</div><div class="prog"><i id="smBar"></i></div></div>
+<div id="sim"></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0"><button class="btn" id="smFin">Finalizar examen</button><button class="btn alt" id="smRetry" style="display:none">Volver a intentar</button></div>
+<div id="smRes"></div>
+</section>
+
+<section class="sec" id="calidad">
+<h2>Control de calidad del contenido</h2>
+<details open><summary>Lista de verificación académica</summary><div class="in"><ul class="chk">
+<li>Taxonomía de Murray y de las diapositivas explicadas por separado.</li>
+<li>Genoma ARN monocatenario (−), no segmentado; nucleocápside helicoidal; replicación citoplasmática.</li>
+<li>G = adhesión (sin HA ni NA); F = fusión; prefusión y posfusión diferenciadas.</li>
+<li>NS1 y NS2: antagonistas del interferón tipo I. SH: sin mecanismo inventado.</li>
+<li>Infección localizada, sin viremia; daño citopático e inmunopatogenia distinguidos; neutrófilos desarrollados.</li>
+<li>Tapones (moco, fibrina, detritos); atrapamiento aéreo, atelectasia, V/Q e hipoxemia relacionados.</li>
+<li>40 preguntas en el banco y 20 en el simulacro, cada una con cuatro alternativas y una correcta (verificado por el propio script al abrir el archivo).</li>
+</ul></div></details>
+<details><summary>Límites de las fuentes (qué no está desarrollado)</summary><div class="in"><ul>
+<li>Mecanismo molecular específico de SH; diferencias clínicas entre VRS-A y VRS-B; mecanismo de la apnea; por qué la inmunidad natural es incompleta.</li>
+<li>Cifras de Murray: estadísticas reportadas en esa edición, no actuales. Esquemas vacunales: datos históricos de las fuentes.</li>
+<li>Las explicaciones marcadas como <span class="src r">Razonamiento</span> son integración fisiopatológica y no citas.</li>
+</ul></div></details>
+<p id="qcOut" class="stat"></p>
+</section>
+</div></main>
+<button id="top" aria-label="Volver al inicio">↑ Inicio</button>
+<script>
+const C30=[
+["Genoma","ARN monocatenario (−), no segmentado: no sirve directamente como ARNm."],
+["Tamaño del genoma","~15,2 kb, 10 genes, 11 proteínas (diapositivas)."],
+["Virión","Envuelto, pleomórfico, 150–300 nm."],
+["Nucleocápside","Helicoidal: ARN cubierto por N, con P y L."],
+["Replicación","Citoplasmática, con polimerasa viral transportada en el virión."],
+["Polimerasa L","ARN polimerasa dependiente de ARN; necesaria porque la célula no la tiene."],
+["Taxonomía","Murray: Paramyxoviridae/Pneumovirinae/Pneumovirus. Diapositivas: Pneumoviridae/Ortopneumovirus/O. hominis."],
+["Grupos antigénicos","VRS-A y VRS-B."],
+["G","Proteína de adhesión."],
+["Receptores de G","CX3CR1 y heparán sulfato (diapositivas); Murray: proteínas de superficie y proteoglicanos de heparán sulfato."],
+["G no es HN ni H","No une ácido siálico ni eritrocitos: el VRS no necesita neuraminidasa."],
+["F","Proteína de fusión: entrada viral y formación de sincitios."],
+["Activación de F","Escisión en F1/F2 y plegamiento que expone regiones hidrófobas (Murray)."],
+["F prefusión","Blanco principal de anticuerpos altamente neutralizantes; usada en vacunas y nirsevimab."],
+["F posfusión","Conformación final tras la fusión."],
+["Sincitio","Célula multinucleada por fusión de células vecinas, mediada por F."],
+["Utilidad del sincitio","Propagación célula a célula evadiendo anticuerpos; daño del epitelio."],
+["SH","Hidrofóbica pequeña; modulación de respuestas celulares (sin mecanismo detallado)."],
+["NS1","No estructural; inhibe respuestas antivirales, bloquea IFN tipo I."],
+["NS2","No estructural; interfiere con la señalización del interferón."],
+["N, P y L","N cubre el ARN; P es cofactor; L es la polimerasa."],
+["M","Matriz: organiza la nucleocápside, ensamblaje y gemación."],
+["M2-1 y M2-2","Antiterminación de la transcripción / equilibrio transcripción-replicación."],
+["Localización","Infección limitada al epitelio respiratorio: sin viremia."],
+["Inmunopatología","El daño es sobre todo inmunomediado; los neutrófilos tienen gran papel (Murray)."],
+["Tapón bronquiolar","Moco + fibrina + detritos necróticos en bronquiolos edematosos."],
+["Consecuencias de la obstrucción","Atrapamiento aéreo, atelectasias, alteración V/Q, hipoxemia."],
+["Lactante","Vías estrechas: se obstruyen con facilidad; mayor riesgo de apnea y desaturación."],
+["Inmunidad","La infección natural no previene la reinfección (memoria limitada)."],
+["Prevención","Nirsevimab (pasivo, anti-F prefusión), vacunación materna, higiene y precauciones; ribavirina limitada a casos graves."]
+];
+const TR=[
+["¿Por qué G no es equivalente a HA?","Porque G no tiene actividad de hemaglutinina ni neuraminidasa: no se une a ácido siálico ni aglutina eritrocitos. Solo adhiere."],
+["¿Por qué el VRS carece de neuraminidasa?","No la necesita: su proteína de unión no usa ácido siálico, así que no hay que cortarlo para liberarse."],
+["¿Qué función tiene F?","Fusiona la envoltura con la membrana celular (entrada) y fusiona células vecinas (sincitios)."],
+["¿Por qué F prefusión es tan importante?","Es el blanco principal de los anticuerpos altamente neutralizantes; por eso es el antígeno de vacunas y de nirsevimab."],
+["¿Qué diferencia existe entre adhesión y fusión?","Adhesión (G): unión a receptores y anclaje. Fusión (F): mezcla de membranas que introduce la nucleocápside. Son pasos sucesivos."],
+["¿Qué son los sincitios?","Células multinucleadas formadas por fusión de células vecinas por la F de la célula infectada."],
+["¿Por qué los lactantes desarrollan bronquiolitis grave?","Bronquiolos de calibre mínimo: el edema y un tapón de moco, fibrina y detritos los obstruyen con facilidad; menos reserva y más trabajo respiratorio."],
+["¿Cómo se forman los tapones bronquiolares?","Necrosis y descamación del epitelio + cilios alterados + hipersecreción + edema + exudado de fibrina → tapón en la luz."],
+["¿Por qué aparece el atrapamiento aéreo?","Un tapón parcial actúa como válvula: el aire entra al inspirar y sale mal al espirar."],
+["¿Por qué la infección natural no evita las reinfecciones?","Las fuentes solo establecen que no confiere inmunidad permanente (memoria limitada); el mecanismo no está desarrollado en ellas."]
+];
+// Q(cat, block, stem, options, correctIdx, notes[4])
+const B=[];function Q(c,bl,s,o,a,n){B.push({c,bl,s,o,a,n})}
+Q("est",1,"¿Cuál es la naturaleza del genoma del VRS?",["ARN monocatenario de sentido positivo, no segmentado","ARN bicatenario segmentado","ARN monocatenario de sentido negativo, no segmentado","ADN bicatenario lineal"],2,["Un ARN (+) funcionaría como ARNm; el del VRS no, por eso necesita transcripción previa.","Bicatenario y segmentado describe a otros virus, no al VRS.","Correcta: ARN (−), no segmentado, de ~15,2 kb.","El VRS es un virus ARN y no pasa por una fase de ADN."]);
+Q("est",1,"¿Por qué el virión del VRS transporta la proteína L dentro de la nucleocápside?",["Porque el ARN (−) debe copiarse a ARNm y la célula no tiene ARN polimerasa dependiente de ARN","Para integrar su genoma en el ADN del hospedador","Para cortar ácido siálico y liberarse de la célula","Para escindir la proteína F en F1 y F2"],0,["Correcta: la polimerasa viaja en la nucleocápside.","El VRS no se integra al genoma celular.","No usa ácido siálico ni neuraminidasa.","La escisión de F la hace una proteasa celular, no L."]);
+Q("est",1,"¿Qué proteína del VRS media la adhesión a las células del epitelio respiratorio?",["F","M","SH","G"],3,["F fusiona membranas; no es la proteína de adhesión.","M es la matriz: ensamblaje y estructura.","SH es hidrofóbica y modula respuestas celulares.","Correcta: G es la glucoproteína de adhesión."]);
+Q("est",1,"Según Murray, ¿por qué el VRS no necesita neuraminidasa?",["Porque F corta el ácido siálico","Porque su glucoproteína de unión no se une a ácido siálico ni a eritrocitos","Porque replica en el núcleo","Porque carece de envoltura"],1,["F no corta ácido siálico; fusiona membranas.","Correcta: no hay ácido siálico que cortar.","Replica en el citoplasma.","Sí tiene envoltura lipídica."]);
+Q("est",1,"¿Cuál es la función de la proteína L?",["Cubrir el ARN y formar la hélice","Organizar el ensamblaje bajo la envoltura","ARN polimerasa dependiente de ARN","Bloquear la señalización del interferón"],2,["Esa es la función de N.","Esa es la función de M.","Correcta: sintetiza ARNm y copia el genoma.","Es función de NS1 y NS2."]);
+Q("est",1,"¿Qué función cumple la nucleoproteína N?",["Recubre el ARN viral formando la nucleocápside helicoidal","Actúa como cofactor de la polimerasa","Media la fusión de membranas","Se une a CX3CR1"],0,["Correcta: protege el genoma y forma la hélice.","Es la función de P.","Es la función de F.","Se une a CX3CR1 la proteína G."]);
+Q("est",1,"¿Qué proteína es el factor de antiterminación de la transcripción?",["M2-2","M2-1","NS1","SH"],1,["M2-2 regula el equilibrio entre transcripción y replicación.","Correcta: M2-1 (según las diapositivas).","NS1 inhibe respuestas antivirales.","SH es una proteína de envoltura."]);
+Q("est",1,"¿Por qué la replicación del VRS ocurre en el citoplasma?",["Porque necesita la ADN polimerasa nuclear","Porque una polimerasa viral transportada en el virión copia el ARN (−) sin necesidad del núcleo","Porque no tiene envoltura","Porque F lo dirige al aparato de Golgi"],1,["No usa ADN ni polimerasas nucleares.","Correcta: la maquinaria de síntesis es viral y citoplasmática.","Es un virus envuelto.","F no dirige la localización de la replicación."]);
+Q("est",1,"¿Cuál es el orden correcto del ciclo de replicación?",["Adhesión, fusión, liberación del complejo ribonucleoproteico, transcripción, traducción, antigenoma (+), genomas (−), ensamblaje con M y gemación","Transcripción, adhesión, fusión, ensamblaje","Fusión, adhesión, traducción, transcripción","Gemación, adhesión, fusión, traducción"],0,["Correcta.","No puede haber transcripción antes de entrar.","La fusión viene después de la adhesión; la traducción después de la transcripción.","La gemación es el último paso."]);
+Q("est",1,"¿Qué afirmación es correcta según la taxonomía de las diapositivas?",["Familia Paramyxoviridae, subfamilia Pneumovirinae","Familia Orthomyxoviridae","Familia Pneumoviridae, género Ortopneumovirus, especie Ortopneumovirus hominis","Familia Pneumoviridae, género Morbillivirus"],2,["Esa es la nomenclatura de Murray.","Orthomyxoviridae es la familia de la influenza.","Correcta.","Morbillivirus incluye al sarampión, no al VRS."]);
+Q("est",1,"¿Qué características genómicas describen las diapositivas?",["~7 kb y 5 genes","~30 kb y 14 genes","~15,2 kb, 10 genes y 11 proteínas","8 segmentos y 10 proteínas"],2,["Cifra incorrecta.","Cifra incorrecta.","Correcta.","Los 8 segmentos corresponden a la influenza; el VRS no es segmentado."]);
+Q("est",1,"¿Qué función tiene la fosfoproteína P?",["Proteína de fusión","Proteína hidrofóbica pequeña de la envoltura","Cofactor de la ARN polimerasa L","Receptor celular del virus"],2,["La fusión corresponde a F.","Esa es SH.","Correcta: participa en la transcripción y replicación.","P es viral, no un receptor celular."]);
+Q("vir",2,"¿A qué moléculas de superficie se une la proteína G?",["Ácido siálico y CD46","CX3CR1 y glucosaminoglucanos como el heparán sulfato","CD150 y nectina 4","ACE2"],1,["Ácido siálico lo reconoce la HN de parainfluenza y paperas.","Correcta.","CD150 y nectina 4 son receptores del sarampión.","ACE2 es el receptor de SARS-CoV-2."]);
+Q("vir",2,"¿Qué hace la proteína F?",["Adhesión a la célula","Fusión de membranas y formación de sincitios","Antagonismo del interferón","Síntesis de ARNm"],1,["Es función de G.","Correcta.","Es función de NS1 y NS2.","Es función de L."]);
+Q("vir",2,"¿Qué es un sincitio?",["Célula multinucleada formada por fusión de células vecinas","Acumulación de neutrófilos en un bronquiolo","Tapón de moco y fibrina","Célula con inclusiones nucleares"],0,["Correcta.","Eso es infiltrado inflamatorio.","Eso es un tapón bronquiolar.","No es la definición de sincitio."]);
+Q("vir",2,"¿Por qué la conformación prefusión de F es importante?",["Es la forma posterior a la fusión","Es el blanco principal de anticuerpos altamente neutralizantes y base de vacunas y nirsevimab","No tiene utilidad para vacunas","Es una conformación de G"],1,["Esa es la posfusión.","Correcta.","Al contrario: las vacunas usan F estabilizada en prefusión.","F y G son proteínas distintas."]);
+Q("vir",2,"Respecto a la conformación posfusión de F, ¿qué es correcto?",["Es la conformación final tras la fusión","Es la forma inicial en el virión intacto","Es la forma que reconoce nirsevimab","Es una forma de la proteína G"],0,["Correcta.","La forma inicial es la prefusión.","Nirsevimab apunta a la prefusión.","Es de F, no de G."]);
+Q("vir",2,"¿Qué función comparten NS1 y NS2?",["Formar la nucleocápside","Bloquear la señalización del interferón tipo I","Mediar la adhesión","Ensamblar viriones"],1,["Eso lo hace N.","Correcta.","Eso lo hace G.","El ensamblaje depende de M."]);
+Q("vir",2,"¿Qué se puede afirmar de SH según las fuentes?",["Tiene actividad de neuraminidasa","Es una proteína pequeña e hidrofóbica que modula respuestas celulares","Es la ARN polimerasa","Se une a CX3CR1"],1,["El VRS no tiene neuraminidasa.","Correcta; las fuentes no dan más detalle.","La polimerasa es L.","CX3CR1 lo une G."]);
+Q("vir",2,"¿Por qué G y F no son intercambiables?",["Porque hacen lo mismo en conformaciones distintas","Porque G ancla el virus y F abre la membrana: son pasos sucesivos","Porque F tiene actividad HA y G NA","Porque G fusiona y F adhiere"],1,["Sus funciones son distintas.","Correcta.","Ninguna tiene HA ni NA.","Está invertido."]);
+Q("vir",2,"¿Qué ventaja da la formación de sincitios al virus?",["Propagación célula a célula con menor exposición a anticuerpos","Eliminar la necesidad de F","Bloquear la producción de IFN","Evitar la inflamación"],0,["Correcta.","Los sincitios los produce F.","Eso es NS1 y NS2.","La inflamación sigue ocurriendo."]);
+Q("vir",2,"¿Cuál de estas proteínas participa fundamentalmente en transcripción y replicación, no en adhesión, fusión ni evasión?",["G","F","NS1","L"],3,["G adhiere.","F fusiona.","NS1 evade el IFN.","Correcta: L es la polimerasa."]);
+Q("vir",2,"Según Murray, tras la unión, ¿qué hace F para facilitar la entrada?",["Se pliega y expone regiones hidrófobas que facilitan la fusión","Corta el ácido siálico","Se degrada en el citoplasma","Se convierte en NS1"],0,["Correcta.","Esa es función de la neuraminidasa.","No se degrada para entrar.","No hay tal conversión."]);
+Q("vir",2,"¿Por qué ocurren reinfecciones durante toda la vida?",["La infección natural no confiere inmunidad permanente","El virus se integra latente","Solo existe un serotipo y la inmunidad es vitalicia","La viremia protege"],0,["Correcta: memoria limitada.","No hay latencia ni integración.","Esa descripción corresponde a paperas y sarampión.","El VRS no causa viremia."]);
+Q("pat",3,"¿Qué caracteriza a la infección por VRS en cuanto a su extensión?",["Viremia y diseminación a la parótida","Infección localizada en el epitelio respiratorio, sin viremia","Invasión del sistema nervioso central","Diseminación linfática hasta la piel"],1,["Eso ocurre con paperas.","Correcta.","No es habitual en VRS.","Eso corresponde a sarampión."]);
+Q("pat",3,"Según Murray, ¿a qué se debe principalmente el efecto patológico del VRS?",["Lesión celular inmunomediada, con papel importante de neutrófilos","Una exotoxina","Lisis directa sin inflamación","Hemaglutinación"],0,["Correcta.","El VRS no produce exotoxina.","Hay un componente citopático, pero Murray enfatiza lo inmunomediado.","G no hemaglutina."]);
+Q("pat",3,"¿Qué contienen los tapones de los bronquiolos?",["Moco, fibrina y detritos necróticos","Colágeno y calcio","Bacterias y cálculos","Eritrocitos fusionados"],0,["Correcta.","No es fibrosis.","No es un proceso bacteriano.","No hay hemólisis."]);
+Q("pat",3,"¿Por qué los lactantes desarrollan bronquiolitis grave?",["Producen más virus que los adultos","Sus bronquiolos son estrechos y se obstruyen con facilidad por edema y tapones","No tienen ácido siálico","El virus se disemina por sangre"],1,["No es la razón.","Correcta.","No es relevante para VRS.","No hay viremia."]);
+Q("pat",3,"¿Cómo se produce el atrapamiento aéreo?",["Un tapón parcial funciona como válvula: el aire entra al inspirar y sale mal al espirar","Destrucción de alvéolos por enzimas virales","Fibrosis pulmonar","Pérdida de surfactante causada por G"],0,["Correcta.","No es por destrucción alveolar.","No es un proceso fibrótico.","No hay evidencia en las fuentes."]);
+Q("pat",3,"¿Cómo se originan las atelectasias en la bronquiolitis?",["Con obstrucción completa el aire distal se reabsorbe y el alvéolo colapsa","Por hiperinsuflación sostenida","Por viremia","Por edema cerebral"],0,["Correcta.","La hiperinsuflación precede, pero no colapsa el alvéolo por sí misma.","No hay viremia.","No tiene relación."]);
+Q("pat",3,"¿Cuál es la causa principal de hipoxemia en la bronquiolitis?",["Alteración V/Q: unidades perfundidas pero mal ventiladas","Anemia hemolítica","Cortocircuito intracardíaco","Destrucción de glóbulos rojos"],0,["Correcta.","No hay anemia.","No hay cardiopatía obligatoria.","No hay hemólisis."]);
+Q("cli",3,"¿Por qué aparecen sibilancias espiratorias en la bronquiolitis?",["Flujo turbulento en vías pequeñas estrechadas, sobre todo al espirar","Estridor por inflamación de la epiglotis","Crepitantes alveolares","Roce pleural"],0,["Correcta.","El estridor es inspiratorio y de vía alta.","Los crepitantes son otro signo, más de neumonía.","No hay roce pleural."]);
+Q("cli",3,"Lactante de 4 meses, en invierno, con 3 días de rinorrea y luego taquipnea, sibilancias y tirajes. ¿Qué mecanismo explica el cuadro?",["Obstrucción de bronquiolos por tapones y edema tras la infección del epitelio","Edema epiglótico","Meningitis viral","Neumonía lobar bacteriana"],0,["Correcta: bronquiolitis por VRS.","Causaría estridor, no sibilancias espiratorias.","No hay signos neurológicos.","No corresponde a este cuadro."]);
+Q("cli",3,"Según Murray, ¿qué diferencia hay entre el mecanismo de la neumonía y el de la bronquiolitis por VRS?",["Neumonía por extensión citopática (incluye sincitios); bronquiolitis probablemente mediada por la respuesta inmunitaria","Ambas por viremia","La bronquiolitis por toxina y la neumonía por IFN","La neumonía por respuesta inmune y la bronquiolitis por viremia"],0,["Correcta.","No hay viremia.","No hay toxina.","Está invertido y sin viremia."]);
+Q("epi",4,"¿Cuál es el patrón estacional del VRS?",["Epidemias todos los años en otoño e invierno","Solo en verano","Brotes cada 10 años","Sin estacionalidad"],0,["Correcta: a diferencia de la influenza, no salta años.","Es lo contrario.","No es cíclico decenal.","Sí hay estacionalidad."]);
+Q("epi",4,"¿Cuáles son las vías de transmisión del VRS?",["Aerosoles y gotículas grandes, manos y fómites; contagia antes de los síntomas","Fecal-oral","Vectorial","Sexual"],0,["Correcta.","No es entérico.","No tiene vector.","No es de transmisión sexual."]);
+Q("epi",4,"¿Quiénes tienen mayor riesgo de enfermedad grave?",["Prematuros y menores de 2 años con cardiopatía congénita o enfermedad pulmonar crónica","Escolares sanos","Adultos jóvenes sanos","Atletas"],0,["Correcta (Murray).","Suelen tener cuadros leves.","Suelen tener cuadros leves.","No es un grupo de riesgo."]);
+Q("tx",5,"¿Qué método diagnóstico es preferible y por qué?",["RT-PCR, por su alta sensibilidad y porque el cultivo es difícil","Cultivo viral, método de elección","Gram de la secreción","Una sola serología IgG"],0,["Correcta.","El VRS se aísla con dificultad.","El Gram no detecta virus.","La serología no sirve para el diagnóstico agudo."]);
+Q("tx",5,"¿Cuál es la descripción de la ribavirina según Murray?",["Análogo de guanosina en aerosol, aprobado para lactantes graves pero de uso infrecuente","Antibiótico betalactámico","Inhibidor de neuraminidasa","Anticuerpo monoclonal"],0,["Correcta.","No es antibiótico.","El VRS no tiene neuraminidasa.","Es un fármaco antiviral pequeño."]);
+Q("tx",5,"¿Qué distingue a nirsevimab de la vacunación materna?",["Nirsevimab da anticuerpos ya formados (inmunización pasiva); la vacuna materna induce IgG que cruza la placenta","Ambos inducen memoria en el lactante","Nirsevimab es una vacuna viva","La vacunación materna es un monoclonal"],0,["Correcta.","Ninguno induce memoria propia en el lactante.","Es un monoclonal, no una vacuna.","La vacuna materna induce la producción de anticuerpos de la madre."]);
+const S=[];function R(c,s,o,a,n){S.push({c,s,o,a,n})}
+R("est","¿Qué glucoproteína del VRS carece de actividad hemaglutinina y neuraminidasa?",["HN","H","G","F"],2,["HN es de parainfluenza y paperas.","H es del sarampión.","Correcta: G.","F fusiona."]);
+R("est","¿Cuáles son los dos grupos antigénicos del VRS?",["A y B","1 y 2","I y II","C y D"],0,["Correcta.","No son numéricos.","No es esa nomenclatura.","No existen."]);
+R("pat","Según Murray, ¿qué célula tiene un papel importante en la inflamación por VRS?",["Neutrófilos","Eosinófilos","Plaquetas","Eritrocitos"],0,["Correcta.","Murray no lo señala.","No participan en este sentido.","No."]);
+R("vir","¿Con qué receptor interactúa la proteína G según las diapositivas?",["CD4","CX3CR1","ACE2","Nectina 4"],1,["CD4 es del VIH.","Correcta.","ACE2 es del SARS-CoV-2.","Nectina 4 es del sarampión."]);
+R("vir","¿Por qué se emplea F estabilizada en prefusión como antígeno vacunal?",["Porque es el blanco principal de anticuerpos altamente neutralizantes","Porque carece de epítopos","Porque no se conserva","Porque es idéntica a G"],0,["Correcta.","Tiene epítopos neutralizantes.","No es la razón.","F y G son distintas."]);
+R("vir","Una célula infectada muestra F en su superficie. ¿Qué ocurre con las células vecinas sanas?",["Se fusionan con ella y forman un sincitio","Son lisadas por la hemaglutinina","Quedan protegidas por interferón","Se transforman en neutrófilos"],0,["Correcta.","No hay hemaglutinina.","El virus bloquea el IFN.","No hay transformación."]);
+R("vir","Si NS1 y NS2 no funcionaran, ¿qué se esperaría?",["Una respuesta de interferón tipo I más eficaz y menor replicación local","Mayor actividad de F","Pérdida del genoma","Aparición de neuraminidasa"],0,["Correcta: razonamiento a partir de su función.","No hay relación directa.","No afecta al genoma.","No tiene relación."]);
+R("pat","¿Qué explica que el VRS no produzca viremia ni diseminación sistémica?",["Infección restringida al epitelio respiratorio","Replicación en linfocitos","Replicación en neuronas","Su transmisión sexual"],0,["Correcta.","No infecta linfocitos de manera característica.","No es neurotropo.","No es de transmisión sexual."]);
+R("pat","¿Por qué un tapón pequeño afecta tanto al lactante?",["La resistencia aumenta con la reducción del radio: una vía mínima se obstruye con muy poco","Porque tiene más cilios","Porque produce menos moco","Porque no hay edema"],0,["Correcta.","No es la razón.","Produce moco en exceso.","El edema ocurre y es crítico."]);
+R("pat","¿Qué relación hay entre hiperinsuflación y atelectasia?",["Con obstrucción parcial hay aire atrapado; con obstrucción completa el aire se reabsorbe y se colapsa","Son lo mismo","Son procesos independientes de la obstrucción","La atelectasia precede a la obstrucción"],0,["Correcta.","No son lo mismo.","Dependen de la obstrucción.","La obstrucción es previa."]);
+R("cli","¿Cómo se explica el aleteo nasal?",["Reduce la resistencia de la vía aérea superior ante el aumento del trabajo respiratorio","Es un signo de meningitis","Es efecto de la fiebre","Es un signo de ictericia"],0,["Correcta.","No se relaciona.","No es por fiebre.","No se relaciona."]);
+R("cli","¿Por qué el lactante con bronquiolitis rechaza el alimento?",["Congestión, taquipnea y fatiga dificultan coordinar succión, deglución y respiración","Porque la bronquiolitis causa gastroenteritis","Por hipoglucemia","Por efectos de la neuraminidasa"],0,["Correcta.","No es el mecanismo.","No es la causa.","No hay neuraminidasa."]);
+R("pat","¿Por qué la gravedad no depende solo de la carga viral?",["Parte del daño lo producen los neutrófilos y otras células inflamatorias","Porque el VRS no se replica","Porque la viremia es la causa","Porque F no actúa"],0,["Correcta.","Sí se replica.","No hay viremia.","F sí actúa."]);
+R("tx","¿Qué ventaja tiene la inmunización pasiva con un monoclonal anti-F?",["Protección inmediata sin que el lactante deba generar anticuerpos","Induce memoria inmunitaria permanente","Es una vacuna viva atenuada","Bloquea la adhesión por G"],0,["Correcta.","Es pasiva, sin memoria.","Es un anticuerpo.","Actúa sobre F."]);
+R("cli","Lactante de 3 meses, en invierno, con rinorrea, taquipnea y tirajes. ¿Qué hallazgo auscultatorio orienta a obstrucción de la vía aérea pequeña?",["Sibilancias espiratorias","Estridor inspiratorio","Soplo cardíaco","Roce pleural"],0,["Correcta.","Orienta a vía aérea alta.","No corresponde.","No corresponde."]);
+R("cli","Prematuro de 6 semanas con pausas respiratorias y desaturación, y contacto con un resfriado. ¿Qué factor de riesgo es clave?",["Prematuridad","Edad escolar","Obesidad","Vacunación completa"],0,["Correcta.","Es otro grupo.","No es el factor.","No es un factor de riesgo."]);
+R("epi","Hombre de 74 años con EPOC, fiebre, tos y crepitantes, en una residencia con varios casos. ¿Qué medida controla mejor la transmisión?",["Precauciones de contacto y respiratorias con lavado de manos","Antibióticos a todos","Ayuno","Aislamiento solo del personal sano"],0,["Correcta.","El VRS es viral.","No ayuda.","No es lógico."]);
+R("epi","Niño de 9 años con rinorrea leve que ya tuvo VRS en la infancia. ¿Qué explica la reinfección?",["La infección natural no confiere inmunidad permanente","Infección crónica latente","Falla de la vacunación","Mutación a neuraminidasa"],0,["Correcta.","No hay latencia.","No es una causa.","No existe."]);
+R("tx","En una unidad neonatal aparecen casos de VRS. ¿Qué medida es más importante?",["Higiene de manos, aislamiento y barreras (bata, guantes, protección ocular y mascarilla)","Solo antibióticos","Solo oxígeno","Ninguna"],0,["Correcta.","No es bacteria.","No previene transmisión.","Hay medidas eficaces."]);
+R("tx","Lactante hospitalizado con sospecha de VRS. ¿Cuál es la prueba confirmatoria más sensible?",["RT-PCR en aspirado o hisopado nasofaríngeo","Cultivo en agar sangre","Serología única IgG","Hemocultivo"],0,["Correcta.","No crece en agar.","No sirve para agudo.","No hay viremia."]);
+
+(function(){
+"use strict";
+function rng(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;var t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function prep(arr,base){arr.forEach(function(q,i){var r=rng(base+i*97),idx=[0,1,2,3];for(var k=3;k>0;k--){var j=Math.floor(r()*(k+1));var t=idx[k];idx[k]=idx[j];idx[j]=t}
+q.O=idx.map(function(x){return q.o[x]});q.N=idx.map(function(x){return q.n[x]});q.A=idx.indexOf(q.a)})}
+prep(B,11);prep(S,501);
+var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var L="ABCD";
+// 30 conceptos y trampas
+var t30=$("#t30");C30.forEach(function(c,i){var tr=document.createElement("tr");tr.innerHTML="<td class='k'>"+(i+1)+"</td><td class='k'>"+c[0]+"</td><td>"+c[1]+"</td>";t30.appendChild(tr)});
+var tz=$("#trampas");TR.forEach(function(t){var d=document.createElement("details");d.innerHTML="<summary>"+t[0]+"</summary><div class='in'>"+t[1]+"</div>";tz.appendChild(d)});
+// control de calidad
+function chk(a,n){return a.length===n&&a.every(function(q){return q.o.length===4&&q.n.length===4&&q.a>=0&&q.a<4})}
+var cnt={};B.forEach(function(q){cnt[q.bl]=(cnt[q.bl]||0)+1});
+var okB=chk(B,40)&&cnt[1]===12&&cnt[2]===12&&cnt[3]===10&&cnt[4]===3&&cnt[5]===3,okS=chk(S,20);
+$("#qcOut").textContent="Verificación automática: banco "+B.length+" preguntas ("+[1,2,3,4,5].map(function(k){return cnt[k]}).join("/")+") "+(okB?"✓":"✗")+" · simulacro "+S.length+" preguntas "+(okS?"✓":"✗")+" · cuatro alternativas y una correcta por pregunta.";
+// banco
+var BN=["Bloque 1 · Estructura viral, proteínas y replicación (12)","Bloque 2 · Factores de virulencia y mecanismos moleculares (12)","Bloque 3 · Patogenia, bronquiolitis y manifestaciones clínicas (10)","Bloque 4 · Epidemiología y transmisión (3)","Bloque 5 · Diagnóstico, tratamiento y prevención (3)"];
+var bank=$("#bank"),seen=0,lastBl=0;
+B.forEach(function(q,i){
+ if(q.bl!==lastBl){lastBl=q.bl;var h=document.createElement("h3");h.textContent=BN[q.bl-1];bank.appendChild(h)}
+ var d=document.createElement("div");d.className="q";var sel=-1,shown=false;
+ d.innerHTML="<div class='qh'>Pregunta "+(i+1)+" de 40</div><div class='qt'>"+q.s+"</div>";
+ var btns=q.O.map(function(o,k){var b=document.createElement("button");b.type="button";b.className="opt";b.innerHTML="<b>"+L[k]+".</b> "+o;b.onclick=function(){if(shown)return;sel=k;btns.forEach(function(x,m){x.classList.toggle("sel",m===k)})};d.appendChild(b);return b});
+ var ans=document.createElement("div");ans.className="ans";
+ var bt=document.createElement("button");bt.type="button";bt.className="btn sm2";bt.textContent="Ver respuesta";bt.style.marginTop="8px";
+ bt.onclick=function(){if(shown){return}shown=true;seen++;$("#bkStat").textContent="Preguntas vistas: "+seen+" de 40";$("#bkBar").style.width=(seen/40*100)+"%";
+  btns.forEach(function(b,k){b.disabled=true;b.classList.remove("sel");if(k===q.A)b.classList.add("ok");else if(k===sel)b.classList.add("no");b.insertAdjacentHTML("beforeend","<span class='nt'>"+(k===q.A?"✓ Correcta. ":"✗ Incorrecta. ")+q.N[k]+"</span>")});
+  ans.innerHTML="<b>Respuesta correcta: "+L[q.A]+".</b>"+(sel<0?" (No marcaste ninguna alternativa.)":sel===q.A?" ¡Acertaste!":" Marcaste "+L[sel]+".");ans.classList.add("open");bt.style.display="none"};
+ d.appendChild(bt);d.appendChild(ans);bank.appendChild(d)});
+// simulacro
+var sim=$("#sim"),pick=new Array(20).fill(-1),done=false;
+function upd(){var n=pick.filter(function(x){return x>=0}).length;$("#smStat").textContent="Contestadas: "+n+" de 20";$("#smBar").style.width=(n/20*100)+"%"}
+var sbtn=[],sbox=[];
+S.forEach(function(q,i){var d=document.createElement("div");d.className="q";d.innerHTML="<div class='qh'>Pregunta "+(i+1)+" de 20</div><div class='qt'>"+q.s+"</div>";
+ sbtn[i]=q.O.map(function(o,k){var b=document.createElement("button");b.type="button";b.className="opt";b.innerHTML="<b>"+L[k]+".</b> "+o;b.onclick=function(){if(done)return;pick[i]=k;sbtn[i].forEach(function(x,m){x.classList.toggle("sel",m===k)});upd()};d.appendChild(b);return b});
+ sbox[i]=d;sim.appendChild(d)});
+var CN={est:"Estructura viral y proteínas",vir:"Factores de virulencia y sincitios",pat:"Patogenia y bronquiolitis",cli:"Manifestaciones clínicas",epi:"Epidemiología y transmisión",tx:"Diagnóstico, tratamiento y prevención"};
+function finish(){var n=pick.filter(function(x){return x>=0}).length;
+ if(n<20&&!confirm("Te faltan "+(20-n)+" preguntas por contestar. Se contarán como incorrectas. ¿Finalizar?"))return;
+ done=true;var sc=0,cat={};
+ S.forEach(function(q,i){var ok=pick[i]===q.A;if(ok)sc++;cat[q.c]=cat[q.c]||{a:0,t:0};cat[q.c].t++;if(ok)cat[q.c].a++;
+  sbtn[i].forEach(function(b,k){b.disabled=true;b.classList.remove("sel");if(k===q.A)b.classList.add("ok");else if(k===pick[i])b.classList.add("no");b.insertAdjacentHTML("beforeend","<span class='nt'>"+(k===q.A?"✓ Correcta. ":"✗ Incorrecta. ")+q.N[k]+"</span>")});
+  var m=document.createElement("div");m.className="ans open";m.innerHTML="<b>"+(ok?"Correcto.":pick[i]<0?"Sin contestar.":"Incorrecto.")+"</b> Respuesta: "+L[q.A]+".";sbox[i].appendChild(m)});
+ var pct=Math.round(sc/20*100),lv=sc>=18?"Dominio excelente":sc>=15?"Buen dominio":sc>=11?"Necesitas reforzar algunos temas":"Necesitas repasar el contenido";
+ var h="<div class='card rem'><div class='score'>"+sc+" / 20</div><div class='stat'>"+pct+" % de aciertos · <b>"+lv+"</b></div><h4 style='margin-top:14px'>Retroalimentación por tema</h4>";
+ var dom=[],ref=[];
+ Object.keys(CN).forEach(function(k){var c=cat[k];if(!c)return;var p=Math.round(c.a/c.t*100),col=p>=75?"#15803d":p>=50?"#d97706":"#b91c1c";(p>=75?dom:ref).push(CN[k]);
+  h+="<div class='bar'><span class='l'>"+CN[k]+" ("+c.a+"/"+c.t+")</span><span class='t'><i style='width:"+p+"%;background:"+col+"'></i></span><b>"+p+"%</b></div>"});
+ h+="<p style='margin-top:12px'><b>Dominas:</b> "+(dom.length?dom.join("; "):"aún ninguno con ≥75 %")+".<br><b>Debes reforzar:</b> "+(ref.length?ref.join("; "):"nada crítico")+".</p></div>";
+ $("#smRes").innerHTML=h;$("#smFin").style.display="none";$("#smRetry").style.display="";$("#smRes").scrollIntoView({behavior:"smooth",block:"start"})}
+$("#smFin").onclick=finish;
+$("#smRetry").onclick=function(){done=false;pick.fill(-1);S.forEach(function(q,i){sbtn[i].forEach(function(b){b.disabled=false;b.className="opt";var nt=b.querySelector(".nt");if(nt)nt.remove()});var a=sbox[i].querySelector(".ans");if(a)a.remove()});$("#smRes").innerHTML="";$("#smFin").style.display="";$("#smRetry").style.display="none";upd();$("#simulacro").scrollIntoView({behavior:"smooth"})};
+// navegación
+var side=$("#side");$("#menuBtn").onclick=function(){side.classList.toggle("open")};
+$$("#side a").forEach(function(a){a.addEventListener("click",function(){side.classList.remove("open")})});
+var secs=$$("section.sec, header.hero"),links={};$$("#side a").forEach(function(a){links[a.getAttribute("href").slice(1)]=a});
+function onScroll(){var h=document.documentElement,y=h.scrollTop||document.body.scrollTop,tot=h.scrollHeight-h.clientHeight;$("#prog").style.width=(tot>0?y/tot*100:0)+"%";$("#top").style.display=y>600?"block":"none";
+ var cur=secs[0];secs.forEach(function(s){if(s.getBoundingClientRect().top<140)cur=s});
+ Object.keys(links).forEach(function(k){links[k].classList.toggle("on",cur&&cur.id===k)})}
+window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+$("#top").onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};
+})();
+
+</script>
+</body>
+</html>
